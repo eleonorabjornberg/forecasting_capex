@@ -20,33 +20,33 @@ drives.
 
 ## Estimates
 
-| era   | group           | years_used   |   start | end     | start_set90   |   p_value |   normal_ratio |   boom_ratio |   start_median_firm | end_median_firm   | start_set90_median_firm   |   p_median_firm | note   |
-|:------|:----------------|:-------------|--------:|:--------|:--------------|----------:|---------------:|-------------:|--------------------:|:------------------|:--------------------------|----------------:|:-------|
-| ai    | ai_applications | 2009-2025    |    2011 | 2018    | 2011-2011     |    0.0005 |          0.393 |        0.738 |                2011 | 2022              | 2011-2012                 |          0.061  |        |
-| ai    | ai_chips        | 2009-2025    |    2016 | ongoing | 2016-2018     |    0.0085 |          1.05  |        1.59  |                2017 | ongoing           | 2016-2017                 |          0.0005 |        |
-| ai    | ai_datacenter   | 2009-2025    |    2018 | ongoing | 2012-2021     |    0.004  |          1.04  |        1.82  |                2023 | ongoing           | 2021-2023                 |          0.016  |        |
-| ai    | ai_energy       | 2020-2025    |    2022 | ongoing | 2022-2023     |    0.062  |          0.434 |        0.792 |                2022 | ongoing           | 2022-2023                 |          0.0685 |        |
-| ai    | control_ai      | 2009-2025    |    2011 | 2016    | 2011-2011     |    0.139  |          1.01  |        1.13  |                2022 | 2023              | 2022-2023                 |          0.511  |        |
-| past  | control_past    | 1991-2002    |    1993 | 1994    | 1993-1993     |    0.986  |          1.45  |        1.61  |                1993 | 1995              | 1993-1995                 |          0.928  |        |
-| past  | merchant_power  | 1994-2002    |    1999 | ongoing | 1999-1999     |    0.0335 |          1.6   |        3.74  |                1997 | ongoing           | 1997-1999                 |          0.01   |        |
-| past  | semi_fab        | 1991-2002    |    1993 | 1997    | 1993-1993     |    0.0135 |          1.13  |        2.2   |                1994 | 1997              | 1993-1994                 |          0.0095 |        |
-| past  | telecom_fiber   | 1992-2002    |    1997 | 2000    | 1996-1997     |    0.0155 |          1.08  |        3.01  |                1996 | 2000              | 1996-1996                 |          0.006  |        |
+| era   | group           | years_used   |   start | end     | start_set90   |   p_value |   p_floor |   normal_ratio |   boom_ratio |   start_median_firm | end_median_firm   | start_set90_median_firm   |   p_median_firm |   p_floor_median_firm | note   |
+|:------|:----------------|:-------------|--------:|:--------|:--------------|----------:|----------:|---------------:|-------------:|--------------------:|:------------------|:--------------------------|----------------:|----------------------:|:-------|
+| ai    | ai_applications | 2009-2025    |    2011 | 2018    | 2011-2011     |    0.0005 |    0.0005 |          0.393 |        0.738 |                2011 | 2022              | 2011-2012                 |          0.061  |                0.0005 |        |
+| ai    | ai_chips        | 2009-2025    |    2016 | ongoing | 2016-2018     |    0.0085 |    0.0005 |          1.05  |        1.59  |                2017 | ongoing           | 2016-2017                 |          0.0005 |                0.0005 |        |
+| ai    | ai_datacenter   | 2009-2025    |    2018 | ongoing | 2012-2021     |    0.004  |    0.0005 |          1.04  |        1.82  |                2023 | ongoing           | 2021-2023                 |          0.016  |                0.021  |        |
+| ai    | ai_energy       | 2020-2025    |    2022 | ongoing | 2022-2023     |    0.062  |    0.0725 |          0.434 |        0.792 |                2022 | ongoing           | 2022-2023                 |          0.0685 |                0.0725 |        |
+| ai    | control_ai      | 2009-2025    |    2011 | 2016    | 2011-2011     |    0.139  |    0.0005 |          1.01  |        1.13  |                2022 | 2023              | 2022-2023                 |          0.511  |                0.102  |        |
+| past  | control_past    | 1991-2002    |    1993 | 1994    | 1993-1993     |    0.986  |    0.128  |          1.45  |        1.61  |                1993 | 1995              | 1993-1995                 |          0.928  |                0.0285 |        |
+| past  | merchant_power  | 1994-2002    |    1999 | ongoing | 1999-1999     |    0.0335 |    0.0245 |          1.6   |        3.74  |                1997 | ongoing           | 1997-1999                 |          0.01   |                0.0135 |        |
+| past  | semi_fab        | 1991-2002    |    1993 | 1997    | 1993-1993     |    0.0135 |    0.01   |          1.13  |        2.2   |                1994 | 1997              | 1993-1994                 |          0.0095 |                0.017  |        |
+| past  | telecom_fiber   | 1992-2002    |    1997 | 2000    | 1996-1997     |    0.0155 |    0.018  |          1.08  |        3.01  |                1996 | 2000              | 1996-1996                 |          0.006  |                0.008  |        |
 
 ## Start year used for years_since_boom_start
 
-A group keeps its own estimate when the boom is significant (p < p_max) and still running when the panel window opens. Every other group (controls, and groups whose only boom ended earlier) gets its era's reference year: the median of the qualifying starts in that era, so it is lined up with the booms it is compared against.
+The estimate on the median firm's capex / D&A is used (decision 2026-12-05): unlike the group aggregate, a few large firms cannot move it, and it gave the same AI-era starts whichever year the data window opened. A group keeps its own estimate when the boom is significant and still running when the panel window opens. Significant means p < p_max, or, when the series is too short for a boom of the fitted shape to reach p_max even as a clean step (AI energy: last four of six years, smallest possible p about 0.07), p no higher than that clean step's (decision 2026-12-05). Every other group (controls, and groups whose only boom ended earlier) gets its era's reference year: the median of the qualifying starts in that era, so it is lined up with the booms it is compared against.
 
 | era   | group           |   boom_start | rule                                            |
 |:------|:----------------|-------------:|:------------------------------------------------|
-| ai    | ai_applications |         2018 | era reference (median of own estimates in ai)   |
-| ai    | ai_chips        |         2016 | own estimate                                    |
-| ai    | ai_datacenter   |         2018 | own estimate                                    |
+| ai    | ai_applications |         2022 | era reference (median of own estimates in ai)   |
+| ai    | ai_chips        |         2017 | own estimate                                    |
+| ai    | ai_datacenter   |         2023 | own estimate                                    |
 | ai    | ai_energy       |         2022 | own estimate                                    |
-| ai    | control_ai      |         2018 | era reference (median of own estimates in ai)   |
-| past  | control_past    |         1997 | era reference (median of own estimates in past) |
-| past  | merchant_power  |         1999 | own estimate                                    |
-| past  | semi_fab        |         1993 | own estimate                                    |
-| past  | telecom_fiber   |         1997 | own estimate                                    |
+| ai    | control_ai      |         2022 | era reference (median of own estimates in ai)   |
+| past  | control_past    |         1996 | era reference (median of own estimates in past) |
+| past  | merchant_power  |         1997 | own estimate                                    |
+| past  | semi_fab        |         1994 | own estimate                                    |
+| past  | telecom_fiber   |         1996 | own estimate                                    |
 
 ## Group aggregate capex / D&A by year
 

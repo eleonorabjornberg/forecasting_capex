@@ -365,7 +365,7 @@ _none_
 
 - EBIT = pretax income + interest expense; operating income when either is missing (`ebit_source`). ROIC and the Altman Z'' input use the same EBIT.
 - ROIC = EBIT x (1 - 21%) / (debt ex operating leases + book equity); `roic_incl_oplease` uses debt incl. operating leases. 21% is the post-2018 US statutory rate, applied to both eras for comparability; 1990s firms faced 35%.
-- years_since_boom_start uses the boom starts estimated in reports/boom_dating.md.
+- years_since_boom_start uses the boom starts estimated in reports/boom_dating.md (median-firm fit, p < 0.05 or at the floor a short series allows).
 - Missing total liabilities = total assets - equity (provenance source `derived`).
 - Long-term debt excludes current maturities (EX-27 `<BONDS>`, XBRL noncurrent tags first). `debt_ex_oplease` adds finance (capital) leases, which 1990s balance sheets already carried; `debt_incl_oplease` adds operating leases too (capitalized from footnotes in the past era).
 - Fiscal year = calendar year of the period end, minus one if it ends before June.
