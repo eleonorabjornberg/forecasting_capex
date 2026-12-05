@@ -99,3 +99,107 @@ def test_lease_pv_spreads_thereafter():
     assert lease_pv([100] * 5, 0, 0.0) == 500
     assert abs(lease_pv([100] * 5, 250, 0.0) - 750) < 1e-9
     assert lease_pv([100] * 5, 0, 0.10) < 500
+
+
+def test_transition_period_table_is_not_read():
+    # ICG switched from a September to a December year end: the header repeats 1996
+    from capex.edgar_text import parse_section
+    block = ["Consolidated Statements of Cash Flows",
+             "                       1996      1995      1996      1997      1998",
+             "Operating activities:",
+             "  Net loss            (100)      (10)      (20)     (300)     (400)",
+             "  Depreciation and amortization   30,030     4,833     9,691    56,501   101,545"]
+    vals, _ = parse_section(block, "cf", 1998, 3)
+    assert not any("dna" in v for v in vals.values())
+
+
+def test_note_reference_is_part_of_the_label():
+    assert _row("Long-term debt (Note 6)             2,022        2,217") == ("Long-term debt (Note 6)", [2022, 2217])
+
+
+def test_rows_need_a_header_of_years_and_no_stub_column():
+    from capex.edgar_text import parse_section
+    quarterly = ["Statement of Operations Data:",
+                 "Revenue    136,397   121,252   124,071   118,276   112,171"]
+    assert parse_section(quarterly, "is", 2002, 3)[0] == {}
+    stub = ["Consolidated Statements of Operations",
+            "                2000       2001       2002",
+            "Revenue      598,283    499,996    333,167    86,937"]
+    assert not any("revenue" in v for v in parse_section(stub, "is", 2002, 3)[0].values())
+    dated = ["Consolidated Statement of Income",
+             "Year ended December 31     1997      1996      1995",
+             "Total Operating Revenues  2,369,491 2,327,649 2,315,211"]
+    assert parse_section(dated, "is", 1997, 3)[0][1997]["revenue"].value == 2_369_491
+
+
+def test_predecessor_and_successor_stubs_add_up_to_the_year():
+    from capex.edgar_text import parse_section
+    block = ["Consolidated Statements of Operations",
+             "                                       Predecessor Company      Reorganized Company",
+             "                          2000       2001       2002            2002",
+             "Revenue                598,283    499,996    333,167          86,937"]
+    vals, _ = parse_section(block, "is", 2002, 3)
+    assert vals[2002]["revenue"].value == 333_167 + 86_937
+    assert vals[2000]["revenue"].value == 598_283
+
+
+def test_loss_slash_income_labels():
+    # NRG 2002: "Operating (Loss)/ Income" and "(Loss)/ Income ... Before Income Taxes"
+    from capex.edgar_text import parse_section
+    block = ["Consolidated Statements of Operations",
+             "                                          2002        2001       2000",
+             "Operating (Loss)/ Income            (2,588,016)    617,956    483,664",
+             "(Loss)/ Income From Continuing Operations Before Income Taxes  (3,073,043)  246,264  237,832",
+             "Net (Loss)/ Income                  (3,464,282)    265,204    182,935"]
+    vals, _ = parse_section(block, "is", 2002, 3)
+    assert vals[2002]["operating_income"].value == -2_588_016
+    assert vals[2002]["pretax_income"].value == -3_073_043
+
+
+def test_capex_label_purchases_related_to_property():
+    # NVIDIA FY2013-2021 tagged capex with its own XBRL tag; the 10-K text has this label
+    from capex.edgar_text import parse_section
+    block = ["Consolidated Statements of Cash Flows",
+             "                                          2021        2020       2019",
+             "Cash flows from investing activities:",
+             "Purchases related to property and equipment and intangible assets  (1,128)  (489)  (600)"]
+    vals, _ = parse_section(block, "cf", 2020, 3)  # NVIDIA's "fiscal 2021" ends Jan 2021: our 2020
+    assert vals[2020]["capex"].value == 1_128 and vals[2018]["capex"].value == 600
+
+
+def test_annual_report_filed_under_another_exhibit_number():
+    # Qwest's FY1999 10-K filed its annual report (with the statements) as EX-1
+    from capex.edgar_text import _annual_report_doc
+    assert _annual_report_doc("EX-1", "<TYPE>EX-1\n<DESCRIPTION>FINANCIAL STATEMENT'S IN THE COMPANY'S 1999 A/R\n")
+    assert _annual_report_doc("EX-13", "")
+    assert not _annual_report_doc("EX-23.1", "<TYPE>EX-23.1\n<DESCRIPTION>CONSENT OF ARTHUR ANDERSEN LLP\n")
+
+
+def test_caption_date_that_repeats_a_column_year_is_not_a_column():
+    # Intel FY2001: "Three years ended December 29, 2001 (In millions) 2001 2000 1999"
+    from capex.edgar_text import parse_section
+    block = ["Consolidated statements of cash flows",
+             "Three years ended December 29, 2001  (In millions)       2001      2000      1999",
+             "Cash flows provided by (used for) operating activities:",
+             "Net income                                    1,291    10,535     7,314",
+             "Cash flows provided by (used for) investing activities:",
+             "Additions to property, plant and equipment  (7,309)   (6,674)   (3,403)"]
+    vals, _ = parse_section(block, "cf", 2001, 3)
+    assert vals[2001]["capex"].value == 7_309 and vals[1999]["capex"].value == 3_403
+    # a caption date that is itself the first column keeps its year
+    block[1] = "Year ended December 31, 2001       2000      1999"
+    vals, _ = parse_section(block, "cf", 2001, 3)
+    assert vals[2001]["capex"].value == 7_309
+
+
+def test_amortization_and_impairment_row_is_found():
+    # Alphabet: "Depreciation and impairment of property and equipment" plus a separate
+    # "Amortization and impairment of intangible assets" row; the two are added up
+    from capex.edgar_text import parse_section
+    block = ["Consolidated Statements of Cash Flows",
+             "                                                         2015     2014     2013",
+             "Operating activities",
+             "Depreciation and impairment of property and equipment   4,132    3,523    2,781",
+             "Amortization and impairment of intangible assets          931    1,456    1,158"]
+    vals, _ = parse_section(block, "cf", 2015, 3)
+    assert vals[2013]["dna"].value == 2_781 and vals[2013]["_amort"].value == 1_158

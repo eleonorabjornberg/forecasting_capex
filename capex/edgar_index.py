@@ -27,6 +27,7 @@ def filings(client: SECClient, cik: int) -> list[dict]:
     for p in pages:
         for i in range(len(p["accessionNumber"])):
             out.append({k: p[k][i] for k in ("accessionNumber", "form", "filingDate", "reportDate")})
+            out[-1]["primaryDocument"] = p.get("primaryDocument", [""] * len(p["accessionNumber"]))[i]
     return out
 
 

@@ -18,6 +18,7 @@ xbrl:
     tags: [DepreciationDepletionAndAmortization, DepreciationAmortizationAndAccretionNet,
            DepreciationAndAmortization, DepreciationAmortizationAndOther, Depreciation,
            DepreciationNonproduction, DepreciationAndAmortizationExcludingAmortizationOfDeferredFinancingCosts]
+    sum_of: [[Depreciation, AmortizationOfIntangibleAssets], [Depreciation, AdjustmentForAmortization]]  # used when the best tag is depreciation alone; largest sum
   ocf:
     duration: true
     tags: [NetCashProvidedByUsedInOperatingActivities, NetCashProvidedByUsedInOperatingActivitiesContinuingOperations]

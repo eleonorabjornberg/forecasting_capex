@@ -50,6 +50,23 @@ def extract(facts: dict, spec: dict) -> dict[int, dict[str, Value]]:
                     # every tag on a max list is a part of the same total, so the largest is
                     # the most complete (Intel tags a small segment item DepreciationAndAmortization)
                     slot[field] = Value(val, "xbrl", f"{tag} ({accn})")
+        # when the best value is depreciation alone (no D&A total tagged, as at Intel), add
+        # the amortization of intangibles: the same sum the past era takes from a
+        # depreciation-only cash flow row. A firm that tags a total keeps it.
+        # Several sums may exist (Intuit's cash flow amortization line is AdjustmentForAmortization;
+        # AmortizationOfIntangibleAssets holds only part of it): the largest is the most complete.
+        sums: dict[int, Value] = {}
+        for parts in cfg.get("sum_of", []):
+            series = [annual_series(facts, t, cfg["duration"]) for t in parts]
+            for fy in set.intersection(*(set(x) for x in series)):
+                val = sum(x[fy][0] for x in series)
+                if fy not in sums or val > sums[fy].value:
+                    sums[fy] = Value(val, "xbrl", " + ".join(parts) + f" ({series[0][fy][2]})")
+        alone = tuple(p[0] + " (" for p in cfg.get("sum_of", []))
+        for fy, v in sums.items():
+            slot = out.setdefault(fy, {})
+            if field not in slot or slot[field].detail.startswith(alone):
+                slot[field] = v
     for fy, slot in out.items():
         # gross PP&E: when no gross tag, rebuild it as net + accumulated depreciation
         if "ppe_gross" not in slot and "ppe_net" in slot and "accum_depr" in slot:

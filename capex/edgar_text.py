@@ -192,27 +192,27 @@ NUM_TAIL = _Tail()
 YEAR = re.compile(r"\b(19[89]\d|20[0-2]\d)\b")
 
 SECTIONS = {
-    "cf": r"STATEMENTS?\s+OF\s+(CONSOLIDATED\s+)?CASH\s+FLOWS?",
+    "cf": r"(STATEMENTS?\s+OF\s+(CONSOLIDATED\s+)?CASH\s+FLOWS?|CASH\s+FLOWS?\s+STATEMENTS?)",
     "bs": r"(BALANCE\s+SHEETS?|STATEMENTS?\s+OF\s+(CONSOLIDATED\s+)?FINANCIAL\s+(POSITION|CONDITION))",
-    "is": r"STATEMENTS?\s+OF\s+(CONSOLIDATED\s+)?(OPERATIONS|INCOME|EARNINGS|(INCOME|OPERATIONS)\s+AND\s+COMPREHENSIVE)",
+    "is": r"(STATEMENTS?\s+OF\s+(CONSOLIDATED\s+)?(OPERATIONS|INCOME|EARNINGS|(INCOME|OPERATIONS)\s+AND\s+COMPREHENSIVE)|INCOME\s+STATEMENTS?)",
 }
 SECTION_PROOF = {  # a real statement (not a table of contents) has one of these nearby
-    "cf": r"operating activities|investing activities|^\W*operations\W*$|capital expenditures",
+    "cf": r"operating activities|investing activities|investment activities|provided by|capital spending|^\W*operations\W*$|capital expenditures",
     "bs": r"total (current )?(assets|liabilities)|total liabilities",
-    "is": r"net (income|loss|earnings)",
+    "is": r"net \(?(income|loss|earnings)",
 }
 
 # label regexes, tried in order; the first matching line wins within a section
 LABELS = {
     "cf": {
-        "capex": [r"capital expenditures?", r"purchases? of property", r"additions? to (utility |electric )?(property|plant|fixed)", r"capital spending",
+        "capex": [r"capital expenditures?", r"purchases? (of|related to) property", r"additions? to (utility |electric )?(property|plant|fixed)", r"capital spending", r"property,? plant,? and equipment\W*$",
                   r"property(,? plant and equipment)? additions", r"acquisitions? of fixed assets",
                   r"purchases? of land, buildings",
                   r"expenditures for (property|plant|fixed)", r"acquisitions? of property", r"purchases? of (plant|equipment|fixed)",
                   r"investments? in property", r"capital additions", r"construction expenditures",
                   r"payments? for (property|plant|capital)", r"property,? plant and equipment (additions|expenditures|purchases)"],
         "dna": [r"depreciation,? (depletion )?(and|&) amortization", r"depreciation and amortization", r"depreciation"],
-        "_amort": [r"amortization(\W*$|\s+of\s+(goodwill|(other\s+)?intangible|acquisition|acquired|purchased|cost in excess))"],
+        "_amort": [r"amortization(\W*$|(\s+and\s+impairment)?\s+of\s+(goodwill|(other\s+)?intangible|acquisition|acquired|purchased|cost in excess))"],
         "_ni": [r"net (income|loss|earnings|\(loss\))"],
         "ocf": [r"net cash (flows? )?(provided|used|generated|from|\(used)[\w\s\(\)]*operating activities",
                 r"cash (flows? )?(provided|generated) by operat", r"net cash (provided|used)[\w\s\(\)]*operations",
@@ -224,7 +224,7 @@ LABELS = {
         "total_assets": [r"total assets"],
         "current_assets": [r"total current assets"],
         "current_liabilities": [r"total current liabilities"],
-        "equity": [r"total (common )?(stockholders|shareholders|share ?owners)['’]? ?(equity|investment|deficit)",
+        "equity": [r"total (common )?(stockholders?|shareholders?|share ?owners?)['’]?s?\W*(\(deficit\)\W*)?(equity|investment|deficit)",
                    r"total (stockholders|shareholders)['’]? (equity|deficit) \(deficit\)"],
         "total_liabilities": [r"total liabilities\s*$", r"total liabilities(?! and)"],
         "lt_debt": [r"long[- ]term debt", r"long[- ]term obligations", r"senior (notes|debt)"],
@@ -276,6 +276,9 @@ def _row(line: str) -> tuple[str, list[float]] | None:
     nums = [_num(t) for t in toks]
     if any(n is None for n in nums):
         return None
+    # a note reference such as "(Note 6)" or "(NOTE 9)" is part of the label, not a figure
+    if nums and re.search(r"\(\s*notes?\s*$", label, re.I) and re.fullmatch(r"\d{1,2}[a-z]?\)", toks[0], re.I):
+        label, nums = f"{label}{toks[0]}", nums[1:]
     return label.strip(" .:$\t"), nums
 
 
@@ -334,6 +337,19 @@ def _column_order(block: list[str]) -> str:
     return "desc"
 
 
+MONTH = re.compile(r"\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+\d{1,2}\b", re.I)
+DATED = re.compile(MONTH.pattern + r",?\s+(19|20)\d\d\b", re.I)
+
+
+def _year_header(line: str, nums: list[float]) -> bool:
+    """A header row of years. One day of the month may lead it ("December 31  1997  1996")."""
+    years = [1980 <= abs(n) <= 2029 for n in nums]
+    if all(years):
+        return True
+    return (not years[0] and all(years[1:]) and 1 <= nums[0] <= 31 and len(nums) >= 3
+            and bool(MONTH.search(line)))
+
+
 def parse_section(block: list[str], kind: str, fy: int, ncols: int) -> tuple[dict[int, dict[str, Value]], float | None]:
     units = _units("\n".join(block[:25]))
     order = _column_order(block)
@@ -344,33 +360,54 @@ def parse_section(block: list[str], kind: str, fy: int, ncols: int) -> tuple[dic
     labels = LABELS[kind]
     in_investing = False
     unlabeled: list[list[float]] = []
+    # a firm leaving bankruptcy splits its last year into predecessor and successor
+    # periods (ICG 2002: Jan 1-Oct 11 and Oct 12-Dec 31). For flows the two stubs add up
+    # to the year; a balance sheet has no stubs.
+    reorg = kind != "bs" and re.search(r"predecessor|successor|reorganized company|fresh[- ]start",
+                                       "\n".join(block[:40]), re.I)
     seen_order = False
+    irregular = False
     hdr_n = ncols
     joined = _join_wrapped(block)
     if kind == "cf":
         joined = _sum_split_dna(joined)
     for ln in joined:
-        if kind == "cf" and re.search(r"investing", ln, re.I):
+        if kind == "cf" and re.search(r"investing|investment activities", ln, re.I):
             in_investing = True
         ys = [int(y) for y in YEAR.findall(ln)]
         r = _row(ln)
-        if len(ys) >= 2 and (r is None or all(1980 <= abs(n) <= 2029 for n in r[1])):
+        # "Three years ended December 29, 2001 ... 2001 2000 1999" (Intel): the caption's date
+        # repeats a column year without being a column; drop it when its year appears again
+        # ("Year ended December 31, 1998  1997  1996" keeps its date: 1998 is a column)
+        undated = DATED.sub(" ", ln)
+        uy = [int(y) for y in YEAR.findall(undated)]
+        if undated != ln and len(ys) != len(set(ys)) and len(uy) >= 2 and len(uy) == len(set(uy)) \
+                and set(ys) == set(uy):
+            ys, r = [int(y) for y in YEAR.findall(undated)], _row(undated)
+            ln_h = undated
+        else:
+            ln_h = ln
+        if len(ys) >= 2 and (r is None or _year_header(ln_h, r[1])):
             # a header row of years: it sets the column order for the rows below it
             new_order = "asc" if ys[0] < ys[-1] else "desc"
             new_n = min(len(set(ys)), 5)  # the statement's own column count (some balance sheets show 3 years)
             if seen_order and (new_order != order or new_n != hdr_n) and (found or unlabeled):
                 break  # a different table (the next statement, or selected data) starts here
             order, seen_order, hdr_n = new_order, True, new_n
+            # a repeated year (1996 | 1995 | 1996 | 1997) means a transition-period column:
+            # the columns are not one per fiscal year, so this table is not read
+            irregular = len(ys) != len(set(ys)) and not reorg
             continue
-        if not r:
-            continue
+        if not r or irregular or not seen_order:
+            continue  # rows are read only under a header of years (quarterly tables have none)
         label, nums = r
         if nums and all(n == 0 for n in nums):
             continue  # dashes only: a heading over a breakdown, not a value
         if not label:
             unlabeled.append((nums, order, hdr_n))
             continue
-        low = label.lower()
+        # "(Loss)/ Income" (NRG) reads as "(loss) income"
+        low = re.sub(r"\)\s*/\s*", ") ", label.lower())
         for field, pats in labels.items():
             for rank, p in enumerate(pats):
                 if field in found and found[field][0] <= rank:
@@ -382,7 +419,7 @@ def parse_section(block: list[str], kind: str, fy: int, ncols: int) -> tuple[dic
                         continue
                     if field == "revenue" and re.search(r"cost|expense|deferred|unearned|marketing|administrative|of (business|subsidiar|assets|investment|stock|shares|marketable|propert)|proceeds|gain|loss", low):
                         continue
-                    if field == "lt_debt" and re.search(r"current (portion|maturities)\s*$|due within", low) and "less" not in low and "net of" not in low:
+                    if field == "lt_debt" and re.search(r"current (portion|maturities)\s*$|due within", low) and not re.search(r"less|net of|exclud", low):
                         continue
                     found[field] = (rank, nums, label, order, hdr_n)
                     break
@@ -395,6 +432,9 @@ def parse_section(block: list[str], kind: str, fy: int, ncols: int) -> tuple[dic
                 break
     out: dict[int, dict[str, Value]] = {}
     for field, (_, nums, label, order, ncols) in found.items():
+        if reorg and len(nums) == ncols + 1:
+            nums = nums[:-2] + [nums[-2] + nums[-1]] if order == "asc" else [nums[0] + nums[1]] + nums[2:]
+            label = f"{label} (predecessor + successor periods)"
         years = [fy - k for k in range(ncols)]
         if order == "asc":
             years = years[::-1]
@@ -402,7 +442,8 @@ def parse_section(block: list[str], kind: str, fy: int, ncols: int) -> tuple[dic
             if len(nums) != 1:
                 continue
             nums = nums + [None] * (ncols - 1) if order == "desc" else [None] * (ncols - 1) + nums
-        nums = nums[-ncols:]
+        if len(nums) > ncols:
+            continue  # more figures than years: a stub period (e.g. pre/post reorganization) is in the row
         for y, v in zip(years, nums):
             if v is None:
                 continue
@@ -447,6 +488,16 @@ def _same(a: float, b: float) -> bool:
     return any(abs(r / s - 1) < 0.005 for s in (1, 1e3, 1e6, 1e-3, 1e-6))
 
 
+def _annual_report_doc(doc_type: str, body: str) -> bool:
+    """The 10-K itself, its annual report exhibit (EX-13), or an exhibit filed under another
+    number whose description says it is the annual report (Qwest 1999: EX-1)."""
+    if doc_type.startswith("10-K") or doc_type.startswith("EX-13"):
+        return True
+    d = re.search(r"<DESCRIPTION>([^\n]*)", body[:2000], re.I)
+    return bool(doc_type.startswith("EX-") and d
+                and re.search(r"annual report|\bA/R\b", d.group(1), re.I))
+
+
 def parse_statements(txt: str, fy: int, ex27: dict | None = None) -> tuple[dict[str, dict], dict[str, float | None], dict]:
     """Unscaled text values per statement kind, the units each statement states, diagnostics.
 
@@ -456,7 +507,7 @@ def parse_statements(txt: str, fy: int, ex27: dict | None = None) -> tuple[dict[
     the income statement's net income. Otherwise the earliest complete one wins.
     """
     text = "\n".join(html_to_text(b) for t, b in split_documents(txt)
-                     if t.startswith("10-K") or t.startswith("EX-13"))
+                     if _annual_report_doc(t, b))
     ref = (ex27 or {}).get(fy, {})
     per_kind: dict[str, dict] = {}
     units: dict[str, float | None] = {}
@@ -613,7 +664,8 @@ def parse_filing(txt: str) -> dict:
     # statement shows depreciation alone with amortization on its own row, add them up
     for y, fields in per_kind["cf"].items():
         d, a = fields.get("dna"), fields.get("_amort")
-        if d and a and re.fullmatch(r"\W*depreciation\W*", d.detail, re.I):
+        # "Depreciation" alone, or "Depreciation and impairment of property and equipment" (Alphabet)
+        if d and a and re.search(r"depreciation", d.detail, re.I) and not re.search(r"amortiz|depletion", d.detail, re.I):
             fields["dna"] = Value(d.value + a.value, d.source, f"{d.detail} + {a.detail}")
     for kind, vals in per_kind.items():
         if not scale[kind]:
@@ -636,7 +688,7 @@ def parse_filing(txt: str) -> dict:
             ref["total_liabilities"] = Value(tle - te.value, "ex27", "TOTAL-LIABILITY-AND-EQUITY - balance sheet equity")
     # operating lease schedule (footnote), in dollars; notes share the statements' units
     body = "\n".join(html_to_text(b) for t, b in split_documents(txt)
-                     if t.startswith("10-K") or t.startswith("EX-13"))
+                     if _annual_report_doc(t, b))
     lease = parse_operating_leases(body, fy)
     if lease:
         u = lease["units"] or scale.get("bs") or scale.get("is")
