@@ -1,0 +1,62 @@
+"""Annual values from the SEC XBRL companyfacts API, with the tag used for each value.
+
+Only 10-K facts with fp == FY are used. A 10-K reports the current year and one or two
+comparative years, all stamped with the filing's own fy, so the fiscal year here comes
+from each fact's period end date, not from its fy field. Where several filings report
+the same period, the most recently filed value wins (it includes any restatement).
+"""
+from __future__ import annotations
+
+from datetime import date
+
+from capex.edgar_text import Value, fiscal_year
+
+
+def _days(start: str, end: str) -> int:
+    return (date.fromisoformat(end) - date.fromisoformat(start)).days
+
+
+def annual_series(facts: dict, tag: str, duration: bool) -> dict[int, tuple[float, str, str]]:
+    """{fiscal_year: (value, filed, accn)} for one us-gaap tag in USD."""
+    units = facts.get("facts", {}).get("us-gaap", {}).get(tag, {}).get("units", {})
+    out: dict[int, tuple[float, str, str]] = {}
+    for f in units.get("USD", []):
+        if not f.get("form", "").startswith("10-K") or f.get("fp") != "FY":
+            continue
+        if duration:
+            if "start" not in f or not 350 <= _days(f["start"], f["end"]) <= 380:
+                continue
+        elif "start" in f:
+            continue
+        end = date.fromisoformat(f["end"])
+        fy = fiscal_year(end.year, end.month)
+        prev = out.get(fy)
+        # latest filing wins; for the same filing, the later period end wins (52/53-week years)
+        if prev is None or (f["filed"], f["end"]) > (prev[1], prev[3]):
+            out[fy] = (float(f["val"]), f["filed"], f["accn"], f["end"])
+    return {y: v[:3] for y, v in out.items()}
+
+
+def extract(facts: dict, spec: dict) -> dict[int, dict[str, Value]]:
+    """Apply the per-field fallback lists in config/tags.yaml."""
+    out: dict[int, dict[str, Value]] = {}
+    for field, cfg in spec.items():
+        for tag in cfg["tags"]:
+            for fy, (val, filed, accn) in annual_series(facts, tag, cfg["duration"]).items():
+                slot = out.setdefault(fy, {})
+                if field not in slot:  # earlier tags in the list take priority, year by year
+                    slot[field] = Value(val, "xbrl", f"{tag} ({accn})")
+                elif cfg.get("pick") == "max" and val > slot[field].value:
+                    # every tag on a max list is a part of the same total, so the largest is
+                    # the most complete (Intel tags a small segment item DepreciationAndAmortization)
+                    slot[field] = Value(val, "xbrl", f"{tag} ({accn})")
+    for fy, slot in out.items():
+        # gross PP&E: when no gross tag, rebuild it as net + accumulated depreciation
+        if "ppe_gross" not in slot and "ppe_net" in slot and "accum_depr" in slot:
+            slot["ppe_gross"] = Value(slot["ppe_net"].value + slot["accum_depr"].value, "xbrl",
+                                      "ppe_net + accum_depr")
+        if "total_liabilities" not in slot and "liabilities_and_equity" in slot and "equity" in slot:
+            slot["total_liabilities"] = Value(slot["liabilities_and_equity"].value - slot["equity"].value,
+                                              "xbrl", "LiabilitiesAndStockholdersEquity - equity")
+        slot.pop("liabilities_and_equity", None)
+    return out

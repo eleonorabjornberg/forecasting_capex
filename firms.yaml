@@ -1,0 +1,116 @@
+# Firm universe for the panel.
+# Every CIK was checked with `python -m capex.resolve_cik` (filer name, former names and
+# 10-K years) on 2026-12-05. A list of CIKs means one firm that filed under successive
+# registrants; the later filing wins where years overlap.
+#
+# era past -> EDGAR full-text 10-Ks (EX-27 + statements); era ai -> XBRL companyfacts.
+# layer follows Huang's stack: energy, chips, infrastructure, applications; control = no boom.
+
+eras:
+  past: {years: [1995, 2002], history_from: 1993, source: edgar_text}
+  ai:   {years: [2021, 2025], history_from: 2009, source: xbrl}
+
+# Boom start years are estimated from the data by capex/boom_dating.py during the build
+# (decision 2026-12-05, card r2-boom-rule); see reports/boom_dating.md. A group keeps its
+# own estimate when p < p_max and the boom is still running when the panel window opens.
+boom_dating: {p_max: 0.10}
+
+# firm-years removed by decision, listed in the quality report
+exclude:
+  - firm: Allegheny Energy
+    years: [2000, 2001, 2002]
+    reason: "combined 10-K; without EX-27 the text parser reads a subsidiary (card r2-allegheny)"
+
+firms:
+  # ---- past boom: telecom / fiber (infrastructure)
+  - {firm: WorldCom, cik: 723527, group: telecom_fiber, layer: infrastructure, era: past}
+  - {firm: Level 3, cik: 794323, group: telecom_fiber, layer: infrastructure, era: past}
+  - {firm: Global Crossing, cik: 1061322, group: telecom_fiber, layer: infrastructure, era: past}
+  - {firm: Qwest, cik: 1037949, group: telecom_fiber, layer: infrastructure, era: past}
+  - {firm: Williams Communications, cik: 1044583, group: telecom_fiber, layer: infrastructure, era: past}
+  - {firm: XO / Nextlink, cik: [1015126, 1111634], group: telecom_fiber, layer: infrastructure, era: past}
+  - {firm: McLeodUSA, cik: 919943, group: telecom_fiber, layer: infrastructure, era: past}
+  - {firm: Winstar, cik: 868797, group: telecom_fiber, layer: infrastructure, era: past}
+  - {firm: Teligent, cik: 1047021, group: telecom_fiber, layer: infrastructure, era: past}
+  - {firm: ICG Communications, cik: 1013240, group: telecom_fiber, layer: infrastructure, era: past}
+  - {firm: Metromedia Fiber, cik: 1043533, group: telecom_fiber, layer: infrastructure, era: past}
+  - {firm: PSINet, cik: 940716, group: telecom_fiber, layer: infrastructure, era: past}
+  - {firm: Exodus, cik: 1013740, group: telecom_fiber, layer: infrastructure, era: past}
+  # Broadwing Inc. (renamed Cincinnati Bell in 2003) was the listed stock; its fiber
+  # subsidiary Broadwing Communications (ex-IXC, CIK 1009532) filed only for its debt
+  - {firm: Broadwing, cik: 716133, group: telecom_fiber, layer: infrastructure, era: past}
+  - {firm: 360networks, cik: 1084587, group: telecom_fiber, layer: infrastructure, era: past}
+
+  # ---- past boom: merchant power (energy)
+  - {firm: Calpine, cik: 916457, group: merchant_power, layer: energy, era: past}
+  - {firm: Mirant, cik: 1010775, group: merchant_power, layer: energy, era: past}
+  - {firm: Dynegy, cik: 879215, group: merchant_power, layer: energy, era: past}
+  - {firm: NRG, cik: 1013871, group: merchant_power, layer: energy, era: past}
+  - {firm: AES, cik: 874761, group: merchant_power, layer: energy, era: past}
+  - {firm: Reliant Resources, cik: 1126294, group: merchant_power, layer: energy, era: past}
+  - {firm: El Paso, cik: 1066107, group: merchant_power, layer: energy, era: past}
+  - {firm: Aquila, cik: 66960, group: merchant_power, layer: energy, era: past}
+  - {firm: Allegheny Energy, cik: 3673, group: merchant_power, layer: energy, era: past}
+  - {firm: Orion Power, cik: 1120236, group: merchant_power, layer: energy, era: past}
+
+  # ---- past boom: semiconductor fab builders (chips)
+  - {firm: AMD, cik: 2488, group: semi_fab, layer: chips, era: past}
+  - {firm: Intel, cik: 50863, group: semi_fab, layer: chips, era: past}
+  - {firm: Micron, cik: 723125, group: semi_fab, layer: chips, era: past}
+  - {firm: Atmel, cik: 872448, group: semi_fab, layer: chips, era: past}
+  - {firm: LSI Logic, cik: 703360, group: semi_fab, layer: chips, era: past}
+  - {firm: Cypress Semiconductor, cik: 791915, group: semi_fab, layer: chips, era: past}
+  - {firm: National Semiconductor, cik: 70530, group: semi_fab, layer: chips, era: past}
+  - {firm: Fairchild Semiconductor, cik: 1036960, group: semi_fab, layer: chips, era: past}
+  - {firm: Agere Systems, cik: 1129446, group: semi_fab, layer: chips, era: past}
+  - {firm: ON Semiconductor, cik: 1097864, group: semi_fab, layer: chips, era: past}
+  - {firm: Conexant, cik: 1069353, group: semi_fab, layer: chips, era: past}
+  - {firm: Vitesse, cik: 880446, group: semi_fab, layer: chips, era: past}
+  - {firm: TriQuint, cik: 913885, group: semi_fab, layer: chips, era: past}
+  - {firm: RF Micro Devices, cik: 911160, group: semi_fab, layer: chips, era: past}
+  - {firm: Integrated Device Technology, cik: 703361, group: semi_fab, layer: chips, era: past}
+  - {firm: Zilog, cik: 319450, group: semi_fab, layer: chips, era: past}
+  - {firm: Amkor, cik: 1047127, group: semi_fab, layer: chips, era: past}
+
+  # ---- AI era
+  - {firm: Constellation Energy, cik: 1868275, group: ai_energy, layer: energy, era: ai}
+  - {firm: Vistra, cik: 1692819, group: ai_energy, layer: energy, era: ai}
+  - {firm: NRG, cik: 1013871, group: ai_energy, layer: energy, era: ai}
+  - {firm: Intel, cik: 50863, group: ai_chips, layer: chips, era: ai}
+  - {firm: Micron, cik: 723125, group: ai_chips, layer: chips, era: ai}
+  # added to reach the 3-firm floor for dating (card r2-boom-ai-other): NVIDIA is the AI
+  # chip firm itself (fabless); Texas Instruments is a US fab builder like the 1990s group
+  - {firm: NVIDIA, cik: 1045810, group: ai_chips, layer: chips, era: ai}
+  - {firm: Texas Instruments, cik: 97476, group: ai_chips, layer: chips, era: ai}
+  - {firm: Microsoft, cik: 789019, group: ai_datacenter, layer: infrastructure, era: ai}
+  - {firm: Alphabet, cik: 1652044, group: ai_datacenter, layer: infrastructure, era: ai}
+  - {firm: Amazon, cik: 1018724, group: ai_datacenter, layer: infrastructure, era: ai}
+  - {firm: Meta, cik: 1326801, group: ai_datacenter, layer: infrastructure, era: ai}
+  - {firm: Oracle, cik: 1341439, group: ai_datacenter, layer: infrastructure, era: ai}
+  - {firm: CoreWeave, cik: 1769628, group: ai_datacenter, layer: infrastructure, era: ai}
+  - {firm: Equinix, cik: 1101239, group: ai_datacenter, layer: infrastructure, era: ai}
+  - {firm: Digital Realty, cik: 1297996, group: ai_datacenter, layer: infrastructure, era: ai}
+  - {firm: Salesforce, cik: 1108524, group: ai_applications, layer: applications, era: ai}
+  - {firm: Adobe, cik: 796343, group: ai_applications, layer: applications, era: ai}
+  - {firm: ServiceNow, cik: 1373715, group: ai_applications, layer: applications, era: ai}
+  - {firm: Workday, cik: 1327811, group: ai_applications, layer: applications, era: ai}
+  - {firm: Intuit, cik: 896878, group: ai_applications, layer: applications, era: ai}
+  - {firm: Palantir, cik: 1321655, group: ai_applications, layer: applications, era: ai}
+  - {firm: Snowflake, cik: 1640147, group: ai_applications, layer: applications, era: ai}
+  - {firm: Datadog, cik: 1561550, group: ai_applications, layer: applications, era: ai}
+  - {firm: C3.ai, cik: 1577526, group: ai_applications, layer: applications, era: ai}
+
+# controls: mature non-boom firms, pulled for both eras
+controls:
+  - {firm: Procter & Gamble, cik: 80424}
+  - {firm: Coca-Cola, cik: 21344}
+  - {firm: PepsiCo, cik: 77476}
+  - {firm: Johnson & Johnson, cik: 200406}
+  - {firm: Kimberly-Clark, cik: 55785}
+  - {firm: Colgate-Palmolive, cik: 21665}
+  - {firm: General Mills, cik: 40704}
+  - {firm: Hershey, cik: 47111}
+  - {firm: Clorox, cik: 21076}
+  - {firm: Sherwin-Williams, cik: 89800}
+  - {firm: Genuine Parts, cik: 40987}
+  - {firm: W.W. Grainger, cik: 277135}
