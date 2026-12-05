@@ -1,0 +1,7 @@
+# Python 3.12
+pandas==3.1.2
+numpy==2.5.5
+pyyaml==6.0.4
+requests==2.34.2
+pytest==9.2.0
+tabulate==0.10.0

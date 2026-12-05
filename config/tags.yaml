@@ -1,0 +1,100 @@
+# XBRL us-gaap tags per panel field, tried in order for each fiscal year.
+# The first tag with an annual 10-K value for that year wins; the tag is logged.
+# duration: true = flow (income/cash flow, ~12-month period); false = balance (instant).
+xbrl:
+  revenue:
+    duration: true
+    tags: [Revenues, RevenueFromContractWithCustomerExcludingAssessedTax,
+           RevenueFromContractWithCustomerIncludingAssessedTax, SalesRevenueNet, SalesRevenueGoodsNet,
+           RevenuesNetOfInterestExpense]
+  capex:
+    duration: true
+    tags: [PaymentsToAcquirePropertyPlantAndEquipment, PaymentsToAcquireProductiveAssets,
+           PaymentsForCapitalImprovements, PaymentsToDevelopRealEstateAssets,
+           PaymentsToAcquireAndDevelopRealEstate, PaymentsToAcquireOtherPropertyPlantAndEquipment]
+  dna:
+    duration: true
+    pick: max     # all are parts of total D&A; take the most complete one each year
+    tags: [DepreciationDepletionAndAmortization, DepreciationAmortizationAndAccretionNet,
+           DepreciationAndAmortization, DepreciationAmortizationAndOther, Depreciation,
+           DepreciationNonproduction, DepreciationAndAmortizationExcludingAmortizationOfDeferredFinancingCosts]
+  ocf:
+    duration: true
+    tags: [NetCashProvidedByUsedInOperatingActivities, NetCashProvidedByUsedInOperatingActivitiesContinuingOperations]
+  operating_income:
+    duration: true
+    tags: [OperatingIncomeLoss]
+  net_income:
+    duration: true
+    tags: [NetIncomeLoss, ProfitLoss]
+  interest_expense:
+    duration: true
+    tags: [InterestExpense, InterestExpenseNonoperating, InterestExpenseDebt, InterestAndDebtExpense]
+  pretax_income:
+    duration: true
+    tags: [IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,
+           IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments,
+           IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic]
+  total_assets:
+    duration: false
+    tags: [Assets]
+  current_assets:
+    duration: false
+    tags: [AssetsCurrent]
+  current_liabilities:
+    duration: false
+    tags: [LiabilitiesCurrent]
+  # noncurrent first, to match EX-27 <BONDS> (long-term debt excluding current maturities)
+  lt_debt:
+    duration: false
+    tags: [LongTermDebtNoncurrent, LongTermDebtAndCapitalLeaseObligations, LongTermDebt,
+           LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities, SeniorLongTermNotes,
+           LongTermNotesPayable, UnsecuredLongTermDebt, SecuredLongTermDebt,
+           ConvertibleDebtNoncurrent, ConvertibleLongTermNotesPayable, ConvertibleNotesPayable, SeniorNotes]
+  # leases count as debt in the AI era (decision 2026-12-05); noncurrent, like lt_debt
+  operating_lease_liab:
+    duration: false
+    tags: [OperatingLeaseLiabilityNoncurrent]
+  finance_lease_liab:
+    duration: false
+    tags: [FinanceLeaseLiabilityNoncurrent]
+  ppe_gross:
+    duration: false
+    tags: [PropertyPlantAndEquipmentGross,
+           PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetBeforeAccumulatedDepreciationAndAmortization,
+           RealEstateInvestmentPropertyAtCost]
+  ppe_net:
+    duration: false
+    tags: [PropertyPlantAndEquipmentNet,
+           PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization,
+           RealEstateInvestmentPropertyNet]
+  accum_depr:
+    duration: false
+    tags: [AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment,
+           PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAccumulatedDepreciationAndAmortization,
+           RealEstateInvestmentPropertyAccumulatedDepreciation]
+  retained_earnings:
+    duration: false
+    tags: [RetainedEarningsAccumulatedDeficit]
+  equity:
+    duration: false
+    tags: [StockholdersEquity, StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest]
+  total_liabilities:
+    duration: false
+    tags: [Liabilities]
+  liabilities_and_equity:
+    duration: false
+    tags: [LiabilitiesAndStockholdersEquity]
+
+# plausibility ranges for the quality report (ratios; values outside get flagged, not dropped)
+ranges:
+  capex_to_revenue: [0, 3]
+  capex_to_dna: [0, 10]
+  asset_turnover: [0.01, 5]
+  implied_asset_life: [2, 60]
+  funding_gap: [-20, 5]
+  roic: [-1, 1]
+  wc_to_ta: [-1, 1]
+  re_to_ta: [-5, 1]
+  ebit_to_ta: [-1, 1]
+  equity_to_liabilities: [-2, 20]
