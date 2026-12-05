@@ -107,45 +107,68 @@ def html_to_text(body: str) -> str:
 
 # ---------------------------------------------------------------- EX-27
 
+INCOME_FIELDS = ("net_income", "pretax_income", "interest_expense")
+CREDIT_TAGS = ("CURRENT-LIABILITIES", "BONDS", "PREFERRED-MANDATORY", "PREFERRED", "COMMON", "OTHER-SE",
+               "TOTAL-LIABILITY-AND-EQUITY")
+
+
 def parse_ex27(txt: str) -> dict[int, dict[str, Value]]:
-    """Every EX-27 schedule in the filing, keyed by fiscal year of its PERIOD-END."""
+    """Every EX-27 schedule in the filing, keyed by fiscal year of its PERIOD-END.
+
+    A schedule may hold several periods side by side (Dynegy 1995-1999: this year and the
+    last), one column each. Some filers enter credits as negatives (liabilities, equity,
+    revenue in parentheses); a negative TOTAL-LIABILITY-AND-EQUITY marks that convention.
+    """
     out: dict[int, dict[str, Value]] = {}
     for typ, body in split_documents(txt):
         if not typ.startswith("EX-27"):
             continue
-        tags = dict(re.findall(r"<([A-Z0-9&\-]+)>\s+([^\n<]+)", body))
-        if tags.get("PERIOD-TYPE", "").strip().upper() not in ("YEAR", "12-MOS", ""):
-            continue  # skip quarterly schedules sometimes attached to 10-Ks
-        pe = re.match(r"([A-Z]{3})-(\d{2})-(\d{4})", tags.get("PERIOD-END", "").strip())
-        if not pe:
-            continue
-        fy = fiscal_year(int(pe.group(3)), MONTHS[pe.group(1)])
-        given = "MULTIPLIER" in tags
-        mult = (_num(tags["MULTIPLIER"].split()[0]) if given else None) or 1.0
-        vals: dict[str, Value] = {}
-        for tag, field in EX27_MAP.items():
-            if tag in tags:
-                v = _num(tags[tag].split()[0])
-                if v is not None:
-                    vals.setdefault(field, Value(v * mult, "ex27", tag))
-        eq = [_num(tags[t].split()[0]) for t in EX27_EQUITY if t in tags]
-        if eq and all(x is not None for x in eq):
-            vals["equity"] = Value(sum(eq) * mult, "ex27", "+".join(EX27_EQUITY))
-            tle = tags.get("TOTAL-LIABILITY-AND-EQUITY")
-            if tle and _num(tle.split()[0]) is not None:
-                vals["total_liabilities"] = Value(
-                    _num(tle.split()[0]) * mult - vals["equity"].value, "ex27",
-                    "TOTAL-LIABILITY-AND-EQUITY - equity")
-        if "accum_depr" in vals:  # sign varies by filer; store as a positive amount
-            vals["accum_depr"].value = abs(vals["accum_depr"].value)
-        # the brief's WorldCom check: keep the multiplier for the report
-        vals["_multiplier"] = Value(mult, "ex27", "MULTIPLIER" if given else "MULTIPLIER missing")
-        # combined filings (a parent and its subsidiaries) carry one schedule per
-        # registrant for the same period: keep the largest, which is the consolidated parent
-        prev = out.get(fy)
-        ta = vals.get("total_assets").value if "total_assets" in vals else 0
-        if prev is None or ta > (prev["total_assets"].value if "total_assets" in prev else 0):
-            out[fy] = vals
+        cells = {t: v.split() for t, v in re.findall(r"<([A-Z0-9&\-]+)>\s+([^\n<]+)", body)}
+        given = "MULTIPLIER" in cells
+        mult = (_num(cells["MULTIPLIER"][0]) if given else None) or 1.0
+        for k, pe_txt in enumerate(cells.get("PERIOD-END", [])):
+            def cell(tag):
+                c = cells.get(tag, [])
+                return _num(c[k]) if k < len(c) else None
+            ptype = cells.get("PERIOD-TYPE", [])
+            if k < len(ptype) and ptype[k].upper() not in ("YEAR", "12-MOS"):
+                continue  # skip quarterly schedules sometimes attached to 10-Ks
+            pe = re.match(r"([A-Z]{3})-(\d{2})-(\d{4})", pe_txt)
+            if not pe:
+                continue
+            fy = fiscal_year(int(pe.group(3)), MONTHS[pe.group(1)])
+            credit_negative = (cell("TOTAL-LIABILITY-AND-EQUITY") or 0) < 0
+            # a multi-column schedule is nonstandard (Micron's rounds to millions and leaves
+            # debt out of BONDS): its values only fill what the statement text lacks
+            src = "ex27" if len(cells["PERIOD-END"]) == 1 else "ex27-multi"
+            vals: dict[str, Value] = {}
+            for tag, field in EX27_MAP.items():
+                v = cell(tag)
+                if v is None:
+                    continue
+                if credit_negative and field in INCOME_FIELDS:
+                    continue  # income lines follow no one sign rule there (Dynegy 1997 vs 1998)
+                if credit_negative and (tag in CREDIT_TAGS or field == "revenue"):
+                    v = -v
+                vals.setdefault(field, Value(v * mult, src, tag + (" (credit sign)" if credit_negative else "")))
+            eq = [cell(t) for t in EX27_EQUITY if t in cells]
+            if eq and all(x is not None for x in eq):
+                sign = -1 if credit_negative else 1
+                vals["equity"] = Value(sign * sum(eq) * mult, src, "+".join(EX27_EQUITY))
+                tle = cell("TOTAL-LIABILITY-AND-EQUITY")
+                if tle is not None:
+                    vals["total_liabilities"] = Value(
+                        sign * tle * mult - vals["equity"].value, src, "TOTAL-LIABILITY-AND-EQUITY - equity")
+            if "accum_depr" in vals:  # sign varies by filer; store as a positive amount
+                vals["accum_depr"].value = abs(vals["accum_depr"].value)
+            # the brief's WorldCom check: keep the multiplier for the report
+            vals["_multiplier"] = Value(mult, "ex27", "MULTIPLIER" if given else "MULTIPLIER missing")
+            # combined filings (a parent and its subsidiaries) carry one schedule per
+            # registrant for the same period: keep the largest, which is the consolidated parent
+            prev = out.get(fy)
+            ta = vals.get("total_assets").value if "total_assets" in vals else 0
+            if prev is None or ta > (prev["total_assets"].value if "total_assets" in prev else 0):
+                out[fy] = vals
     return out
 
 
@@ -201,6 +224,8 @@ SECTION_PROOF = {  # a real statement (not a table of contents) has one of these
     "bs": r"total (current )?(assets|liabilities)|total liabilities",
     "is": r"net \(?(income|loss|earnings)",
 }
+# a heading line that proves a statement on its own (NGC's balance sheet labels no totals)
+SECTION_PROOF_HEADING = {"bs": r"^\W*current liabilities:?\W*$"}
 
 # label regexes, tried in order; the first matching line wins within a section
 LABELS = {
@@ -228,12 +253,13 @@ LABELS = {
                    r"total (stockholders|shareholders)['’]? (equity|deficit) \(deficit\)"],
         "total_liabilities": [r"total liabilities\s*$", r"total liabilities(?! and)"],
         "lt_debt": [r"long[- ]term debt", r"long[- ]term obligations", r"senior (notes|debt)"],
+        "_convert": [r"convertible (subordinated |senior )*(debt|notes|debentures)"],
     },
     "is": {
         "revenue": [r"total (operating )?revenues?", r"total net revenues?", r"(net )?revenues?", r"(net )?sales",
                     r"operating revenues?"],
         "operating_income": [r"operating income", r"income \(loss\) from operations", r"(loss|income) from operations",
-                             r"operating \(loss\) income", r"operating loss"],
+                             r"operating \(loss\) income", r"operating loss", r"(total )?operating (profit|earnings)"],
         "interest_expense": [r"interest expense", r"interest charges"],
         "pretax_income": [r"(income|loss|earnings)[\w\s\(\),]*before (provision for )?(income )?taxes"],
         "net_income": [r"net (income|loss|earnings)"],
@@ -321,7 +347,9 @@ def find_sections(text: str, kind: str, span: int = 220) -> list[list[str]]:
                          or (len(st) < 70 and re.match(r"(consolidated\s+)?(statements?|balance)", st, re.I)))
         if heading and not re.search(r"notes? to|see accompanying|\bpage\b|consolidating|guarantor|condensed", ln, re.I):
             block = lines[i: i + span]
-            if any(proof.search(b) and NUM_TAIL.search(b) for b in block[:span]):
+            head_proof = re.compile(SECTION_PROOF_HEADING[kind], re.I) if kind in SECTION_PROOF_HEADING else None
+            if any((proof.search(b) and NUM_TAIL.search(b)) or (head_proof and head_proof.search(b))
+                   for b in block[:span]):
                 out.append(block)
     return out
 
@@ -338,7 +366,26 @@ def _column_order(block: list[str]) -> str:
 
 
 MONTH = re.compile(r"\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+\d{1,2}\b", re.I)
-DATED = re.compile(MONTH.pattern + r",?\s+(19|20)\d\d\b", re.I)
+
+
+def _caption_years(line: str) -> tuple[list[int], str] | None:
+    """(column years, line without the caption) when a date caption repeats the column years."""
+    ms = list(YEAR.finditer(line))
+    ys = [int(m.group()) for m in ms]
+    n = len(set(ys))
+    if len(ys) == n or n < 2:
+        return None
+    head, tail = ms[:-n], ms[-n:]
+    if len({int(m.group()) for m in tail}) != n or not {int(m.group()) for m in head} <= {int(m.group()) for m in tail}:
+        return None
+    phrase = line[:head[-1].end()]
+    # one phrase: no column-width gap between the caption's years ("2001 and December 30, 2000")
+    compact = all(b.start() - a.end() <= 30 and not re.search(r"\s{3}", line[a.end():b.start()])
+                  for a, b in zip(head, head[1:]))
+    apart = bool(re.search(r"\s{3}", line[head[-1].end():tail[0].start()]))
+    if not (compact and apart and MONTH.search(phrase)):
+        return None
+    return [int(m.group()) for m in tail], " " * head[-1].end() + line[head[-1].end():]
 
 
 def _year_header(line: str, nums: list[float]) -> bool:
@@ -376,17 +423,15 @@ def parse_section(block: list[str], kind: str, fy: int, ncols: int) -> tuple[dic
             in_investing = True
         ys = [int(y) for y in YEAR.findall(ln)]
         r = _row(ln)
-        # "Three years ended December 29, 2001 ... 2001 2000 1999" (Intel): the caption's date
-        # repeats a column year without being a column; drop it when its year appears again
-        # ("Year ended December 31, 1998  1997  1996" keeps its date: 1998 is a column)
-        undated = DATED.sub(" ", ln)
-        uy = [int(y) for y in YEAR.findall(undated)]
-        if undated != ln and len(ys) != len(set(ys)) and len(uy) >= 2 and len(uy) == len(set(uy)) \
-                and set(ys) == set(uy):
-            ys, r = [int(y) for y in YEAR.findall(undated)], _row(undated)
-            ln_h = undated
-        else:
-            ln_h = ln
+        # A caption that names the years before the column headers ("Three years ended
+        # December 29, 2001 ... 2001 2000 1999", Intel; "September 30, 2000 and 1999 ...
+        # 2000 1999", Vitesse) repeats them without being columns. It is a caption when the
+        # earlier years sit in one short date phrase with a month, apart from the columns.
+        ln_h = ln
+        cap = _caption_years(ln)
+        if cap is not None:
+            ys, ln_h = cap
+            r = _row(ln_h)
         if len(ys) >= 2 and (r is None or _year_header(ln_h, r[1])):
             # a header row of years: it sets the column order for the rows below it
             new_order = "asc" if ys[0] < ys[-1] else "desc"
@@ -662,6 +707,15 @@ def parse_filing(txt: str) -> dict:
     text: dict[int, dict[str, Value]] = {}
     # D&A should include amortization in both eras (XBRL D&A does): when the cash flow
     # statement shows depreciation alone with amortization on its own row, add them up
+    # convertible notes on their own balance sheet row (Vitesse FY2000: 720m, next to 3.6m of
+    # "Long-term debt") are long-term debt too, unless the debt row is already a total
+    for y, fields in per_kind["bs"].items():
+        d, c = fields.get("lt_debt"), fields.get("_convert")
+        if c and not re.search(r"current|due within", c.detail, re.I):
+            if d is None:
+                fields["lt_debt"] = Value(c.value, c.source, c.detail)
+            elif not re.search(r"total|convertible|including", d.detail, re.I):
+                fields["lt_debt"] = Value(d.value + c.value, d.source, f"{d.detail} + {c.detail}")
     for y, fields in per_kind["cf"].items():
         d, a = fields.get("dna"), fields.get("_amort")
         # "Depreciation" alone, or "Depreciation and impairment of property and equipment" (Alphabet)
@@ -686,6 +740,12 @@ def parse_filing(txt: str) -> dict:
         if "total_liabilities" in ref:
             tle = ref["total_liabilities"].value + old
             ref["total_liabilities"] = Value(tle - te.value, "ex27", "TOTAL-LIABILITY-AND-EQUITY - balance sheet equity")
+    # many filers leave EX-27 BONDS at 0 and enter their debt under other tags (Calpine 1998,
+    # PSINet 1999, AMD 1996-1999): a zero yields to the balance sheet's long-term debt
+    for y, e in ex27.items():
+        td = text.get(y, {}).get("lt_debt")
+        if "lt_debt" in e and e["lt_debt"].value == 0 and td and td.value > 0:
+            del e["lt_debt"]
     # operating lease schedule (footnote), in dollars; notes share the statements' units
     body = "\n".join(html_to_text(b) for t, b in split_documents(txt)
                      if _annual_report_doc(t, b))

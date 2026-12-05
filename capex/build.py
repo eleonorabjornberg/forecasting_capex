@@ -153,10 +153,10 @@ def past_values(client: SECClient, firm: dict, years: tuple[int, int], prov: lis
         # as filed (decision 2026-12-05): a year's own 10-K first, else the nearest later one,
         # so later restatements only fill gaps; within a filing EX-27 beats statement text;
         # among filings for the same year (amendments) the latest wins
-        best = max(cs, key=lambda c: (c[4] == y, -(c[4] - y), c[0] == "ex27", c[1]))
+        best = max(cs, key=lambda c: (c[4] == y, -(c[4] - y), c[3].source == "ex27", c[3].source != "ex27-multi", c[1]))
         out.setdefault(y, {})[fld] = best[3].value
         prov.append({"firm": firm["firm"], "era": firm["era"], "fiscal_year": y, "field": fld,
-                     "value": best[3].value, "source": best[0], "detail": best[3].detail,
+                     "value": best[3].value, "source": best[3].source if best[0] == "ex27" else best[0], "detail": best[3].detail,
                      "accession": best[2], "filed": best[1]})
     for y, v in out.items():
         # 1990s operating leases were off balance sheet; capitalize the footnote schedule
@@ -320,7 +320,8 @@ def build(offline: bool = False) -> None:
         checks.append({"firm": r.firm, "fiscal_year": r.fiscal_year,
                        "issue": f"ppe_gross {r.ppe_gross / 1e6:.4g}m < D&A {r.dna / 1e6:.4g}m: ppe_gross dropped"})
     df.loc[bad, "ppe_gross"] = None
-    for c in ("total_assets", "revenue", "ppe_gross"):  # cannot be negative
+    for c in ("total_assets", "revenue", "ppe_gross", "interest_expense"):  # cannot be negative (a negative
+        # interest expense is net interest income, Micron 1997)
         neg = df[c] < 0
         for _, r in df[neg].iterrows():
             checks.append({"firm": r.firm, "fiscal_year": r.fiscal_year,

@@ -203,3 +203,64 @@ def test_amortization_and_impairment_row_is_found():
              "Amortization and impairment of intangible assets          931    1,456    1,158"]
     vals, _ = parse_section(block, "cf", 2015, 3)
     assert vals[2013]["dna"].value == 2_781 and vals[2013]["_amort"].value == 1_158
+
+
+def test_ex27_with_two_columns_and_credit_signs():
+    # Dynegy FY1997: this year and last side by side, credits entered as negatives
+    ex = """<DOCUMENT>
+<TYPE>EX-27.1
+<TEXT>
+<MULTIPLIER> 1,000
+<PERIOD-TYPE>                   YEAR                   YEAR
+<PERIOD-END>                               DEC-31-1997             DEC-31-1996
+<TOTAL-ASSETS>                               4,516,903               4,186,810
+<CURRENT-LIABILITIES>                      (1,753,094)             (1,548,987)
+<PREFERRED>                                   (75,418)                       0
+<COMMON>                                       (1,518)                 (1,498)
+<OTHER-SE>                                   (942,189)             (1,039,817)
+<TOTAL-LIABILITY-AND-EQUITY>               (4,516,903)             (4,186,810)
+<TOTAL-REVENUES>                          (13,378,380)             (7,260,202)
+<INCOME-PRETAX>                              (149,895)                 169,645
+</TEXT>
+</DOCUMENT>"""
+    r = parse_ex27(ex)
+    assert r[1997]["total_assets"].value == 4_516_903_000 and r[1996]["total_assets"].value == 4_186_810_000
+    assert r[1997]["revenue"].value == 13_378_380_000
+    assert r[1997]["current_liabilities"].value == 1_753_094_000
+    assert r[1997]["equity"].value == (75_418 + 1_518 + 942_189) * 1000
+    assert "pretax_income" not in r[1997]  # income lines have no reliable sign there
+    assert r[1997]["revenue"].source == "ex27-multi"
+
+
+def test_caption_listing_both_balance_sheet_dates():
+    from capex.edgar_text import _caption_years
+    assert _caption_years("September  30, 2000 and 1999          2000        1999")[0] == [2000, 1999]
+    assert _caption_years("December 29, 2001 and December 30, 2000       2001      2000")[0] == [2001, 2000]
+    # a transition table's repeated year is a column, not a caption
+    assert _caption_years("        1996        1995        1996        1997") is None
+
+
+def test_convertible_notes_row_adds_to_long_term_debt():
+    from capex.edgar_text import parse_section
+    block = ["CONSOLIDATED BALANCE SHEETS",
+             "                                         2000        1999",
+             "Total current assets                  877,142     334,515",
+             "Long-term debt                          3,587       1,703",
+             "Convertible subordinated debt         720,000           -",
+             "Total liabilities                     795,664     100,000"]
+    vals, _ = parse_section(block, "bs", 2000, 2)
+    assert vals[2000]["lt_debt"].value == 3_587 and vals[2000]["_convert"].value == 720_000
+
+
+def test_balance_sheet_without_total_labels_is_found():
+    # NGC (Dynegy) 1997: no "Total assets" label anywhere; the CURRENT LIABILITIES heading proves it
+    from capex.edgar_text import find_sections
+    text = "\n".join(["CONSOLIDATED BALANCE SHEETS", "(in thousands)",
+                      "                         1997        1996",
+                      "Cash                    23,047      50,209",
+                      "                     4,516,903   4,186,810",
+                      "CURRENT LIABILITIES",
+                      "Accounts payable     1,404,736   1,305,726",
+                      "LONG-TERM DEBT       1,002,054     988,597"])
+    assert len(find_sections(text, "bs")) == 1
+    assert find_sections(text.replace("BALANCE SHEETS", "STATEMENTS OF CASH FLOWS"), "cf") == []
