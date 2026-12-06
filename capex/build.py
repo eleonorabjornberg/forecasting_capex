@@ -23,13 +23,16 @@ from capex.xbrl import extract
 
 log = logging.getLogger("capex")
 
-RAW_FIELDS = ["revenue", "capex", "dna", "ocf", "ppe_gross", "accum_depr", "total_assets",
-              "current_assets", "current_liabilities", "lt_debt", "operating_lease_liab", "finance_lease_liab",
+RAW_FIELDS = ["revenue", "capex", "dna", "ocf", "ppe_gross", "accum_depr", "cip", "total_assets",
+              "current_assets", "current_liabilities", "lt_debt", "distressed_debt", "operating_lease_liab", "finance_lease_liab",
               "debt_ex_oplease", "debt_incl_oplease", "total_liabilities", "equity",
               "retained_earnings", "operating_income", "pretax_income", "interest_expense", "net_income"]
 FEATURES = ["capex_to_revenue", "capex_to_dna", "capex_growth_minus_revenue_growth", "asset_turnover",
             "implied_asset_life", "funding_gap", "debt_growth", "debt_growth_incl_oplease", "roic", "roic_incl_oplease",
             "wc_to_ta", "re_to_ta", "ebit_to_ta", "equity_to_liabilities"]
+# balance sheet (point-in-time) fields; everything else in RAW_FIELDS is a flow
+STOCK_FIELDS = {"cip", "total_assets", "current_assets", "current_liabilities", "lt_debt", "distressed_debt", "equity",
+                "total_liabilities", "retained_earnings", "ppe_gross", "accum_depr"}
 ID = ["firm", "cik", "group", "layer", "era", "fiscal_year", "years_since_boom_start"]
 
 
@@ -53,6 +56,13 @@ def past_values(client: SECClient, firm: dict, years: tuple[int, int], prov: lis
     leases: dict[int, tuple] = {}
     n_filings = 0
     foreign = False
+    # a 10-K whose period ends less than ten months after the previous one covers a
+    # transition period (ICG moved its year end from September to December in 1996):
+    # its balance sheet is a real year-end, but its flows are for a few months only
+    ends = sorted({date.fromisoformat(f["reportDate"]) for cik in firm["ciks"] for f in filings(client, cik)
+                   if f["form"] in ANNUAL_FORMS and "/A" not in f["form"] and f["reportDate"]})
+    # dates a few days apart are the same year end (amendments, 52/53-week calendars)
+    transition = {d for d, prev in zip(ends[1:], ends) if 31 <= (d - prev).days < 300}
     for cik in firm["ciks"]:
         fl = filings(client, cik)
         foreign |= any(f["form"] in FOREIGN_FORMS for f in fl)
@@ -82,6 +92,10 @@ def past_values(client: SECClient, firm: dict, years: tuple[int, int], prov: lis
                     continue
                 if parsed["fy"] is None:
                     continue
+                short = date.fromisoformat(f["reportDate"]) in transition
+                if short:
+                    checks.append({"firm": firm["firm"], "accession": acc, "fiscal_year": parsed["fy"],
+                                   "issue": "transition-period 10-K: balance sheet used, flows dropped"})
                 if parsed.get("lease"):
                     prev = leases.get(parsed["fy"])
                     if prev is None or f["filingDate"] > prev[0]:
@@ -101,19 +115,52 @@ def past_values(client: SECClient, firm: dict, years: tuple[int, int], prov: lis
                         for fld, v in vals.items():
                             if fld.startswith("_") or fld not in RAW_FIELDS:
                                 continue
+                            if short and fld not in STOCK_FIELDS:
+                                continue
                             cands.setdefault((y, fld), []).append(
-                                (src, f["filingDate"], acc, v))
+                                (src, f["filingDate"], acc, v, parsed["fy"]))
     if n_filings == 0:
         reason = "files 20-F/40-F (foreign issuer)" if foreign else f"no 10-K for FY{lo}-{hi}"
         dropped.append({"firm": firm["firm"], "era": firm["era"], "cik": firm["ciks"], "reason": reason})
         return {}
+    # a later 10-K may fill a gap in year y only if it reports the same entity for y: after
+    # a reverse merger (Qwest's FY2000 10-K shows US West's history) its revenue and total
+    # assets for y are a different firm's. Off by more than half -> not used for y. Revenue is
+    # no test: netting energy trading revenue in 2002 (EITF 02-3) cut it with no change of firm.
+    own = {}  # the value the year's own 10-K gives, preferring EX-27 as the selection below does
+    for (y, fld), cs in cands.items():
+        mine = [c for c in cs if c[4] == y]
+        if mine:
+            own[(y, fld)] = max(mine, key=lambda c: (c[3].source == "ex27", c[3].source != "ex27-multi", c[1]))[3].value
+    other_entity: set[tuple[int, str]] = set()
+    for (y, fld), cs in cands.items():
+        if fld != "total_assets" or not own.get((y, fld)):
+            continue
+        for c in cs:
+            if c[4] > y and c[3].value and not 2 / 3 <= c[3].value / own[(y, fld)] <= 1.5:
+                other_entity.add((y, c[2]))
+    # restated history does not revert: filings after a flagged one show the same other
+    # entity, and so do the flagged filing's earlier years (whose balance sheets it omits)
+    acc_fy = {c[2]: c[4] for cs in cands.values() for c in cs}
+    cutoff: dict[int, int] = {}
+    for y, acc in other_entity:
+        for y2 in range(lo - 5, y + 1):
+            cutoff[y2] = min(cutoff.get(y2, 9999), acc_fy[acc])
+    for y, acc in sorted(other_entity):
+        checks.append({"firm": firm["firm"], "accession": acc, "fiscal_year": y,
+                       "issue": "later 10-K reports a different entity for this year: it and later 10-Ks not used to fill it"})
     out: dict[int, dict[str, float]] = {}
     for (y, fld), cs in cands.items():
-        # EX-27 beats statement text; among the same source, the latest filing wins
-        best = max(cs, key=lambda c: (c[0] == "ex27", c[1]))
+        cs = [c for c in cs if c[4] < cutoff.get(y, 9999)]
+        if not cs:
+            continue
+        # as filed (decision 2026-12-05): a year's own 10-K first, else the nearest later one,
+        # so later restatements only fill gaps; within a filing EX-27 beats statement text;
+        # among filings for the same year (amendments) the latest wins
+        best = max(cs, key=lambda c: (c[4] == y, -(c[4] - y), c[3].source == "ex27", c[3].source != "ex27-multi", c[1]))
         out.setdefault(y, {})[fld] = best[3].value
         prov.append({"firm": firm["firm"], "era": firm["era"], "fiscal_year": y, "field": fld,
-                     "value": best[3].value, "source": best[0], "detail": best[3].detail,
+                     "value": best[3].value, "source": best[3].source if best[0] == "ex27" else best[0], "detail": best[3].detail,
                      "accession": best[2], "filed": best[1]})
     for y, v in out.items():
         # 1990s operating leases were off balance sheet; capitalize the footnote schedule
@@ -138,7 +185,7 @@ def past_values(client: SECClient, firm: dict, years: tuple[int, int], prov: lis
 # ---------------------------------------------------------------- AI era
 
 def ai_values(client: SECClient, firm: dict, years: tuple[int, int], spec: dict, prov: list,
-              dropped: list) -> dict[int, dict[str, float]]:
+              dropped: list, checks: list) -> dict[int, dict[str, float]]:
     lo, hi = years
     out: dict[int, dict[str, float]] = {}
     for cik in firm["ciks"]:
@@ -152,6 +199,8 @@ def ai_values(client: SECClient, firm: dict, years: tuple[int, int], spec: dict,
         for y, vals in extract(facts, spec).items():
             if not lo <= y <= hi:
                 continue
+            if "distressed_debt" not in vals and "total_assets" in vals:
+                vals["distressed_debt"] = Value(0.0, "xbrl", "no LiabilitiesSubjectToCompromise tag: taken as 0")
             if no_debt_ever and "lt_debt" not in vals:
                 vals["lt_debt"] = Value(0.0, "xbrl", "no debt tag in any 10-K: taken as 0")
             # debt = long-term debt + lease liabilities; skip finance leases when the
@@ -177,7 +226,70 @@ def ai_values(client: SECClient, firm: dict, years: tuple[int, int], spec: dict,
     if not out:
         dropped.append({"firm": firm["firm"], "era": firm["era"], "cik": firm["ciks"],
                         "reason": f"no annual XBRL facts for FY{lo}-{hi}"})
+    text_fallback(client, firm, out, prov, checks)
     return out
+
+
+TEXT_FALLBACK = ("capex", "dna")
+
+
+def text_fallback(client: SECClient, firm: dict, out: dict, prov: list, checks: list) -> None:
+    """Fill capex and D&A that XBRL lacks from the 10-K's own cash flow statement.
+
+    companyfacts carries only standard us-gaap tags; a firm that used its own tag for a
+    line (NVIDIA's capex before FY2022, Alphabet's D&A before FY2021) has none there. The
+    year's own 10-K is read first, then the next two (each shows three years of cash flow).
+    Every filing read is also checked against XBRL in the years both cover.
+    """
+    need = {y for y, v in out.items() if any(v.get(f) is None for f in TEXT_FALLBACK)
+            and len(v) >= 5}  # skip stub years with only a few facts (pre-IPO comparatives)
+    if not need:
+        return
+    tenks = []
+    for cik in firm["ciks"]:
+        for f in filings(client, cik):
+            if f["form"] in ("10-K", "10-K405") and f["reportDate"] and f.get("primaryDocument"):
+                d = date.fromisoformat(f["reportDate"])
+                tenks.append((fiscal_year(d.year, d.month), cik, f))
+    parsed_by_fy: dict[int, tuple[str, dict]] = {}
+    for y in sorted(need):
+        for fy in (y, y + 1, y + 2):
+            hit = [t for t in tenks if t[0] == fy]
+            if not hit:
+                continue
+            if fy not in parsed_by_fy:
+                _, cik, f = hit[0]
+                acc = f["accessionNumber"]
+                url = f"https://www.sec.gov/Archives/edgar/data/{cik}/{acc.replace('-', '')}/{f['primaryDocument']}"
+                body = client.get_text(url)
+                if body is None:
+                    continue
+                d = f["reportDate"].replace("-", "")
+                txt = f"CONFORMED PERIOD OF REPORT: {d}\n<DOCUMENT>\n<TYPE>10-K\n<TEXT>\n{body}\n</TEXT>\n</DOCUMENT>"
+                try:
+                    parsed_by_fy[fy] = (acc, parse_filing(txt)["text"])
+                except Exception as e:  # one bad filing should not stop the build
+                    checks.append({"firm": firm["firm"], "accession": acc, "issue": f"parse error: {e}"})
+                    continue
+                acc, text = parsed_by_fy[fy]
+                for yy, vals in text.items():  # agreement with XBRL where both exist
+                    for fld in TEXT_FALLBACK:
+                        x = out.get(yy, {}).get(fld)
+                        if fld in vals and x and abs(vals[fld].value / x - 1) > 0.02:
+                            checks.append({"firm": firm["firm"], "accession": acc, "fiscal_year": yy,
+                                           "issue": f"10-K text {fld} {vals[fld].value / 1e6:.6g}m vs XBRL "
+                                                    f"{x / 1e6:.6g}m: text not used for this filing"})
+                            parsed_by_fy[fy] = (acc, {})
+            acc, text = parsed_by_fy.get(fy, ("", {}))
+            for fld in TEXT_FALLBACK:
+                if out[y].get(fld) is None and fld in text.get(y, {}):
+                    v = text[y][fld]
+                    out[y][fld] = v.value
+                    prov.append({"firm": firm["firm"], "era": firm["era"], "fiscal_year": y, "field": fld,
+                                 "value": v.value, "source": "text-10k", "detail": v.detail,
+                                 "accession": acc, "filed": ""})
+            if all(out[y].get(f) is not None for f in TEXT_FALLBACK):
+                break
 
 
 # ---------------------------------------------------------------- main
@@ -197,7 +309,7 @@ def build(offline: bool = False) -> None:
         if era["source"] == "edgar_text":
             vals = past_values(client, f, span, prov, dropped, checks)
         else:
-            vals = ai_values(client, f, span, tags["xbrl"], prov, dropped)
+            vals = ai_values(client, f, span, tags["xbrl"], prov, dropped, checks)
         for y, v in vals.items():
             rows.append({"firm": f["firm"], "cik": f["ciks"][-1], "group": f["group"], "layer": f["layer"],
                          "era": f["era"], "fiscal_year": y, **{k: v.get(k) for k in RAW_FIELDS}})
@@ -214,7 +326,8 @@ def build(offline: bool = False) -> None:
         checks.append({"firm": r.firm, "fiscal_year": r.fiscal_year,
                        "issue": f"ppe_gross {r.ppe_gross / 1e6:.4g}m < D&A {r.dna / 1e6:.4g}m: ppe_gross dropped"})
     df.loc[bad, "ppe_gross"] = None
-    for c in ("total_assets", "revenue", "ppe_gross"):  # cannot be negative
+    for c in ("total_assets", "revenue", "ppe_gross", "interest_expense"):  # cannot be negative (a negative
+        # interest expense is net interest income, Micron 1997)
         neg = df[c] < 0
         for _, r in df[neg].iterrows():
             checks.append({"firm": r.firm, "fiscal_year": r.fiscal_year,
@@ -262,6 +375,11 @@ def build(offline: bool = False) -> None:
     pv = pd.DataFrame(prov)
     pv = pv.merge(df[["firm", "era", "fiscal_year"]], on=["firm", "era", "fiscal_year"])
     pv.sort_values(["era", "firm", "fiscal_year", "field"]).to_csv(ROOT / "data" / "provenance.csv", index=False)
+    # sources of the history years (before the panel window) that feed growth rates and boom dating
+    ph = pd.DataFrame(prov).merge(pv[["firm", "era", "fiscal_year"]].drop_duplicates(),
+                                  on=["firm", "era", "fiscal_year"], how="left", indicator=True)
+    ph[ph._merge == "left_only"].drop(columns="_merge").sort_values(["era", "firm", "fiscal_year", "field"]) \
+        .to_csv(ROOT / "data" / "provenance_history.csv", index=False)
     quality.write_report(df, pv, pd.DataFrame(dropped), pd.DataFrame(checks), firms, cfg, tags["ranges"],
                          client, ROOT / "reports" / "data_quality.md")
     log.info("panel: %d rows, %d firms; network requests %d, cache hits %d",

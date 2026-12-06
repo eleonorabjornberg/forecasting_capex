@@ -68,3 +68,17 @@ def test_max_pick_takes_the_most_complete_tag():
     facts = {"facts": {"us-gaap": {"DepreciationAndAmortization": fact(200), "Depreciation": fact(7520)}}}
     spec = {"dna": {"duration": True, "pick": "max", "tags": ["DepreciationAndAmortization", "Depreciation"]}}
     assert extract(facts, spec)[2018]["dna"].value == 7520
+
+
+def test_depreciation_plus_intangibles_amortization_when_no_total():
+    # Intel tags Depreciation and AmortizationOfIntangibleAssets but no D&A total
+    p = payload(Depreciation=[fact(10757, "2025-12-27", "2026-01-30", start="2024-12-29")],
+                AmortizationOfIntangibleAssets=[fact(949, "2025-12-27", "2026-01-30", start="2024-12-29")])
+    assert extract(p, SPEC)[2025]["dna"].value == 11706
+
+
+def test_a_tagged_total_is_kept_over_the_sum():
+    p = payload(DepreciationDepletionAndAmortization=[fact(2843, "2025-01-26", "2025-02-26", start="2024-01-29")],
+                Depreciation=[fact(2000, "2025-01-26", "2025-02-26", start="2024-01-29")],
+                AmortizationOfIntangibleAssets=[fact(888, "2025-01-26", "2025-02-26", start="2024-01-29")])
+    assert extract(p, SPEC)[2024]["dna"].value == 2843

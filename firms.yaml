@@ -11,9 +11,11 @@ eras:
   ai:   {years: [2021, 2025], history_from: 2009, source: xbrl}
 
 # Boom start years are estimated from the data by capex/boom_dating.py during the build
-# (decision 2026-12-05, card r2-boom-rule); see reports/boom_dating.md. A group keeps its
-# own estimate when p < p_max and the boom is still running when the panel window opens.
-boom_dating: {p_max: 0.10}
+# (decision 2026-12-05, card r2-boom-rule); see reports/boom_dating.md. Starts come from the
+# median firm's capex / D&A, not the group aggregate (decision 2026-12-05, round 4). A group
+# keeps its own estimate when p < p_max (or, if its years are too few to reach p_max, p no
+# higher than the smallest they allow) and the boom is still running when the window opens.
+boom_dating: {p_max: 0.05}
 
 # firm-years removed by decision, listed in the quality report
 exclude:

@@ -67,6 +67,16 @@ def perm_pvalue(y: np.ndarray, rng: np.random.Generator) -> float:
     return (hits + 1) / (N_PERM + 1)
 
 
+def p_floor(n: int, start: int, end: int, seed: int = 0) -> float:
+    """Smallest permutation p-value a boom at y[start:end] in n years can reach: that of a
+    clean step of the same shape. A boom over the last four of six years cannot get below
+    about 0.07."""
+    y = np.zeros(n)
+    y[start:end] = 1.0
+    y += np.arange(n) * 1e-6  # break ties
+    return perm_pvalue(y, np.random.default_rng(seed))
+
+
 def group_series(h: pd.DataFrame) -> pd.DataFrame:
     h = h[(h.capex > 0) & (h.dna > 0)]
     agg = h.groupby("fiscal_year").agg(capex=("capex", "sum"), dna=("dna", "sum"), firms=("firm", "nunique"))
@@ -88,7 +98,8 @@ def date_group(s: pd.Series, rng) -> dict:
     return {"start": years[st], "end": years[en - 1] if en < len(y) else None,
             "set90": f"{years[conf[0]]}-{years[conf[-1]]}",
             "normal": float(np.exp(y[out_idx].mean())), "boom": float(np.exp(y[st:en].mean())),
-            "p_value": perm_pvalue(y, rng), "years_used": f"{years[0]}-{years[-1]}"}
+            "p_value": perm_pvalue(y, rng), "p_floor": p_floor(len(y), st, en),
+            "years_used": f"{years[0]}-{years[-1]}"}
 
 
 def estimate(hist: pd.DataFrame, seed: int = 0) -> tuple[pd.DataFrame, pd.DataFrame]:
@@ -104,31 +115,46 @@ def estimate(hist: pd.DataFrame, seed: int = 0) -> tuple[pd.DataFrame, pd.DataFr
         rows.append({"era": era, "group": group, "years_used": a.get("years_used"),
                      "start": a.get("start"), "end": a.get("end") or ("ongoing" if a.get("start") else None),
                      "start_set90": a.get("set90"), "p_value": a.get("p_value"),
-                     "normal_ratio": a.get("normal"), "boom_ratio": a.get("boom"),
+                     "p_floor": a.get("p_floor"), "normal_ratio": a.get("normal"), "boom_ratio": a.get("boom"),
                      "start_median_firm": m.get("start"),
                      "end_median_firm": m.get("end") or ("ongoing" if m.get("start") else None),
                      "start_set90_median_firm": m.get("set90"), "p_median_firm": m.get("p_value"),
+                     "p_floor_median_firm": m.get("p_floor"),
                      "note": a.get("note", "") or m.get("note", "")})
     return pd.DataFrame(rows), pd.concat(series)
 
 
-def choose_starts(res: pd.DataFrame, groups: dict[str, str], windows: dict[str, int], p_max: float) -> pd.DataFrame:
+SERIES = {"aggregate": ("start", "end", "p_value", "p_floor"),
+          "median_firm": ("start_median_firm", "end_median_firm", "p_median_firm", "p_floor_median_firm")}
+
+
+def choose_starts(res: pd.DataFrame, groups: dict[str, str], windows: dict[str, int], p_max: float,
+                  series: str = "median_firm") -> pd.DataFrame:
     """Start year per group for years_since_boom_start.
 
-    A group keeps its own estimate when the boom is significant (p < p_max) and still
-    running when the panel window opens. Every other group (controls, and groups whose
-    only boom ended earlier) gets its era's reference year: the median of the qualifying
-    starts in that era, so it is lined up with the booms it is compared against.
+    The estimate on the median firm's capex / D&A is used (decision 2026-12-05): unlike the
+    group aggregate, a few large firms cannot move it, and it gave the same AI-era starts
+    whichever year the data window opened. A group keeps its own estimate when the boom is
+    significant and still running when the panel window opens. Significant means p < p_max,
+    or, when the series is too short for a boom of the fitted shape to reach p_max even as a
+    clean step (AI energy: last four of six years, smallest possible p about 0.07), p no
+    higher than that clean step's (decision 2026-12-05). Every other
+    group (controls, and groups whose only boom ended earlier) gets its era's reference
+    year: the median of the qualifying starts in that era, so it is lined up with the
+    booms it is compared against.
     """
+    c_start, c_end, c_p, c_floor = SERIES[series]
     r = res.set_index("group")
     own = {}
     for g, era in groups.items():
-        if g not in r.index or pd.isna(r.loc[g, "start"]):
+        if g not in r.index or pd.isna(r.loc[g, c_start]):
             continue
-        end = r.loc[g, "end"]
+        end = r.loc[g, c_end]
         running = end == "ongoing" or int(end) >= windows[era]
-        if r.loc[g, "p_value"] < p_max and running:
-            own[g] = int(r.loc[g, "start"])
+        p, floor = r.loc[g, c_p], r.loc[g, c_floor] if c_floor in r.columns else 0.0
+        significant = p < p_max or (floor >= p_max and p <= floor)
+        if significant and running:
+            own[g] = int(r.loc[g, c_start])
     ref = {era: int(np.median([own[g] for g in own if groups[g] == era])) for era in set(groups.values())
            if any(groups[g] == era for g in own)}
     rows = []

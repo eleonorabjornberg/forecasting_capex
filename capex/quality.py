@@ -161,13 +161,21 @@ def write_report(df, prov, dropped, checks, firms, cfg, ranges, client, path: Pa
                "- ROIC = EBIT x (1 - 21%) / (debt ex operating leases + book equity); `roic_incl_oplease` "
                "uses debt incl. operating leases. 21% is the post-2018 US statutory rate, applied to both eras "
                "for comparability; 1990s firms faced 35%.\n"
-               "- years_since_boom_start uses the boom starts estimated in reports/boom_dating.md.\n"
+               "- years_since_boom_start uses the boom starts estimated in reports/boom_dating.md (median-firm "
+               "fit, p < 0.05 or at the floor a short series allows).\n"
                "- Missing total liabilities = total assets - equity (provenance source `derived`).\n"
                "- Long-term debt excludes current maturities (EX-27 `<BONDS>`, XBRL noncurrent tags first). "
                "`debt_ex_oplease` adds finance (capital) leases, which 1990s balance sheets already carried; "
                "`debt_incl_oplease` adds operating leases too (capitalized from footnotes in the past era).\n"
                "- Fiscal year = calendar year of the period end, minus one if it ends before June.\n"
-               "- Past era: EX-27 values beat statement text; within a source the latest filing wins. "
-               "Filings are limited to fiscal years up to 2002, so later restatements are not used.\n")
+               "- Past era, as filed: a year's values come from that year's own 10-K, else the nearest later "
+               "one; within a filing EX-27 beats statement text. Filings stop at FY2002. A later 10-K whose "
+               "total assets for a year differ from that year's own 10-K by more than half reports another "
+               "entity (reverse merger, pooling) and does not fill that year or earlier ones.\n"
+               "- D&A = depreciation + amortization of intangibles in both eras. AI era: capex and D&A missing "
+               "from XBRL (firm-specific tags) are read from the 10-K cash flow statement (source `text-10k`).\n"
+               "- Statement tables are read only under a header of years, one column per year. Tables with a "
+               "transition or stub column (a repeated year, or more figures than years) are skipped, and a "
+               "10-K covering a transition period gives its balance sheet only.\n")
     path.parent.mkdir(exist_ok=True)
     path.write_text("\n".join(out))
