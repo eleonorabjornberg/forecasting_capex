@@ -4,7 +4,7 @@ Built 2026-12-06 by `python -m capex.build`. Values in $ millions. Generated fil
 
 ## Summary
 
-557 firm-years from 89 firm-era series (90 in firms.yaml). Network requests this run: 0; cache hits: 787.
+557 firm-years from 89 firm-era series (90 in firms.yaml). Network requests this run: 0; cache hits: 1005.
 
 | era | group | firms | rows |
 |---|---|---|---|
@@ -199,6 +199,7 @@ Retained earnings coverage, past era (read from balance sheet text): control_pas
 | capex | PaymentsToAcquirePropertyPlantAndEquipment | 139 | 29 |
 | capex | PaymentsToDevelopRealEstateAssets | 5 | 1 |
 | cip | ConstructionInProgressGross | 32 | 7 |
+| cip | DevelopmentInProcess | 5 | 1 |
 | current_assets | AssetsCurrent | 172 | 35 |
 | current_liabilities | LiabilitiesCurrent | 172 | 35 |
 | debt_ex_oplease | lt_debt + finance lease liabilities | 177 | 36 |

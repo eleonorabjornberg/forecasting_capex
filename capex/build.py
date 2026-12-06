@@ -14,7 +14,7 @@ from pathlib import Path
 import pandas as pd
 import yaml
 
-from capex import boom_dating, labels, quality
+from capex import boom_dating, labels, quality, xbrl_dims
 from capex.edgar_index import ANNUAL_FORMS, FOREIGN_FORMS, filings
 from capex.edgar_text import Value, fiscal_year, lease_pv, parse_filing
 from capex.features import add_features
@@ -185,7 +185,8 @@ def past_values(client: SECClient, firm: dict, years: tuple[int, int], prov: lis
 # ---------------------------------------------------------------- AI era
 
 def ai_values(client: SECClient, firm: dict, years: tuple[int, int], spec: dict, prov: list,
-              dropped: list, checks: list, as_filed: bool = False) -> dict[int, dict[str, float]]:
+              dropped: list, checks: list, as_filed: bool = False,
+              cip_from: int | None = None) -> dict[int, dict[str, float]]:
     lo, hi = years
     out: dict[int, dict[str, float]] = {}
     for cik in firm["ciks"]:
@@ -226,6 +227,15 @@ def ai_values(client: SECClient, firm: dict, years: tuple[int, int], spec: dict,
     if not out:
         dropped.append({"firm": firm["firm"], "era": firm["era"], "cik": firm["ciks"],
                         "reason": f"no annual XBRL facts for FY{lo}-{hi}"})
+    if cip_from is not None:
+        # construction in progress tagged only as a PP&E dimension: read the 10-K instances
+        # (decision 2026-12-06, card r17-cip-dims), for panel years companyfacts leaves empty
+        need = {y for y, v in out.items() if y >= cip_from and v.get("cip") is None}
+        for y, v in xbrl_dims.cip(client, firm["ciks"], need).items():
+            out[y]["cip"] = v.value
+            prov.append({"firm": firm["firm"], "era": firm["era"], "fiscal_year": y, "field": "cip",
+                         "value": v.value, "source": v.source, "detail": v.detail,
+                         "accession": v.detail.split("(")[-1].rstrip(")"), "filed": ""})
     text_fallback(client, firm, out, prov, checks)
     return out
 
@@ -348,7 +358,7 @@ def build(offline: bool = False) -> None:
         if era["source"] == "edgar_text":
             vals = past_values(client, f, span, prov, dropped, checks)
         else:
-            vals = ai_values(client, f, span, tags["xbrl"], prov, dropped, checks)
+            vals = ai_values(client, f, span, tags["xbrl"], prov, dropped, checks, cip_from=lo)
         for y, v in vals.items():
             rows.append({"firm": f["firm"], "cik": f["ciks"][-1], "group": f["group"], "layer": f["layer"],
                          "era": f["era"], "fiscal_year": y, **{k: v.get(k) for k in RAW_FIELDS}})

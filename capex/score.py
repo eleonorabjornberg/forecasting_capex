@@ -64,7 +64,7 @@ def firm_features(client: SECClient, cik: int, name: str, layer: str | None,
             "layer": layer or "unknown"}
     prov, dropped, checks = [], [], []
     vals = build.ai_values(client, firm, (era["history_from"], era["years"][1]), tags["xbrl"], prov, dropped,
-                           checks, as_filed)
+                           checks, as_filed, cip_from=era["years"][0])
     if not vals:
         raise SystemExit(f"{name}: no annual XBRL facts for FY{era['history_from']}-{era['years'][1]}")
     df = pd.DataFrame([{"firm": name, "cik": cik, "group": firm["group"], "layer": firm["layer"], "era": "ai",

@@ -394,3 +394,20 @@ No model is accepted before or after. Two firm-years moving the AUC by 0.04 to 0
 **Checked by Claude against the sources.** Global Crossing's cash flow statement in the FY1998 10-K (accession 0000950130-99-001869) shows the two capex values and D&A of $541k and $39k. Metromedia Fiber's FY1998 label of 0 is right: the 10-K was filed on 17 March 1999 and the petition on 20 May 2002. Two numbers in Claude's first draft of `docs/failure_analysis.md` were wrong and were corrected before commit: Global Crossing's rank (2nd percentile, not 6th) and the time from Zilog's FY1999 10-K to its petition (1.9 years, not 2.7).
 
 **Verification.** 104 tests pass.
+
+## Round 20: construction in progress from dimensional XBRL facts (2026-12-06)
+
+**Prompt (summary).** "keep building, do the CIP fetch next", carrying out my docket answer on r17-cip-dims (fetch the dimensional facts).
+
+**What Claude built.** `capex/xbrl_dims.py` reads each AI-era 10-K's XBRL instance and takes the PP&E fact whose only dimension is a construction-in-progress member of a PP&E axis. The build calls it only for FY2021-25 firm-years that companyfacts leaves without `cip`, and the latest 10-K wins, the same rule as the rest of the AI era. The scorer gets it through the same code. `DevelopmentInProcess` joined the plain `cip` tags in `config/tags.yaml`.
+
+**What failed on the way.**
+- The first pass filled 92 firm-years. Alphabet's FY2025 10-K moved to `AssetUnderConstructionMember` ("assets not yet in service") and was missed; the member pattern now covers it.
+- Digital Realty has no PP&E member at all: its "Construction in progress and space held for development" line is the plain `DevelopmentInProcess` tag. It is now in the tag list. That also fills Digital Realty's history years (FY2009-20) in `history.csv`.
+- Snowflake splits construction in progress into "capitalized software development costs" and "other", with no total. The first version took one of the two (FY2025: $5.0m of $22.2m). It now sums the parts when no total member exists.
+
+**What moved.** The first, online build made 180 requests; every rebuild after that, 0. Only `cip` changed: 98 empty panel cells and 108 empty history cells were filled (the extra 10 are Digital Realty history years), and no value that existed before moved. `bust_events.csv`, the boom files and every other column are identical. AI-era coverage went from 32 to 130 of 179 firm-years. Still empty: Microsoft and Texas Instruments (no construction-in-progress tag in any form), Coca-Cola, Colgate-Palmolive, Datadog, NRG, Salesforce, W.W. Grainger and Workday (none found), CoreWeave FY2022-23 and Genuine Parts FY2021-22. `cip` is not a model feature, so the experiments and H1/H2 do not change.
+
+**Checked by Claude against the rendered 10-K text.** Amazon FY2021 $24,895m and Intel FY2023 $43,442m ("Construction in progress"); Snowflake FY2025 $4,973k + $17,274k = $22,247k; Digital Realty FY2025 $4,976,785k ("Construction in progress and space held for development"); Alphabet FY2025 $78,592m ("Add: assets not yet in service"). Meta FY2021 $14,687m and FY2022 $25,052m were checked on the first pass.
+
+**Verification.** 106 tests pass, including the parser on a synthetic instance: a member alone on a PP&E axis is read, a second dimension or another member is ignored, and parts without a total are summed.

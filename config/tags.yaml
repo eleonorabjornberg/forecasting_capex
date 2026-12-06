@@ -66,7 +66,8 @@ xbrl:
   # construction in progress: part of ppe_gross, also stored apart (decision 2026-12-06)
   cip:
     duration: false
-    tags: [ConstructionInProgressGross, PublicUtilitiesPropertyPlantAndEquipmentConstructionWorkInProgress]
+    tags: [ConstructionInProgressGross, PublicUtilitiesPropertyPlantAndEquipmentConstructionWorkInProgress,
+           DevelopmentInProcess]  # REITs (Digital Realty): real estate projects not yet completed
   ppe_gross:
     duration: false
     tags: [PropertyPlantAndEquipmentGross,
