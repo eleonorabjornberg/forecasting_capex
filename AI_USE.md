@@ -282,3 +282,38 @@ What still differs, and why it stays:
 **Coverage.** Past era 180 of 378 firm-years. Median share of gross PP&E: telecom 21%, merchant power 12%, semis 6%, controls 5%. The largest shares are Calpine FY2001 (52%), Qwest FY1997 (63%) and Global Crossing FY1999 (42%), all firms that were building heavily. AI era 32 of 179 firm-years. Meta, Microsoft, Amazon, Equinix, Digital Realty, CoreWeave and the chip firms report CIP only as a dimensional XBRL fact, which companyfacts leaves out. Whether to fetch those is a card on the decision page.
 
 **Result.** No other value changed and the boom starts did not move. 83 tests pass; an offline rebuild makes zero network requests.
+
+## Round 17: bust labels from bankruptcy petitions (2026-12-06)
+
+**Prompt (summary).** Take the project to a finished capstone, rubric item by item. Put my decisions on the docket and derive the bust label from the data, not by choice.
+
+**Decisions, round 17 (my answers on the decision-card page, 2026-12-06; card ids r16-*).**
+
+| Item | Decision |
+|---|---|
+| Primary metric | AUC on the pooled held-out predictions of leave-one-boom-out; per-fold AUC where a fold has 3 or more positives |
+| Acceptance threshold | Pooled AUC at least 0.05 above the baseline and at least 0.70, and the negative control holds (median AI application firm scores below the median AI layer 1-3 firm) |
+| What changes the approach | If no model clears the threshold, ship the baseline score with the H1/H2 comparison as the main finding and report the failure |
+| Baseline | Capex / D&A at year t, ranked |
+| Label source | The firms' SEC filings, cross-checked against the UCLA-LoPucki database |
+| Bust event and horizon | Not chosen: "this shouldn't be arbitrary, derive it from the data". Claude's derivation is below |
+| CIP code | Pushed as 6186335 on data-pipeline |
+| data-pipeline | Claude opens a pull request to main; I merge it |
+| Presentation | Thu 17 Dec |
+
+**Evidence for the event.** The panel's `distressed_debt` sees only 7 of 41 past builders, because several firms that failed stopped filing first (Winstar's last panel year is FY1999, Exodus FY2000). The filing histories carry each 8-K's item numbers: item 3 ("Bankruptcy or receivership") before August 2004, item 1.03 after. The item alone is not enough: Calpine has an item-3 8-K in June 2000 and W.W. Grainger, a control, one in December 1996, neither about a petition by the registrant. Default (item 2.04) exists only after 2004 and Form 15 dates are noise (Intel deregistered a debt class in 1998), so neither works for the past era. The BRD records only bankruptcy cases, and six of its cases for these firms are prepackaged or prenegotiated, so restructurings agreed with creditors went through court too. A bankruptcy petition is therefore the one event both chosen sources record, and it is the label's event.
+
+**Evidence for the horizon.** Past builders filed at boom stage 4 to 8, while the AI firms sit at stages -2 to 4 (chips 4 to 8). Of the 15 petitions of the bust wave, H = 1 gives 12 a positive firm-year and leaves Winstar, Metromedia Fiber and Calpine with none; H = 2 leaves Metromedia Fiber and Calpine; H = 3 gives all 15 one. The wave is the petitions up to the largest gap after the last panel 10-K: the sequence runs from ICG (November 2000) to Calpine (December 2005), then nothing until Conexant (February 2013), a gap of 7.2 years. `capex/labels.py` recomputes both from the data on every build.
+
+**What Claude built.** `capex/labels.py` and its step in the build: candidate 8-Ks from the filing histories, the 8-K text read for a petition by the registrant with its date, the BRD cases table matched by CIK, the wave, the horizon and the labels. The prediction moment is each firm-year's own 10-K filing date (the earliest filing date among its values in provenance), so a label never uses news from before the figures were public. New outputs: `data/bust_events.csv` and `reports/bust_label.md`.
+
+**What failed on the way.**
+- The first text pattern ("voluntary petition", "petition for relief") missed Winstar's and Teligent's "voluntary bankruptcy petition", so both showed as BRD only. It also took NRG's date from the 8-K filing date, because the 8-K is HTML ("May&nbsp;14, 2003"), and ICG's press release writes "Nov. 14, 2000". The pattern now covers these, and HTML is stripped first.
+- The first horizon rule counted only petitions within H years of the last panel 10-K. A unit test showed the hole: with a small H, a late petition falls out of reach and the rule passes without capturing it. In such a case Calpine could have been labeled 0. The real result was the same (3 years), but the wave is now fixed before H is searched.
+- Claude republished the decision page from its own card list without reading the live version first. That dropped the card on fetching dimensional CIP facts from round 16 before it was answered. It goes back on the page.
+
+**Verification.** 16 of 17 petitions have an 8-K whose text names the registrant's petition, and every one that BRD also lists agrees within 7 days (McLeodUSA: 31 January in its 8-K, 30 January in BRD). Zilog (February 2002) is SEC only: BRD covers firms with over $100m of assets in 1980 dollars. Conexant (2013) is BRD only and outside the wave. The 8-K sentence behind each petition is printed in `reports/bust_label.md`. Labels: telecom 37 positive of 83 labeled firm-years (11 firms), merchant power 9 of 64 (3), semis 4 of 124 (1), controls 0 of 96; 11 firm-years whose 10-K came after the petition are not labeled. Only `bust_label` and `bust_label_source` changed in `data/panel.csv`; `history.csv` is identical. 91 tests pass; an offline rebuild makes zero network requests.
+
+**CIP column, checked.** Five firm-years per era against the source: Micron FY1995 259.2m, LSI Logic FY1999 135.9m, J&J FY2002 1,609m, Sherwin-Williams FY1997 68.6m and Calpine FY1998 43.2m match the filing rows; Vistra FY2021 486m, Oracle FY2021 512m and FY2022 3,846m, Kimberly-Clark FY2022 676m and General Mills FY2022 746.7m match their XBRL facts and the fiscal-year rule.
+
+**Reproducibility.** A fresh SEC download in a clean environment reproduces `panel.csv`, `history.csv` and both provenance files exactly. It does not reproduce the boom-dating permutation p-values: all groups draw from one random generator, and the comparisons with tied fits depend on floating-point sums, so the p-values move in the third decimal between machines and library versions. No start moves. Merchant power's median-firm p is 0.048 to 0.050 over three seeds with 20,000 permutations, against the 0.05 cutoff, so its own start (1999) rests on a p-value within one standard error of the line. The fix is in its own pull request.

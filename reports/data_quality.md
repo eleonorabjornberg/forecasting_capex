@@ -4,7 +4,7 @@ Built 2026-12-06 by `python -m capex.build`. Values in $ millions. Generated fil
 
 ## Summary
 
-557 firm-years from 89 firm-era series (90 in firms.yaml). Network requests this run: 0; cache hits: 642.
+557 firm-years from 89 firm-era series (90 in firms.yaml). Network requests this run: 0; cache hits: 787.
 
 | era | group | firms | rows |
 |---|---|---|---|
