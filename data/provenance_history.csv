@@ -1,6 +1,7 @@
 firm,era,fiscal_year,field,value,source,detail,accession,filed
 Adobe,ai,2009,accum_depr,442718000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000796343-11-000003),0000796343-11-000003,
 Adobe,ai,2009,capex,119592000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000796343-12-000003),0000796343-12-000003,
+Adobe,ai,2009,cip,19931000.0,xbrl,ConstructionInProgressGross (0000796343-11-000003),0000796343-11-000003,
 Adobe,ai,2009,current_assets,2473624000.0,xbrl,AssetsCurrent (0000796343-11-000003),0000796343-11-000003,
 Adobe,ai,2009,current_liabilities,844553000.0,xbrl,LiabilitiesCurrent (0000796343-11-000003),0000796343-11-000003,
 Adobe,ai,2009,debt_ex_oplease,1000000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -20,6 +21,7 @@ Adobe,ai,2009,total_assets,7282237000.0,xbrl,Assets (0000796343-11-000003),00007
 Adobe,ai,2009,total_liabilities,2391669000.0,xbrl,Liabilities (0000796343-11-000003),0000796343-11-000003,
 Adobe,ai,2010,accum_depr,525087000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000796343-12-000003),0000796343-12-000003,
 Adobe,ai,2010,capex,169642000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000796343-13-000008),0000796343-13-000008,
+Adobe,ai,2010,cip,20805000.0,xbrl,ConstructionInProgressGross (0000796343-11-000003),0000796343-11-000003,
 Adobe,ai,2010,current_assets,3216050000.0,xbrl,AssetsCurrent (0000796343-12-000003),0000796343-12-000003,
 Adobe,ai,2010,current_liabilities,1068088000.0,xbrl,LiabilitiesCurrent (0000796343-12-000003),0000796343-12-000003,
 Adobe,ai,2010,debt_ex_oplease,1513662000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -668,6 +670,7 @@ C3.ai,ai,2020,total_assets,1196477000.0,xbrl,Assets (0001628280-22-017829),00016
 C3.ai,ai,2020,total_liabilities,135302000.0,xbrl,Liabilities (0001628280-22-017829),0001628280-22-017829,
 Clorox,ai,2009,accum_depr,1699000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001206774-10-001891),0001206774-10-001891,
 Clorox,ai,2009,capex,196000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001206774-11-001954),0001206774-11-001954,
+Clorox,ai,2009,cip,146000000.0,xbrl,ConstructionInProgressGross (0001206774-10-001891),0001206774-10-001891,
 Clorox,ai,2009,current_assets,1180000000.0,xbrl,AssetsCurrent (0001206774-10-001891),0001206774-10-001891,
 Clorox,ai,2009,current_liabilities,1937000000.0,xbrl,LiabilitiesCurrent (0001206774-10-001891),0001206774-10-001891,
 Clorox,ai,2009,debt_ex_oplease,2151000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -686,6 +689,7 @@ Clorox,ai,2009,total_assets,4576000000.0,xbrl,Assets (0001206774-10-001891),0001
 Clorox,ai,2009,total_liabilities,4751000000.0,xbrl,Liabilities (0001206774-10-001891),0001206774-10-001891,
 Clorox,ai,2010,accum_depr,1762000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001206774-11-001954),0001206774-11-001954,
 Clorox,ai,2010,capex,201000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001206774-12-003688),0001206774-12-003688,
+Clorox,ai,2010,cip,165000000.0,xbrl,ConstructionInProgressGross (0001206774-11-001954),0001206774-11-001954,
 Clorox,ai,2010,current_assets,1489000000.0,xbrl,AssetsCurrent (0001206774-11-001954),0001206774-11-001954,
 Clorox,ai,2010,current_liabilities,1645000000.0,xbrl,LiabilitiesCurrent (0001206774-11-001954),0001206774-11-001954,
 Clorox,ai,2010,debt_ex_oplease,2124000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -704,6 +708,7 @@ Clorox,ai,2010,total_assets,4548000000.0,xbrl,Assets (0001206774-11-001954),0001
 Clorox,ai,2010,total_liabilities,4465000000.0,xbrl,Liabilities (0001206774-11-001954),0001206774-11-001954,
 Clorox,ai,2011,accum_depr,1835000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001206774-12-003688),0001206774-12-003688,
 Clorox,ai,2011,capex,228000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001206774-13-003034),0001206774-13-003034,
+Clorox,ai,2011,cip,130000000.0,xbrl,ConstructionInProgressGross (0001206774-12-003688),0001206774-12-003688,
 Clorox,ai,2011,current_assets,1279000000.0,xbrl,AssetsCurrent (0001206774-12-003688),0001206774-12-003688,
 Clorox,ai,2011,current_liabilities,1365000000.0,xbrl,LiabilitiesCurrent (0001206774-12-003688),0001206774-12-003688,
 Clorox,ai,2011,debt_ex_oplease,2125000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -722,6 +727,7 @@ Clorox,ai,2011,total_assets,4163000000.0,xbrl,Assets (0001206774-12-003688),0001
 Clorox,ai,2011,total_liabilities,4249000000.0,xbrl,Liabilities (0001206774-12-003688),0001206774-12-003688,
 Clorox,ai,2012,accum_depr,1804000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001206774-13-003034),0001206774-13-003034,
 Clorox,ai,2012,capex,192000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001206774-14-002682),0001206774-14-002682,
+Clorox,ai,2012,cip,149000000.0,xbrl,ConstructionInProgressGross (0001206774-12-003688),0001206774-12-003688,
 Clorox,ai,2012,current_assets,1376000000.0,xbrl,AssetsCurrent (0001206774-13-003034),0001206774-13-003034,
 Clorox,ai,2012,current_liabilities,2061000000.0,xbrl,LiabilitiesCurrent (0001206774-13-003034),0001206774-13-003034,
 Clorox,ai,2012,debt_ex_oplease,1571000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -1610,6 +1616,7 @@ Equinix,ai,2009,total_assets,3038150000.0,xbrl,Assets (0001193125-11-047157),000
 Equinix,ai,2009,total_liabilities,1855667000.0,xbrl,Liabilities (0001193125-11-047157),0001193125-11-047157,
 Equinix,ai,2010,accum_depr,1014913000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001193125-12-077943),0001193125-12-077943,
 Equinix,ai,2010,capex,14861000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001193125-11-047157),0001193125-11-047157,
+Equinix,ai,2010,cip,128535000.0,xbrl,ConstructionInProgressGross (0001193125-12-077943),0001193125-12-077943,
 Equinix,ai,2010,current_assets,778048000.0,xbrl,AssetsCurrent (0001193125-12-077943),0001193125-12-077943,
 Equinix,ai,2010,current_liabilities,318115000.0,xbrl,LiabilitiesCurrent (0001193125-12-077943),0001193125-12-077943,
 Equinix,ai,2010,debt_ex_oplease,750000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -1629,6 +1636,7 @@ Equinix,ai,2010,total_assets,4448009000.0,xbrl,Assets (0001193125-12-077943),000
 Equinix,ai,2010,total_liabilities,2567494000.0,xbrl,Liabilities (0001193125-12-077943),0001193125-12-077943,
 Equinix,ai,2011,accum_depr,1327756000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001193125-13-076572),0001193125-13-076572,
 Equinix,ai,2011,capex,28066000.0,xbrl,PaymentsToAcquireProductiveAssets (0001193125-14-076710),0001193125-14-076710,
+Equinix,ai,2011,cip,330780000.0,xbrl,ConstructionInProgressGross (0001193125-13-076572),0001193125-13-076572,
 Equinix,ai,2011,current_assets,1235757000.0,xbrl,AssetsCurrent (0001193125-13-076572),0001193125-13-076572,
 Equinix,ai,2011,current_liabilities,725254000.0,xbrl,LiabilitiesCurrent (0001193125-13-076572),0001193125-13-076572,
 Equinix,ai,2011,debt_ex_oplease,2697319000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -1648,6 +1656,7 @@ Equinix,ai,2011,total_assets,5785324000.0,xbrl,Assets (0001193125-13-076572),000
 Equinix,ai,2011,total_liabilities,3765511000.0,xbrl,Liabilities (0001193125-13-076572),0001193125-13-076572,
 Equinix,ai,2012,accum_depr,1631207000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001193125-14-076710),0001193125-14-076710,
 Equinix,ai,2012,capex,1098648000.0,xbrl,PaymentsToAcquireProductiveAssets (0001193125-15-073042),0001193125-15-073042,
+Equinix,ai,2012,cip,379750000.0,xbrl,ConstructionInProgressGross (0001193125-13-076572),0001193125-13-076572,
 Equinix,ai,2012,current_assets,640092000.0,xbrl,AssetsCurrent (0001193125-14-076710),0001193125-14-076710,
 Equinix,ai,2012,current_liabilities,549072000.0,xbrl,LiabilitiesCurrent (0001193125-14-076710),0001193125-14-076710,
 Equinix,ai,2012,debt_ex_oplease,2449688000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -1828,6 +1837,7 @@ Equinix,ai,2020,total_assets,27006841000.0,xbrl,Assets (0001628280-22-003171),00
 Equinix,ai,2020,total_liabilities,16372723000.0,xbrl,Liabilities (0001628280-22-003171),0001628280-22-003171,
 General Mills,ai,2009,accum_depr,3822000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000950123-11-064606),0000950123-11-064606,
 General Mills,ai,2009,capex,649900000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001193125-12-293636),0001193125-12-293636,
+General Mills,ai,2009,cip,469000000.0,xbrl,ConstructionInProgressGross (0000950123-11-064606),0000950123-11-064606,
 General Mills,ai,2009,current_assets,3480000000.0,xbrl,AssetsCurrent (0000950123-11-064606),0000950123-11-064606,
 General Mills,ai,2009,current_liabilities,3769100000.0,xbrl,LiabilitiesCurrent (0000950123-11-064606),0000950123-11-064606,
 General Mills,ai,2009,debt_ex_oplease,5268500000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -1847,6 +1857,7 @@ General Mills,ai,2009,total_assets,17678900000.0,xbrl,Assets (0000950123-11-0646
 General Mills,ai,2009,total_liabilities,12030900000.0,xbrl,Liabilities (0000950123-11-064606),0000950123-11-064606,
 General Mills,ai,2010,accum_depr,4146200000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001193125-12-293636),0001193125-12-293636,
 General Mills,ai,2010,capex,648800000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001193125-13-282371),0001193125-13-282371,
+General Mills,ai,2010,cip,521900000.0,xbrl,ConstructionInProgressGross (0001193125-12-293636),0001193125-12-293636,
 General Mills,ai,2010,current_assets,3902000000.0,xbrl,AssetsCurrent (0001193125-12-293636),0001193125-12-293636,
 General Mills,ai,2010,current_liabilities,3659200000.0,xbrl,LiabilitiesCurrent (0001193125-12-293636),0001193125-12-293636,
 General Mills,ai,2010,debt_ex_oplease,5542500000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -1866,6 +1877,7 @@ General Mills,ai,2010,total_assets,18674500000.0,xbrl,Assets (0001193125-12-2936
 General Mills,ai,2010,total_liabilities,12062300000.0,xbrl,Liabilities (0001193125-12-293636),0001193125-12-293636,
 General Mills,ai,2011,accum_depr,4632000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001193125-13-282371),0001193125-13-282371,
 General Mills,ai,2011,capex,675900000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001193125-14-260716),0001193125-14-260716,
+General Mills,ai,2011,cip,542600000.0,xbrl,ConstructionInProgressGross (0001193125-13-282371),0001193125-13-282371,
 General Mills,ai,2011,current_assets,3691400000.0,xbrl,AssetsCurrent (0001193125-13-282371),0001193125-13-282371,
 General Mills,ai,2011,current_liabilities,3843200000.0,xbrl,LiabilitiesCurrent (0001193125-13-282371),0001193125-13-282371,
 General Mills,ai,2011,debt_ex_oplease,6161900000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -1885,6 +1897,7 @@ General Mills,ai,2011,total_assets,21096800000.0,xbrl,Assets (0001193125-13-2823
 General Mills,ai,2011,total_liabilities,13366300000.0,xbrl,Liabilities (0001193125-13-282371),0001193125-13-282371,
 General Mills,ai,2012,accum_depr,5054800000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001193125-14-260716),0001193125-14-260716,
 General Mills,ai,2012,capex,613900000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001193125-15-245476),0001193125-15-245476,
+General Mills,ai,2012,cip,495100000.0,xbrl,ConstructionInProgressGross (0001193125-14-260716),0001193125-14-260716,
 General Mills,ai,2012,current_assets,4298900000.0,xbrl,AssetsCurrent (0001193125-14-260716),0001193125-14-260716,
 General Mills,ai,2012,current_liabilities,5293900000.0,xbrl,LiabilitiesCurrent (0001193125-14-260716),0001193125-14-260716,
 General Mills,ai,2012,debt_ex_oplease,5926100000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -1904,6 +1917,7 @@ General Mills,ai,2012,total_assets,22658000000.0,xbrl,Assets (0001193125-14-2607
 General Mills,ai,2012,total_liabilities,14562000000.0,xbrl,Liabilities (0001193125-14-260716),0001193125-14-260716,
 General Mills,ai,2013,accum_depr,5451200000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001193125-15-245476),0001193125-15-245476,
 General Mills,ai,2013,capex,663500000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001193125-16-638404),0001193125-16-638404,
+General Mills,ai,2013,cip,600800000.0,xbrl,ConstructionInProgressGross (0001193125-15-245476),0001193125-15-245476,
 General Mills,ai,2013,current_assets,4393500000.0,xbrl,AssetsCurrent (0001193125-15-245476),0001193125-15-245476,
 General Mills,ai,2013,current_liabilities,5423500000.0,xbrl,LiabilitiesCurrent (0001193125-15-245476),0001193125-15-245476,
 General Mills,ai,2013,debt_ex_oplease,6423500000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -1923,6 +1937,7 @@ General Mills,ai,2013,total_assets,23145700000.0,xbrl,Assets (0001193125-15-2454
 General Mills,ai,2013,total_liabilities,15156200000.0,xbrl,Liabilities (0001193125-15-245476),0001193125-15-245476,
 General Mills,ai,2014,accum_depr,5807800000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001193125-16-638404),0001193125-16-638404,
 General Mills,ai,2014,capex,712400000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001193125-17-217396),0001193125-17-217396,
+General Mills,ai,2014,cip,622200000.0,xbrl,ConstructionInProgressGross (0001193125-16-638404),0001193125-16-638404,
 General Mills,ai,2014,current_assets,3685600000.0,xbrl,AssetsCurrent (0001193125-16-638404),0001193125-16-638404,
 General Mills,ai,2014,current_liabilities,4890100000.0,xbrl,LiabilitiesCurrent (0001193125-16-638404),0001193125-16-638404,
 General Mills,ai,2014,debt_ex_oplease,7575300000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -1942,6 +1957,7 @@ General Mills,ai,2014,total_assets,21832000000.0,xbrl,Assets (0001193125-16-6384
 General Mills,ai,2014,total_liabilities,15660400000.0,xbrl,Liabilities (0001193125-16-638404),0001193125-16-638404,
 General Mills,ai,2015,accum_depr,5759900000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001193125-17-217396),0001193125-17-217396,
 General Mills,ai,2015,capex,729300000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001193125-18-209377),0001193125-18-209377,
+General Mills,ai,2015,cip,702700000.0,xbrl,ConstructionInProgressGross (0001193125-17-217396),0001193125-17-217396,
 General Mills,ai,2015,current_assets,3937200000.0,xbrl,AssetsCurrent (0001193125-17-217396),0001193125-17-217396,
 General Mills,ai,2015,current_liabilities,5014700000.0,xbrl,LiabilitiesCurrent (0001193125-17-217396),0001193125-17-217396,
 General Mills,ai,2015,debt_ex_oplease,7057700000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -1961,6 +1977,7 @@ General Mills,ai,2015,total_assets,21712300000.0,xbrl,Assets (0001193125-17-2173
 General Mills,ai,2015,total_liabilities,15559600000.0,xbrl,Liabilities (0001193125-17-217396),0001193125-17-217396,
 General Mills,ai,2016,accum_depr,5838900000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001193125-18-209377),0001193125-18-209377,
 General Mills,ai,2016,capex,684400000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001193125-19-184675),0001193125-19-184675,
+General Mills,ai,2016,cip,553000000.0,xbrl,ConstructionInProgressGross (0001193125-18-209377),0001193125-18-209377,
 General Mills,ai,2016,current_assets,4061400000.0,xbrl,AssetsCurrent (0001193125-18-209377),0001193125-18-209377,
 General Mills,ai,2016,current_liabilities,5330800000.0,xbrl,LiabilitiesCurrent (0001193125-18-209377),0001193125-18-209377,
 General Mills,ai,2016,debt_ex_oplease,7642900000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -1980,6 +1997,7 @@ General Mills,ai,2016,total_assets,21812600000.0,xbrl,Assets (0001193125-18-2093
 General Mills,ai,2016,total_liabilities,16216200000.0,xbrl,Liabilities (0001193125-18-209377),0001193125-18-209377,
 General Mills,ai,2017,accum_depr,5956000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001193125-19-184675),0001193125-19-184675,
 General Mills,ai,2017,capex,622700000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001193125-20-186469),0001193125-20-186469,
+General Mills,ai,2017,cip,692900000.0,xbrl,ConstructionInProgressGross (0001193125-19-184675),0001193125-19-184675,
 General Mills,ai,2017,current_assets,4123700000.0,xbrl,AssetsCurrent (0001193125-19-184675),0001193125-19-184675,
 General Mills,ai,2017,current_liabilities,7341900000.0,xbrl,LiabilitiesCurrent (0001193125-19-184675),0001193125-19-184675,
 General Mills,ai,2017,debt_ex_oplease,12668700000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -1999,6 +2017,7 @@ General Mills,ai,2017,total_assets,30624000000.0,xbrl,Assets (0001193125-19-1846
 General Mills,ai,2017,total_liabilities,23355400000.0,xbrl,Liabilities (0001193125-19-184675),0001193125-19-184675,
 General Mills,ai,2018,accum_depr,6293300000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001193125-20-186469),0001193125-20-186469,
 General Mills,ai,2018,capex,537600000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001193125-21-204830),0001193125-21-204830,
+General Mills,ai,2018,cip,343800000.0,xbrl,ConstructionInProgressGross (0001193125-20-186469),0001193125-20-186469,
 General Mills,ai,2018,current_assets,4186500000.0,xbrl,AssetsCurrent (0001193125-20-186469),0001193125-20-186469,
 General Mills,ai,2018,current_liabilities,7087100000.0,xbrl,LiabilitiesCurrent (0001193125-20-186469),0001193125-20-186469,
 General Mills,ai,2018,debt_ex_oplease,11624800000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -2020,6 +2039,7 @@ General Mills,ai,2018,total_assets,30111200000.0,xbrl,Assets (0001193125-20-1864
 General Mills,ai,2018,total_liabilities,22191800000.0,xbrl,Liabilities (0001193125-20-186469),0001193125-20-186469,
 General Mills,ai,2019,accum_depr,6374200000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001193125-21-204830),0001193125-21-204830,
 General Mills,ai,2019,capex,460800000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001193125-22-185257),0001193125-22-185257,
+General Mills,ai,2019,cip,373500000.0,xbrl,ConstructionInProgressGross (0001193125-21-204830),0001193125-21-204830,
 General Mills,ai,2019,current_assets,5121300000.0,xbrl,AssetsCurrent (0001193125-21-204830),0001193125-21-204830,
 General Mills,ai,2019,current_liabilities,7491500000.0,xbrl,LiabilitiesCurrent (0001193125-21-204830),0001193125-21-204830,
 General Mills,ai,2019,debt_ex_oplease,10929000000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -2041,6 +2061,7 @@ General Mills,ai,2019,total_assets,30806700000.0,xbrl,Assets (0001193125-21-2048
 General Mills,ai,2019,total_liabilities,21912600000.0,xbrl,Liabilities (0001193125-21-204830),0001193125-21-204830,
 General Mills,ai,2020,accum_depr,6858300000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001193125-22-185257),0001193125-22-185257,
 General Mills,ai,2020,capex,530800000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001193125-23-177500),0001193125-23-177500,
+General Mills,ai,2020,cip,395700000.0,xbrl,ConstructionInProgressGross (0001193125-22-185257),0001193125-22-185257,
 General Mills,ai,2020,current_assets,5754500000.0,xbrl,AssetsCurrent (0001193125-22-185257),0001193125-22-185257,
 General Mills,ai,2020,current_liabilities,8265800000.0,xbrl,LiabilitiesCurrent (0001193125-22-185257),0001193125-22-185257,
 General Mills,ai,2020,debt_ex_oplease,9786900000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -2278,6 +2299,7 @@ Genuine Parts,ai,2020,total_assets,13440215000.0,xbrl,Assets (0000040987-22-0000
 Genuine Parts,ai,2020,total_liabilities,10235419000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Hershey,ai,2009,accum_depr,-1838101000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001193125-11-039789),0001193125-11-039789,
 Hershey,ai,2009,capex,126324000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001193125-12-067143),0001193125-12-067143,
+Hershey,ai,2009,cip,78900000.0,xbrl,ConstructionInProgressGross (0001193125-11-039789),0001193125-11-039789,
 Hershey,ai,2009,current_assets,1385434000.0,xbrl,AssetsCurrent (0001193125-11-039789),0001193125-11-039789,
 Hershey,ai,2009,current_liabilities,910628000.0,xbrl,LiabilitiesCurrent (0001193125-11-039789),0001193125-11-039789,
 Hershey,ai,2009,debt_ex_oplease,1502730000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -2295,6 +2317,7 @@ Hershey,ai,2009,total_assets,3675031000.0,xbrl,Assets (0001193125-11-039789),000
 Hershey,ai,2009,total_liabilities,2914692000.0,xbrl,Liabilities (0001193125-11-039789),0001193125-11-039789,
 Hershey,ai,2010,accum_depr,1887061000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001193125-12-067143),0001193125-12-067143,
 Hershey,ai,2010,capex,179538000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000047111-13-000007),0000047111-13-000007,
+Hershey,ai,2010,cip,179800000.0,xbrl,ConstructionInProgressGross (0001193125-12-067143),0001193125-12-067143,
 Hershey,ai,2010,current_assets,2005217000.0,xbrl,AssetsCurrent (0001193125-12-067143),0001193125-12-067143,
 Hershey,ai,2010,current_liabilities,1298845000.0,xbrl,LiabilitiesCurrent (0001193125-12-067143),0001193125-12-067143,
 Hershey,ai,2010,debt_ex_oplease,1541825000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -2313,6 +2336,7 @@ Hershey,ai,2010,total_assets,4272732000.0,xbrl,Assets (0001193125-12-067143),000
 Hershey,ai,2010,total_liabilities,3335131000.0,xbrl,Liabilities (0001193125-12-067143),0001193125-12-067143,
 Hershey,ai,2011,accum_depr,-2028841000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000047111-13-000007),0000047111-13-000007,
 Hershey,ai,2011,capex,323961000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000047111-14-000006),0000047111-14-000006,
+Hershey,ai,2011,cip,239900000.0,xbrl,ConstructionInProgressGross (0000047111-13-000007),0000047111-13-000007,
 Hershey,ai,2011,current_assets,2046558000.0,xbrl,AssetsCurrent (0000047111-13-000007),0000047111-13-000007,
 Hershey,ai,2011,current_liabilities,1173775000.0,xbrl,LiabilitiesCurrent (0000047111-13-000007),0000047111-13-000007,
 Hershey,ai,2011,debt_ex_oplease,1748500000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -2331,6 +2355,7 @@ Hershey,ai,2011,total_assets,4407094000.0,xbrl,Assets (0000047111-13-000007),000
 Hershey,ai,2011,total_liabilities,3526151000.0,xbrl,Liabilities (0000047111-13-000007),0000047111-13-000007,
 Hershey,ai,2012,accum_depr,1886555000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000047111-14-000006),0000047111-14-000006,
 Hershey,ai,2012,capex,258727000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000047111-15-000010),0000047111-15-000010,
+Hershey,ai,2012,cip,217500000.0,xbrl,ConstructionInProgressGross (0000047111-14-000006),0000047111-14-000006,
 Hershey,ai,2012,current_assets,2113485000.0,xbrl,AssetsCurrent (0000047111-14-000006),0000047111-14-000006,
 Hershey,ai,2012,current_liabilities,1471110000.0,xbrl,LiabilitiesCurrent (0000047111-14-000006),0000047111-14-000006,
 Hershey,ai,2012,debt_ex_oplease,1530967000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -2350,6 +2375,7 @@ Hershey,ai,2012,total_assets,4754839000.0,xbrl,Assets (0000047111-14-000006),000
 Hershey,ai,2012,total_liabilities,3706466000.0,xbrl,Liabilities (0000047111-14-000006),0000047111-14-000006,
 Hershey,ai,2013,accum_depr,1974049000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000047111-15-000010),0000047111-15-000010,
 Hershey,ai,2013,capex,323551000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000047111-16-000095),0000047111-16-000095,
+Hershey,ai,2013,cip,273132000.0,xbrl,ConstructionInProgressGross (0000047111-15-000010),0000047111-15-000010,
 Hershey,ai,2013,current_assets,2487334000.0,xbrl,AssetsCurrent (0000047111-15-000010),0000047111-15-000010,
 Hershey,ai,2013,current_liabilities,1408022000.0,xbrl,LiabilitiesCurrent (0000047111-15-000010),0000047111-15-000010,
 Hershey,ai,2013,debt_ex_oplease,1795142000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -2369,6 +2395,7 @@ Hershey,ai,2013,total_assets,5357488000.0,xbrl,Assets (0000047111-15-000010),000
 Hershey,ai,2013,total_liabilities,3741436000.0,xbrl,Liabilities (0000047111-15-000010),0000047111-15-000010,
 Hershey,ai,2014,accum_depr,2176706000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000047111-16-000095),0000047111-16-000095,
 Hershey,ai,2014,capex,370789000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000047111-17-000005),0000047111-17-000005,
+Hershey,ai,2014,cip,338085000.0,xbrl,ConstructionInProgressGross (0000047111-16-000095),0000047111-16-000095,
 Hershey,ai,2014,current_assets,2247047000.0,xbrl,AssetsCurrent (0000047111-16-000095),0000047111-16-000095,
 Hershey,ai,2014,current_liabilities,1935647000.0,xbrl,LiabilitiesCurrent (0000047111-16-000095),0000047111-16-000095,
 Hershey,ai,2014,debt_ex_oplease,1542317000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -2388,6 +2415,7 @@ Hershey,ai,2014,total_assets,5622870000.0,xbrl,Assets (0000047111-16-000095),000
 Hershey,ai,2014,total_liabilities,4103340000.0,xbrl,Liabilities (0000047111-16-000095),0000047111-16-000095,
 Hershey,ai,2015,accum_depr,2276843000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000047111-17-000005),0000047111-17-000005,
 Hershey,ai,2015,capex,356810000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000047111-18-000011),0000047111-18-000011,
+Hershey,ai,2015,cip,448956000.0,xbrl,ConstructionInProgressGross (0000047111-17-000005),0000047111-17-000005,
 Hershey,ai,2015,current_assets,1848598000.0,xbrl,AssetsCurrent (0000047111-17-000005),0000047111-17-000005,
 Hershey,ai,2015,current_liabilities,2217912000.0,xbrl,LiabilitiesCurrent (0000047111-17-000005),0000047111-17-000005,
 Hershey,ai,2015,debt_ex_oplease,1557091000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -2407,6 +2435,7 @@ Hershey,ai,2015,total_assets,5344371000.0,xbrl,Assets (0000047111-17-000005),000
 Hershey,ai,2015,total_liabilities,4296909000.0,xbrl,Liabilities (0000047111-17-000005),0000047111-17-000005,
 Hershey,ai,2016,accum_depr,2397790000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000047111-18-000011),0000047111-18-000011,
 Hershey,ai,2016,capex,269476000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000047111-19-000010),0000047111-19-000010,
+Hershey,ai,2016,cip,230987000.0,xbrl,ConstructionInProgressGross (0000047111-18-000011),0000047111-18-000011,
 Hershey,ai,2016,current_assets,1816778000.0,xbrl,AssetsCurrent (0000047111-18-000011),0000047111-18-000011,
 Hershey,ai,2016,current_liabilities,1909443000.0,xbrl,LiabilitiesCurrent (0000047111-18-000011),0000047111-18-000011,
 Hershey,ai,2016,debt_ex_oplease,2347455000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -2426,6 +2455,7 @@ Hershey,ai,2016,total_assets,5524333000.0,xbrl,Assets (0000047111-18-000011),000
 Hershey,ai,2016,total_liabilities,4696646000.0,xbrl,Liabilities (0000047111-18-000011),0000047111-18-000011,
 Hershey,ai,2017,accum_depr,2354026000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000047111-19-000010),0000047111-19-000010,
 Hershey,ai,2017,capex,257675000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000047111-20-000007),0000047111-20-000007,
+Hershey,ai,2017,cip,212912000.0,xbrl,ConstructionInProgressGross (0000047111-19-000010),0000047111-19-000010,
 Hershey,ai,2017,current_assets,2001910000.0,xbrl,AssetsCurrent (0000047111-19-000010),0000047111-19-000010,
 Hershey,ai,2017,current_liabilities,2076543000.0,xbrl,LiabilitiesCurrent (0000047111-19-000010),0000047111-19-000010,
 Hershey,ai,2017,debt_ex_oplease,2061023000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -2445,6 +2475,7 @@ Hershey,ai,2017,total_assets,5553726000.0,xbrl,Assets (0000047111-19-000010),000
 Hershey,ai,2017,total_liabilities,4622161000.0,xbrl,Liabilities (0000047111-19-000010),0000047111-19-000010,
 Hershey,ai,2018,accum_depr,2451377000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000047111-20-000007),0000047111-20-000007,
 Hershey,ai,2018,capex,328601000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000047111-21-000007),0000047111-21-000007,
+Hershey,ai,2018,cip,280559000.0,xbrl,ConstructionInProgressGross (0000047111-20-000007),0000047111-20-000007,
 Hershey,ai,2018,current_assets,2239181000.0,xbrl,AssetsCurrent (0000047111-20-000007),0000047111-20-000007,
 Hershey,ai,2018,current_liabilities,2418566000.0,xbrl,LiabilitiesCurrent (0000047111-20-000007),0000047111-20-000007,
 Hershey,ai,2018,debt_ex_oplease,3254280000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -2466,6 +2497,7 @@ Hershey,ai,2018,total_assets,7703020000.0,xbrl,Assets (0000047111-20-000007),000
 Hershey,ai,2018,total_liabilities,6295754000.0,xbrl,Liabilities (0000047111-20-000007),0000047111-20-000007,
 Hershey,ai,2019,accum_depr,2581264000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000047111-21-000007),0000047111-21-000007,
 Hershey,ai,2019,capex,318192000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000047111-22-000017),0000047111-22-000017,
+Hershey,ai,2019,cip,209788000.0,xbrl,ConstructionInProgressGross (0000047111-21-000007),0000047111-21-000007,
 Hershey,ai,2019,current_assets,2117102000.0,xbrl,AssetsCurrent (0000047111-21-000007),0000047111-21-000007,
 Hershey,ai,2019,current_liabilities,2008793000.0,xbrl,LiabilitiesCurrent (0000047111-21-000007),0000047111-21-000007,
 Hershey,ai,2019,debt_ex_oplease,3606377000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -2488,6 +2520,7 @@ Hershey,ai,2019,total_assets,8140395000.0,xbrl,Assets (0000047111-21-000007),000
 Hershey,ai,2019,total_liabilities,6395401000.0,xbrl,Liabilities (0000047111-21-000007),0000047111-21-000007,
 Hershey,ai,2020,accum_depr,2679632000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000047111-21-000007),0000047111-21-000007,
 Hershey,ai,2020,capex,441626000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000047111-23-000012),0000047111-23-000012,
+Hershey,ai,2020,cip,276514000.0,xbrl,ConstructionInProgressGross (0000047111-22-000017),0000047111-22-000017,
 Hershey,ai,2020,current_assets,2977905000.0,xbrl,AssetsCurrent (0000047111-22-000017),0000047111-22-000017,
 Hershey,ai,2020,current_liabilities,1891745000.0,xbrl,LiabilitiesCurrent (0000047111-22-000017),0000047111-22-000017,
 Hershey,ai,2020,debt_ex_oplease,4165642000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -2738,6 +2771,7 @@ Intel,ai,2020,total_assets,153091000000.0,xbrl,Assets (0000050863-22-000007),000
 Intel,ai,2020,total_liabilities,72053000000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Intuit,ai,2009,accum_depr,807000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000950123-10-086635),0000950123-10-086635,
 Intuit,ai,2009,capex,131000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000896878-11-000093),0000896878-11-000093,
+Intuit,ai,2009,cip,40000000.0,xbrl,ConstructionInProgressGross (0000950123-10-086635),0000950123-10-086635,
 Intuit,ai,2009,current_assets,1968000000.0,xbrl,AssetsCurrent (0000950123-10-086635),0000950123-10-086635,
 Intuit,ai,2009,current_liabilities,1084000000.0,xbrl,LiabilitiesCurrent (0000950123-10-086635),0000950123-10-086635,
 Intuit,ai,2009,debt_ex_oplease,998000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -2757,6 +2791,7 @@ Intuit,ai,2009,total_assets,4826000000.0,xbrl,Assets (0000950123-10-086635),0000
 Intuit,ai,2009,total_liabilities,2269000000.0,xbrl,Liabilities (0000950123-10-086635),0000950123-10-086635,
 Intuit,ai,2010,accum_depr,882000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000896878-11-000093),0000896878-11-000093,
 Intuit,ai,2010,capex,74000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000896878-12-000146),0000896878-12-000146,
+Intuit,ai,2010,cip,59000000.0,xbrl,ConstructionInProgressGross (0000896878-11-000093),0000896878-11-000093,
 Intuit,ai,2010,current_assets,2295000000.0,xbrl,AssetsCurrent (0000896878-11-000093),0000896878-11-000093,
 Intuit,ai,2010,current_liabilities,1221000000.0,xbrl,LiabilitiesCurrent (0000896878-11-000093),0000896878-11-000093,
 Intuit,ai,2010,debt_ex_oplease,998000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -2776,6 +2811,7 @@ Intuit,ai,2010,total_assets,5198000000.0,xbrl,Assets (0000896878-11-000093),0000
 Intuit,ai,2010,total_liabilities,2377000000.0,xbrl,Liabilities (0000896878-11-000093),0000896878-11-000093,
 Intuit,ai,2011,accum_depr,963000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000896878-12-000146),0000896878-12-000146,
 Intuit,ai,2011,capex,114000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000896878-13-000149),0000896878-13-000149,
+Intuit,ai,2011,cip,36000000.0,xbrl,ConstructionInProgressGross (0000896878-12-000146),0000896878-12-000146,
 Intuit,ai,2011,current_assets,2254000000.0,xbrl,AssetsCurrent (0000896878-12-000146),0000896878-12-000146,
 Intuit,ai,2011,current_liabilities,1805000000.0,xbrl,LiabilitiesCurrent (0000896878-12-000146),0000896878-12-000146,
 Intuit,ai,2011,debt_ex_oplease,499000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -2795,6 +2831,7 @@ Intuit,ai,2011,total_assets,5110000000.0,xbrl,Assets (0000896878-12-000146),0000
 Intuit,ai,2011,total_liabilities,2494000000.0,xbrl,Liabilities (0000896878-12-000146),0000896878-12-000146,
 Intuit,ai,2012,accum_depr,852000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000896878-13-000149),0000896878-13-000149,
 Intuit,ai,2012,capex,135000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000896878-14-000163),0000896878-14-000163,
+Intuit,ai,2012,cip,79000000.0,xbrl,ConstructionInProgressGross (0000896878-13-000149),0000896878-13-000149,
 Intuit,ai,2012,current_assets,1523000000.0,xbrl,AssetsCurrent (0000896878-13-000149),0000896878-13-000149,
 Intuit,ai,2012,current_liabilities,1265000000.0,xbrl,LiabilitiesCurrent (0000896878-13-000149),0000896878-13-000149,
 Intuit,ai,2012,debt_ex_oplease,499000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -2814,6 +2851,7 @@ Intuit,ai,2012,total_assets,4684000000.0,xbrl,Assets (0000896878-13-000149),0000
 Intuit,ai,2012,total_liabilities,1940000000.0,xbrl,Liabilities (0000896878-13-000149),0000896878-13-000149,
 Intuit,ai,2013,accum_depr,945000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000896878-14-000163),0000896878-14-000163,
 Intuit,ai,2013,capex,129000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000896878-15-000116),0000896878-15-000116,
+Intuit,ai,2013,cip,92000000.0,xbrl,ConstructionInProgressGross (0000896878-14-000163),0000896878-14-000163,
 Intuit,ai,2013,current_assets,2396000000.0,xbrl,AssetsCurrent (0000896878-14-000163),0000896878-14-000163,
 Intuit,ai,2013,current_liabilities,1280000000.0,xbrl,LiabilitiesCurrent (0000896878-14-000163),0000896878-14-000163,
 Intuit,ai,2013,debt_ex_oplease,499000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -2833,6 +2871,7 @@ Intuit,ai,2013,total_assets,5486000000.0,xbrl,Assets (0000896878-14-000163),0000
 Intuit,ai,2013,total_liabilities,1955000000.0,xbrl,Liabilities (0000896878-14-000163),0000896878-14-000163,
 Intuit,ai,2014,accum_depr,982000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000896878-15-000116),0000896878-15-000116,
 Intuit,ai,2014,capex,104000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000896878-16-000286),0000896878-16-000286,
+Intuit,ai,2014,cip,127000000.0,xbrl,ConstructionInProgressGross (0000896878-15-000116),0000896878-15-000116,
 Intuit,ai,2014,current_assets,2621000000.0,xbrl,AssetsCurrent (0000896878-15-000116),0000896878-15-000116,
 Intuit,ai,2014,current_liabilities,1421000000.0,xbrl,LiabilitiesCurrent (0000896878-15-000116),0000896878-15-000116,
 Intuit,ai,2014,debt_ex_oplease,499000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -2852,6 +2891,7 @@ Intuit,ai,2014,total_assets,5201000000.0,xbrl,Assets (0000896878-15-000116),0000
 Intuit,ai,2014,total_liabilities,2123000000.0,xbrl,Liabilities (0000896878-15-000116),0000896878-15-000116,
 Intuit,ai,2015,accum_depr,1061000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000896878-16-000286),0000896878-16-000286,
 Intuit,ai,2015,capex,142000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000896878-17-000130),0000896878-17-000130,
+Intuit,ai,2015,cip,188000000.0,xbrl,ConstructionInProgressGross (0000896878-16-000286),0000896878-16-000286,
 Intuit,ai,2015,current_assets,2560000000.0,xbrl,AssetsCurrent (0000896878-16-000286),0000896878-16-000286,
 Intuit,ai,2015,current_liabilities,1744000000.0,xbrl,LiabilitiesCurrent (0000896878-16-000286),0000896878-16-000286,
 Intuit,ai,2015,debt_ex_oplease,500000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -2871,6 +2911,7 @@ Intuit,ai,2015,total_assets,4968000000.0,xbrl,Assets (0000896878-16-000286),0000
 Intuit,ai,2015,total_liabilities,2636000000.0,xbrl,Liabilities (0000896878-16-000286),0000896878-16-000286,
 Intuit,ai,2016,accum_depr,1209000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000896878-17-000130),0000896878-17-000130,
 Intuit,ai,2016,capex,416000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000896878-18-000171),0000896878-18-000171,
+Intuit,ai,2016,cip,256000000.0,xbrl,ConstructionInProgressGross (0000896878-17-000130),0000896878-17-000130,
 Intuit,ai,2016,current_assets,1614000000.0,xbrl,AssetsCurrent (0000896878-17-000130),0000896878-17-000130,
 Intuit,ai,2016,current_liabilities,2251000000.0,xbrl,LiabilitiesCurrent (0000896878-17-000130),0000896878-17-000130,
 Intuit,ai,2016,debt_ex_oplease,488000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -2890,6 +2931,7 @@ Intuit,ai,2016,total_assets,4250000000.0,xbrl,Assets (0000896878-17-000130),0000
 Intuit,ai,2016,total_liabilities,3089000000.0,xbrl,Liabilities (0000896878-17-000130),0000896878-17-000130,
 Intuit,ai,2017,accum_depr,1389000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000896878-18-000171),0000896878-18-000171,
 Intuit,ai,2017,capex,102000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000896878-19-000132),0000896878-19-000132,
+Intuit,ai,2017,cip,71000000.0,xbrl,ConstructionInProgressGross (0000896878-18-000171),0000896878-18-000171,
 Intuit,ai,2017,current_assets,1415000000.0,xbrl,AssetsCurrent (0000896878-18-000171),0000896878-18-000171,
 Intuit,ai,2017,current_liabilities,1944000000.0,xbrl,LiabilitiesCurrent (0000896878-18-000171),0000896878-18-000171,
 Intuit,ai,2017,debt_ex_oplease,438000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -2909,6 +2951,7 @@ Intuit,ai,2017,total_assets,4068000000.0,xbrl,Assets (0000896878-18-000171),0000
 Intuit,ai,2017,total_liabilities,2714000000.0,xbrl,Liabilities (0000896878-18-000171),0000896878-18-000171,
 Intuit,ai,2018,accum_depr,1382000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000896878-19-000132),0000896878-19-000132,
 Intuit,ai,2018,capex,38000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000896878-20-000148),0000896878-20-000148,
+Intuit,ai,2018,cip,48000000.0,xbrl,ConstructionInProgressGross (0000896878-19-000132),0000896878-19-000132,
 Intuit,ai,2018,current_assets,2422000000.0,xbrl,AssetsCurrent (0000896878-19-000132),0000896878-19-000132,
 Intuit,ai,2018,current_liabilities,1743000000.0,xbrl,LiabilitiesCurrent (0000896878-19-000132),0000896878-19-000132,
 Intuit,ai,2018,debt_ex_oplease,388000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -2928,6 +2971,7 @@ Intuit,ai,2018,total_assets,5134000000.0,xbrl,Assets (0000896878-19-000132),0000
 Intuit,ai,2018,total_liabilities,2318000000.0,xbrl,Liabilities (0000896878-19-000132),0000896878-19-000132,
 Intuit,ai,2019,accum_depr,1381000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000896878-20-000148),0000896878-20-000148,
 Intuit,ai,2019,capex,76000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000896878-21-000233),0000896878-21-000233,
+Intuit,ai,2019,cip,65000000.0,xbrl,ConstructionInProgressGross (0000896878-20-000148),0000896878-20-000148,
 Intuit,ai,2019,current_assets,3594000000.0,xbrl,AssetsCurrent (0000896878-20-000148),0000896878-20-000148,
 Intuit,ai,2019,current_liabilities,1966000000.0,xbrl,LiabilitiesCurrent (0000896878-20-000148),0000896878-20-000148,
 Intuit,ai,2019,debt_ex_oplease,386000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -2947,6 +2991,7 @@ Intuit,ai,2019,total_assets,6283000000.0,xbrl,Assets (0000896878-20-000148),0000
 Intuit,ai,2019,total_liabilities,2534000000.0,xbrl,Liabilities (0000896878-20-000148),0000896878-20-000148,
 Intuit,ai,2020,accum_depr,1294000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000896878-21-000233),0000896878-21-000233,
 Intuit,ai,2020,capex,59000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000896878-22-000028),0000896878-22-000028,
+Intuit,ai,2020,cip,90000000.0,xbrl,ConstructionInProgressGross (0000896878-21-000233),0000896878-21-000233,
 Intuit,ai,2020,current_assets,7980000000.0,xbrl,AssetsCurrent (0000896878-21-000233),0000896878-21-000233,
 Intuit,ai,2020,current_liabilities,3529000000.0,xbrl,LiabilitiesCurrent (0000896878-21-000233),0000896878-21-000233,
 Intuit,ai,2020,debt_ex_oplease,2031000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -2968,6 +3013,7 @@ Intuit,ai,2020,total_assets,10931000000.0,xbrl,Assets (0000896878-21-000233),000
 Intuit,ai,2020,total_liabilities,5825000000.0,xbrl,Liabilities (0000896878-21-000233),0000896878-21-000233,
 Johnson & Johnson,ai,2009,accum_depr,14492000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000950123-11-018128),0000950123-11-018128,
 Johnson & Johnson,ai,2009,capex,2365000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001193125-12-075565),0001193125-12-075565,
+Johnson & Johnson,ai,2009,cip,2521000000.0,xbrl,ConstructionInProgressGross (0000950123-11-018128),0000950123-11-018128,
 Johnson & Johnson,ai,2009,current_assets,39541000000.0,xbrl,AssetsCurrent (0000950123-11-018128),0000950123-11-018128,
 Johnson & Johnson,ai,2009,current_liabilities,21731000000.0,xbrl,LiabilitiesCurrent (0000950123-11-018128),0000950123-11-018128,
 Johnson & Johnson,ai,2009,debt_ex_oplease,8223000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -2987,6 +3033,7 @@ Johnson & Johnson,ai,2009,total_assets,94682000000.0,xbrl,Assets (0001193125-12-
 Johnson & Johnson,ai,2009,total_liabilities,44094000000.0,xbrl,Liabilities (0000950123-11-018128),0000950123-11-018128,
 Johnson & Johnson,ai,2010,accum_depr,15873000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001193125-12-075565),0001193125-12-075565,
 Johnson & Johnson,ai,2010,capex,2384000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000200406-13-000038),0000200406-13-000038,
+Johnson & Johnson,ai,2010,cip,2577000000.0,xbrl,ConstructionInProgressGross (0001193125-12-075565),0001193125-12-075565,
 Johnson & Johnson,ai,2010,current_assets,47307000000.0,xbrl,AssetsCurrent (0001193125-12-075565),0001193125-12-075565,
 Johnson & Johnson,ai,2010,current_liabilities,23072000000.0,xbrl,LiabilitiesCurrent (0001193125-12-075565),0001193125-12-075565,
 Johnson & Johnson,ai,2010,debt_ex_oplease,9156000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -3006,6 +3053,7 @@ Johnson & Johnson,ai,2010,total_assets,102908000000.0,xbrl,Assets (0000200406-13
 Johnson & Johnson,ai,2010,total_liabilities,46329000000.0,xbrl,Liabilities (0001193125-12-075565),0001193125-12-075565,
 Johnson & Johnson,ai,2011,accum_depr,17090000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000200406-13-000038),0000200406-13-000038,
 Johnson & Johnson,ai,2011,capex,2893000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000200406-14-000033),0000200406-14-000033,
+Johnson & Johnson,ai,2011,cip,2504000000.0,xbrl,ConstructionInProgressGross (0000200406-13-000038),0000200406-13-000038,
 Johnson & Johnson,ai,2011,current_assets,54316000000.0,xbrl,AssetsCurrent (0000200406-13-000038),0000200406-13-000038,
 Johnson & Johnson,ai,2011,current_liabilities,22811000000.0,xbrl,LiabilitiesCurrent (0000200406-13-000038),0000200406-13-000038,
 Johnson & Johnson,ai,2011,debt_ex_oplease,12969000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -3025,6 +3073,7 @@ Johnson & Johnson,ai,2011,total_assets,113644000000.0,xbrl,Assets (0000200406-14
 Johnson & Johnson,ai,2011,total_liabilities,56564000000.0,xbrl,Liabilities (0000200406-13-000038),0000200406-13-000038,
 Johnson & Johnson,ai,2012,accum_depr,18557000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000200406-14-000033),0000200406-14-000033,
 Johnson & Johnson,ai,2012,capex,2934000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000200406-15-000004),0000200406-15-000004,
+Johnson & Johnson,ai,2012,cip,2740000000.0,xbrl,ConstructionInProgressGross (0000200406-14-000033),0000200406-14-000033,
 Johnson & Johnson,ai,2012,current_assets,46116000000.0,xbrl,AssetsCurrent (0000200406-14-000033),0000200406-14-000033,
 Johnson & Johnson,ai,2012,current_liabilities,24262000000.0,xbrl,LiabilitiesCurrent (0000200406-14-000033),0000200406-14-000033,
 Johnson & Johnson,ai,2012,debt_ex_oplease,11489000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -3044,6 +3093,7 @@ Johnson & Johnson,ai,2012,total_assets,121347000000.0,xbrl,Assets (0000200406-15
 Johnson & Johnson,ai,2012,total_liabilities,56521000000.0,xbrl,Liabilities (0000200406-14-000033),0000200406-14-000033,
 Johnson & Johnson,ai,2013,accum_depr,20423000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000200406-15-000004),0000200406-15-000004,
 Johnson & Johnson,ai,2013,capex,3595000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000200406-16-000071),0000200406-16-000071,
+Johnson & Johnson,ai,2013,cip,3298000000.0,xbrl,ConstructionInProgressGross (0000200406-15-000004),0000200406-15-000004,
 Johnson & Johnson,ai,2013,current_assets,56407000000.0,xbrl,AssetsCurrent (0000200406-15-000004),0000200406-15-000004,
 Johnson & Johnson,ai,2013,current_liabilities,25675000000.0,xbrl,LiabilitiesCurrent (0000200406-15-000004),0000200406-15-000004,
 Johnson & Johnson,ai,2013,debt_ex_oplease,13328000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -3063,6 +3113,7 @@ Johnson & Johnson,ai,2013,total_assets,132683000000.0,xbrl,Assets (0000200406-15
 Johnson & Johnson,ai,2013,total_liabilities,58630000000.0,xbrl,Liabilities (0000200406-15-000004),0000200406-15-000004,
 Johnson & Johnson,ai,2014,accum_depr,20559000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000200406-16-000071),0000200406-16-000071,
 Johnson & Johnson,ai,2014,capex,3714000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000200406-17-000006),0000200406-17-000006,
+Johnson & Johnson,ai,2014,cip,3600000000.0,xbrl,ConstructionInProgressGross (0000200406-16-000071),0000200406-16-000071,
 Johnson & Johnson,ai,2014,current_assets,55744000000.0,xbrl,AssetsCurrent (0000200406-16-000071),0000200406-16-000071,
 Johnson & Johnson,ai,2014,current_liabilities,25031000000.0,xbrl,LiabilitiesCurrent (0000200406-16-000071),0000200406-16-000071,
 Johnson & Johnson,ai,2014,debt_ex_oplease,15122000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -3082,6 +3133,7 @@ Johnson & Johnson,ai,2014,total_assets,130358000000.0,xbrl,Assets (0000200406-16
 Johnson & Johnson,ai,2014,total_liabilities,60606000000.0,xbrl,Liabilities (0000200406-16-000071),0000200406-16-000071,
 Johnson & Johnson,ai,2015,accum_depr,20743000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000200406-17-000006),0000200406-17-000006,
 Johnson & Johnson,ai,2015,capex,3463000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000200406-18-000005),0000200406-18-000005,
+Johnson & Johnson,ai,2015,cip,3528000000.0,xbrl,ConstructionInProgressGross (0000200406-17-000006),0000200406-17-000006,
 Johnson & Johnson,ai,2015,current_assets,60210000000.0,xbrl,AssetsCurrent (0000200406-17-000006),0000200406-17-000006,
 Johnson & Johnson,ai,2015,current_liabilities,27747000000.0,xbrl,LiabilitiesCurrent (0000200406-17-000006),0000200406-17-000006,
 Johnson & Johnson,ai,2015,debt_ex_oplease,12857000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -3100,6 +3152,7 @@ Johnson & Johnson,ai,2015,total_assets,133411000000.0,xbrl,Assets (0000200406-17
 Johnson & Johnson,ai,2015,total_liabilities,62261000000.0,xbrl,Liabilities (0000200406-17-000006),0000200406-17-000006,
 Johnson & Johnson,ai,2016,accum_depr,21861000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000200406-18-000005),0000200406-18-000005,
 Johnson & Johnson,ai,2016,capex,3226000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000200406-19-000009),0000200406-19-000009,
+Johnson & Johnson,ai,2016,cip,3354000000.0,xbrl,ConstructionInProgressGross (0000200406-18-000005),0000200406-18-000005,
 Johnson & Johnson,ai,2016,current_assets,65032000000.0,xbrl,AssetsCurrent (0000200406-18-000005),0000200406-18-000005,
 Johnson & Johnson,ai,2016,current_liabilities,26287000000.0,xbrl,LiabilitiesCurrent (0000200406-18-000005),0000200406-18-000005,
 Johnson & Johnson,ai,2016,debt_ex_oplease,22442000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -3118,6 +3171,7 @@ Johnson & Johnson,ai,2016,total_assets,141208000000.0,xbrl,Assets (0000200406-18
 Johnson & Johnson,ai,2016,total_liabilities,70790000000.0,xbrl,Liabilities (0000200406-18-000005),0000200406-18-000005,
 Johnson & Johnson,ai,2017,accum_depr,24461000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000200406-19-000009),0000200406-19-000009,
 Johnson & Johnson,ai,2017,capex,3279000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000200406-20-000010),0000200406-20-000010,
+Johnson & Johnson,ai,2017,cip,3448000000.0,xbrl,ConstructionInProgressGross (0000200406-19-000009),0000200406-19-000009,
 Johnson & Johnson,ai,2017,current_assets,43088000000.0,xbrl,AssetsCurrent (0000200406-19-000009),0000200406-19-000009,
 Johnson & Johnson,ai,2017,current_liabilities,30537000000.0,xbrl,LiabilitiesCurrent (0000200406-19-000009),0000200406-19-000009,
 Johnson & Johnson,ai,2017,debt_ex_oplease,30675000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -3136,6 +3190,7 @@ Johnson & Johnson,ai,2017,total_assets,157303000000.0,xbrl,Assets (0000200406-19
 Johnson & Johnson,ai,2017,total_liabilities,97143000000.0,xbrl,Liabilities (0000200406-19-000009),0000200406-19-000009,
 Johnson & Johnson,ai,2018,accum_depr,24816000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000200406-20-000010),0000200406-20-000010,
 Johnson & Johnson,ai,2018,capex,3670000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000200406-21-000008),0000200406-21-000008,
+Johnson & Johnson,ai,2018,cip,3876000000.0,xbrl,ConstructionInProgressGross (0000200406-20-000010),0000200406-20-000010,
 Johnson & Johnson,ai,2018,current_assets,46033000000.0,xbrl,AssetsCurrent (0000200406-20-000010),0000200406-20-000010,
 Johnson & Johnson,ai,2018,current_liabilities,31230000000.0,xbrl,LiabilitiesCurrent (0000200406-20-000010),0000200406-20-000010,
 Johnson & Johnson,ai,2018,debt_ex_oplease,27684000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -3154,6 +3209,7 @@ Johnson & Johnson,ai,2018,total_assets,152954000000.0,xbrl,Assets (0000200406-20
 Johnson & Johnson,ai,2018,total_liabilities,93202000000.0,xbrl,Liabilities (0000200406-20-000010),0000200406-20-000010,
 Johnson & Johnson,ai,2019,accum_depr,25674000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000200406-21-000008),0000200406-21-000008,
 Johnson & Johnson,ai,2019,capex,3498000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000200406-22-000022),0000200406-22-000022,
+Johnson & Johnson,ai,2019,cip,3637000000.0,xbrl,ConstructionInProgressGross (0000200406-21-000008),0000200406-21-000008,
 Johnson & Johnson,ai,2019,current_assets,45274000000.0,xbrl,AssetsCurrent (0000200406-21-000008),0000200406-21-000008,
 Johnson & Johnson,ai,2019,current_liabilities,35964000000.0,xbrl,LiabilitiesCurrent (0000200406-21-000008),0000200406-21-000008,
 Johnson & Johnson,ai,2019,debt_ex_oplease,26494000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -3174,6 +3230,7 @@ Johnson & Johnson,ai,2019,total_assets,157728000000.0,xbrl,Assets (0000200406-21
 Johnson & Johnson,ai,2019,total_liabilities,98257000000.0,xbrl,Liabilities (0000200406-21-000008),0000200406-21-000008,
 Johnson & Johnson,ai,2020,accum_depr,28038000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000200406-22-000022),0000200406-22-000022,
 Johnson & Johnson,ai,2020,capex,3347000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000200406-23-000016),0000200406-23-000016,
+Johnson & Johnson,ai,2020,cip,4316000000.0,xbrl,ConstructionInProgressGross (0000200406-21-000008),0000200406-21-000008,
 Johnson & Johnson,ai,2020,current_assets,51237000000.0,xbrl,AssetsCurrent (0000200406-22-000022),0000200406-22-000022,
 Johnson & Johnson,ai,2020,current_liabilities,42493000000.0,xbrl,LiabilitiesCurrent (0000200406-22-000022),0000200406-22-000022,
 Johnson & Johnson,ai,2020,debt_ex_oplease,32635000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -3192,6 +3249,7 @@ Johnson & Johnson,ai,2020,total_assets,174894000000.0,xbrl,Assets (0000200406-22
 Johnson & Johnson,ai,2020,total_liabilities,111616000000.0,xbrl,Liabilities (0000200406-22-000022),0000200406-22-000022,
 Kimberly-Clark,ai,2009,accum_depr,8901000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001193125-11-043300),0001193125-11-043300,
 Kimberly-Clark,ai,2009,capex,848000000.0,xbrl,PaymentsToAcquireProductiveAssets (0000055785-12-000021),0000055785-12-000021,
+Kimberly-Clark,ai,2009,cip,557000000.0,xbrl,ConstructionInProgressGross (0001193125-11-043300),0001193125-11-043300,
 Kimberly-Clark,ai,2009,current_assets,5864000000.0,xbrl,AssetsCurrent (0001193125-11-043300),0001193125-11-043300,
 Kimberly-Clark,ai,2009,current_liabilities,4923000000.0,xbrl,LiabilitiesCurrent (0001193125-11-043300),0001193125-11-043300,
 Kimberly-Clark,ai,2009,debt_ex_oplease,5295000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -3211,6 +3269,7 @@ Kimberly-Clark,ai,2009,total_assets,19209000000.0,xbrl,Assets (0000055785-12-000
 Kimberly-Clark,ai,2009,total_liabilities,13803000000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Kimberly-Clark,ai,2010,accum_depr,9521000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000055785-12-000021),0000055785-12-000021,
 Kimberly-Clark,ai,2010,capex,964000000.0,xbrl,PaymentsToAcquireProductiveAssets (0000055785-13-000011),0000055785-13-000011,
+Kimberly-Clark,ai,2010,cip,553000000.0,xbrl,ConstructionInProgressGross (0000055785-12-000021),0000055785-12-000021,
 Kimberly-Clark,ai,2010,current_assets,6328000000.0,xbrl,AssetsCurrent (0000055785-12-000021),0000055785-12-000021,
 Kimberly-Clark,ai,2010,current_liabilities,5338000000.0,xbrl,LiabilitiesCurrent (0000055785-12-000021),0000055785-12-000021,
 Kimberly-Clark,ai,2010,debt_ex_oplease,5385000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -3230,6 +3289,7 @@ Kimberly-Clark,ai,2010,total_assets,19864000000.0,xbrl,Assets (0000055785-13-000
 Kimberly-Clark,ai,2010,total_liabilities,13947000000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Kimberly-Clark,ai,2011,accum_depr,10191000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000055785-13-000011),0000055785-13-000011,
 Kimberly-Clark,ai,2011,capex,968000000.0,xbrl,PaymentsToAcquireProductiveAssets (0000055785-14-000015),0000055785-14-000015,
+Kimberly-Clark,ai,2011,cip,513000000.0,xbrl,ConstructionInProgressGross (0000055785-13-000011),0000055785-13-000011,
 Kimberly-Clark,ai,2011,current_assets,6283000000.0,xbrl,AssetsCurrent (0000055785-13-000011),0000055785-13-000011,
 Kimberly-Clark,ai,2011,current_liabilities,5397000000.0,xbrl,LiabilitiesCurrent (0000055785-13-000011),0000055785-13-000011,
 Kimberly-Clark,ai,2011,debt_ex_oplease,6045000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -3249,6 +3309,7 @@ Kimberly-Clark,ai,2011,total_assets,19373000000.0,xbrl,Assets (0000055785-14-000
 Kimberly-Clark,ai,2011,total_liabilities,14124000000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Kimberly-Clark,ai,2012,accum_depr,9561000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000055785-14-000015),0000055785-14-000015,
 Kimberly-Clark,ai,2012,capex,1093000000.0,xbrl,PaymentsToAcquireProductiveAssets (0000055785-15-000014),0000055785-15-000014,
+Kimberly-Clark,ai,2012,cip,732000000.0,xbrl,ConstructionInProgressGross (0000055785-14-000015),0000055785-14-000015,
 Kimberly-Clark,ai,2012,current_assets,6589000000.0,xbrl,AssetsCurrent (0000055785-14-000015),0000055785-14-000015,
 Kimberly-Clark,ai,2012,current_liabilities,6091000000.0,xbrl,LiabilitiesCurrent (0000055785-14-000015),0000055785-14-000015,
 Kimberly-Clark,ai,2012,debt_ex_oplease,5070000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -3268,6 +3329,7 @@ Kimberly-Clark,ai,2012,total_assets,19873000000.0,xbrl,Assets (0000055785-15-000
 Kimberly-Clark,ai,2012,total_liabilities,14888000000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Kimberly-Clark,ai,2013,accum_depr,9732000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000055785-15-000014),0000055785-15-000014,
 Kimberly-Clark,ai,2013,capex,953000000.0,xbrl,PaymentsToAcquireProductiveAssets (0000055785-16-000138),0000055785-16-000138,
+Kimberly-Clark,ai,2013,cip,515000000.0,xbrl,ConstructionInProgressGross (0000055785-15-000014),0000055785-15-000014,
 Kimberly-Clark,ai,2013,current_assets,6550000000.0,xbrl,AssetsCurrent (0000055785-15-000014),0000055785-15-000014,
 Kimberly-Clark,ai,2013,current_liabilities,5848000000.0,xbrl,LiabilitiesCurrent (0000055785-15-000014),0000055785-15-000014,
 Kimberly-Clark,ai,2013,debt_ex_oplease,5386000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -3287,6 +3349,7 @@ Kimberly-Clark,ai,2013,total_assets,18919000000.0,xbrl,Assets (0000055785-16-000
 Kimberly-Clark,ai,2013,total_liabilities,14063000000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Kimberly-Clark,ai,2014,accum_depr,9420000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000055785-16-000138),0000055785-16-000138,
 Kimberly-Clark,ai,2014,capex,1039000000.0,xbrl,PaymentsToAcquireProductiveAssets (0000055785-17-000017),0000055785-17-000017,
+Kimberly-Clark,ai,2014,cip,591000000.0,xbrl,ConstructionInProgressGross (0000055785-16-000138),0000055785-16-000138,
 Kimberly-Clark,ai,2014,current_assets,5559000000.0,xbrl,AssetsCurrent (0000055785-16-000138),0000055785-16-000138,
 Kimberly-Clark,ai,2014,current_liabilities,6226000000.0,xbrl,LiabilitiesCurrent (0000055785-16-000138),0000055785-16-000138,
 Kimberly-Clark,ai,2014,debt_ex_oplease,5630000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -3306,6 +3369,7 @@ Kimberly-Clark,ai,2014,total_assets,15526000000.0,xbrl,Assets (0000055785-17-000
 Kimberly-Clark,ai,2014,total_liabilities,14797000000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Kimberly-Clark,ai,2015,accum_depr,9443000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000055785-17-000017),0000055785-17-000017,
 Kimberly-Clark,ai,2015,capex,1056000000.0,xbrl,PaymentsToAcquireProductiveAssets (0000055785-18-000014),0000055785-18-000014,
+Kimberly-Clark,ai,2015,cip,453000000.0,xbrl,ConstructionInProgressGross (0000055785-17-000017),0000055785-17-000017,
 Kimberly-Clark,ai,2015,current_assets,5426000000.0,xbrl,AssetsCurrent (0000055785-17-000017),0000055785-17-000017,
 Kimberly-Clark,ai,2015,current_liabilities,6349000000.0,xbrl,LiabilitiesCurrent (0000055785-17-000017),0000055785-17-000017,
 Kimberly-Clark,ai,2015,debt_ex_oplease,6106000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -3325,6 +3389,7 @@ Kimberly-Clark,ai,2015,total_assets,14842000000.0,xbrl,Assets (0000055785-18-000
 Kimberly-Clark,ai,2015,total_liabilities,15016000000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Kimberly-Clark,ai,2016,accum_depr,9685000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000055785-18-000014),0000055785-18-000014,
 Kimberly-Clark,ai,2016,capex,771000000.0,xbrl,PaymentsToAcquireProductiveAssets (0000055785-19-000013),0000055785-19-000013,
+Kimberly-Clark,ai,2016,cip,488000000.0,xbrl,ConstructionInProgressGross (0000055785-18-000014),0000055785-18-000014,
 Kimberly-Clark,ai,2016,current_assets,5115000000.0,xbrl,AssetsCurrent (0000055785-18-000014),0000055785-18-000014,
 Kimberly-Clark,ai,2016,current_liabilities,5846000000.0,xbrl,LiabilitiesCurrent (0000055785-18-000014),0000055785-18-000014,
 Kimberly-Clark,ai,2016,debt_ex_oplease,6439000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -3344,6 +3409,7 @@ Kimberly-Clark,ai,2016,total_assets,14602000000.0,xbrl,Assets (0000055785-19-000
 Kimberly-Clark,ai,2016,total_liabilities,14704000000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Kimberly-Clark,ai,2017,accum_depr,10479000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000055785-19-000013),0000055785-19-000013,
 Kimberly-Clark,ai,2017,capex,785000000.0,xbrl,PaymentsToAcquireProductiveAssets (0000055785-20-000016),0000055785-20-000016,
+Kimberly-Clark,ai,2017,cip,300000000.0,xbrl,ConstructionInProgressGross (0000055785-19-000013),0000055785-19-000013,
 Kimberly-Clark,ai,2017,current_assets,5211000000.0,xbrl,AssetsCurrent (0000055785-19-000013),0000055785-19-000013,
 Kimberly-Clark,ai,2017,current_liabilities,5858000000.0,xbrl,LiabilitiesCurrent (0000055785-19-000013),0000055785-19-000013,
 Kimberly-Clark,ai,2017,debt_ex_oplease,6472000000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -3363,6 +3429,7 @@ Kimberly-Clark,ai,2017,total_assets,15151000000.0,xbrl,Assets (0000055785-20-000
 Kimberly-Clark,ai,2017,total_liabilities,14522000000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Kimberly-Clark,ai,2018,accum_depr,10555000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000055785-20-000016),0000055785-20-000016,
 Kimberly-Clark,ai,2018,capex,877000000.0,xbrl,PaymentsToAcquireProductiveAssets (0000055785-21-000016),0000055785-21-000016,
+Kimberly-Clark,ai,2018,cip,699000000.0,xbrl,ConstructionInProgressGross (0000055785-20-000016),0000055785-20-000016,
 Kimberly-Clark,ai,2018,current_assets,5041000000.0,xbrl,AssetsCurrent (0000055785-20-000016),0000055785-20-000016,
 Kimberly-Clark,ai,2018,current_liabilities,6536000000.0,xbrl,LiabilitiesCurrent (0000055785-20-000016),0000055785-20-000016,
 Kimberly-Clark,ai,2018,debt_ex_oplease,6247000000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -3382,6 +3449,7 @@ Kimberly-Clark,ai,2018,total_assets,14518000000.0,xbrl,Assets (0000055785-21-000
 Kimberly-Clark,ai,2018,total_liabilities,14805000000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Kimberly-Clark,ai,2019,accum_depr,10389000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000055785-21-000016),0000055785-21-000016,
 Kimberly-Clark,ai,2019,capex,1209000000.0,xbrl,PaymentsToAcquireProductiveAssets (0000055785-22-000010),0000055785-22-000010,
+Kimberly-Clark,ai,2019,cip,851000000.0,xbrl,ConstructionInProgressGross (0000055785-21-000016),0000055785-21-000016,
 Kimberly-Clark,ai,2019,current_assets,5057000000.0,xbrl,AssetsCurrent (0000055785-21-000016),0000055785-21-000016,
 Kimberly-Clark,ai,2019,current_liabilities,6919000000.0,xbrl,LiabilitiesCurrent (0000055785-21-000016),0000055785-21-000016,
 Kimberly-Clark,ai,2019,debt_ex_oplease,6213000000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -3403,6 +3471,7 @@ Kimberly-Clark,ai,2019,total_assets,15283000000.0,xbrl,Assets (0000055785-22-000
 Kimberly-Clark,ai,2019,total_liabilities,15316000000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Kimberly-Clark,ai,2020,accum_depr,10291000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000055785-22-000010),0000055785-22-000010,
 Kimberly-Clark,ai,2020,capex,1217000000.0,xbrl,PaymentsToAcquireProductiveAssets (0000055785-23-000012),0000055785-23-000012,
+Kimberly-Clark,ai,2020,cip,845000000.0,xbrl,ConstructionInProgressGross (0000055785-22-000010),0000055785-22-000010,
 Kimberly-Clark,ai,2020,current_assets,5174000000.0,xbrl,AssetsCurrent (0000055785-22-000010),0000055785-22-000010,
 Kimberly-Clark,ai,2020,current_liabilities,6443000000.0,xbrl,LiabilitiesCurrent (0000055785-22-000010),0000055785-22-000010,
 Kimberly-Clark,ai,2020,debt_ex_oplease,7878000000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -4075,6 +4144,7 @@ Microsoft,ai,2020,total_assets,301311000000.0,xbrl,Assets (0001564590-21-039151)
 Microsoft,ai,2020,total_liabilities,183007000000.0,xbrl,Liabilities (0001564590-21-039151),0001564590-21-039151,
 NRG,ai,2009,accum_depr,3052000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001047469-11-001125),0001047469-11-001125,
 NRG,ai,2009,capex,734000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001445305-12-000493),0001445305-12-000493,
+NRG,ai,2009,cip,533000000.0,xbrl,ConstructionInProgressGross (0001047469-11-001125),0001047469-11-001125,
 NRG,ai,2009,current_assets,6208000000.0,xbrl,AssetsCurrent (0001047469-11-001125),0001047469-11-001125,
 NRG,ai,2009,current_liabilities,3762000000.0,xbrl,LiabilitiesCurrent (0001047469-11-001125),0001047469-11-001125,
 NRG,ai,2009,debt_ex_oplease,7847000000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -4094,6 +4164,7 @@ NRG,ai,2009,total_assets,23378000000.0,xbrl,Assets (0001047469-11-001125),000104
 NRG,ai,2009,total_liabilities,15434000000.0,xbrl,Liabilities (0001047469-11-001125),0001047469-11-001125,
 NRG,ai,2010,accum_depr,3796000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001445305-12-000493),0001445305-12-000493,
 NRG,ai,2010,capex,706000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001013871-13-000003),0001013871-13-000003,
+NRG,ai,2010,cip,1400000000.0,xbrl,ConstructionInProgressGross (0001445305-12-000493),0001445305-12-000493,
 NRG,ai,2010,current_assets,7137000000.0,xbrl,AssetsCurrent (0001445305-12-000493),0001445305-12-000493,
 NRG,ai,2010,current_liabilities,4220000000.0,xbrl,LiabilitiesCurrent (0001445305-12-000493),0001445305-12-000493,
 NRG,ai,2010,debt_ex_oplease,8748000000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -4113,6 +4184,7 @@ NRG,ai,2010,total_assets,26896000000.0,xbrl,Assets (0001445305-12-000493),000144
 NRG,ai,2010,total_liabilities,18576000000.0,xbrl,Liabilities (0001445305-12-000493),0001445305-12-000493,
 NRG,ai,2011,accum_depr,4570000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001013871-13-000003),0001013871-13-000003,
 NRG,ai,2011,capex,2310000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001013871-14-000019),0001013871-14-000019,
+NRG,ai,2011,cip,2487000000.0,xbrl,ConstructionInProgressGross (0001013871-13-000003),0001013871-13-000003,
 NRG,ai,2011,current_assets,7749000000.0,xbrl,AssetsCurrent (0001013871-13-000003),0001013871-13-000003,
 NRG,ai,2011,current_liabilities,5861000000.0,xbrl,LiabilitiesCurrent (0001013871-13-000003),0001013871-13-000003,
 NRG,ai,2011,debt_ex_oplease,9745000000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -4132,6 +4204,7 @@ NRG,ai,2011,total_assets,26900000000.0,xbrl,Assets (0001013871-13-000003),000101
 NRG,ai,2011,total_liabilities,18982000000.0,xbrl,Liabilities (0001013871-13-000003),0001013871-13-000003,
 NRG,ai,2012,accum_depr,5408000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001013871-14-000019),0001013871-14-000019,
 NRG,ai,2012,capex,3396000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001013871-15-000004),0001013871-15-000004,
+NRG,ai,2012,cip,4428000000.0,xbrl,ConstructionInProgressGross (0001013871-14-000019),0001013871-14-000019,
 NRG,ai,2012,current_assets,7972000000.0,xbrl,AssetsCurrent (0001013871-14-000019),0001013871-14-000019,
 NRG,ai,2012,current_liabilities,4670000000.0,xbrl,LiabilitiesCurrent (0001013871-14-000019),0001013871-14-000019,
 NRG,ai,2012,debt_ex_oplease,15736000000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -4151,6 +4224,7 @@ NRG,ai,2012,total_assets,34983000000.0,xbrl,Assets (0001013871-14-000019),000101
 NRG,ai,2012,total_liabilities,24465000000.0,xbrl,Liabilities (0001013871-14-000019),0001013871-14-000019,
 NRG,ai,2013,accum_depr,6573000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001013871-15-000004),0001013871-15-000004,
 NRG,ai,2013,capex,1987000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001013871-16-000022),0001013871-16-000022,
+NRG,ai,2013,cip,2775000000.0,xbrl,ConstructionInProgressGross (0001013871-15-000004),0001013871-15-000004,
 NRG,ai,2013,current_assets,7596000000.0,xbrl,AssetsCurrent (0001013871-15-000004),0001013871-15-000004,
 NRG,ai,2013,current_liabilities,4204000000.0,xbrl,LiabilitiesCurrent (0001013871-15-000004),0001013871-15-000004,
 NRG,ai,2013,debt_ex_oplease,15767000000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -4170,6 +4244,7 @@ NRG,ai,2013,total_assets,33902000000.0,xbrl,Assets (0001013871-15-000004),000101
 NRG,ai,2013,total_liabilities,23184000000.0,xbrl,Liabilities (0001013871-15-000004),0001013871-15-000004,
 NRG,ai,2014,accum_depr,7890000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001013871-16-000022),0001013871-16-000022,
 NRG,ai,2014,capex,909000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001013871-17-000007),0001013871-17-000007,
+NRG,ai,2014,cip,770000000.0,xbrl,ConstructionInProgressGross (0001013871-16-000022),0001013871-16-000022,
 NRG,ai,2014,current_assets,8408000000.0,xbrl,AssetsCurrent (0001013871-16-000022),0001013871-16-000022,
 NRG,ai,2014,current_liabilities,4859000000.0,xbrl,LiabilitiesCurrent (0001013871-16-000022),0001013871-16-000022,
 NRG,ai,2014,debt_ex_oplease,19701000000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -4189,6 +4264,7 @@ NRG,ai,2014,total_assets,40466000000.0,xbrl,Assets (0001013871-16-000022),000101
 NRG,ai,2014,total_liabilities,28480000000.0,xbrl,Liabilities (0001013871-16-000022),0001013871-16-000022,
 NRG,ai,2015,accum_depr,-5761000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001013871-17-000007),0001013871-17-000007,
 NRG,ai,2015,capex,1029000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001013871-18-000011),0001013871-18-000011,
+NRG,ai,2015,cip,627000000.0,xbrl,ConstructionInProgressGross (0001013871-17-000007),0001013871-17-000007,
 NRG,ai,2015,current_assets,7391000000.0,xbrl,AssetsCurrent (0001013871-17-000007),0001013871-17-000007,
 NRG,ai,2015,current_liabilities,4375000000.0,xbrl,LiabilitiesCurrent (0001013871-17-000007),0001013871-17-000007,
 NRG,ai,2015,debt_ex_oplease,18983000000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -4208,6 +4284,7 @@ NRG,ai,2015,total_assets,32882000000.0,xbrl,Assets (0001013871-17-000007),000101
 NRG,ai,2015,total_liabilities,27117000000.0,xbrl,Liabilities (0001013871-17-000007),0001013871-17-000007,
 NRG,ai,2016,accum_depr,5336000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001013871-18-000011),0001013871-18-000011,
 NRG,ai,2016,capex,544000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001013871-19-000007),0001013871-19-000007,
+NRG,ai,2016,cip,697000000.0,xbrl,ConstructionInProgressGross (0001013871-17-000007),0001013871-17-000007,
 NRG,ai,2016,current_assets,6714000000.0,xbrl,AssetsCurrent (0001013871-18-000011),0001013871-18-000011,
 NRG,ai,2016,current_liabilities,4702000000.0,xbrl,LiabilitiesCurrent (0001013871-18-000011),0001013871-18-000011,
 NRG,ai,2016,debt_ex_oplease,15957000000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -4227,6 +4304,7 @@ NRG,ai,2016,total_assets,30682000000.0,xbrl,Assets (0001013871-18-000011),000101
 NRG,ai,2016,total_liabilities,26190000000.0,xbrl,Liabilities (0001013871-18-000011),0001013871-18-000011,
 NRG,ai,2017,accum_depr,2255000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001013871-19-000007),0001013871-19-000007,
 NRG,ai,2017,capex,254000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001013871-20-000013),0001013871-20-000013,
+NRG,ai,2017,cip,0.0,xbrl,ConstructionInProgressGross (0001013871-18-000011),0001013871-18-000011,
 NRG,ai,2017,current_assets,4437000000.0,xbrl,AssetsCurrent (0001013871-19-000007),0001013871-19-000007,
 NRG,ai,2017,current_liabilities,3354000000.0,xbrl,LiabilitiesCurrent (0001013871-19-000007),0001013871-19-000007,
 NRG,ai,2017,debt_ex_oplease,9180000000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -4531,6 +4609,7 @@ NVIDIA,ai,2020,total_assets,28791000000.0,xbrl,Assets (0001045810-22-000036),000
 NVIDIA,ai,2020,total_liabilities,11898000000.0,xbrl,Liabilities (0001045810-22-000036),0001045810-22-000036,
 Oracle,ai,2009,accum_depr,1885000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001193125-11-174819),0001193125-11-174819,
 Oracle,ai,2009,capex,230000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001193125-12-284007),0001193125-12-284007,
+Oracle,ai,2009,cip,87000000.0,xbrl,ConstructionInProgressGross (0001193125-11-174819),0001193125-11-174819,
 Oracle,ai,2009,current_assets,27004000000.0,xbrl,AssetsCurrent (0001193125-11-174819),0001193125-11-174819,
 Oracle,ai,2009,current_liabilities,14691000000.0,xbrl,LiabilitiesCurrent (0001193125-11-174819),0001193125-11-174819,
 Oracle,ai,2009,debt_ex_oplease,11510000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -4550,6 +4629,7 @@ Oracle,ai,2009,total_assets,61578000000.0,xbrl,Assets (0001193125-11-174819),000
 Oracle,ai,2009,total_liabilities,30780000000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Oracle,ai,2010,accum_depr,2238000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001193125-12-284007),0001193125-12-284007,
 Oracle,ai,2010,capex,450000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001193125-13-272832),0001193125-13-272832,
+Oracle,ai,2010,cip,60000000.0,xbrl,ConstructionInProgressGross (0001193125-12-284007),0001193125-12-284007,
 Oracle,ai,2010,current_assets,39174000000.0,xbrl,AssetsCurrent (0001193125-12-284007),0001193125-12-284007,
 Oracle,ai,2010,current_liabilities,14192000000.0,xbrl,LiabilitiesCurrent (0001193125-12-284007),0001193125-12-284007,
 Oracle,ai,2010,debt_ex_oplease,14772000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -4569,6 +4649,7 @@ Oracle,ai,2010,total_assets,73535000000.0,xbrl,Assets (0001193125-12-284007),000
 Oracle,ai,2010,total_liabilities,33759000000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Oracle,ai,2011,accum_depr,2398000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001193125-13-272832),0001193125-13-272832,
 Oracle,ai,2011,capex,648000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001193125-14-251351),0001193125-14-251351,
+Oracle,ai,2011,cip,113000000.0,xbrl,ConstructionInProgressGross (0001193125-13-272832),0001193125-13-272832,
 Oracle,ai,2011,current_assets,40023000000.0,xbrl,AssetsCurrent (0001193125-13-272832),0001193125-13-272832,
 Oracle,ai,2011,current_liabilities,15388000000.0,xbrl,LiabilitiesCurrent (0001193125-13-272832),0001193125-13-272832,
 Oracle,ai,2011,debt_ex_oplease,13524000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -4588,6 +4669,7 @@ Oracle,ai,2011,total_assets,78327000000.0,xbrl,Assets (0001193125-13-272832),000
 Oracle,ai,2011,total_liabilities,34639000000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Oracle,ai,2012,accum_depr,2703000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001193125-14-251351),0001193125-14-251351,
 Oracle,ai,2012,capex,650000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001193125-15-235239),0001193125-15-235239,
+Oracle,ai,2012,cip,28000000.0,xbrl,ConstructionInProgressGross (0001193125-14-251351),0001193125-14-251351,
 Oracle,ai,2012,current_assets,41692000000.0,xbrl,AssetsCurrent (0001193125-14-251351),0001193125-14-251351,
 Oracle,ai,2012,current_liabilities,12872000000.0,xbrl,LiabilitiesCurrent (0001193125-14-251351),0001193125-14-251351,
 Oracle,ai,2012,debt_ex_oplease,18494000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -4607,6 +4689,7 @@ Oracle,ai,2012,total_assets,81812000000.0,xbrl,Assets (0001193125-14-251351),000
 Oracle,ai,2012,total_liabilities,37164000000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Oracle,ai,2013,accum_depr,3178000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001193125-15-235239),0001193125-15-235239,
 Oracle,ai,2013,capex,580000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001193125-16-628942),0001193125-16-628942,
+Oracle,ai,2013,cip,26000000.0,xbrl,ConstructionInProgressGross (0001193125-15-235239),0001193125-15-235239,
 Oracle,ai,2013,current_assets,48128000000.0,xbrl,AssetsCurrent (0001193125-15-235239),0001193125-15-235239,
 Oracle,ai,2013,current_liabilities,14389000000.0,xbrl,LiabilitiesCurrent (0001193125-15-235239),0001193125-15-235239,
 Oracle,ai,2013,debt_ex_oplease,22589000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -4626,6 +4709,7 @@ Oracle,ai,2013,total_assets,90266000000.0,xbrl,Assets (0001193125-15-235239),000
 Oracle,ai,2013,total_liabilities,43388000000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Oracle,ai,2014,accum_depr,3609000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001193125-16-628942),0001193125-16-628942,
 Oracle,ai,2014,capex,1391000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001193125-17-214833),0001193125-17-214833,
+Oracle,ai,2014,cip,93000000.0,xbrl,ConstructionInProgressGross (0001193125-16-628942),0001193125-16-628942,
 Oracle,ai,2014,current_assets,62520000000.0,xbrl,AssetsCurrent (0001193125-16-628942),0001193125-16-628942,
 Oracle,ai,2014,current_liabilities,15206000000.0,xbrl,LiabilitiesCurrent (0001193125-16-628942),0001193125-16-628942,
 Oracle,ai,2014,debt_ex_oplease,39959000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -4645,6 +4729,7 @@ Oracle,ai,2014,total_assets,110903000000.0,xbrl,Assets (0001193125-16-628942),00
 Oracle,ai,2014,total_liabilities,62240000000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Oracle,ai,2015,accum_depr,4096000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001193125-17-214833),0001193125-17-214833,
 Oracle,ai,2015,capex,1189000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001193125-18-201034),0001193125-18-201034,
+Oracle,ai,2015,cip,97000000.0,xbrl,ConstructionInProgressGross (0001193125-17-214833),0001193125-17-214833,
 Oracle,ai,2015,current_assets,64313000000.0,xbrl,AssetsCurrent (0001193125-17-214833),0001193125-17-214833,
 Oracle,ai,2015,current_liabilities,17208000000.0,xbrl,LiabilitiesCurrent (0001193125-17-214833),0001193125-17-214833,
 Oracle,ai,2015,debt_ex_oplease,40105000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -4664,6 +4749,7 @@ Oracle,ai,2015,total_assets,112180000000.0,xbrl,Assets (0001193125-17-214833),00
 Oracle,ai,2015,total_liabilities,64891000000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Oracle,ai,2016,accum_depr,4979000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001193125-18-201034),0001193125-18-201034,
 Oracle,ai,2016,capex,2021000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001564590-19-023119),0001564590-19-023119,
+Oracle,ai,2016,cip,235000000.0,xbrl,ConstructionInProgressGross (0001193125-18-201034),0001193125-18-201034,
 Oracle,ai,2016,current_assets,74515000000.0,xbrl,AssetsCurrent (0001193125-18-201034),0001193125-18-201034,
 Oracle,ai,2016,current_liabilities,24178000000.0,xbrl,LiabilitiesCurrent (0001193125-18-201034),0001193125-18-201034,
 Oracle,ai,2016,debt_ex_oplease,48112000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -4683,6 +4769,7 @@ Oracle,ai,2016,total_assets,134991000000.0,xbrl,Assets (0001193125-18-201034),00
 Oracle,ai,2016,total_liabilities,81131000000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Oracle,ai,2017,accum_depr,5911000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001564590-19-023119),0001564590-19-023119,
 Oracle,ai,2017,capex,1736000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001564590-20-030125),0001564590-20-030125,
+Oracle,ai,2017,cip,229000000.0,xbrl,ConstructionInProgressGross (0001564590-19-023119),0001564590-19-023119,
 Oracle,ai,2017,current_assets,76159000000.0,xbrl,AssetsCurrent (0001564590-19-023119),0001564590-19-023119,
 Oracle,ai,2017,current_liabilities,19124000000.0,xbrl,LiabilitiesCurrent (0001564590-19-023119),0001564590-19-023119,
 Oracle,ai,2017,debt_ex_oplease,56128000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -4702,6 +4789,7 @@ Oracle,ai,2017,total_assets,137851000000.0,xbrl,Assets (0001564590-19-023119),00
 Oracle,ai,2017,total_liabilities,91479000000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Oracle,ai,2018,accum_depr,6823000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001564590-20-030125),0001564590-20-030125,
 Oracle,ai,2018,capex,1660000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001564590-21-033616),0001564590-21-033616,
+Oracle,ai,2018,cip,158000000.0,xbrl,ConstructionInProgressGross (0001564590-20-030125),0001564590-20-030125,
 Oracle,ai,2018,current_assets,46386000000.0,xbrl,AssetsCurrent (0001564590-20-030125),0001564590-20-030125,
 Oracle,ai,2018,current_liabilities,18630000000.0,xbrl,LiabilitiesCurrent (0001564590-20-030125),0001564590-20-030125,
 Oracle,ai,2018,debt_ex_oplease,51673000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -4721,6 +4809,7 @@ Oracle,ai,2018,total_assets,108709000000.0,xbrl,Assets (0001564590-20-030125),00
 Oracle,ai,2018,total_liabilities,86924000000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Oracle,ai,2019,accum_depr,7581000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001564590-21-033616),0001564590-21-033616,
 Oracle,ai,2019,capex,1564000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001564590-22-023675),0001564590-22-023675,
+Oracle,ai,2019,cip,280000000.0,xbrl,ConstructionInProgressGross (0001564590-21-033616),0001564590-21-033616,
 Oracle,ai,2019,current_assets,52140000000.0,xbrl,AssetsCurrent (0001564590-21-033616),0001564590-21-033616,
 Oracle,ai,2019,current_liabilities,17200000000.0,xbrl,LiabilitiesCurrent (0001564590-21-033616),0001564590-21-033616,
 Oracle,ai,2019,debt_ex_oplease,69226000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -4742,6 +4831,7 @@ Oracle,ai,2019,total_assets,115438000000.0,xbrl,Assets (0001564590-21-033616),00
 Oracle,ai,2019,total_liabilities,103364000000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Oracle,ai,2020,accum_depr,8751000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001564590-22-023675),0001564590-22-023675,
 Oracle,ai,2020,capex,2135000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000950170-23-028914),0000950170-23-028914,
+Oracle,ai,2020,cip,233000000.0,xbrl,ConstructionInProgressGross (0001564590-22-023675),0001564590-22-023675,
 Oracle,ai,2020,current_assets,55567000000.0,xbrl,AssetsCurrent (0001564590-22-023675),0001564590-22-023675,
 Oracle,ai,2020,current_liabilities,24164000000.0,xbrl,LiabilitiesCurrent (0001564590-22-023675),0001564590-22-023675,
 Oracle,ai,2020,debt_ex_oplease,75995000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -5102,6 +5192,7 @@ Procter & Gamble,ai,2011,total_assets,138354000000.0,xbrl,Assets (0000080424-13-
 Procter & Gamble,ai,2011,total_liabilities,70353000000.0,xbrl,Liabilities (0000080424-12-000063),0000080424-12-000063,
 Procter & Gamble,ai,2012,accum_depr,19856000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000080424-13-000063),0000080424-13-000063,
 Procter & Gamble,ai,2012,capex,3964000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000080424-14-000057),0000080424-14-000057,
+Procter & Gamble,ai,2012,cip,2687000000.0,xbrl,ConstructionInProgressGross (0000080424-13-000063),0000080424-13-000063,
 Procter & Gamble,ai,2012,current_assets,21910000000.0,xbrl,AssetsCurrent (0000080424-13-000063),0000080424-13-000063,
 Procter & Gamble,ai,2012,current_liabilities,24907000000.0,xbrl,LiabilitiesCurrent (0000080424-13-000063),0000080424-13-000063,
 Procter & Gamble,ai,2012,debt_ex_oplease,21080000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -5121,6 +5212,7 @@ Procter & Gamble,ai,2012,total_assets,132244000000.0,xbrl,Assets (0000080424-14-
 Procter & Gamble,ai,2012,total_liabilities,68209000000.0,xbrl,Liabilities (0000080424-13-000063),0000080424-13-000063,
 Procter & Gamble,ai,2013,accum_depr,21346000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000080424-14-000057),0000080424-14-000057,
 Procter & Gamble,ai,2013,capex,4008000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000080424-15-000070),0000080424-15-000070,
+Procter & Gamble,ai,2013,cip,3235000000.0,xbrl,ConstructionInProgressGross (0000080424-14-000057),0000080424-14-000057,
 Procter & Gamble,ai,2013,current_assets,23990000000.0,xbrl,AssetsCurrent (0000080424-14-000057),0000080424-14-000057,
 Procter & Gamble,ai,2013,current_liabilities,30037000000.0,xbrl,LiabilitiesCurrent (0000080424-14-000057),0000080424-14-000057,
 Procter & Gamble,ai,2013,debt_ex_oplease,19111000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -5140,6 +5232,7 @@ Procter & Gamble,ai,2013,total_assets,139263000000.0,xbrl,Assets (0000080424-15-
 Procter & Gamble,ai,2013,total_liabilities,70554000000.0,xbrl,Liabilities (0000080424-14-000057),0000080424-14-000057,
 Procter & Gamble,ai,2014,accum_depr,22123000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000080424-15-000070),0000080424-15-000070,
 Procter & Gamble,ai,2014,capex,3848000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000080424-16-000212),0000080424-16-000212,
+Procter & Gamble,ai,2014,cip,3114000000.0,xbrl,ConstructionInProgressGross (0000080424-15-000070),0000080424-15-000070,
 Procter & Gamble,ai,2014,current_assets,31617000000.0,xbrl,AssetsCurrent (0000080424-15-000070),0000080424-15-000070,
 Procter & Gamble,ai,2014,current_liabilities,33726000000.0,xbrl,LiabilitiesCurrent (0000080424-15-000070),0000080424-15-000070,
 Procter & Gamble,ai,2014,debt_ex_oplease,19811000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -5159,6 +5252,7 @@ Procter & Gamble,ai,2014,total_assets,144266000000.0,xbrl,Assets (0000080424-16-
 Procter & Gamble,ai,2014,total_liabilities,74290000000.0,xbrl,Liabilities (0000080424-15-000070),0000080424-15-000070,
 Procter & Gamble,ai,2015,accum_depr,20408000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000080424-16-000212),0000080424-16-000212,
 Procter & Gamble,ai,2015,capex,3736000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000080424-17-000047),0000080424-17-000047,
+Procter & Gamble,ai,2015,cip,2997000000.0,xbrl,ConstructionInProgressGross (0000080424-15-000070),0000080424-15-000070,
 Procter & Gamble,ai,2015,current_assets,29646000000.0,xbrl,AssetsCurrent (0000080424-16-000212),0000080424-16-000212,
 Procter & Gamble,ai,2015,current_liabilities,29790000000.0,xbrl,LiabilitiesCurrent (0000080424-16-000212),0000080424-16-000212,
 Procter & Gamble,ai,2015,debt_ex_oplease,18327000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -5331,6 +5425,7 @@ Salesforce,ai,2011,total_assets,4164154000.0,xbrl,Assets (0001193125-13-098852),
 Salesforce,ai,2011,total_liabilities,2498053000.0,xbrl,Liabilities (0001193125-13-098852),0001193125-13-098852,
 Salesforce,ai,2012,accum_depr,252940000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001193125-14-084762),0001193125-14-084762,
 Salesforce,ai,2012,capex,175601000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001108524-15-000008),0001108524-15-000008,
+Salesforce,ai,2012,cip,0.0,xbrl,ConstructionInProgressGross (0001193125-14-084762),0001193125-14-084762,
 Salesforce,ai,2012,current_assets,2015880000.0,xbrl,AssetsCurrent (0001193125-14-084762),0001193125-14-084762,
 Salesforce,ai,2012,current_liabilities,2917624000.0,xbrl,LiabilitiesCurrent (0001193125-14-084762),0001193125-14-084762,
 Salesforce,ai,2012,debt_ex_oplease,0.0,xbrl,lt_debt + finance lease liabilities,,
@@ -5350,6 +5445,7 @@ Salesforce,ai,2012,total_assets,5528956000.0,xbrl,Assets (0001193125-14-084762),
 Salesforce,ai,2012,total_liabilities,3157711000.0,xbrl,Liabilities (0001193125-14-084762),0001193125-14-084762,
 Salesforce,ai,2013,accum_depr,383777000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001108524-15-000008),0001108524-15-000008,
 Salesforce,ai,2013,capex,299110000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001108524-16-000053),0001108524-16-000053,
+Salesforce,ai,2013,cip,40171000.0,xbrl,ConstructionInProgressGross (0001193125-14-084762),0001193125-14-084762,
 Salesforce,ai,2013,current_assets,2680252000.0,xbrl,AssetsCurrent (0001108524-15-000008),0001108524-15-000008,
 Salesforce,ai,2013,current_liabilities,3980188000.0,xbrl,LiabilitiesCurrent (0001108524-15-000008),0001108524-15-000008,
 Salesforce,ai,2013,debt_ex_oplease,255000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -5707,6 +5803,7 @@ ServiceNow,ai,2020,total_assets,8715000000.0,xbrl,Assets (0001373715-22-000024),
 ServiceNow,ai,2020,total_liabilities,5881000000.0,xbrl,Liabilities (0001373715-22-000024),0001373715-22-000024,
 Sherwin-Williams,ai,2009,accum_depr,1402472000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001193125-12-075061),0001193125-12-075061,
 Sherwin-Williams,ai,2009,capex,91328000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000950123-11-017092),0000950123-11-017092,
+Sherwin-Williams,ai,2009,cip,23086000.0,xbrl,ConstructionInProgressGross (0001193125-12-075061),0001193125-12-075061,
 Sherwin-Williams,ai,2009,current_assets,1770019000.0,xbrl,AssetsCurrent (0001193125-12-075061),0001193125-12-075061,
 Sherwin-Williams,ai,2009,current_liabilities,1393668000.0,xbrl,LiabilitiesCurrent (0001193125-12-075061),0001193125-12-075061,
 Sherwin-Williams,ai,2009,debt_ex_oplease,782670000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -5725,6 +5822,7 @@ Sherwin-Williams,ai,2009,total_assets,4323855000.0,xbrl,Assets (0001193125-12-07
 Sherwin-Williams,ai,2009,total_liabilities,2832905000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Sherwin-Williams,ai,2010,accum_depr,1474057000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000089800-13-000046),0000089800-13-000046,
 Sherwin-Williams,ai,2010,capex,125162000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000950123-11-017092),0000950123-11-017092,
+Sherwin-Williams,ai,2010,cip,34038000.0,xbrl,ConstructionInProgressGross (0000089800-13-000046),0000089800-13-000046,
 Sherwin-Williams,ai,2010,current_assets,2213722000.0,xbrl,AssetsCurrent (0000089800-13-000046),0000089800-13-000046,
 Sherwin-Williams,ai,2010,current_liabilities,2063940000.0,xbrl,LiabilitiesCurrent (0000089800-13-000046),0000089800-13-000046,
 Sherwin-Williams,ai,2010,debt_ex_oplease,648326000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -5744,6 +5842,7 @@ Sherwin-Williams,ai,2010,total_assets,5169235000.0,xbrl,Assets (0000089800-13-00
 Sherwin-Williams,ai,2010,total_liabilities,3559795000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Sherwin-Williams,ai,2011,accum_depr,1516420000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000089800-14-000045),0000089800-14-000045,
 Sherwin-Williams,ai,2011,capex,153801000.0,xbrl,PaymentsToAcquireProductiveAssets (0000089800-14-000045),0000089800-14-000045,
+Sherwin-Williams,ai,2011,cip,41264000.0,xbrl,ConstructionInProgressGross (0000089800-14-000045),0000089800-14-000045,
 Sherwin-Williams,ai,2011,current_assets,2261593000.0,xbrl,AssetsCurrent (0000089800-14-000045),0000089800-14-000045,
 Sherwin-Williams,ai,2011,current_liabilities,2162661000.0,xbrl,LiabilitiesCurrent (0000089800-14-000045),0000089800-14-000045,
 Sherwin-Williams,ai,2011,debt_ex_oplease,639231000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -5763,6 +5862,7 @@ Sherwin-Williams,ai,2011,total_assets,5229252000.0,xbrl,Assets (0000089800-14-00
 Sherwin-Williams,ai,2011,total_liabilities,3712333000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Sherwin-Williams,ai,2012,accum_depr,1621695000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000089800-15-000004),0000089800-15-000004,
 Sherwin-Williams,ai,2012,capex,157112000.0,xbrl,PaymentsToAcquireProductiveAssets (0000089800-15-000004),0000089800-15-000004,
+Sherwin-Williams,ai,2012,cip,56582000.0,xbrl,ConstructionInProgressGross (0000089800-15-000004),0000089800-15-000004,
 Sherwin-Williams,ai,2012,current_assets,3149238000.0,xbrl,AssetsCurrent (0000089800-15-000004),0000089800-15-000004,
 Sherwin-Williams,ai,2012,current_liabilities,1876436000.0,xbrl,LiabilitiesCurrent (0000089800-15-000004),0000089800-15-000004,
 Sherwin-Williams,ai,2012,debt_ex_oplease,1632165000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -5782,6 +5882,7 @@ Sherwin-Williams,ai,2012,total_assets,6234737000.0,xbrl,Assets (0000089800-15-00
 Sherwin-Williams,ai,2012,total_liabilities,4442933000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Sherwin-Williams,ai,2013,accum_depr,1719997000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000089800-16-000026),0000089800-16-000026,
 Sherwin-Williams,ai,2013,capex,166680000.0,xbrl,PaymentsToAcquireProductiveAssets (0000089800-16-000026),0000089800-16-000026,
+Sherwin-Williams,ai,2013,cip,62563000.0,xbrl,ConstructionInProgressGross (0000089800-16-000026),0000089800-16-000026,
 Sherwin-Williams,ai,2013,current_assets,3158717000.0,xbrl,AssetsCurrent (0000089800-16-000026),0000089800-16-000026,
 Sherwin-Williams,ai,2013,current_liabilities,2528557000.0,xbrl,LiabilitiesCurrent (0000089800-16-000026),0000089800-16-000026,
 Sherwin-Williams,ai,2013,debt_ex_oplease,1122373000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -5801,6 +5902,7 @@ Sherwin-Williams,ai,2013,total_assets,6382507000.0,xbrl,Assets (0000089800-16-00
 Sherwin-Williams,ai,2013,total_liabilities,4607972000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Sherwin-Williams,ai,2014,accum_depr,1814230000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000089800-17-000005),0000089800-17-000005,
 Sherwin-Williams,ai,2014,capex,200545000.0,xbrl,PaymentsToAcquireProductiveAssets (0000089800-17-000005),0000089800-17-000005,
+Sherwin-Williams,ai,2014,cip,59330000.0,xbrl,ConstructionInProgressGross (0000089800-17-000005),0000089800-17-000005,
 Sherwin-Williams,ai,2014,current_assets,2565566000.0,xbrl,AssetsCurrent (0000089800-17-000005),0000089800-17-000005,
 Sherwin-Williams,ai,2014,current_liabilities,2680666000.0,xbrl,LiabilitiesCurrent (0000089800-17-000005),0000089800-17-000005,
 Sherwin-Williams,ai,2014,debt_ex_oplease,1115996000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -5820,6 +5922,7 @@ Sherwin-Williams,ai,2014,total_assets,5699333000.0,xbrl,Assets (0000089800-17-00
 Sherwin-Williams,ai,2014,total_liabilities,4702863000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Sherwin-Williams,ai,2015,accum_depr,1881569000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000089800-18-000004),0000089800-18-000004,
 Sherwin-Williams,ai,2015,capex,234340000.0,xbrl,PaymentsToAcquireProductiveAssets (0000089800-18-000004),0000089800-18-000004,
+Sherwin-Williams,ai,2015,cip,81082000.0,xbrl,ConstructionInProgressGross (0000089800-18-000004),0000089800-18-000004,
 Sherwin-Williams,ai,2015,current_assets,2657180000.0,xbrl,AssetsCurrent (0000089800-18-000004),0000089800-18-000004,
 Sherwin-Williams,ai,2015,current_liabilities,2141859000.0,xbrl,LiabilitiesCurrent (0000089800-18-000004),0000089800-18-000004,
 Sherwin-Williams,ai,2015,debt_ex_oplease,1907278000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -5839,6 +5942,7 @@ Sherwin-Williams,ai,2015,total_assets,5778937000.0,xbrl,Assets (0000089800-18-00
 Sherwin-Williams,ai,2015,total_liabilities,4911027000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Sherwin-Williams,ai,2016,accum_depr,2005045000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000089800-19-000004),0000089800-19-000004,
 Sherwin-Williams,ai,2016,capex,239026000.0,xbrl,PaymentsToAcquireProductiveAssets (0000089800-19-000004),0000089800-19-000004,
+Sherwin-Williams,ai,2016,cip,117126000.0,xbrl,ConstructionInProgressGross (0000089800-19-000004),0000089800-19-000004,
 Sherwin-Williams,ai,2016,current_assets,3627298000.0,xbrl,AssetsCurrent (0000089800-19-000004),0000089800-19-000004,
 Sherwin-Williams,ai,2016,current_liabilities,2829179000.0,xbrl,LiabilitiesCurrent (0000089800-19-000004),0000089800-19-000004,
 Sherwin-Williams,ai,2016,debt_ex_oplease,1211326000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -5858,6 +5962,7 @@ Sherwin-Williams,ai,2016,total_assets,6752521000.0,xbrl,Assets (0000089800-19-00
 Sherwin-Williams,ai,2016,total_liabilities,4874121000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Sherwin-Williams,ai,2017,accum_depr,2089700000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000089800-20-000005),0000089800-20-000005,
 Sherwin-Williams,ai,2017,capex,222800000.0,xbrl,PaymentsToAcquireProductiveAssets (0000089800-20-000005),0000089800-20-000005,
+Sherwin-Williams,ai,2017,cip,177000000.0,xbrl,ConstructionInProgressGross (0000089800-20-000005),0000089800-20-000005,
 Sherwin-Williams,ai,2017,current_assets,4407000000.0,xbrl,AssetsCurrent (0000089800-20-000005),0000089800-20-000005,
 Sherwin-Williams,ai,2017,current_liabilities,3987200000.0,xbrl,LiabilitiesCurrent (0000089800-20-000005),0000089800-20-000005,
 Sherwin-Williams,ai,2017,debt_ex_oplease,9885700000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -5877,6 +5982,7 @@ Sherwin-Williams,ai,2017,total_assets,19899500000.0,xbrl,Assets (0000089800-20-0
 Sherwin-Williams,ai,2017,total_liabilities,16251600000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Sherwin-Williams,ai,2018,accum_depr,2263300000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000089800-21-000010),0000089800-21-000010,
 Sherwin-Williams,ai,2018,capex,251000000.0,xbrl,PaymentsToAcquireProductiveAssets (0000089800-21-000010),0000089800-21-000010,
+Sherwin-Williams,ai,2018,cip,147900000.0,xbrl,ConstructionInProgressGross (0000089800-20-000005),0000089800-20-000005,
 Sherwin-Williams,ai,2018,current_assets,4344500000.0,xbrl,AssetsCurrent (0000089800-21-000010),0000089800-21-000010,
 Sherwin-Williams,ai,2018,current_liabilities,4297700000.0,xbrl,LiabilitiesCurrent (0000089800-21-000010),0000089800-21-000010,
 Sherwin-Williams,ai,2018,debt_ex_oplease,8708100000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -5896,6 +6002,7 @@ Sherwin-Williams,ai,2018,total_assets,19134300000.0,xbrl,Assets (0000089800-21-0
 Sherwin-Williams,ai,2018,total_liabilities,15403600000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Sherwin-Williams,ai,2019,accum_depr,2547200000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000089800-22-000007),0000089800-22-000007,
 Sherwin-Williams,ai,2019,capex,328900000.0,xbrl,PaymentsToAcquireProductiveAssets (0000089800-22-000007),0000089800-22-000007,
+Sherwin-Williams,ai,2019,cip,144000000.0,xbrl,ConstructionInProgressGross (0000089800-20-000005),0000089800-20-000005,
 Sherwin-Williams,ai,2019,current_assets,4631700000.0,xbrl,AssetsCurrent (0000089800-22-000007),0000089800-22-000007,
 Sherwin-Williams,ai,2019,current_liabilities,4521900000.0,xbrl,LiabilitiesCurrent (0000089800-22-000007),0000089800-22-000007,
 Sherwin-Williams,ai,2019,debt_ex_oplease,8050700000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -6225,6 +6332,7 @@ Vistra,ai,2017,pretax_income,250000000.0,xbrl,IncomeLossFromContinuingOperations
 Vistra,ai,2017,revenue,5430000000.0,xbrl,Revenues (0001692819-20-000005),0001692819-20-000005,
 Vistra,ai,2018,accum_depr,1284000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001692819-20-000005),0001692819-20-000005,
 Vistra,ai,2018,capex,530000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001692819-21-000004),0001692819-21-000004,
+Vistra,ai,2018,cip,277000000.0,xbrl,ConstructionInProgressGross (0001692819-20-000005),0001692819-20-000005,
 Vistra,ai,2018,current_assets,3435000000.0,xbrl,AssetsCurrent (0001692819-20-000005),0001692819-20-000005,
 Vistra,ai,2018,current_liabilities,3625000000.0,xbrl,LiabilitiesCurrent (0001692819-20-000005),0001692819-20-000005,
 Vistra,ai,2018,debt_ex_oplease,10874000000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -6247,6 +6355,7 @@ Vistra,ai,2018,total_assets,26024000000.0,xbrl,Assets (0001692819-20-000005),000
 Vistra,ai,2018,total_liabilities,18157000000.0,xbrl,Liabilities (0001692819-20-000005),0001692819-20-000005,
 Vistra,ai,2019,accum_depr,2553000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001692819-21-000004),0001692819-21-000004,
 Vistra,ai,2019,capex,713000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001692819-22-000005),0001692819-22-000005,
+Vistra,ai,2019,cip,220000000.0,xbrl,ConstructionInProgressGross (0001692819-21-000004),0001692819-21-000004,
 Vistra,ai,2019,current_assets,4114000000.0,xbrl,AssetsCurrent (0001692819-21-000004),0001692819-21-000004,
 Vistra,ai,2019,current_liabilities,4574000000.0,xbrl,LiabilitiesCurrent (0001692819-21-000004),0001692819-21-000004,
 Vistra,ai,2019,debt_ex_oplease,10102000000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -6269,6 +6378,7 @@ Vistra,ai,2019,total_assets,26616000000.0,xbrl,Assets (0001692819-21-000004),000
 Vistra,ai,2019,total_liabilities,18656000000.0,xbrl,Liabilities (0001692819-21-000004),0001692819-21-000004,
 Vistra,ai,2020,accum_depr,3614000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001692819-22-000005),0001692819-22-000005,
 Vistra,ai,2020,capex,1259000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001692819-23-000005),0001692819-23-000005,
+Vistra,ai,2020,cip,712000000.0,xbrl,ConstructionInProgressGross (0001692819-22-000005),0001692819-22-000005,
 Vistra,ai,2020,current_assets,3429000000.0,xbrl,AssetsCurrent (0001692819-22-000005),0001692819-22-000005,
 Vistra,ai,2020,current_liabilities,3036000000.0,xbrl,LiabilitiesCurrent (0001692819-22-000005),0001692819-22-000005,
 Vistra,ai,2020,debt_ex_oplease,9235000000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -6728,6 +6838,7 @@ AMD,past,1991,operating_income,109160000.0,text,is:Operating income,0000891618-9
 AMD,past,1991,pretax_income,145287000.0,text,is:Income before taxes on income,0000891618-94-000068,1994-03-07
 AMD,past,1991,revenue,1226649000.0,text,is:NET SALES,0000891618-94-000068,1994-03-07
 AMD,past,1992,capex,222064000.0,text,"cf:Purchase of property, plant and equipment",0000891618-94-000068,1994-03-07
+AMD,past,1992,cip,77526000.0,text,bs:Construction in progress,0000891618-94-000068,1994-03-07
 AMD,past,1992,current_assets,737658000.0,text,bs:Total current assets,0000891618-94-000068,1994-03-07
 AMD,past,1992,current_liabilities,352544000.0,text,bs:Total current liabilities,0000891618-94-000068,1994-03-07
 AMD,past,1992,distressed_debt,0.0,text,bs:none on the balance sheet,0000891618-94-000068,1994-03-07
@@ -6745,6 +6856,7 @@ AMD,past,1992,revenue,1514489000.0,text,is:NET SALES,0000891618-94-000068,1994-0
 AMD,past,1992,total_assets,1448095000.0,text,bs:unlabeled total (= liabilities + equity),0000891618-94-000068,1994-03-07
 AMD,past,1992,total_liabilities,401355000.0,derived,total_assets - equity,,
 AMD,past,1993,capex,323669000.0,text,"cf:Purchase of property, plant and equipment",0000891618-94-000068,1994-03-07
+AMD,past,1993,cip,192541000.0,text,bs:Construction in progress,0000891618-94-000068,1994-03-07
 AMD,past,1993,current_assets,964186000.0,text,bs:Total current assets,0000891618-94-000068,1994-03-07
 AMD,past,1993,current_liabilities,454619000.0,text,bs:Total current liabilities,0000891618-94-000068,1994-03-07
 AMD,past,1993,distressed_debt,0.0,text,bs:none on the balance sheet,0000891618-94-000068,1994-03-07
@@ -6764,6 +6876,7 @@ AMD,past,1993,total_assets,1929231000.0,text,bs:unlabeled total (= liabilities +
 AMD,past,1993,total_liabilities,576960000.0,derived,total_assets - equity,,
 AMD,past,1994,accum_depr,1200718000.0,ex27,DEPRECIATION,0000950131-95-000530,1995-03-07
 AMD,past,1994,capex,548742000.0,text,"cf:Purchase of property, plant, and equipment",0000950131-95-000530,1995-03-07
+AMD,past,1994,cip,492792000.0,text,bs:Construction in progress,0000950131-95-000530,1995-03-07
 AMD,past,1994,current_assets,986619000.0,ex27,CURRENT-ASSETS,0000950131-95-000530,1995-03-07
 AMD,past,1994,current_liabilities,592167000.0,ex27,CURRENT-LIABILITIES,0000950131-95-000530,1995-03-07
 AMD,past,1994,distressed_debt,0.0,text,bs:none on the balance sheet,0000950131-95-000530,1995-03-07
@@ -6805,6 +6918,7 @@ Allegheny Energy,past,1994,pretax_income,349502000.0,ex27,INCOME-PRETAX,00000036
 Allegheny Energy,past,1994,revenue,2451684000.0,ex27,TOTAL-REVENUES,0000003673-95-000030,1995-03-15
 Allegheny Energy,past,1994,total_assets,6362225000.0,ex27,TOTAL-ASSETS,0000003673-95-000030,1995-03-15
 Allegheny Energy,past,1994,total_liabilities,4002835000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000003673-95-000030,1995-03-15
+Allegheny Energy,past,2000,cip,181476000.0,text,bs:Construction work in progress,0000003673-01-500033,2001-03-30
 Allegheny Energy,past,2000,distressed_debt,0.0,text,bs:none on the balance sheet,0000003673-01-500033,2001-03-30
 Allegheny Energy,past,2000,dna,247933000.0,text,cf:Depreciation and amortization,0000003673-01-500033,2001-03-30
 Allegheny Energy,past,2000,lt_debt,2559510000.0,text,bs:Long-term debt and QUIDS,0000003673-01-500033,2001-03-30
@@ -6815,6 +6929,7 @@ Allegheny Energy,past,2000,operating_lease_liab,640963683.3733361,text-lease,PV 
 Allegheny Energy,past,2000,ppe_gross,9506969000.0,text,bs:row above accumulated depreciation,0000003673-01-500033,2001-03-30
 Allegheny Energy,past,2000,revenue,4011852000.0,text,is:Total operating revenues,0000003673-01-500033,2001-03-30
 Allegheny Energy,past,2000,total_assets,7697017000.0,text,bs:unlabeled total (= liabilities + equity),0000003673-01-500033,2001-03-30
+Allegheny Energy,past,2001,cip,394943000.0,text,bs:Construction work in progress,0000003673-02-000060,2002-04-01
 Allegheny Energy,past,2001,distressed_debt,0.0,text,bs:none on the balance sheet,0000003673-02-000060,2002-04-01
 Allegheny Energy,past,2001,dna,301536000.0,text,cf:Depreciation and amortization,0000003673-02-000060,2002-04-01
 Allegheny Energy,past,2001,lt_debt,3200421000.0,text,bs:Long-term debt and QUIDS,0000003673-02-000060,2002-04-01
@@ -6826,6 +6941,7 @@ Allegheny Energy,past,2001,ppe_gross,11086883000.0,text,bs:row above accumulated
 Allegheny Energy,past,2001,revenue,10378931000.0,text,is:Total operating revenues,0000003673-02-000060,2002-04-01
 Allegheny Energy,past,2001,total_assets,11167552000.0,text,bs:unlabeled total (= liabilities + equity),0000003673-02-000060,2002-04-01
 Allegheny Energy,past,2002,capex,403142000.0,text,cf:Construction expenditures and investments (less allowance fo,0001193125-03-054105,2003-09-25
+Allegheny Energy,past,2002,cip,4070000.0,text,bs:Construction work in progress,0001193125-03-054105,2003-09-25
 Allegheny Energy,past,2002,distressed_debt,0.0,text,bs:none on the balance sheet,0001193125-03-054105,2003-09-25
 Allegheny Energy,past,2002,dna,308552000.0,text,cf:Depreciation and amortization,0001193125-03-054105,2003-09-25
 Allegheny Energy,past,2002,equity,137269000.0,text,bs:unlabeled subtotal under the equity heading,0001193125-03-054105,2003-09-25
@@ -6837,6 +6953,7 @@ Allegheny Energy,past,2002,retained_earnings,4599000.0,text,bs:Retained earnings
 Allegheny Energy,past,2002,revenue,2988487000.0,text,is:Total operating revenues,0001193125-03-054105,2003-09-25
 Allegheny Energy,past,2002,total_assets,597553000.0,text,bs:Total assets,0001193125-03-054105,2003-09-25
 Aquila,past,1991,capex,134000000.0,text,cf:Additions to utility plant,0000912057-94-000942,1994-03-16
+Aquila,past,1991,cip,31900000.0,text,bs:Construction work in progress,0000912057-94-000942,1994-03-16
 Aquila,past,1991,current_assets,342200000.0,text,bs:TOTAL CURRENT ASSETS,0000912057-94-000942,1994-03-16
 Aquila,past,1991,current_liabilities,480200000.0,text,bs:TOTAL CURRENT LIABILITIES,0000912057-94-000942,1994-03-16
 Aquila,past,1991,dna,111000000.0,text,cf:Depreciation and amortization,0000912057-94-000942,1994-03-16
@@ -6849,6 +6966,7 @@ Aquila,past,1991,pretax_income,121200000.0,text,is:Income before income taxes,00
 Aquila,past,1991,retained_earnings,91800000.0,text,bs:Retained earnings,0000912057-94-000942,1994-03-16
 Aquila,past,1991,revenue,1075200000.0,text,is:TOTAL REVENUES,0000912057-94-000942,1994-03-16
 Aquila,past,1992,capex,149800000.0,text,cf:Additions to utility plant,0000912057-94-000942,1994-03-16
+Aquila,past,1992,cip,46700000.0,text,bs:Construction work in progress,0000912057-94-000942,1994-03-16
 Aquila,past,1992,current_assets,386600000.0,text,bs:TOTAL CURRENT ASSETS,0000912057-94-000942,1994-03-16
 Aquila,past,1992,current_liabilities,658800000.0,text,bs:TOTAL CURRENT LIABILITIES,0000912057-94-000942,1994-03-16
 Aquila,past,1992,distressed_debt,0.0,text,bs:none on the balance sheet,0000912057-95-001378,1995-03-14
@@ -6865,6 +6983,7 @@ Aquila,past,1992,revenue,1298900000.0,text,is:TOTAL REVENUES,0000912057-94-00094
 Aquila,past,1992,total_assets,2552800000.0,text,bs:Total Assets,0000912057-95-001378,1995-03-14
 Aquila,past,1992,total_liabilities,1891700000.0,derived,total_assets - equity,,
 Aquila,past,1993,capex,140500000.0,text,cf:Additions to utility plant,0000912057-94-000942,1994-03-16
+Aquila,past,1993,cip,22300000.0,text,bs:Construction work in progress,0000912057-94-000942,1994-03-16
 Aquila,past,1993,current_assets,438100000.0,text,bs:TOTAL CURRENT ASSETS,0000912057-94-000942,1994-03-16
 Aquila,past,1993,current_liabilities,545800000.0,text,bs:TOTAL CURRENT LIABILITIES,0000912057-94-000942,1994-03-16
 Aquila,past,1993,distressed_debt,0.0,text,bs:none on the balance sheet,0000912057-95-001378,1995-03-14
@@ -6882,6 +7001,7 @@ Aquila,past,1993,revenue,1571600000.0,text,is:TOTAL REVENUES,0000912057-94-00094
 Aquila,past,1993,total_assets,2850500000.0,text,bs:Total Assets,0000912057-95-001378,1995-03-14
 Aquila,past,1993,total_liabilities,1998800000.0,derived,total_assets - equity,,
 Aquila,past,1994,capex,132000000.0,text,cf:Additions to utility plant,0000912057-95-001378,1995-03-14
+Aquila,past,1994,cip,23300000.0,text,bs:Construction work in progress,0000912057-95-001378,1995-03-14
 Aquila,past,1994,current_assets,513799999.99999994,text,bs:Total current assets,0000912057-95-001378,1995-03-14
 Aquila,past,1994,current_liabilities,793600000.0,text,bs:Total current liabilities,0000912057-95-001378,1995-03-14
 Aquila,past,1994,distressed_debt,0.0,text,bs:none on the balance sheet,0000912057-95-001378,1995-03-14
@@ -7414,6 +7534,7 @@ Integrated Device Technology,past,1993,revenue,330462000.0,text,is:Revenues,0000
 Integrated Device Technology,past,1993,total_assets,349571000.0,text,bs:TOTAL ASSETS,0000703361-94-000013,1994-05-18
 Integrated Device Technology,past,1993,total_liabilities,125204000.0,derived,total_assets - equity,,
 Integrated Device Technology,past,1994,capex,94717000.0,text,"cf:Purchases of property, plant and equipment",0000950005-96-000325,1996-05-20
+Integrated Device Technology,past,1994,cip,5553000.0,text,note:construction in progress (net ties to balance sheet),0000950005-96-000325,1996-05-20
 Integrated Device Technology,past,1994,current_assets,364525000.0,text,bs:Total current assets,0000950005-96-000325,1996-05-20
 Integrated Device Technology,past,1994,current_liabilities,103279000.0,text,bs:Total current liabilities,0000950005-96-000325,1996-05-20
 Integrated Device Technology,past,1994,distressed_debt,0.0,text,bs:none on the balance sheet,0000950005-96-000325,1996-05-20
@@ -7431,6 +7552,7 @@ Integrated Device Technology,past,1994,revenue,422190000.0,text,is:Revenues,0000
 Integrated Device Technology,past,1994,total_assets,561975000.0,text,bs:TOTAL ASSETS,0000950005-96-000325,1996-05-20
 Integrated Device Technology,past,1994,total_liabilities,147444000.0,derived,total_assets - equity,,
 Intel,past,1992,capex,1228000000.0,text,"cf:Additions to property, plant and equipment",0000050863-95-000004,1995-03-28
+Intel,past,1992,cip,311000000.0,text,bs:Construction in progress,0000891618-94-000087,1994-03-25
 Intel,past,1992,current_assets,4691000000.0,text,bs:TOTAL CURRENT ASSETS,0000891618-94-000087,1994-03-25
 Intel,past,1992,current_liabilities,1842000000.0,text,bs:TOTAL CURRENT LIABILITIES,0000891618-94-000087,1994-03-25
 Intel,past,1992,distressed_debt,0.0,text,bs:none on the balance sheet,0000891618-94-000087,1994-03-25
@@ -7448,6 +7570,7 @@ Intel,past,1992,revenue,5844000000.0,text,is:Net revenues,0000050863-95-000004,1
 Intel,past,1992,total_assets,8089000000.0,text,bs:TOTAL ASSETS,0000891618-94-000087,1994-03-25
 Intel,past,1992,total_liabilities,2644000000.0,derived,total_assets - equity,,
 Intel,past,1993,capex,1933000000.0,text,"cf:Additions to property, plant and equipment",0000050863-95-000004,1995-03-28
+Intel,past,1993,cip,317000000.0,text,bs:Construction in progress,0000891618-94-000087,1994-03-25
 Intel,past,1993,current_assets,5802000000.0,text,bs:TOTAL CURRENT ASSETS,0000891618-94-000087,1994-03-25
 Intel,past,1993,current_liabilities,2433000000.0,text,bs:TOTAL CURRENT LIABILITIES,0000891618-94-000087,1994-03-25
 Intel,past,1993,distressed_debt,0.0,text,bs:none on the balance sheet,0000891618-94-000087,1994-03-25
@@ -7466,6 +7589,7 @@ Intel,past,1993,total_assets,11344000000.0,text,bs:TOTAL ASSETS,0000891618-94-00
 Intel,past,1993,total_liabilities,3844000000.0,derived,total_assets - equity,,
 Intel,past,1994,accum_depr,3149000000.0,ex27,DEPRECIATION,0000050863-95-000004,1995-03-28
 Intel,past,1994,capex,2441000000.0,text,"cf:Additions to property, plant and equipment",0000050863-95-000004,1995-03-28
+Intel,past,1994,cip,850000000.0,text,bs:Construction in progress,0000050863-95-000004,1995-03-28
 Intel,past,1994,current_assets,6167000000.0,ex27,CURRENT-ASSETS,0000050863-95-000004,1995-03-28
 Intel,past,1994,current_liabilities,3024000000.0,ex27,CURRENT-LIABILITIES,0000050863-95-000004,1995-03-28
 Intel,past,1994,distressed_debt,0.0,text,bs:none on the balance sheet,0000050863-95-000004,1995-03-28
@@ -7490,6 +7614,7 @@ Johnson & Johnson,past,1991,ocf,1675000000.0,text,cf:Net cash flows from operati
 Johnson & Johnson,past,1991,pretax_income,2038000000.0,text,is:Earnings before provision for taxes on income and cumulative,0000950123-94-000687,1994-04-01
 Johnson & Johnson,past,1991,revenue,12447000000.0,text,is:Sales to customers,0000950123-94-000687,1994-04-01
 Johnson & Johnson,past,1992,capex,1103000000.0,text,"cf:Additions to property, plant and equipment",0000950123-94-000687,1994-04-01
+Johnson & Johnson,past,1992,cip,672000000.0,text,note:construction in progress (net ties to balance sheet),0000950123-94-000687,1994-04-01
 Johnson & Johnson,past,1992,current_assets,5423000000.0,text,bs:Total current assets,0000950123-94-000687,1994-04-01
 Johnson & Johnson,past,1992,current_liabilities,3427000000.0,text,bs:Total current liabilities,0000950123-94-000687,1994-04-01
 Johnson & Johnson,past,1992,distressed_debt,0.0,text,bs:none on the balance sheet,0000950123-94-000687,1994-04-01
@@ -7506,6 +7631,7 @@ Johnson & Johnson,past,1992,revenue,13753000000.0,text,is:Sales to customers,000
 Johnson & Johnson,past,1992,total_assets,11884000000.0,text,bs:Total assets,0000950123-94-000687,1994-04-01
 Johnson & Johnson,past,1992,total_liabilities,6713000000.0,derived,total_assets - equity,,
 Johnson & Johnson,past,1993,capex,975000000.0,text,"cf:Additions to property, plant and equipment",0000950123-94-000687,1994-04-01
+Johnson & Johnson,past,1993,cip,664000000.0,text,note:construction in progress (net ties to balance sheet),0000950123-94-000687,1994-04-01
 Johnson & Johnson,past,1993,current_assets,5217000000.0,text,bs:Total current assets,0000950123-94-000687,1994-04-01
 Johnson & Johnson,past,1993,current_liabilities,3212000000.0,text,bs:Total current liabilities,0000950123-94-000687,1994-04-01
 Johnson & Johnson,past,1993,distressed_debt,0.0,text,bs:none on the balance sheet,0000950123-94-000687,1994-04-01
@@ -7524,6 +7650,7 @@ Johnson & Johnson,past,1993,total_assets,12242000000.0,text,bs:Total assets,0000
 Johnson & Johnson,past,1993,total_liabilities,6674000000.0,derived,total_assets - equity,,
 Johnson & Johnson,past,1994,accum_depr,2745000000.0,ex27,DEPRECIATION,0000950123-95-000901,1995-04-03
 Johnson & Johnson,past,1994,capex,937000000.0,text,"cf:Additions to property, plant and equipment",0000950123-95-000901,1995-04-03
+Johnson & Johnson,past,1994,cip,732000000.0,text,note:construction in progress (net ties to balance sheet),0000950123-95-000901,1995-04-03
 Johnson & Johnson,past,1994,current_assets,6680000000.0,ex27,CURRENT-ASSETS,0000950123-95-000901,1995-04-03
 Johnson & Johnson,past,1994,current_liabilities,4266000000.0,ex27,CURRENT-LIABILITIES,0000950123-95-000901,1995-04-03
 Johnson & Johnson,past,1994,distressed_debt,0.0,text,bs:none on the balance sheet,0000950123-95-000901,1995-04-03
@@ -7540,6 +7667,7 @@ Johnson & Johnson,past,1994,revenue,15734000000.0,ex27,TOTAL-REVENUES,0000950123
 Johnson & Johnson,past,1994,total_assets,15668000000.0,ex27,TOTAL-ASSETS,0000950123-95-000901,1995-04-03
 Johnson & Johnson,past,1994,total_liabilities,8546000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000950123-95-000901,1995-04-03
 Kimberly-Clark,past,1992,capex,690500000.0,text,cf:Capital spending,0000055785-95-000007,1995-03-24
+Kimberly-Clark,past,1992,cip,335900000.0,text,bs:Construction in progress,0000055785-94-000032,1994-03-24
 Kimberly-Clark,past,1992,current_assets,1682600000.0,text,bs:Total Current Assets,0000055785-94-000032,1994-03-24
 Kimberly-Clark,past,1992,current_liabilities,1822800000.0,text,bs:Total Current Liabilities,0000055785-94-000032,1994-03-24
 Kimberly-Clark,past,1992,distressed_debt,0.0,text,bs:none on the balance sheet,0000055785-94-000032,1994-03-24
@@ -7557,6 +7685,7 @@ Kimberly-Clark,past,1992,revenue,7091100000.0,text,is:Net Sales,0000055785-95-00
 Kimberly-Clark,past,1992,total_assets,6029100000.0,text,bs:unlabeled total (= liabilities + equity),0000055785-94-000032,1994-03-24
 Kimberly-Clark,past,1992,total_liabilities,3838000000.0,derived,total_assets - equity,,
 Kimberly-Clark,past,1993,capex,654500000.0,text,cf:Capital spending,0000055785-95-000007,1995-03-24
+Kimberly-Clark,past,1993,cip,212700000.0,text,bs:Construction in progress,0000055785-94-000032,1994-03-24
 Kimberly-Clark,past,1993,current_assets,1675200000.0,text,bs:Total Current Assets,0000055785-94-000032,1994-03-24
 Kimberly-Clark,past,1993,current_liabilities,1908500000.0,text,bs:Total Current Liabilities,0000055785-94-000032,1994-03-24
 Kimberly-Clark,past,1993,distressed_debt,0.0,text,bs:none on the balance sheet,0000055785-94-000032,1994-03-24
@@ -7576,6 +7705,7 @@ Kimberly-Clark,past,1993,total_assets,6380700000.0,text,bs:unlabeled total (= li
 Kimberly-Clark,past,1993,total_liabilities,3923500000.0,derived,total_assets - equity,,
 Kimberly-Clark,past,1994,accum_depr,2404600000.0,ex27,DEPRECIATION,0000055785-95-000007,1995-03-24
 Kimberly-Clark,past,1994,capex,485200000.0,text,cf:Capital spending,0000055785-95-000007,1995-03-24
+Kimberly-Clark,past,1994,cip,211900000.0,text,bs:Construction in progress,0000055785-95-000007,1995-03-24
 Kimberly-Clark,past,1994,current_assets,1809900000.0,ex27,CURRENT-ASSETS,0000055785-95-000007,1995-03-24
 Kimberly-Clark,past,1994,current_liabilities,2058800000.0,ex27,CURRENT-LIABILITIES,0000055785-95-000007,1995-03-24
 Kimberly-Clark,past,1994,distressed_debt,0.0,text,bs:none on the balance sheet,0000055785-95-000007,1995-03-24
@@ -7618,6 +7748,7 @@ LSI Logic,past,1992,revenue,617468000.0,text,is:REVENUES,0000912057-94-000798,19
 LSI Logic,past,1992,total_assets,739075000.0,text,bs:Total assets,0000912057-94-000798,1994-03-07
 LSI Logic,past,1992,total_liabilities,541347000.0,derived,total_assets - equity,,
 LSI Logic,past,1993,capex,87899000.0,text,"cf:Purchases of property and equipment, net of retirements",0000912057-94-000798,1994-03-07
+LSI Logic,past,1993,cip,181715000.0,text,note:construction in progress (net ties to balance sheet),0000891618-95-000035,1995-02-08
 LSI Logic,past,1993,current_assets,425698000.0,text,bs:Total current assets,0000912057-94-000798,1994-03-07
 LSI Logic,past,1993,current_liabilities,188881000.0,text,bs:Total current liabilities,0000912057-94-000798,1994-03-07
 LSI Logic,past,1993,distressed_debt,0.0,text,bs:none on the balance sheet,0000912057-94-000798,1994-03-07
@@ -7636,6 +7767,7 @@ LSI Logic,past,1993,total_assets,852706000.0,text,bs:Total assets,0000912057-94-
 LSI Logic,past,1993,total_liabilities,560272000.0,derived,total_assets - equity,,
 LSI Logic,past,1994,accum_depr,444036000.0,ex27,DEPRECIATION,0000891618-95-000035,1995-02-08
 LSI Logic,past,1994,capex,166421000.0,text,"cf:Purchases of property and equipment, net of retirements",0000891618-95-000035,1995-02-08
+LSI Logic,past,1994,cip,6807000.0,text,note:construction in progress (net ties to balance sheet),0000891618-95-000035,1995-02-08
 LSI Logic,past,1994,current_assets,730854000.0,ex27,CURRENT-ASSETS,0000891618-95-000035,1995-02-08
 LSI Logic,past,1994,current_liabilities,307938000.0,ex27,CURRENT-LIABILITIES,0000891618-95-000035,1995-02-08
 LSI Logic,past,1994,distressed_debt,0.0,text,bs:none on the balance sheet,0000891618-95-000035,1995-02-08
@@ -7718,6 +7850,7 @@ Micron,past,1992,operating_income,13700000.0,text,is:Operating income,0000723125
 Micron,past,1992,pretax_income,9600000.0,text,is:Income before income taxes,0000723125-94-000020,1994-09-23
 Micron,past,1992,revenue,506300000.0,text,is:Net sales,0000723125-94-000020,1994-09-23
 Micron,past,1993,capex,83400000.0,text,"cf:Expenditures for property, plant, and equipment",0000723125-94-000020,1994-09-23
+Micron,past,1993,cip,24700000.0,text,note:construction in progress (net ties to balance sheet),0000723125-94-000020,1994-09-23
 Micron,past,1993,current_assets,440100000.0,text,bs:Total current assets,0000723125-94-000020,1994-09-23
 Micron,past,1993,current_liabilities,210800000.0,text,bs:Total current liabilities,0000723125-94-000020,1994-09-23
 Micron,past,1993,distressed_debt,0.0,text,bs:none on the balance sheet,0000723125-94-000020,1994-09-23
@@ -7735,6 +7868,7 @@ Micron,past,1993,total_assets,965700000.0,text,bs:Total assets,0000723125-94-000
 Micron,past,1993,total_liabilities,326200000.0,text,bs:Total liabilities,0000723125-94-000020,1994-09-23
 Micron,past,1994,accum_depr,499000000.0,ex27,DEPRECIATION,0000723125-94-000020,1994-09-23
 Micron,past,1994,capex,251000000.0,text,"cf:Expenditures for property, plant, and equipment",0000723125-94-000020,1994-09-23
+Micron,past,1994,cip,68700000.0,text,note:construction in progress (net ties to balance sheet),0000723125-94-000020,1994-09-23
 Micron,past,1994,current_assets,793000000.0,ex27,CURRENT-ASSETS,0000723125-94-000020,1994-09-23
 Micron,past,1994,current_liabilities,274000000.0,ex27,CURRENT-LIABILITIES,0000723125-94-000020,1994-09-23
 Micron,past,1994,distressed_debt,0.0,text,bs:none on the balance sheet,0000723125-94-000020,1994-09-23
@@ -7759,6 +7893,7 @@ National Semiconductor,past,1991,operating_income,-122400000.0,text,is:Operating
 National Semiconductor,past,1991,pretax_income,-117000000.0,text,is:Income (loss) before income taxes and cumulative effect of a,0000070530-94-000005,1994-07-28
 National Semiconductor,past,1991,revenue,1717500000.0,text,is:Net sales,0000070530-94-000005,1994-07-28
 National Semiconductor,past,1992,capex,233900000.0,text,"cf:Purchase of property, plant and equipment",0000070530-94-000005,1994-07-28
+National Semiconductor,past,1992,cip,133699999.99999999,text,note:construction in progress (net ties to balance sheet),0000070530-94-000005,1994-07-28
 National Semiconductor,past,1992,current_assets,842300000.0,text,bs:Total current assets,0000070530-94-000005,1994-07-28
 National Semiconductor,past,1992,current_liabilities,505700000.0,text,bs:Total current liabilities,0000070530-94-000005,1994-07-28
 National Semiconductor,past,1992,distressed_debt,0.0,text,bs:none on the balance sheet,0000070530-94-000005,1994-07-28
@@ -7775,6 +7910,7 @@ National Semiconductor,past,1992,revenue,2013700000.0,text,is:Net sales,00000705
 National Semiconductor,past,1992,total_assets,1476500000.0,text,bs:Total assets,0000070530-94-000005,1994-07-28
 National Semiconductor,past,1992,total_liabilities,639100000.0,text,bs:Total liabilities,0000070530-94-000005,1994-07-28
 National Semiconductor,past,1993,capex,270700000.0,text,"cf:Purchase of property, plant and equipment",0000070530-94-000005,1994-07-28
+National Semiconductor,past,1993,cip,164400000.0,text,note:construction in progress (net ties to balance sheet),0000070530-94-000005,1994-07-28
 National Semiconductor,past,1993,current_assets,1016400000.0,text,bs:Total current assets,0000070530-94-000005,1994-07-28
 National Semiconductor,past,1993,current_liabilities,577400000.0,text,bs:Total current liabilities,0000070530-94-000005,1994-07-28
 National Semiconductor,past,1993,distressed_debt,0.0,text,bs:none on the balance sheet,0000070530-94-000005,1994-07-28
@@ -7792,6 +7928,7 @@ National Semiconductor,past,1993,total_assets,1747700000.0,text,bs:Total assets,
 National Semiconductor,past,1993,total_liabilities,642000000.0,text,bs:Total liabilities,0000070530-94-000005,1994-07-28
 National Semiconductor,past,1994,accum_depr,1185000000.0,ex27,DEPRECIATION,0000070530-95-000006,1995-07-27
 National Semiconductor,past,1994,capex,478800000.0,text,"cf:Purchases of property, plant and equipment",0000070530-95-000006,1995-07-27
+National Semiconductor,past,1994,cip,213800000.0,text,note:construction in progress (net ties to balance sheet),0000070530-95-000006,1995-07-27
 National Semiconductor,past,1994,current_assets,1178000000.0,ex27,CURRENT-ASSETS,0000070530-95-000006,1995-07-27
 National Semiconductor,past,1994,current_liabilities,686000000.0,ex27,CURRENT-LIABILITIES,0000070530-95-000006,1995-07-27
 National Semiconductor,past,1994,distressed_debt,0.0,text,bs:none on the balance sheet,0000070530-95-000006,1995-07-27
@@ -7821,6 +7958,7 @@ PepsiCo,past,1992,net_income,374300000.0,text,is:Net Income,0000077476-95-000017
 PepsiCo,past,1992,operating_income,2371200000.0,text,is:Operating Profit,0000077476-95-000017,1995-03-28
 PepsiCo,past,1992,pretax_income,1898800000.0,text,is:Income Before Income Taxes and Cumulative Effect of Accounti,0000077476-95-000017,1995-03-28
 PepsiCo,past,1992,revenue,21970000000.0,text,is:Net Sales,0000077476-95-000017,1995-03-28
+PepsiCo,past,1993,cip,468400000.0,text,note:construction in progress (net ties to balance sheet),0000077476-95-000017,1995-03-28
 PepsiCo,past,1993,current_assets,5108600000.0,text,bs:Total Current Assets,0000077476-95-000017,1995-03-28
 PepsiCo,past,1993,current_liabilities,6574900000.0,text,bs:Total Current Liabilities,0000077476-95-000017,1995-03-28
 PepsiCo,past,1993,distressed_debt,0.0,text,bs:none on the balance sheet,0000077476-95-000017,1995-03-28
@@ -7836,6 +7974,7 @@ PepsiCo,past,1993,revenue,25020700000.0,text,is:Net Sales,0000077476-95-000017,1
 PepsiCo,past,1993,total_assets,23705800000.0,text,bs:Total Assets,0000077476-95-000017,1995-03-28
 PepsiCo,past,1993,total_liabilities,17367100000.0,derived,total_assets - equity,,
 PepsiCo,past,1994,capex,2253000000.0,text,cf:Capital spending,0000077476-97-000007,1997-03-25
+PepsiCo,past,1994,cip,485100000.0,text,note:construction in progress (net ties to balance sheet),0000077476-95-000017,1995-03-28
 PepsiCo,past,1994,current_assets,5072200000.0,text,bs:Total Current Assets,0000077476-95-000017,1995-03-28
 PepsiCo,past,1994,current_liabilities,5270400000.0,text,bs:Total Current Liabilities,0000077476-95-000017,1995-03-28
 PepsiCo,past,1994,distressed_debt,0.0,text,bs:none on the balance sheet,0000077476-95-000017,1995-03-28
@@ -7887,6 +8026,7 @@ Procter & Gamble,past,1994,revenue,30296000000.0,ex27,TOTAL-REVENUES,0000080424-
 Procter & Gamble,past,1994,total_assets,25535000000.0,ex27,TOTAL-ASSETS,0000080424-94-000021,1994-09-14
 Procter & Gamble,past,1994,total_liabilities,16703000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - balance sheet equity,0000080424-94-000021,1994-09-14
 Sherwin-Williams,past,1991,capex,50956000.0,text,cf:Capital expenditures,0000950152-94-000268,1994-03-15
+Sherwin-Williams,past,1991,cip,17100000.0,text,bs:Construction in progress,0000950152-94-000268,1994-03-15
 Sherwin-Williams,past,1991,current_assets,887137000.0,text,bs:Total current assets,0000950152-94-000268,1994-03-15
 Sherwin-Williams,past,1991,current_liabilities,488422000.0,text,bs:Total current liabilities,0000950152-94-000268,1994-03-15
 Sherwin-Williams,past,1991,distressed_debt,0.0,text,bs:none on the balance sheet,0000950152-94-000268,1994-03-15
@@ -7902,6 +8042,7 @@ Sherwin-Williams,past,1991,revenue,2541446000.0,text,is:Net sales,0000950152-94-
 Sherwin-Williams,past,1991,total_assets,1611906000.0,text,bs:Total Assets,0000950152-94-000268,1994-03-15
 Sherwin-Williams,past,1991,total_liabilities,743943000.0,derived,total_assets - equity,,
 Sherwin-Williams,past,1992,capex,68814000.0,text,cf:Capital expenditures,0000950152-94-000268,1994-03-15
+Sherwin-Williams,past,1992,cip,17393000.0,text,bs:Construction in progress,0000950152-94-000268,1994-03-15
 Sherwin-Williams,past,1992,current_assets,988164000.0,text,bs:Total current assets,0000950152-94-000268,1994-03-15
 Sherwin-Williams,past,1992,current_liabilities,505823000.0,text,bs:Total current liabilities,0000950152-94-000268,1994-03-15
 Sherwin-Williams,past,1992,distressed_debt,0.0,text,bs:none on the balance sheet,0000950152-94-000268,1994-03-15
@@ -7918,6 +8059,7 @@ Sherwin-Williams,past,1992,revenue,2747843000.0,text,is:Net sales,0000950152-94-
 Sherwin-Williams,past,1992,total_assets,1729855000.0,text,bs:Total Assets,0000950152-94-000268,1994-03-15
 Sherwin-Williams,past,1992,total_liabilities,824008000.0,derived,total_assets - equity,,
 Sherwin-Williams,past,1993,capex,62985000.0,text,cf:Capital expenditures,0000950152-94-000268,1994-03-15
+Sherwin-Williams,past,1993,cip,17178000.0,text,bs:Construction in progress,0000950152-94-000268,1994-03-15
 Sherwin-Williams,past,1993,current_assets,1151087000.0,text,bs:Total current assets,0000950152-94-000268,1994-03-15
 Sherwin-Williams,past,1993,current_liabilities,567501000.0,text,bs:Total current liabilities,0000950152-94-000268,1994-03-15
 Sherwin-Williams,past,1993,distressed_debt,0.0,text,bs:none on the balance sheet,0000950152-94-000268,1994-03-15
@@ -7936,6 +8078,7 @@ Sherwin-Williams,past,1993,total_assets,1914665000.0,text,bs:Total Assets,000095
 Sherwin-Williams,past,1993,total_liabilities,881494000.0,derived,total_assets - equity,,
 Sherwin-Williams,past,1994,accum_depr,483351000.0,ex27,DEPRECIATION,0000950152-95-000337,1995-03-15
 Sherwin-Williams,past,1994,capex,78660000.0,text,cf:Capital expenditures,0000950152-95-000337,1995-03-15
+Sherwin-Williams,past,1994,cip,26074000.0,text,bs:Construction in progress,0000950152-95-000337,1995-03-15
 Sherwin-Williams,past,1994,current_assets,1188624000.0,ex27,CURRENT-ASSETS,0000950152-95-000337,1995-03-15
 Sherwin-Williams,past,1994,current_liabilities,597048000.0,ex27,CURRENT-LIABILITIES,0000950152-95-000337,1995-03-15
 Sherwin-Williams,past,1994,distressed_debt,0.0,text,bs:none on the balance sheet,0000950152-95-000337,1995-03-15

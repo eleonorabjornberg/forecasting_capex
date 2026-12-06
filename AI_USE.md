@@ -264,3 +264,21 @@ What still differs, and why it stays:
 **Still open.** The other past-era operating income gaps are consumer controls with single-step income statements (Clorox, General Mills, Genuine Parts, Hershey, J&J, and Colgate to FY1999), Aquila FY1999-2002, whose utility statements show no operating subtotal, and AES FY1998 and ON Semiconductor FY1998, whose 10-Ks hold no income statement for that year. EBIT for all of them comes from pretax income plus interest.
 
 **Result.** No other value changed and the boom starts did not move. 82 tests pass; an offline rebuild makes zero network requests.
+
+## Round 16: construction in progress column (2026-12-06)
+
+**Decision (my answer on the decision-card page, 2026-12-06).**
+
+| Item | Decision |
+|---|---|
+| Should gross PP&E include construction in progress? | Keep it in `ppe_gross`, and also store construction in progress as its own column where filings report it (the "both" option) |
+
+**What Claude changed.** New column `cip`, empty where the filing doesn't report it.
+- Past era: the balance sheet row, or else the property note's own row from a table whose net PP&E ties to the balance sheet. The note row is looked for above the gross row, or below the net row where land and construction sit below the subtotal (Calpine).
+- AI era: the ConstructionInProgressGross tag, or the utility tag PublicUtilitiesPropertyPlantAndEquipmentConstructionWorkInProgress.
+- A first version read Allegheny Energy FY1995-97 CIP as the whole of gross PP&E. Its balance sheet row "Property, plant, and equipment, including $X under construction" wraps, and the last line reads "under construction". A bare "under construction" label no longer counts; it needs "plant", "projects" or "facilities" in front.
+- Checked by hand: Intel FY2000 4,843m and Qwest FY1998 1,332.9m ("Network construction in progress").
+
+**Coverage.** Past era 180 of 378 firm-years. Median share of gross PP&E: telecom 21%, merchant power 12%, semis 6%, controls 5%. The largest shares are Calpine FY2001 (52%), Qwest FY1997 (63%) and Global Crossing FY1999 (42%), all firms that were building heavily. AI era 32 of 179 firm-years. Meta, Microsoft, Amazon, Equinix, Digital Realty, CoreWeave and the chip firms report CIP only as a dimensional XBRL fact, which companyfacts leaves out. Whether to fetch those is a card on the decision page.
+
+**Result.** No other value changed and the boom starts did not move. 83 tests pass; an offline rebuild makes zero network requests.

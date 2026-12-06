@@ -23,7 +23,7 @@ from capex.xbrl import extract
 
 log = logging.getLogger("capex")
 
-RAW_FIELDS = ["revenue", "capex", "dna", "ocf", "ppe_gross", "accum_depr", "total_assets",
+RAW_FIELDS = ["revenue", "capex", "dna", "ocf", "ppe_gross", "accum_depr", "cip", "total_assets",
               "current_assets", "current_liabilities", "lt_debt", "distressed_debt", "operating_lease_liab", "finance_lease_liab",
               "debt_ex_oplease", "debt_incl_oplease", "total_liabilities", "equity",
               "retained_earnings", "operating_income", "pretax_income", "interest_expense", "net_income"]
@@ -31,7 +31,7 @@ FEATURES = ["capex_to_revenue", "capex_to_dna", "capex_growth_minus_revenue_grow
             "implied_asset_life", "funding_gap", "debt_growth", "debt_growth_incl_oplease", "roic", "roic_incl_oplease",
             "wc_to_ta", "re_to_ta", "ebit_to_ta", "equity_to_liabilities"]
 # balance sheet (point-in-time) fields; everything else in RAW_FIELDS is a flow
-STOCK_FIELDS = {"total_assets", "current_assets", "current_liabilities", "lt_debt", "distressed_debt", "equity",
+STOCK_FIELDS = {"cip", "total_assets", "current_assets", "current_liabilities", "lt_debt", "distressed_debt", "equity",
                 "total_liabilities", "retained_earnings", "ppe_gross", "accum_depr"}
 ID = ["firm", "cik", "group", "layer", "era", "fiscal_year", "years_since_boom_start"]
 

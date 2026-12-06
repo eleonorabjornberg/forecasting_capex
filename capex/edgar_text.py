@@ -232,6 +232,13 @@ SECTION_PROOF = {  # a real statement (not a table of contents) has one of these
 SECTION_PROOF_HEADING = {"bs": r"^\W*current liabilities:?\W*$"}
 
 # label regexes, tried in order; the first matching line wins within a section
+# construction in progress (decision 2026-12-06: kept in gross PP&E and also stored apart)
+# a bare "under construction" row is the tail of a wrapped "Property ..., including $X under
+# construction" whose value is gross PP&E (Allegheny), so a noun must come first
+CIP_LABEL = (r"([\w-]+ ){0,2}(construction[- ](work[- ])?in[- ](progress|process)"
+             r"|(plant|projects?|facilities) under construction)(,? (net|at cost))?\W*$")
+
+
 LABELS = {
     "cf": {
         "capex": [r"capital expenditures?", r"purchases? (of|related to) property", r"additions? to (utility |electric )?(property|plant|fixed)", r"capital spending", r"property,? plant,? and equipment\W*$",
@@ -250,6 +257,7 @@ LABELS = {
                 r"cash (flows? )?(provided|generated|used)[\w\s\(\)]* (by|from|in) operating activities"],  # Aquila
     },
     "bs": {
+        "cip": [CIP_LABEL],
         "retained_earnings": [r"retained earnings", r"accumulated (deficit|earnings|losses)", r"(earnings|income) retained",
                               r"deficit accumulated", r"reinvested earnings", r"retained (deficit|losses)", r"^\s*deficit\b"],
         "total_assets": [r"total assets"],
@@ -879,9 +887,20 @@ def _match_scale(ref: float, raw: float) -> float | None:
     return None
 
 
-def ppe_notes(body: str) -> list[tuple[list[float], list[float], list[float], str]]:
-    """(gross, accumulated depreciation, net, gross label) for every table that runs
-    gross row / "accumulated depreciation" row / net row with gross - accumulated = net."""
+def _cip(lines: list[str], lo: int, hi: int, n: int) -> list[float] | None:
+    """The construction-in-progress row among lines[lo:hi] with n numbers, if any."""
+    for j in range(max(lo, 0), min(hi, len(lines))):
+        r = _row(lines[j])
+        if r and len(r[1]) == n and re.search(r"^\W*" + CIP_LABEL, r[0].lower()):
+            return r[1]
+    return None
+
+
+def ppe_notes(body: str) -> list[tuple[list[float], list[float], list[float], str, list[float] | None]]:
+    """(gross, accumulated depreciation, net, gross label, construction in progress) for every
+    table that runs gross row / "accumulated depreciation" row / net row with gross -
+    accumulated = net. Construction in progress is the table's own row, above the gross row
+    or below the net row, or None."""
     lines = [ln for ln in body.splitlines() if ln.strip() and not re.fullmatch(r"[\s\-=_$|]+", ln)]
     lines = _join_wrapped(lines)  # "Less accumulated depreciation and / amortization" (Williams)
     out = []
@@ -895,7 +914,9 @@ def ppe_notes(body: str) -> list[tuple[list[float], list[float], list[float], st
         if not up or not dn or not len(up[1]) == len(acc) == len(dn[1]):
             continue
         if all(abs(g - a - n) <= max(1.0, 0.002 * abs(n)) for g, a, n in zip(up[1], acc, dn[1])):
-            out.append((up[1], acc, dn[1], up[0] or "row above accumulated depreciation"))
+            gi = next(j for j in range(i - 1, max(i - 3, -1), -1) if _row(lines[j]))
+            cip = _cip(lines, gi - 12, gi, len(acc))
+            out.append((up[1], acc, dn[1], up[0] or "row above accumulated depreciation", cip))
             # land and construction in progress often sit below the depreciated subtotal
             # (Calpine, Global Crossing, Orion Power FY2000): add rows until one equals the
             # running sum; that row is the full net, and full net + accumulated = gross cost
@@ -908,7 +929,8 @@ def ppe_notes(body: str) -> list[tuple[list[float], list[float], list[float], st
                     continue
                 if j > k + 1 and all(abs(x - y) <= max(1.0, 0.002 * abs(y)) for x, y in zip(r2[1], run)):
                     out.append(([x + a for x, a in zip(r2[1], acc)], acc, r2[1],
-                                "net + accumulated depreciation (land and construction below subtotal)"))
+                                "net + accumulated depreciation (land and construction below subtotal)",
+                                _cip(lines, k + 1, j, len(acc))))
                     break
                 run = [x + y for x, y in zip(run, r2[1])]
     # tables laid out cost / accumulated depreciation / net in columns, one block per year
@@ -922,7 +944,7 @@ def ppe_notes(body: str) -> list[tuple[list[float], list[float], list[float], st
                 any(re.search(r"accumulated", lines[j], re.I) and
                     re.search(r"\bcost\b", " ".join(lines[max(0, j - 1): j + 2]), re.I)
                     for j in range(max(0, i - 60), i)):
-            out.append(([c], [a], [n], "cost column of cost / accumulated depreciation / net table"))
+            out.append(([c], [a], [n], "cost column of cost / accumulated depreciation / net table", None))
     return out
 
 
@@ -1159,7 +1181,7 @@ def parse_filing(txt: str) -> dict:
             net = fields.get("_ppe_net")
             if not net or not net.value or "ppe_gross" in text.get(y, {}) or "ppe_gross" in ex27.get(y, {}):
                 continue
-            for gross, acc, nets, label in notes:
+            for gross, acc, nets, label, _ in notes:
                 # the note may be in other units than the balance sheet (Reliant Resources
                 # FY2001: note in millions, balance sheet in thousands)
                 hit = next(((k, f) for k, n in enumerate(nets) for f in (1, 1e3, 1e-3)
@@ -1170,6 +1192,18 @@ def parse_filing(txt: str) -> dict:
                                                                 f"note:{label} (net ties to balance sheet)")
                     if y in net_tagged:
                         text[y]["accum_depr"] = Value(acc[k] * f * scale["bs"], "text", f"note:{label}")
+                    break
+        for y, fields in per_kind["bs"].items():
+            net = fields.get("_ppe_net")
+            if not net or not net.value or "cip" in text.get(y, {}):
+                continue
+            for gross, acc, nets, label, cip in notes:
+                hit = next(((k, f) for k, n in enumerate(nets) for f in (1, 1e3, 1e-3)
+                            if n and abs(n * f / net.value - 1) < 0.005), None)
+                if hit and cip:
+                    k, f = hit
+                    text.setdefault(y, {})["cip"] = Value(cip[k] * f * scale["bs"], "text",
+                                                          "note:construction in progress (net ties to balance sheet)")
                     break
         allow = ppe_allowances(body)
         for y, a in allow.items():

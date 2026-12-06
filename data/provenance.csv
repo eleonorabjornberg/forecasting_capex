@@ -148,6 +148,7 @@ Alphabet,ai,2022,total_assets,365264000000.0,xbrl,Assets (0001652044-24-000022),
 Alphabet,ai,2022,total_liabilities,109120000000.0,xbrl,Liabilities (0001652044-24-000022),0001652044-24-000022,
 Alphabet,ai,2023,accum_depr,67458000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001652044-25-000014),0001652044-25-000014,
 Alphabet,ai,2023,capex,32251000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001652044-26-000018),0001652044-26-000018,
+Alphabet,ai,2023,cip,35136000000.0,xbrl,ConstructionInProgressGross (0001652044-25-000014),0001652044-25-000014,
 Alphabet,ai,2023,current_assets,171530000000.0,xbrl,AssetsCurrent (0001652044-25-000014),0001652044-25-000014,
 Alphabet,ai,2023,current_liabilities,81814000000.0,xbrl,LiabilitiesCurrent (0001652044-25-000014),0001652044-25-000014,
 Alphabet,ai,2023,debt_ex_oplease,13253000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -170,6 +171,7 @@ Alphabet,ai,2023,total_assets,402392000000.0,xbrl,Assets (0001652044-25-000014),
 Alphabet,ai,2023,total_liabilities,119013000000.0,xbrl,Liabilities (0001652044-25-000014),0001652044-25-000014,
 Alphabet,ai,2024,accum_depr,79390000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001652044-25-000014),0001652044-25-000014,
 Alphabet,ai,2024,capex,52535000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001652044-26-000018),0001652044-26-000018,
+Alphabet,ai,2024,cip,50597000000.0,xbrl,ConstructionInProgressGross (0001652044-25-000014),0001652044-25-000014,
 Alphabet,ai,2024,current_assets,163711000000.0,xbrl,AssetsCurrent (0001652044-26-000018),0001652044-26-000018,
 Alphabet,ai,2024,current_liabilities,89122000000.0,xbrl,LiabilitiesCurrent (0001652044-26-000018),0001652044-26-000018,
 Alphabet,ai,2024,debt_ex_oplease,12325000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -1189,6 +1191,7 @@ Equinix,ai,2025,total_assets,40141000000.0,xbrl,Assets (0001101239-26-000032),00
 Equinix,ai,2025,total_liabilities,25963000000.0,xbrl,Liabilities (0001101239-26-000032),0001101239-26-000032,
 General Mills,ai,2021,accum_depr,6816500000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001193125-23-177500),0001193125-23-177500,
 General Mills,ai,2021,capex,568700000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001193125-24-168943),0001193125-24-168943,
+General Mills,ai,2021,cip,492800000.0,xbrl,ConstructionInProgressGross (0001193125-23-177500),0001193125-23-177500,
 General Mills,ai,2021,current_assets,5089800000.0,xbrl,AssetsCurrent (0001193125-23-177500),0001193125-23-177500,
 General Mills,ai,2021,current_liabilities,8019900000.0,xbrl,LiabilitiesCurrent (0001193125-23-177500),0001193125-23-177500,
 General Mills,ai,2021,debt_ex_oplease,9134800000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -1210,6 +1213,7 @@ General Mills,ai,2021,total_assets,31090100000.0,xbrl,Assets (0001193125-23-1775
 General Mills,ai,2021,total_liabilities,20302100000.0,xbrl,Liabilities (0001193125-23-177500),0001193125-23-177500,
 General Mills,ai,2022,accum_depr,6933400000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001193125-24-168943),0001193125-24-168943,
 General Mills,ai,2022,capex,689500000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001193125-25-147079),0001193125-25-147079,
+General Mills,ai,2022,cip,746700000.0,xbrl,ConstructionInProgressGross (0001193125-24-168943),0001193125-24-168943,
 General Mills,ai,2022,current_assets,5176400000.0,xbrl,AssetsCurrent (0001193125-24-168943),0001193125-24-168943,
 General Mills,ai,2022,current_liabilities,7535700000.0,xbrl,LiabilitiesCurrent (0001193125-24-168943),0001193125-24-168943,
 General Mills,ai,2022,debt_ex_oplease,9965100000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -1231,6 +1235,7 @@ General Mills,ai,2022,total_assets,31451700000.0,xbrl,Assets (0001193125-24-1689
 General Mills,ai,2022,total_liabilities,20751700000.0,xbrl,Liabilities (0001193125-24-168943),0001193125-24-168943,
 General Mills,ai,2023,accum_depr,7236500000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001193125-25-147079),0001193125-25-147079,
 General Mills,ai,2023,capex,774100000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001628280-26-046466),0001628280-26-046466,
+General Mills,ai,2023,cip,899900000.0,xbrl,ConstructionInProgressGross (0001193125-25-147079),0001193125-25-147079,
 General Mills,ai,2023,current_assets,4580900000.0,xbrl,AssetsCurrent (0001193125-25-147079),0001193125-25-147079,
 General Mills,ai,2023,current_liabilities,7033100000.0,xbrl,LiabilitiesCurrent (0001193125-25-147079),0001193125-25-147079,
 General Mills,ai,2023,debt_ex_oplease,11304200000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -1252,6 +1257,7 @@ General Mills,ai,2023,total_assets,31469900000.0,xbrl,Assets (0001193125-25-1470
 General Mills,ai,2023,total_liabilities,21821400000.0,xbrl,Liabilities (0001193125-25-147079),0001193125-25-147079,
 General Mills,ai,2024,accum_depr,6813100000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001628280-26-046466),0001628280-26-046466,
 General Mills,ai,2024,capex,625300000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001628280-26-046466),0001628280-26-046466,
+General Mills,ai,2024,cip,598100000.0,xbrl,ConstructionInProgressGross (0001628280-26-046466),0001628280-26-046466,
 General Mills,ai,2024,current_assets,5275700000.0,xbrl,AssetsCurrent (0001628280-26-046466),0001628280-26-046466,
 General Mills,ai,2024,current_liabilities,7857300000.0,xbrl,LiabilitiesCurrent (0001628280-26-046466),0001628280-26-046466,
 General Mills,ai,2024,debt_ex_oplease,12673200000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -1273,6 +1279,7 @@ General Mills,ai,2024,total_assets,33071100000.0,xbrl,Assets (0001628280-26-0464
 General Mills,ai,2024,total_liabilities,23859900000.0,xbrl,Liabilities (0001628280-26-046466),0001628280-26-046466,
 General Mills,ai,2025,accum_depr,7068200000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001628280-26-046466),0001628280-26-046466,
 General Mills,ai,2025,capex,539900000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001628280-26-046466),0001628280-26-046466,
+General Mills,ai,2025,cip,487600000.0,xbrl,ConstructionInProgressGross (0001628280-26-046466),0001628280-26-046466,
 General Mills,ai,2025,current_assets,4618300000.0,xbrl,AssetsCurrent (0001628280-26-046466),0001628280-26-046466,
 General Mills,ai,2025,current_liabilities,6774100000.0,xbrl,LiabilitiesCurrent (0001628280-26-046466),0001628280-26-046466,
 General Mills,ai,2025,debt_ex_oplease,12416000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -1393,6 +1400,7 @@ Genuine Parts,ai,2025,total_assets,20795540000.0,xbrl,Assets (0000040987-26-0000
 Genuine Parts,ai,2025,total_liabilities,16372549000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Hershey,ai,2021,accum_depr,2814770000.0,xbrl,PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAccumulatedDepreciationAndAmortization (0000047111-23-000012),0000047111-23-000012,
 Hershey,ai,2021,capex,495877000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000047111-24-000009),0000047111-24-000009,
+Hershey,ai,2021,cip,294824000.0,xbrl,ConstructionInProgressGross (0000047111-23-000012),0000047111-23-000012,
 Hershey,ai,2021,current_assets,2246206000.0,xbrl,AssetsCurrent (0000047111-23-000012),0000047111-23-000012,
 Hershey,ai,2021,current_liabilities,2493313000.0,xbrl,LiabilitiesCurrent (0000047111-23-000012),0000047111-23-000012,
 Hershey,ai,2021,debt_ex_oplease,4086627000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -1415,6 +1423,7 @@ Hershey,ai,2021,total_assets,10412231000.0,xbrl,Assets (0000047111-23-000012),00
 Hershey,ai,2021,total_liabilities,7655002000.0,xbrl,Liabilities (0000047111-23-000012),0000047111-23-000012,
 Hershey,ai,2022,accum_depr,2939785000.0,xbrl,PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAccumulatedDepreciationAndAmortization (0000047111-24-000009),0000047111-24-000009,
 Hershey,ai,2022,capex,519481000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000047111-25-000014),0000047111-25-000014,
+Hershey,ai,2022,cip,416220000.0,xbrl,ConstructionInProgressGross (0000047111-24-000009),0000047111-24-000009,
 Hershey,ai,2022,current_assets,2620406000.0,xbrl,AssetsCurrent (0000047111-24-000009),0000047111-24-000009,
 Hershey,ai,2022,current_liabilities,3257154000.0,xbrl,LiabilitiesCurrent (0000047111-24-000009),0000047111-24-000009,
 Hershey,ai,2022,debt_ex_oplease,3343977000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -1437,6 +1446,7 @@ Hershey,ai,2022,total_assets,10948820000.0,xbrl,Assets (0000047111-24-000009),00
 Hershey,ai,2022,total_liabilities,7649276000.0,xbrl,Liabilities (0000047111-24-000009),0000047111-24-000009,
 Hershey,ai,2023,accum_depr,3139393000.0,xbrl,PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAccumulatedDepreciationAndAmortization (0000047111-25-000014),0000047111-25-000014,
 Hershey,ai,2023,capex,771109000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001628280-26-008586),0001628280-26-008586,
+Hershey,ai,2023,cip,644244000.0,xbrl,ConstructionInProgressGross (0000047111-25-000014),0000047111-25-000014,
 Hershey,ai,2023,current_assets,2912103000.0,xbrl,AssetsCurrent (0000047111-25-000014),0000047111-25-000014,
 Hershey,ai,2023,current_liabilities,3008352000.0,xbrl,LiabilitiesCurrent (0000047111-25-000014),0000047111-25-000014,
 Hershey,ai,2023,debt_ex_oplease,3789132000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -1459,6 +1469,7 @@ Hershey,ai,2023,total_assets,11902941000.0,xbrl,Assets (0000047111-25-000014),00
 Hershey,ai,2023,total_liabilities,7803855000.0,xbrl,Liabilities (0000047111-25-000014),0000047111-25-000014,
 Hershey,ai,2024,accum_depr,3353958000.0,xbrl,PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAccumulatedDepreciationAndAmortization (0001628280-26-008586),0001628280-26-008586,
 Hershey,ai,2024,capex,605942000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001628280-26-008586),0001628280-26-008586,
+Hershey,ai,2024,cip,478842000.0,xbrl,ConstructionInProgressGross (0001628280-26-008586),0001628280-26-008586,
 Hershey,ai,2024,current_assets,3759457000.0,xbrl,AssetsCurrent (0001628280-26-008586),0001628280-26-008586,
 Hershey,ai,2024,current_liabilities,3929495000.0,xbrl,LiabilitiesCurrent (0001628280-26-008586),0001628280-26-008586,
 Hershey,ai,2024,debt_ex_oplease,3190210000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -1481,6 +1492,7 @@ Hershey,ai,2024,total_assets,12946861000.0,xbrl,Assets (0001628280-26-008586),00
 Hershey,ai,2024,total_liabilities,8232207000.0,xbrl,Liabilities (0001628280-26-008586),0001628280-26-008586,
 Hershey,ai,2025,accum_depr,3613190000.0,xbrl,PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAccumulatedDepreciationAndAmortization (0001628280-26-008586),0001628280-26-008586,
 Hershey,ai,2025,capex,454622000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001628280-26-008586),0001628280-26-008586,
+Hershey,ai,2025,cip,324998000.0,xbrl,ConstructionInProgressGross (0001628280-26-008586),0001628280-26-008586,
 Hershey,ai,2025,current_assets,3588899000.0,xbrl,AssetsCurrent (0001628280-26-008586),0001628280-26-008586,
 Hershey,ai,2025,current_liabilities,3011896000.0,xbrl,LiabilitiesCurrent (0001628280-26-008586),0001628280-26-008586,
 Hershey,ai,2025,debt_ex_oplease,4681194000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -1598,6 +1610,7 @@ Intel,ai,2025,total_assets,211429000000.0,xbrl,Assets (0000050863-26-000011),000
 Intel,ai,2025,total_liabilities,97148000000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Intuit,ai,2021,accum_depr,1340000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000896878-22-000028),0000896878-22-000028,
 Intuit,ai,2021,capex,53000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000896878-23-000034),0000896878-23-000034,
+Intuit,ai,2021,cip,122000000.0,xbrl,ConstructionInProgressGross (0000896878-22-000028),0000896878-22-000028,
 Intuit,ai,2021,current_assets,5157000000.0,xbrl,AssetsCurrent (0000896878-22-000028),0000896878-22-000028,
 Intuit,ai,2021,current_liabilities,2655000000.0,xbrl,LiabilitiesCurrent (0000896878-22-000028),0000896878-22-000028,
 Intuit,ai,2021,debt_ex_oplease,2034000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -1619,6 +1632,7 @@ Intuit,ai,2021,total_assets,15516000000.0,xbrl,Assets (0000896878-22-000028),000
 Intuit,ai,2021,total_liabilities,5647000000.0,xbrl,Liabilities (0000896878-22-000028),0000896878-22-000028,
 Intuit,ai,2022,accum_depr,1438000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000896878-23-000034),0000896878-23-000034,
 Intuit,ai,2022,capex,157000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000896878-24-000039),0000896878-24-000039,
+Intuit,ai,2022,cip,283000000.0,xbrl,ConstructionInProgressGross (0000896878-23-000034),0000896878-23-000034,
 Intuit,ai,2022,current_assets,5047000000.0,xbrl,AssetsCurrent (0000896878-23-000034),0000896878-23-000034,
 Intuit,ai,2022,current_liabilities,3630000000.0,xbrl,LiabilitiesCurrent (0000896878-23-000034),0000896878-23-000034,
 Intuit,ai,2022,debt_ex_oplease,6415000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -1640,6 +1654,7 @@ Intuit,ai,2022,total_assets,27734000000.0,xbrl,Assets (0000896878-23-000034),000
 Intuit,ai,2022,total_liabilities,11293000000.0,xbrl,Liabilities (0000896878-23-000034),0000896878-23-000034,
 Intuit,ai,2023,accum_depr,1472000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000896878-24-000039),0000896878-24-000039,
 Intuit,ai,2023,capex,210000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000896878-25-000035),0000896878-25-000035,
+Intuit,ai,2023,cip,360000000.0,xbrl,ConstructionInProgressGross (0000896878-24-000039),0000896878-24-000039,
 Intuit,ai,2023,current_assets,5557000000.0,xbrl,AssetsCurrent (0000896878-24-000039),0000896878-24-000039,
 Intuit,ai,2023,current_liabilities,3790000000.0,xbrl,LiabilitiesCurrent (0000896878-24-000039),0000896878-24-000039,
 Intuit,ai,2023,debt_ex_oplease,6120000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -1661,6 +1676,7 @@ Intuit,ai,2023,total_assets,27780000000.0,xbrl,Assets (0000896878-24-000039),000
 Intuit,ai,2023,total_liabilities,10511000000.0,xbrl,Liabilities (0000896878-24-000039),0000896878-24-000039,
 Intuit,ai,2024,accum_depr,1363000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000896878-25-000035),0000896878-25-000035,
 Intuit,ai,2024,capex,191000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000896878-26-000037),0000896878-26-000037,
+Intuit,ai,2024,cip,17000000.0,xbrl,ConstructionInProgressGross (0000896878-25-000035),0000896878-25-000035,
 Intuit,ai,2024,current_assets,9678000000.0,xbrl,AssetsCurrent (0000896878-25-000035),0000896878-25-000035,
 Intuit,ai,2024,current_liabilities,7491000000.0,xbrl,LiabilitiesCurrent (0000896878-25-000035),0000896878-25-000035,
 Intuit,ai,2024,debt_ex_oplease,5539000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -1682,6 +1698,7 @@ Intuit,ai,2024,total_assets,32132000000.0,xbrl,Assets (0000896878-25-000035),000
 Intuit,ai,2024,total_liabilities,13696000000.0,xbrl,Liabilities (0000896878-25-000035),0000896878-25-000035,
 Intuit,ai,2025,accum_depr,1402000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000896878-26-000037),0000896878-26-000037,
 Intuit,ai,2025,capex,84000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000896878-26-000037),0000896878-26-000037,
+Intuit,ai,2025,cip,39000000.0,xbrl,ConstructionInProgressGross (0000896878-26-000037),0000896878-26-000037,
 Intuit,ai,2025,current_assets,14107000000.0,xbrl,AssetsCurrent (0000896878-26-000037),0000896878-26-000037,
 Intuit,ai,2025,current_liabilities,10370000000.0,xbrl,LiabilitiesCurrent (0000896878-26-000037),0000896878-26-000037,
 Intuit,ai,2025,debt_ex_oplease,5973000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -1793,6 +1810,7 @@ Johnson & Johnson,ai,2025,total_assets,199210000000.0,xbrl,Assets (0000200406-26
 Johnson & Johnson,ai,2025,total_liabilities,117666000000.0,xbrl,Liabilities (0000200406-26-000016),0000200406-26-000016,
 Kimberly-Clark,ai,2021,accum_depr,10431000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000055785-23-000012),0000055785-23-000012,
 Kimberly-Clark,ai,2021,capex,1007000000.0,xbrl,PaymentsToAcquireProductiveAssets (0000055785-24-000018),0000055785-24-000018,
+Kimberly-Clark,ai,2021,cip,760000000.0,xbrl,ConstructionInProgressGross (0000055785-23-000012),0000055785-23-000012,
 Kimberly-Clark,ai,2021,current_assets,5565000000.0,xbrl,AssetsCurrent (0000055785-23-000012),0000055785-23-000012,
 Kimberly-Clark,ai,2021,current_liabilities,6749000000.0,xbrl,LiabilitiesCurrent (0000055785-23-000012),0000055785-23-000012,
 Kimberly-Clark,ai,2021,debt_ex_oplease,8141000000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -1812,6 +1830,7 @@ Kimberly-Clark,ai,2021,total_assets,17837000000.0,xbrl,Assets (0000055785-24-000
 Kimberly-Clark,ai,2021,total_liabilities,17323000000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Kimberly-Clark,ai,2022,accum_depr,10664000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000055785-24-000018),0000055785-24-000018,
 Kimberly-Clark,ai,2022,capex,876000000.0,xbrl,PaymentsToAcquireProductiveAssets (0000055785-25-000013),0000055785-25-000013,
+Kimberly-Clark,ai,2022,cip,676000000.0,xbrl,ConstructionInProgressGross (0000055785-24-000018),0000055785-24-000018,
 Kimberly-Clark,ai,2022,current_assets,5729000000.0,xbrl,AssetsCurrent (0000055785-24-000018),0000055785-24-000018,
 Kimberly-Clark,ai,2022,current_liabilities,7334000000.0,xbrl,LiabilitiesCurrent (0000055785-24-000018),0000055785-24-000018,
 Kimberly-Clark,ai,2022,debt_ex_oplease,7578000000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -1831,6 +1850,7 @@ Kimberly-Clark,ai,2022,total_assets,17970000000.0,xbrl,Assets (0000055785-24-000
 Kimberly-Clark,ai,2022,total_liabilities,17423000000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Kimberly-Clark,ai,2023,accum_depr,11238000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000055785-25-000013),0000055785-25-000013,
 Kimberly-Clark,ai,2023,capex,766000000.0,xbrl,PaymentsToAcquireProductiveAssets (0001628280-26-007567),0001628280-26-007567,
+Kimberly-Clark,ai,2023,cip,803000000.0,xbrl,ConstructionInProgressGross (0000055785-25-000013),0000055785-25-000013,
 Kimberly-Clark,ai,2023,current_assets,5703000000.0,xbrl,AssetsCurrent (0000055785-25-000013),0000055785-25-000013,
 Kimberly-Clark,ai,2023,current_liabilities,6930000000.0,xbrl,LiabilitiesCurrent (0000055785-25-000013),0000055785-25-000013,
 Kimberly-Clark,ai,2023,debt_ex_oplease,7417000000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -1853,6 +1873,7 @@ Kimberly-Clark,ai,2023,total_assets,17344000000.0,xbrl,Assets (0000055785-25-000
 Kimberly-Clark,ai,2023,total_liabilities,16429000000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Kimberly-Clark,ai,2024,accum_depr,9418000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001628280-26-007567),0001628280-26-007567,
 Kimberly-Clark,ai,2024,capex,721000000.0,xbrl,PaymentsToAcquireProductiveAssets (0001628280-26-007567),0001628280-26-007567,
+Kimberly-Clark,ai,2024,cip,780000000.0,xbrl,ConstructionInProgressGross (0001628280-26-007567),0001628280-26-007567,
 Kimberly-Clark,ai,2024,current_assets,5580000000.0,xbrl,AssetsCurrent (0001628280-26-007567),0001628280-26-007567,
 Kimberly-Clark,ai,2024,current_liabilities,7004000000.0,xbrl,LiabilitiesCurrent (0001628280-26-007567),0001628280-26-007567,
 Kimberly-Clark,ai,2024,debt_ex_oplease,6854000000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -1875,6 +1896,7 @@ Kimberly-Clark,ai,2024,total_assets,16546000000.0,xbrl,Assets (0001628280-26-007
 Kimberly-Clark,ai,2024,total_liabilities,15706000000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Kimberly-Clark,ai,2025,accum_depr,9734000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001628280-26-007567),0001628280-26-007567,
 Kimberly-Clark,ai,2025,capex,1138000000.0,xbrl,PaymentsToAcquireProductiveAssets (0001628280-26-007567),0001628280-26-007567,
+Kimberly-Clark,ai,2025,cip,1201000000.0,xbrl,ConstructionInProgressGross (0001628280-26-007567),0001628280-26-007567,
 Kimberly-Clark,ai,2025,current_assets,5310000000.0,xbrl,AssetsCurrent (0001628280-26-007567),0001628280-26-007567,
 Kimberly-Clark,ai,2025,current_liabilities,7125000000.0,xbrl,LiabilitiesCurrent (0001628280-26-007567),0001628280-26-007567,
 Kimberly-Clark,ai,2025,debt_ex_oplease,6474000000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -2422,6 +2444,7 @@ NVIDIA,ai,2025,total_assets,206803000000.0,xbrl,Assets (0001045810-26-000021),00
 NVIDIA,ai,2025,total_liabilities,49510000000.0,xbrl,Liabilities (0001045810-26-000021),0001045810-26-000021,
 Oracle,ai,2021,accum_depr,9958000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000950170-23-028914),0000950170-23-028914,
 Oracle,ai,2021,capex,4511000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000950170-24-075605),0000950170-24-075605,
+Oracle,ai,2021,cip,512000000.0,xbrl,ConstructionInProgressGross (0000950170-23-028914),0000950170-23-028914,
 Oracle,ai,2021,current_assets,31633000000.0,xbrl,AssetsCurrent (0000950170-23-028914),0000950170-23-028914,
 Oracle,ai,2021,current_liabilities,19511000000.0,xbrl,LiabilitiesCurrent (0000950170-23-028914),0000950170-23-028914,
 Oracle,ai,2021,debt_ex_oplease,0.0,xbrl,lt_debt + finance lease liabilities,,
@@ -2443,6 +2466,7 @@ Oracle,ai,2021,total_assets,109297000000.0,xbrl,Assets (0000950170-23-028914),00
 Oracle,ai,2021,total_liabilities,115517000000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Oracle,ai,2022,accum_depr,11605000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000950170-24-075605),0000950170-24-075605,
 Oracle,ai,2022,capex,8695000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0000950170-25-087926),0000950170-25-087926,
+Oracle,ai,2022,cip,3846000000.0,xbrl,ConstructionInProgressGross (0000950170-24-075605),0000950170-24-075605,
 Oracle,ai,2022,current_assets,21004000000.0,xbrl,AssetsCurrent (0000950170-24-075605),0000950170-24-075605,
 Oracle,ai,2022,current_liabilities,23090000000.0,xbrl,LiabilitiesCurrent (0000950170-24-075605),0000950170-24-075605,
 Oracle,ai,2022,debt_ex_oplease,86420000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -2464,6 +2488,7 @@ Oracle,ai,2022,total_assets,134384000000.0,xbrl,Assets (0000950170-24-075605),00
 Oracle,ai,2022,total_liabilities,133311000000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Oracle,ai,2023,accum_depr,13282000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0000950170-25-087926),0000950170-25-087926,
 Oracle,ai,2023,capex,6866000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001193125-26-277521),0001193125-26-277521,
+Oracle,ai,2023,cip,5634000000.0,xbrl,ConstructionInProgressGross (0000950170-25-087926),0000950170-25-087926,
 Oracle,ai,2023,current_assets,22554000000.0,xbrl,AssetsCurrent (0000950170-25-087926),0000950170-25-087926,
 Oracle,ai,2023,current_liabilities,31544000000.0,xbrl,LiabilitiesCurrent (0000950170-25-087926),0000950170-25-087926,
 Oracle,ai,2023,debt_ex_oplease,76264000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -2485,6 +2510,7 @@ Oracle,ai,2023,total_assets,140976000000.0,xbrl,Assets (0000950170-25-087926),00
 Oracle,ai,2023,total_liabilities,132272000000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Oracle,ai,2024,accum_depr,16032000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001193125-26-277521),0001193125-26-277521,
 Oracle,ai,2024,capex,21215000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001193125-26-277521),0001193125-26-277521,
+Oracle,ai,2024,cip,16510000000.0,xbrl,ConstructionInProgressGross (0001193125-26-277521),0001193125-26-277521,
 Oracle,ai,2024,current_assets,24579000000.0,xbrl,AssetsCurrent (0001193125-26-277521),0001193125-26-277521,
 Oracle,ai,2024,current_liabilities,32643000000.0,xbrl,LiabilitiesCurrent (0001193125-26-277521),0001193125-26-277521,
 Oracle,ai,2024,debt_ex_oplease,87974000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -2507,6 +2533,7 @@ Oracle,ai,2024,total_assets,168361000000.0,xbrl,Assets (0001193125-26-277521),00
 Oracle,ai,2024,total_liabilities,147910000000.0,xbrl,LiabilitiesAndStockholdersEquity - equity,,
 Oracle,ai,2025,accum_depr,22694000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001193125-26-277521),0001193125-26-277521,
 Oracle,ai,2025,capex,55663000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001193125-26-277521),0001193125-26-277521,
+Oracle,ai,2025,cip,39973000000.0,xbrl,ConstructionInProgressGross (0001193125-26-277521),0001193125-26-277521,
 Oracle,ai,2025,current_assets,46567000000.0,xbrl,AssetsCurrent (0001193125-26-277521),0001193125-26-277521,
 Oracle,ai,2025,current_liabilities,41764000000.0,xbrl,LiabilitiesCurrent (0001193125-26-277521),0001193125-26-277521,
 Oracle,ai,2025,debt_ex_oplease,129423000000.0,xbrl,lt_debt + finance lease liabilities,,
@@ -3362,6 +3389,7 @@ Texas Instruments,ai,2025,total_assets,34585000000.0,xbrl,Assets (0000097476-26-
 Texas Instruments,ai,2025,total_liabilities,18312000000.0,xbrl,Liabilities (0000097476-26-000059),0000097476-26-000059,
 Vistra,ai,2021,accum_depr,4801000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001692819-23-000005),0001692819-23-000005,
 Vistra,ai,2021,capex,1033000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001692819-24-000012),0001692819-24-000012,
+Vistra,ai,2021,cip,486000000.0,xbrl,ConstructionInProgressGross (0001692819-23-000005),0001692819-23-000005,
 Vistra,ai,2021,current_assets,7883000000.0,xbrl,AssetsCurrent (0001692819-23-000005),0001692819-23-000005,
 Vistra,ai,2021,current_liabilities,5843000000.0,xbrl,LiabilitiesCurrent (0001692819-23-000005),0001692819-23-000005,
 Vistra,ai,2021,debt_ex_oplease,10477000000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -3384,6 +3412,7 @@ Vistra,ai,2021,total_assets,29683000000.0,xbrl,Assets (0001692819-23-000005),000
 Vistra,ai,2021,total_liabilities,21391000000.0,xbrl,Liabilities (0001692819-23-000005),0001692819-23-000005,
 Vistra,ai,2022,accum_depr,5753000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001692819-24-000012),0001692819-24-000012,
 Vistra,ai,2022,capex,1301000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001692819-25-000013),0001692819-25-000013,
+Vistra,ai,2022,cip,522000000.0,xbrl,ConstructionInProgressGross (0001692819-24-000012),0001692819-24-000012,
 Vistra,ai,2022,current_assets,11116000000.0,xbrl,AssetsCurrent (0001692819-24-000012),0001692819-24-000012,
 Vistra,ai,2022,current_liabilities,10337000000.0,xbrl,LiabilitiesCurrent (0001692819-24-000012),0001692819-24-000012,
 Vistra,ai,2022,debt_ex_oplease,11933000000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -3406,6 +3435,7 @@ Vistra,ai,2022,total_assets,32787000000.0,xbrl,Assets (0001692819-24-000012),000
 Vistra,ai,2022,total_liabilities,27869000000.0,xbrl,Liabilities (0001692819-24-000012),0001692819-24-000012,
 Vistra,ai,2023,accum_depr,6657000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001692819-25-000013),0001692819-25-000013,
 Vistra,ai,2023,capex,1676000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001692819-26-000006),0001692819-26-000006,
+Vistra,ai,2023,cip,522000000.0,xbrl,ConstructionInProgressGross (0001692819-24-000012),0001692819-24-000012,
 Vistra,ai,2023,current_assets,11637000000.0,xbrl,AssetsCurrent (0001692819-25-000013),0001692819-25-000013,
 Vistra,ai,2023,current_liabilities,9823000000.0,xbrl,LiabilitiesCurrent (0001692819-25-000013),0001692819-25-000013,
 Vistra,ai,2023,debt_ex_oplease,12116000000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -3428,6 +3458,7 @@ Vistra,ai,2023,total_assets,32966000000.0,xbrl,Assets (0001692819-25-000013),000
 Vistra,ai,2023,total_liabilities,27644000000.0,xbrl,Liabilities (0001692819-25-000013),0001692819-25-000013,
 Vistra,ai,2024,accum_depr,8020000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001692819-26-000006),0001692819-26-000006,
 Vistra,ai,2024,capex,2078000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001692819-26-000006),0001692819-26-000006,
+Vistra,ai,2024,cip,1060000000.0,xbrl,ConstructionInProgressGross (0001692819-26-000006),0001692819-26-000006,
 Vistra,ai,2024,current_assets,8119000000.0,xbrl,AssetsCurrent (0001692819-26-000006),0001692819-26-000006,
 Vistra,ai,2024,current_liabilities,8432000000.0,xbrl,LiabilitiesCurrent (0001692819-26-000006),0001692819-26-000006,
 Vistra,ai,2024,debt_ex_oplease,15418000000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -3450,6 +3481,7 @@ Vistra,ai,2024,total_assets,37770000000.0,xbrl,Assets (0001692819-26-000006),000
 Vistra,ai,2024,total_liabilities,32187000000.0,xbrl,Liabilities (0001692819-26-000006),0001692819-26-000006,
 Vistra,ai,2025,accum_depr,9273000000.0,xbrl,AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment (0001692819-26-000006),0001692819-26-000006,
 Vistra,ai,2025,capex,2752000000.0,xbrl,PaymentsToAcquirePropertyPlantAndEquipment (0001692819-26-000006),0001692819-26-000006,
+Vistra,ai,2025,cip,1917000000.0,xbrl,ConstructionInProgressGross (0001692819-26-000006),0001692819-26-000006,
 Vistra,ai,2025,current_assets,9179000000.0,xbrl,AssetsCurrent (0001692819-26-000006),0001692819-26-000006,
 Vistra,ai,2025,current_liabilities,11814000000.0,xbrl,LiabilitiesCurrent (0001692819-26-000006),0001692819-26-000006,
 Vistra,ai,2025,debt_ex_oplease,15842000000.0,xbrl,lt_debt + finance lease liabilities (finance leases inside lt_debt),finance leases inside lt_debt,
@@ -3679,6 +3711,7 @@ Workday,ai,2025,revenue,9552000000.0,xbrl,RevenueFromContractWithCustomerExcludi
 Workday,ai,2025,total_assets,18074000000.0,xbrl,Assets (0001327811-26-000014),0001327811-26-000014,
 Workday,ai,2025,total_liabilities,10269000000.0,xbrl,Liabilities (0001327811-26-000014),0001327811-26-000014,
 AES,past,1995,capex,171000000.0,text,cf:Property additions,0001005150-97-000210,1997-03-31
+AES,past,1995,cip,158000000.0,text,bs:Construction in progress,0001005150-97-000210,1997-03-31
 AES,past,1995,current_assets,446000000.0,text,bs:Total current assets,0001005150-97-000210,1997-03-31
 AES,past,1995,current_liabilities,228000000.0,text,bs:Total current liabilities,0001005150-97-000210,1997-03-31
 AES,past,1995,distressed_debt,0.0,text,bs:none on the balance sheet,0001005150-97-000210,1997-03-31
@@ -3696,6 +3729,7 @@ AES,past,1995,total_assets,2341000000.0,text,bs:unlabeled total (= liabilities +
 AES,past,1995,total_liabilities,1792000000.0,derived,total_assets - equity,,
 AES,past,1996,accum_depr,282000000.0,ex27,DEPRECIATION,0001005150-97-000210,1997-03-31
 AES,past,1996,capex,506000000.0,text,cf:Property additions,0001005150-97-000210,1997-03-31
+AES,past,1996,cip,574000000.0,text,bs:Construction in progress,0001005150-97-000210,1997-03-31
 AES,past,1996,current_assets,502000000.0,ex27,CURRENT-ASSETS,0001005150-97-000210,1997-03-31
 AES,past,1996,current_liabilities,382000000.0,ex27,CURRENT-LIABILITIES,0001005150-97-000210,1997-03-31
 AES,past,1996,distressed_debt,0.0,text,bs:none on the balance sheet,0001005150-97-000210,1997-03-31
@@ -3714,6 +3748,7 @@ AES,past,1996,total_assets,3622000000.0,ex27,TOTAL-ASSETS,0001005150-97-000210,1
 AES,past,1996,total_liabilities,2901000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0001005150-97-000210,1997-03-31
 AES,past,1997,accum_depr,373000000.0,ex27,DEPRECIATION,0001005150-98-000277,1998-03-31
 AES,past,1997,capex,511000000.0,text,cf:Property additions,0001005150-98-000277,1998-03-31
+AES,past,1997,cip,684000000.0,text,bs:Construction in progress,0001005150-98-000277,1998-03-31
 AES,past,1997,current_assets,1190000000.0,ex27,CURRENT-ASSETS,0001005150-98-000277,1998-03-31
 AES,past,1997,current_liabilities,1204000000.0,ex27,CURRENT-LIABILITIES,0001005150-98-000277,1998-03-31
 AES,past,1997,distressed_debt,0.0,text,bs:none on the balance sheet,0001005150-98-000277,1998-03-31
@@ -3733,6 +3768,7 @@ AES,past,1997,total_assets,8909000000.0,ex27,TOTAL-ASSETS,0001005150-98-000277,1
 AES,past,1997,total_liabilities,7428000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0001005150-98-000277,1998-03-31
 AES,past,1998,accum_depr,525000000.0,ex27,DEPRECIATION,0001005150-99-000212,1999-03-30
 AES,past,1998,capex,517000000.0,text,cf:Property additions,0000912057-00-014628,2000-03-30
+AES,past,1998,cip,634000000.0,text,bs:Construction in progress,0000912057-00-014628,2000-03-30
 AES,past,1998,current_assets,1254000000.0,ex27,CURRENT-ASSETS,0001005150-99-000212,1999-03-30
 AES,past,1998,current_liabilities,1976000000.0,ex27,CURRENT-LIABILITIES,0001005150-99-000212,1999-03-30
 AES,past,1998,distressed_debt,0.0,text,bs:none on the balance sheet,0000912057-00-014628,2000-03-30
@@ -3750,6 +3786,7 @@ AES,past,1998,total_assets,10781000000.0,ex27,TOTAL-ASSETS,0001005150-99-000212,
 AES,past,1998,total_liabilities,8987000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0001005150-99-000212,1999-03-30
 AES,past,1999,accum_depr,763000000.0,ex27,DEPRECIATION,0000912057-00-014628,2000-03-30
 AES,past,1999,capex,834000000.0,text,cf:Property additions,0000912057-00-014628,2000-03-30
+AES,past,1999,cip,1442000000.0,text,bs:Construction in progress,0000912057-00-014628,2000-03-30
 AES,past,1999,current_assets,2587000000.0,ex27,CURRENT-ASSETS,0000912057-00-014628,2000-03-30
 AES,past,1999,current_liabilities,2570000000.0,ex27,CURRENT-LIABILITIES,0000912057-00-014628,2000-03-30
 AES,past,1999,distressed_debt,0.0,text,bs:none on the balance sheet,0000912057-00-014628,2000-03-30
@@ -3768,6 +3805,7 @@ AES,past,1999,revenue,3253000000.0,ex27,TOTAL-REVENUES,0000912057-00-014628,2000
 AES,past,1999,total_assets,20880000000.0,ex27,TOTAL-ASSETS,0000912057-00-014628,2000-03-30
 AES,past,1999,total_liabilities,18243000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000912057-00-014628,2000-03-30
 AES,past,2000,capex,2150000000.0,text,cf:Property additions,0000912057-01-008514,2001-03-27
+AES,past,2000,cip,2790000000.0,text,bs:Construction in progress,0000912057-01-008514,2001-03-27
 AES,past,2000,current_assets,5573000000.0,text,bs:Total current assets,0000912057-01-008514,2001-03-27
 AES,past,2000,current_liabilities,4882000000.0,text,bs:Total current liabilities,0000912057-01-008514,2001-03-27
 AES,past,2000,distressed_debt,0.0,text,bs:none on the balance sheet,0000912057-01-008514,2001-03-27
@@ -3785,6 +3823,7 @@ AES,past,2000,revenue,6691000000.0,text,is:Revenues,0000912057-01-008514,2001-03
 AES,past,2000,total_assets,31033000000.0,text,bs:unlabeled total (= liabilities + equity),0000912057-01-008514,2001-03-27
 AES,past,2000,total_liabilities,26222000000.0,derived,total_assets - equity,,
 AES,past,2001,capex,3173000000.0,text,cf:Property additions,0000912057-02-011424,2002-03-25
+AES,past,2001,cip,4743000000.0,text,bs:Construction in progress,0000912057-02-011424,2002-03-25
 AES,past,2001,current_assets,4653000000.0,text,bs:Total current assets,0000912057-02-011424,2002-03-25
 AES,past,2001,current_liabilities,5041000000.0,text,bs:Total current liabilities,0000912057-02-011424,2002-03-25
 AES,past,2001,distressed_debt,0.0,text,bs:none on the balance sheet,0000912057-02-011424,2002-03-25
@@ -3802,6 +3841,7 @@ AES,past,2001,revenue,9327000000.0,text,is:Revenues,0000912057-02-011424,2002-03
 AES,past,2001,total_assets,36736000000.0,text,bs:unlabeled total (= liabilities + equity),0000912057-02-011424,2002-03-25
 AES,past,2001,total_liabilities,31197000000.0,derived,total_assets - equity,,
 AES,past,2002,capex,2116000000.0,text,cf:Property additions,0001047469-03-010240,2003-03-26
+AES,past,2002,cip,3222000000.0,text,bs:Construction in progress,0001047469-03-010240,2003-03-26
 AES,past,2002,current_assets,4349000000.0,text,bs:Total current assets,0001047469-03-010240,2003-03-26
 AES,past,2002,current_liabilities,6511000000.0,text,bs:Total current liabilities,0001047469-03-010240,2003-03-26
 AES,past,2002,distressed_debt,0.0,text,bs:none on the balance sheet,0001047469-03-010240,2003-03-26
@@ -3821,6 +3861,7 @@ AES,past,2002,total_assets,33776000000.0,text,bs:unlabeled total (= liabilities 
 AES,past,2002,total_liabilities,34117000000.0,derived,total_assets - equity,,
 AMD,past,1995,accum_depr,1294881000.0,ex27,DEPRECIATION,0000898430-96-000902,1996-03-21
 AMD,past,1995,capex,625900000.0,text,"cf:Purchase of property, plant, and equipment",0001012870-97-000533,1997-03-20
+AMD,past,1995,cip,180742000.0,text,bs:Construction in progress,0000898430-96-000902,1996-03-21
 AMD,past,1995,current_assets,1096768000.0,ex27,CURRENT-ASSETS,0000898430-96-000902,1996-03-21
 AMD,past,1995,current_liabilities,621736000.0,ex27,CURRENT-LIABILITIES,0000898430-96-000902,1996-03-21
 AMD,past,1995,distressed_debt,0.0,text,bs:none on the balance sheet,0000898430-96-000902,1996-03-21
@@ -3839,6 +3880,7 @@ AMD,past,1995,total_assets,3031268000.0,ex27,TOTAL-ASSETS,0000898430-96-000902,1
 AMD,past,1995,total_liabilities,931140000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000898430-96-000902,1996-03-21
 AMD,past,1996,accum_depr,1539366000.0,ex27,DEPRECIATION,0001012870-97-000533,1997-03-20
 AMD,past,1996,capex,485018000.0,text,"cf:Purchase of property, plant, and equipment",0001012870-97-000533,1997-03-20
+AMD,past,1996,cip,392143000.0,text,bs:Construction in progress,0001012870-97-000533,1997-03-20
 AMD,past,1996,current_assets,1029077000.0,ex27,CURRENT-ASSETS,0001012870-97-000533,1997-03-20
 AMD,past,1996,current_liabilities,583473000.0,ex27,CURRENT-LIABILITIES,0001012870-97-000533,1997-03-20
 AMD,past,1996,distressed_debt,0.0,text,bs:none on the balance sheet,0001012870-97-000533,1997-03-20
@@ -3858,6 +3900,7 @@ AMD,past,1996,total_assets,3145283000.0,ex27,TOTAL-ASSETS,0001012870-97-000533,1
 AMD,past,1996,total_liabilities,1123405000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0001012870-97-000533,1997-03-20
 AMD,past,1997,accum_depr,1808362000.0,ex27,DEPRECIATION,0001012870-98-000595,1998-03-03
 AMD,past,1997,capex,685100000.0,text,"cf:Purchase of property, plant and equipment",0001012870-98-000595,1998-03-03
+AMD,past,1997,cip,461452000.0,text,bs:Construction in progress,0001012870-98-000595,1998-03-03
 AMD,past,1997,current_assets,1175267000.0,ex27,CURRENT-ASSETS,0001012870-98-000595,1998-03-03
 AMD,past,1997,current_liabilities,726770000.0,ex27,CURRENT-LIABILITIES,0001012870-98-000595,1998-03-03
 AMD,past,1997,distressed_debt,0.0,text,bs:none on the balance sheet,0001012870-98-000595,1998-03-03
@@ -3877,6 +3920,7 @@ AMD,past,1997,total_assets,3515271000.0,ex27,TOTAL-ASSETS,0001012870-98-000595,1
 AMD,past,1997,total_liabilities,1485728000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0001012870-98-000595,1998-03-03
 AMD,past,1998,accum_depr,2111894000.0,ex27,DEPRECIATION,0001012870-99-000892,1999-03-29
 AMD,past,1998,capex,996170000.0,text,"cf:Purchase of property, plant and equipment",0001012870-99-000892,1999-03-29
+AMD,past,1998,cip,744466000.0,text,bs:Construction in progress,0001012870-00-001494,2000-03-21
 AMD,past,1998,current_assets,1562027000.0,ex27,CURRENT-ASSETS,0001012870-99-000892,1999-03-29
 AMD,past,1998,current_liabilities,840719000.0,ex27,CURRENT-LIABILITIES,0001012870-99-000892,1999-03-29
 AMD,past,1998,distressed_debt,0.0,text,bs:none on the balance sheet,0001012870-99-000892,1999-03-29
@@ -3896,6 +3940,7 @@ AMD,past,1998,total_assets,4252968000.0,ex27,TOTAL-ASSETS,0001012870-99-000892,1
 AMD,past,1998,total_liabilities,2247919000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0001012870-99-000892,1999-03-29
 AMD,past,1999,accum_depr,2415066000.0,ex27,DEPRECIATION,0001012870-00-001494,2000-03-21
 AMD,past,1999,capex,619772000.0,text,"cf:Purchase of property, plant and equipment",0001012870-00-001494,2000-03-21
+AMD,past,1999,cip,863403000.0,text,bs:Construction in progress,0001012870-00-001494,2000-03-21
 AMD,past,1999,current_assets,1409878000.0,ex27,CURRENT-ASSETS,0001012870-00-001494,2000-03-21
 AMD,past,1999,current_liabilities,910652000.0,ex27,CURRENT-LIABILITIES,0001012870-00-001494,2000-03-21
 AMD,past,1999,distressed_debt,0.0,text,bs:none on the balance sheet,0001012870-00-001494,2000-03-21
@@ -3914,6 +3959,7 @@ AMD,past,1999,revenue,2857604000.0,ex27,TOTAL-REVENUES,0001012870-00-001494,2000
 AMD,past,1999,total_assets,4377698000.0,ex27,TOTAL-ASSETS,0001012870-00-001494,2000-03-21
 AMD,past,1999,total_liabilities,2398425000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0001012870-00-001494,2000-03-21
 AMD,past,2000,capex,805474000.0,text,"cf:Purchases of property, plant and equipment",0001012870-01-001228,2001-03-20
+AMD,past,2000,cip,445269000.0,text,bs:Construction in progress,0001012870-01-001228,2001-03-20
 AMD,past,2000,current_assets,2657689000.0,text,bs:Total current assets,0001012870-01-001228,2001-03-20
 AMD,past,2000,current_liabilities,1224109000.0,text,bs:Total current liabilities,0001012870-01-001228,2001-03-20
 AMD,past,2000,distressed_debt,0.0,text,bs:none on the balance sheet,0001012870-01-001228,2001-03-20
@@ -3932,6 +3978,7 @@ AMD,past,2000,revenue,4644187000.0,text,is:Net sales,0001012870-01-001228,2001-0
 AMD,past,2000,total_assets,5767735000.0,text,bs:unlabeled total (= liabilities + equity),0001012870-01-001228,2001-03-20
 AMD,past,2000,total_liabilities,2596068000.0,derived,total_assets - equity,,
 AMD,past,2001,capex,678865000.0,text,"cf:Purchases of property, plant and equipment",0001012870-02-001071,2002-03-07
+AMD,past,2001,cip,469191000.0,text,bs:Construction in progress,0001012870-02-001071,2002-03-07
 AMD,past,2001,current_assets,2353109000.0,text,bs:Total current assets,0001012870-02-001071,2002-03-07
 AMD,past,2001,current_liabilities,1313937000.0,text,bs:Total current liabilities,0001012870-02-001071,2002-03-07
 AMD,past,2001,distressed_debt,0.0,text,bs:none on the balance sheet,0001012870-02-001071,2002-03-07
@@ -3950,6 +3997,7 @@ AMD,past,2001,revenue,3891754000.0,text,is:Net sales,0001012870-02-001071,2002-0
 AMD,past,2001,total_assets,5647242000.0,text,bs:unlabeled total (= liabilities + equity),0001012870-02-001071,2002-03-07
 AMD,past,2001,total_liabilities,2092187000.0,derived,total_assets - equity,,
 AMD,past,2002,capex,705147000.0,text,"cf:Purchases of property, plant and equipment",0001012870-03-001181,2003-03-14
+AMD,past,2002,cip,355746000.0,text,bs:Construction in progress,0001012870-03-001181,2003-03-14
 AMD,past,2002,current_assets,2019678000.0,text,bs:Total current assets,0001012870-03-001181,2003-03-14
 AMD,past,2002,current_liabilities,1372079000.0,text,bs:Total current liabilities,0001012870-03-001181,2003-03-14
 AMD,past,2002,distressed_debt,0.0,text,bs:none on the balance sheet,0001012870-03-001181,2003-03-14
@@ -4080,6 +4128,7 @@ Allegheny Energy,past,1997,total_assets,6654091000.0,ex27,TOTAL-ASSETS,000000367
 Allegheny Energy,past,1997,total_liabilities,4227107000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000003673-98-000028,1998-03-23
 Allegheny Energy,past,1998,accum_depr,3395603000.0,ex27,DEPRECIATION,0000003673-99-000017,1999-03-29
 Allegheny Energy,past,1998,capex,227809000.0,text,cf:Utility construction expenditures (less allowance for other ,0000003673-99-000017,1999-03-29
+Allegheny Energy,past,1998,cip,166330000.0,text,bs:Construction work in progress,0000003673-00-000027,2000-03-29
 Allegheny Energy,past,1998,current_assets,555083000.0,ex27,CURRENT-ASSETS,0000003673-99-000017,1999-03-29
 Allegheny Energy,past,1998,current_liabilities,695212000.0,ex27,CURRENT-LIABILITIES,0000003673-99-000017,1999-03-29
 Allegheny Energy,past,1998,distressed_debt,0.0,text,bs:none on the balance sheet,0000003673-99-000017,1999-03-29
@@ -4097,6 +4146,7 @@ Allegheny Energy,past,1998,total_assets,6747793000.0,ex27,TOTAL-ASSETS,000000367
 Allegheny Energy,past,1998,total_liabilities,4543818000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000003673-99-000017,1999-03-29
 Allegheny Energy,past,1999,accum_depr,3632568000.0,ex27,DEPRECIATION,0000003673-00-000027,2000-03-29
 Allegheny Energy,past,1999,capex,264365000.0,text,cf:Utility construction expenditures (less allowance for other ,0000003673-00-000027,2000-03-29
+Allegheny Energy,past,1999,cip,231763000.0,text,bs:Construction work in progress,0000003673-00-000027,2000-03-29
 Allegheny Energy,past,1999,current_assets,709310000.0,ex27,CURRENT-ASSETS,0000003673-00-000027,2000-03-29
 Allegheny Energy,past,1999,current_liabilities,1308535000.0,ex27,CURRENT-LIABILITIES,0000003673-00-000027,2000-03-29
 Allegheny Energy,past,1999,distressed_debt,0.0,text,bs:none on the balance sheet,0000003673-00-000027,2000-03-29
@@ -4121,6 +4171,7 @@ Amkor,past,1996,operating_income,71368000.0,text,is:OPERATING INCOME,0000891618-
 Amkor,past,1996,pretax_income,43012000.0,text,"is:INCOME BEFORE INCOME TAXES, EQUITY IN LOSS OF ASI AND MINORI",0000891618-99-001295,1999-03-31
 Amkor,past,1996,revenue,1171001000.0,text,is:NET REVENUES,0000891618-99-001295,1999-03-31
 Amkor,past,1997,capex,178990000.0,text,"cf:Purchases of property, plant and equipment, including purcha",0000891618-99-001295,1999-03-31
+Amkor,past,1997,cip,31964000.0,text,note:construction in progress (net ties to balance sheet),0000891618-99-001295,1999-03-31
 Amkor,past,1997,current_assets,358422000.0,text,bs:Total current assets,0000891618-99-001295,1999-03-31
 Amkor,past,1997,current_liabilities,396641000.0,text,bs:Total current liabilities,0000891618-99-001295,1999-03-31
 Amkor,past,1997,distressed_debt,0.0,text,bs:none on the balance sheet,0000891618-99-001295,1999-03-31
@@ -4139,6 +4190,7 @@ Amkor,past,1997,total_assets,855592000.0,text,bs:Total assets,0000891618-99-0012
 Amkor,past,1997,total_liabilities,764717000.0,derived,total_assets - equity,,
 Amkor,past,1998,accum_depr,311585000.0,ex27,DEPRECIATION,0000891618-99-001295,1999-03-31
 Amkor,past,1998,capex,107889000.0,text,"cf:Purchases of property, plant and equipment, including purcha",0000891618-99-001295,1999-03-31
+Amkor,past,1998,cip,8282000.0,text,note:construction in progress (net ties to balance sheet),0000891618-99-001295,1999-03-31
 Amkor,past,1998,current_assets,472035000.0,ex27,CURRENT-ASSETS,0000891618-99-001295,1999-03-31
 Amkor,past,1998,current_liabilities,280652000.0,ex27,CURRENT-LIABILITIES,0000891618-99-001295,1999-03-31
 Amkor,past,1998,distressed_debt,0.0,text,bs:none on the balance sheet,0000891618-99-001295,1999-03-31
@@ -4158,6 +4210,7 @@ Amkor,past,1998,total_assets,1003597000.0,ex27,TOTAL-ASSETS,0000891618-99-001295
 Amkor,past,1998,total_liabilities,513236000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000891618-99-001295,1999-03-31
 Amkor,past,1999,accum_depr,464974000.0,ex27,DEPRECIATION,0000893220-00-000375,2000-03-30
 Amkor,past,1999,capex,242390000.0,text,"cf:Purchases of property, plant and equipment",0000893220-00-000375,2000-03-30
+Amkor,past,1999,cip,47393000.0,text,note:construction in progress (net ties to balance sheet),0000893220-00-000375,2000-03-30
 Amkor,past,1999,current_assets,507250000.0,ex27,CURRENT-ASSETS,0000893220-00-000375,2000-03-30
 Amkor,past,1999,current_liabilities,312898000.0,ex27,CURRENT-LIABILITIES,0000893220-00-000375,2000-03-30
 Amkor,past,1999,distressed_debt,0.0,text,bs:none on the balance sheet,0000893220-00-000375,2000-03-30
@@ -4176,6 +4229,7 @@ Amkor,past,1999,revenue,1909972000.0,ex27,TOTAL-REVENUES,0000893220-00-000375,20
 Amkor,past,1999,total_assets,1755089000.0,ex27,TOTAL-ASSETS,0000893220-00-000375,2000-03-30
 Amkor,past,1999,total_liabilities,1017348000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000893220-00-000375,2000-03-30
 Amkor,past,2000,capex,480074000.0,text,"cf:Purchases of property, plant and equipment",0000893220-01-000419,2001-04-02
+Amkor,past,2000,cip,70753000.0,text,note:construction in progress (net ties to balance sheet),0000893220-01-000419,2001-04-02
 Amkor,past,2000,current_assets,549017000.0,text,bs:Total current assets,0000893220-01-000419,2001-04-02
 Amkor,past,2000,current_liabilities,446431000.0,text,bs:Total current liabilities,0000893220-01-000419,2001-04-02
 Amkor,past,2000,distressed_debt,0.0,text,bs:none on the balance sheet,0000893220-01-000419,2001-04-02
@@ -4194,6 +4248,7 @@ Amkor,past,2000,revenue,2387294000.0,text,is:NET REVENUES,0000893220-01-000419,2
 Amkor,past,2000,total_assets,3393284000.0,text,bs:Total assets,0000893220-01-000419,2001-04-02
 Amkor,past,2000,total_liabilities,2078450000.0,text,bs:Total liabilities,0000893220-01-000419,2001-04-02
 Amkor,past,2001,capex,158700000.0,text,"cf:Purchases of property, plant and equipment",0000893220-02-000409,2002-04-01
+Amkor,past,2001,cip,63782000.0,text,note:construction in progress (net ties to balance sheet),0000893220-02-000409,2002-04-01
 Amkor,past,2001,current_assets,532190000.0,text,bs:Total current assets,0000893220-02-000409,2002-04-01
 Amkor,past,2001,current_liabilities,371334000.0,text,bs:Total current liabilities,0000893220-02-000409,2002-04-01
 Amkor,past,2001,distressed_debt,0.0,text,bs:none on the balance sheet,0000893220-02-000409,2002-04-01
@@ -4212,6 +4267,7 @@ Amkor,past,2001,revenue,1517862000.0,text,is:Net revenues,0000893220-02-000409,2
 Amkor,past,2001,total_assets,3223318000.0,text,bs:Total assets,0000893220-02-000409,2002-04-01
 Amkor,past,2001,total_liabilities,2206864000.0,text,bs:Total liabilities,0000893220-02-000409,2002-04-01
 Amkor,past,2002,capex,95104000.0,text,"cf:Purchases of property, plant and equipment",0000893220-03-000476,2003-03-27
+Amkor,past,2002,cip,1829000.0,text,note:construction in progress (net ties to balance sheet),0000893220-03-000476,2003-03-27
 Amkor,past,2002,current_assets,697644000.0,text,bs:Total current assets,0000893220-03-000476,2003-03-27
 Amkor,past,2002,current_liabilities,511121000.0,text,bs:Total current liabilities,0000893220-03-000476,2003-03-27
 Amkor,past,2002,distressed_debt,0.0,text,bs:none on the balance sheet,0000893220-03-000476,2003-03-27
@@ -4367,6 +4423,7 @@ Aquila,past,2002,retained_earnings,-1711500000.0,text,bs:equity statement: retai
 Aquila,past,2002,total_assets,9259200000.0,text,bs:Total Assets,0001047469-03-013308,2003-04-15
 Aquila,past,2002,total_liabilities,7651300000.0,derived,total_assets - equity,,
 Atmel,past,1995,capex,229097000.0,text,cf:Acquisition of fixed assets,0000950005-97-000340,1997-03-27
+Atmel,past,1995,cip,101840000.0,text,note:construction in progress (net ties to balance sheet),0000950005-97-000340,1997-03-27
 Atmel,past,1995,current_assets,366062000.0,text,bs:Total current assets,0000950005-97-000340,1997-03-27
 Atmel,past,1995,current_liabilities,233465000.0,text,bs:Total current liabilities,0000950005-97-000340,1997-03-27
 Atmel,past,1995,distressed_debt,0.0,text,bs:none on the balance sheet,0000950005-97-000340,1997-03-27
@@ -4384,6 +4441,7 @@ Atmel,past,1995,revenue,634241000.0,text,is:Net revenues,0000950005-97-000340,19
 Atmel,past,1995,total_assets,919621000.0,text,bs:Total assets,0000950005-97-000340,1997-03-27
 Atmel,past,1995,total_liabilities,330853000.0,text,bs:Total liabilities,0000950005-97-000340,1997-03-27
 Atmel,past,1996,capex,511019000.0,text,cf:Acquisition of fixed assets,0000950005-97-000340,1997-03-27
+Atmel,past,1996,cip,72103000.0,text,note:construction in progress (net ties to balance sheet),0000950005-97-000340,1997-03-27
 Atmel,past,1996,current_assets,460023000.0,text,bs:Total current assets,0000950005-97-000340,1997-03-27
 Atmel,past,1996,current_liabilities,336402000.0,text,bs:Total current liabilities,0000950005-97-000340,1997-03-27
 Atmel,past,1996,distressed_debt,0.0,text,bs:none on the balance sheet,0000950005-97-000340,1997-03-27
@@ -4402,6 +4460,7 @@ Atmel,past,1996,total_assets,1455914000.0,text,bs:Total assets,0000950005-97-000
 Atmel,past,1996,total_liabilities,637913000.0,text,bs:Total liabilities,0000950005-97-000340,1997-03-27
 Atmel,past,1997,accum_depr,0.0,ex27,DEPRECIATION,0000891618-98-001412,1998-03-30
 Atmel,past,1997,capex,312066000.0,text,cf:Acquisition of fixed assets,0000891618-98-001412,1998-03-30
+Atmel,past,1997,cip,24688000.0,text,note:construction in progress (net ties to balance sheet),0000891618-98-001412,1998-03-30
 Atmel,past,1997,current_assets,698217000.0,ex27,CURRENT-ASSETS,0000891618-98-001412,1998-03-30
 Atmel,past,1997,current_liabilities,383669000.0,ex27,CURRENT-LIABILITIES,0000891618-98-001412,1998-03-30
 Atmel,past,1997,distressed_debt,0.0,text,bs:none on the balance sheet,0000891618-98-001412,1998-03-30
@@ -4420,6 +4479,7 @@ Atmel,past,1997,total_assets,1822040000.0,ex27,TOTAL-ASSETS,0000891618-98-001412
 Atmel,past,1997,total_liabilities,1035606000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000891618-98-001412,1998-03-30
 Atmel,past,1998,accum_depr,444765000.0,ex27,DEPRECIATION,0000891618-99-001059,1999-03-23
 Atmel,past,1998,capex,187728000.0,text,cf:Acquisition of fixed assets,0000891618-99-001059,1999-03-23
+Atmel,past,1998,cip,20902000.0,text,note:construction in progress (net ties to balance sheet),0000891618-99-001059,1999-03-23
 Atmel,past,1998,current_assets,891391000.0,ex27,CURRENT-ASSETS,0000891618-99-001059,1999-03-23
 Atmel,past,1998,current_liabilities,399219000.0,ex27,CURRENT-LIABILITIES,0000891618-99-001059,1999-03-23
 Atmel,past,1998,distressed_debt,0.0,text,bs:none on the balance sheet,0000891618-99-001059,1999-03-23
@@ -4438,6 +4498,7 @@ Atmel,past,1998,total_assets,1962737000.0,ex27,TOTAL-ASSETS,0000891618-99-001059
 Atmel,past,1998,total_liabilities,1230542000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000891618-99-001059,1999-03-23
 Atmel,past,1999,accum_depr,603995000.0,ex27,DEPRECIATION,0000891618-00-001469,2000-03-15
 Atmel,past,1999,capex,171820000.0,text,cf:Acquisition of fixed assets,0000891618-00-001469,2000-03-15
+Atmel,past,1999,cip,63431000.0,text,note:construction in progress (net ties to balance sheet),0000891618-00-001469,2000-03-15
 Atmel,past,1999,current_assets,1039308000.0,ex27,CURRENT-ASSETS,0000891618-00-001469,2000-03-15
 Atmel,past,1999,current_liabilities,489748000.0,ex27,CURRENT-LIABILITIES,0000891618-00-001469,2000-03-15
 Atmel,past,1999,distressed_debt,0.0,text,bs:none on the balance sheet,0000891618-00-001469,2000-03-15
@@ -4455,6 +4516,7 @@ Atmel,past,1999,revenue,1330161000.0,ex27,TOTAL-REVENUES,0000891618-00-001469,20
 Atmel,past,1999,total_assets,2014910000.0,ex27,TOTAL-ASSETS,0000891618-00-001469,2000-03-15
 Atmel,past,1999,total_liabilities,1213431000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000891618-00-001469,2000-03-15
 Atmel,past,2000,capex,961401000.0,text,cf:Acquisition of fixed assets,0000891618-01-000233,2001-03-14
+Atmel,past,2000,cip,643618000.0,text,note:construction in progress (net ties to balance sheet),0000891618-01-000233,2001-03-14
 Atmel,past,2000,current_assets,1792194000.0,text,bs:TOTAL CURRENT ASSETS,0000891618-01-000233,2001-03-14
 Atmel,past,2000,current_liabilities,1189371000.0,text,bs:TOTAL CURRENT LIABILITIES,0000891618-01-000233,2001-03-14
 Atmel,past,2000,distressed_debt,0.0,text,bs:none on the balance sheet,0000891618-01-000233,2001-03-14
@@ -4472,6 +4534,7 @@ Atmel,past,2000,revenue,2012672000.0,text,is:NET REVENUES,0000891618-01-000233,2
 Atmel,past,2000,total_assets,3824887000.0,text,bs:TOTAL ASSETS,0000891618-01-000233,2001-03-14
 Atmel,past,2000,total_liabilities,1930030000.0,text,bs:TOTAL LIABILITIES,0000891618-01-000233,2001-03-14
 Atmel,past,2001,capex,818181000.0,text,cf:Acquisition of fixed assets,0000891618-02-001255,2002-03-18
+Atmel,past,2001,cip,786483000.0,text,note:construction in progress (net ties to balance sheet),0000891618-02-001255,2002-03-18
 Atmel,past,2001,current_assets,1189123000.0,text,bs:Total current assets,0000891618-02-001255,2002-03-18
 Atmel,past,2001,current_liabilities,734753000.0,text,bs:Total current liabilities,0000891618-02-001255,2002-03-18
 Atmel,past,2001,distressed_debt,0.0,text,bs:none on the balance sheet,0000891618-02-001255,2002-03-18
@@ -4489,6 +4552,7 @@ Atmel,past,2001,revenue,1472268000.0,text,is:Net revenues,0000891618-02-001255,2
 Atmel,past,2001,total_assets,3024197000.0,text,bs:Total assets,0000891618-02-001255,2002-03-18
 Atmel,past,2001,total_liabilities,1537670000.0,text,bs:Total liabilities,0000891618-02-001255,2002-03-18
 Atmel,past,2002,capex,104208000.0,text,cf:Acquisition of fixed assets,0000891618-03-001385,2003-03-24
+Atmel,past,2002,cip,29998000.0,text,note:construction in progress (net ties to balance sheet),0000891618-03-001385,2003-03-24
 Atmel,past,2002,current_assets,1024725000.0,text,bs:Total current assets,0000891618-03-001385,2003-03-24
 Atmel,past,2002,current_liabilities,707447000.0,text,bs:Total current liabilities,0000891618-03-001385,2003-03-24
 Atmel,past,2002,distressed_debt,0.0,text,bs:none on the balance sheet,0000891618-03-001385,2003-03-24
@@ -4655,6 +4719,7 @@ Broadwing,past,2002,retained_earnings,-4885600000.0,text,bs:Accumulated deficit,
 Broadwing,past,2002,total_assets,1467600000.0,text,bs:Total assets,0001104659-03-005395,2003-03-31
 Broadwing,past,2002,total_liabilities,3572000000.0,text,bs:Total liabilities,0001104659-03-005395,2003-03-31
 Calpine,past,1995,capex,17434000.0,text,"cf:Acquisition of property, plant and equipment",0000891618-97-001499,1997-03-31
+Calpine,past,1995,cip,10230000.0,text,note:construction in progress (net ties to balance sheet),0000891618-97-001499,1997-03-31
 Calpine,past,1995,current_assets,56230000.0,text,bs:Total current assets,0000891618-97-001499,1997-03-31
 Calpine,past,1995,current_liabilities,105257000.0,text,bs:Total current liabilities,0000891618-97-001499,1997-03-31
 Calpine,past,1995,distressed_debt,0.0,text,bs:none on the balance sheet,0000891618-97-001499,1997-03-31
@@ -4673,6 +4738,7 @@ Calpine,past,1995,total_assets,554531000.0,text,bs:Total assets,0000891618-97-00
 Calpine,past,1995,total_liabilities,529304000.0,text,bs:Total liabilities,0000891618-97-001499,1997-03-31
 Calpine,past,1996,accum_depr,100674000.0,ex27,DEPRECIATION,0000891618-97-001499,1997-03-31
 Calpine,past,1996,capex,24057000.0,text,"cf:Acquisition of property, plant and equipment",0000891618-97-001499,1997-03-31
+Calpine,past,1996,cip,18155000.0,text,note:construction in progress (net ties to balance sheet),0000891618-97-001499,1997-03-31
 Calpine,past,1996,current_assets,171187000.0,ex27,CURRENT-ASSETS,0000891618-97-001499,1997-03-31
 Calpine,past,1996,current_liabilities,74969000.0,ex27,CURRENT-LIABILITIES,0000891618-97-001499,1997-03-31
 Calpine,past,1996,distressed_debt,0.0,text,bs:none on the balance sheet,0000891618-97-001499,1997-03-31
@@ -4692,6 +4758,7 @@ Calpine,past,1996,total_assets,1030215000.0,ex27,TOTAL-ASSETS,0000891618-97-0014
 Calpine,past,1996,total_liabilities,827088000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000891618-97-001499,1997-03-31
 Calpine,past,1997,accum_depr,148390000.0,ex27,DEPRECIATION,0000891618-98-001078,1998-03-11
 Calpine,past,1997,capex,107094000.0,text,"cf:Acquisition of property, plant and equipment",0000891618-98-001078,1998-03-11
+Calpine,past,1997,cip,103601000.0,text,note:construction in progress (net ties to balance sheet),0000891618-98-001078,1998-03-11
 Calpine,past,1997,current_assets,166578000.0,ex27,CURRENT-ASSETS,0000891618-98-001078,1998-03-11
 Calpine,past,1997,current_liabilities,178586000.0,ex27,CURRENT-LIABILITIES,0000891618-98-001078,1998-03-11
 Calpine,past,1997,distressed_debt,0.0,text,bs:none on the balance sheet,0000891618-98-001078,1998-03-11
@@ -4711,6 +4778,7 @@ Calpine,past,1997,total_assets,1380956000.0,ex27,TOTAL-ASSETS,0000891618-98-0010
 Calpine,past,1997,total_liabilities,1141000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000891618-98-001078,1998-03-11
 Calpine,past,1998,accum_depr,203984000.0,text,note:net + accumulated depreciation (land and construction below subtotal),0000891618-99-000688,1999-02-18
 Calpine,past,1998,capex,98220000.0,text,"cf:Acquisition of property, plant and equipment",0000891618-99-000688,1999-02-18
+Calpine,past,1998,cip,43220000.0,text,note:construction in progress (net ties to balance sheet),0000891618-99-000688,1999-02-18
 Calpine,past,1998,current_assets,209503000.0,ex27,CURRENT-ASSETS,0000891618-99-000688,1999-02-18
 Calpine,past,1998,current_liabilities,122579000.0,ex27,CURRENT-LIABILITIES,0000891618-99-000688,1999-02-18
 Calpine,past,1998,distressed_debt,0.0,text,bs:none on the balance sheet,0000891618-99-000688,1999-02-18
@@ -4730,6 +4798,7 @@ Calpine,past,1998,total_assets,1728946000.0,ex27,TOTAL-ASSETS,0000891618-99-0006
 Calpine,past,1998,total_liabilities,1441980000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - balance sheet equity,0000891618-99-000688,1999-02-18
 Calpine,past,1999,accum_depr,227059000.0,ex27,DEPRECIATION,0000891618-00-001192,2000-02-29
 Calpine,past,1999,capex,929723000.0,text,"cf:Acquisition of property, plant and equipment",0000891618-00-001192,2000-02-29
+Calpine,past,1999,cip,946886000.0,text,note:construction in progress (net ties to balance sheet),0000891618-00-001192,2000-02-29
 Calpine,past,1999,current_assets,33135000.0,ex27,CURRENT-ASSETS,0000891618-00-001192,2000-02-29
 Calpine,past,1999,current_liabilities,275311000.0,ex27,CURRENT-LIABILITIES,0000891618-00-001192,2000-02-29
 Calpine,past,1999,distressed_debt,0.0,text,bs:none on the balance sheet,0000891618-00-001192,2000-02-29
@@ -4748,6 +4817,7 @@ Calpine,past,1999,revenue,847735000.0,ex27,TOTAL-REVENUES,0000891618-00-001192,2
 Calpine,past,1999,total_assets,3991606000.0,ex27,TOTAL-ASSETS,0000891618-00-001192,2000-02-29
 Calpine,past,1999,total_liabilities,3026974000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000891618-00-001192,2000-02-29
 Calpine,past,2000,capex,2967495000.0,text,"cf:Purchases of property, plant and equipment",0000891618-01-000234,2001-03-15
+Calpine,past,2000,cip,4416426000.0,text,note:construction in progress (net ties to balance sheet),0000891618-01-000234,2001-03-15
 Calpine,past,2000,current_assets,1343683000.0,text,bs:Total current assets,0000891618-01-000234,2001-03-15
 Calpine,past,2000,current_liabilities,1169192000.0,text,bs:Total current liabilities,0000891618-01-000234,2001-03-15
 Calpine,past,2000,distressed_debt,0.0,text,bs:none on the balance sheet,0000891618-01-000234,2001-03-15
@@ -4766,6 +4836,7 @@ Calpine,past,2000,revenue,2282793000.0,text,is:Total revenue,0000891618-01-00023
 Calpine,past,2000,total_assets,9737257000.0,text,bs:Total assets,0000891618-01-000234,2001-03-15
 Calpine,past,2000,total_liabilities,6340417000.0,text,bs:Total liabilities,0000891618-01-000234,2001-03-15
 Calpine,past,2001,capex,6171737000.0,text,"cf:Purchases of property, plant and equipment",0000891618-02-001569,2002-03-29
+Calpine,past,2001,cip,8501960000.0,text,note:construction in progress (net ties to balance sheet),0000891618-02-001569,2002-03-29
 Calpine,past,2001,current_assets,4007702000.0,text,bs:Total current assets,0000891618-02-001569,2002-03-29
 Calpine,past,2001,current_liabilities,3228838000.0,text,bs:Total current liabilities,0000891618-02-001569,2002-03-29
 Calpine,past,2001,distressed_debt,0.0,text,bs:none on the balance sheet,0000891618-02-001569,2002-03-29
@@ -4784,6 +4855,7 @@ Calpine,past,2001,revenue,7589978000.0,text,is:Total revenue,0000891618-02-00156
 Calpine,past,2001,total_assets,21309295000.0,text,bs:Total assets,0000891618-02-001569,2002-03-29
 Calpine,past,2001,total_liabilities,17128313000.0,text,bs:Total liabilities,0000891618-02-001569,2002-03-29
 Calpine,past,2002,capex,4036254000.0,text,"cf:Purchases of property, plant and equipment",0000891618-03-001561,2003-03-31
+Calpine,past,2002,cip,7080892000.0,text,note:construction in progress (net ties to balance sheet),0000891618-03-001561,2003-03-31
 Calpine,past,2002,current_assets,2236030000.0,text,bs:Total current assets,0000891618-03-001561,2003-03-31
 Calpine,past,2002,current_liabilities,3567131000.0,text,bs:Total current liabilities,0000891618-03-001561,2003-03-31
 Calpine,past,2002,distressed_debt,0.0,text,bs:none on the balance sheet,0000891618-03-001561,2003-03-31
@@ -4803,6 +4875,7 @@ Calpine,past,2002,total_assets,23226992000.0,text,bs:Total assets,0000891618-03-
 Calpine,past,2002,total_liabilities,18065906000.0,text,bs:Total liabilities,0000891618-03-001561,2003-03-31
 Clorox,past,1995,accum_depr,364902000.0,ex27,DEPRECIATION,0000021076-95-000005,1995-09-28
 Clorox,past,1995,capex,62911000.0,text,"cf:Property, plant and equipment",0000021076-96-000004,1996-09-26
+Clorox,past,1995,cip,31622000.0,text,note:construction in progress (net ties to balance sheet),0000021076-96-000004,1996-09-26
 Clorox,past,1995,current_assets,600331000.0,ex27,CURRENT-ASSETS,0000021076-95-000005,1995-09-28
 Clorox,past,1995,current_liabilities,479323000.0,ex27,CURRENT-LIABILITIES,0000021076-95-000005,1995-09-28
 Clorox,past,1995,distressed_debt,0.0,text,bs:none on the balance sheet,0000021076-96-000004,1996-09-26
@@ -4820,6 +4893,7 @@ Clorox,past,1995,total_assets,1906672000.0,ex27,TOTAL-ASSETS,0000021076-95-00000
 Clorox,past,1995,total_liabilities,962759000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000021076-95-000005,1995-09-28
 Clorox,past,1996,accum_depr,409844000.0,ex27,DEPRECIATION,0000021076-96-000004,1996-09-26
 Clorox,past,1996,capex,84804000.0,text,"cf:Property, plant and equipment",0000021076-96-000004,1996-09-26
+Clorox,past,1996,cip,45897000.0,text,note:construction in progress (net ties to balance sheet),0000021076-96-000004,1996-09-26
 Clorox,past,1996,current_assets,573845000.0,ex27,CURRENT-ASSETS,0000021076-96-000004,1996-09-26
 Clorox,past,1996,current_liabilities,623886000.0,ex27,CURRENT-LIABILITIES,0000021076-96-000004,1996-09-26
 Clorox,past,1996,distressed_debt,0.0,text,bs:none on the balance sheet,0000021076-96-000004,1996-09-26
@@ -4837,6 +4911,7 @@ Clorox,past,1996,total_assets,2178894000.0,ex27,TOTAL-ASSETS,0000021076-96-00000
 Clorox,past,1996,total_liabilities,1246066000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000021076-96-000004,1996-09-26
 Clorox,past,1997,accum_depr,474762000.0,ex27,DEPRECIATION,0000021076-97-000008,1997-09-25
 Clorox,past,1997,capex,95188000.0,text,"cf:Property, plant and equipment",0000021076-97-000008,1997-09-25
+Clorox,past,1997,cip,36631000.0,text,note:construction in progress (net ties to balance sheet),0000021076-97-000008,1997-09-25
 Clorox,past,1997,current_assets,673497000.0,ex27,CURRENT-ASSETS,0000021076-97-000008,1997-09-25
 Clorox,past,1997,current_liabilities,892718000.0,ex27,CURRENT-LIABILITIES,0000021076-97-000008,1997-09-25
 Clorox,past,1997,distressed_debt,0.0,text,bs:none on the balance sheet,0000021076-97-000008,1997-09-25
@@ -5227,6 +5302,7 @@ Conexant,past,1997,operating_income,168789000.0,text,is:Operating (loss) income,
 Conexant,past,1997,pretax_income,179762000.0,text,is:Income (loss) before (benefit) provision for income taxes,0000892569-99-003207,1999-12-06
 Conexant,past,1997,revenue,1412325000.0,text,is:Net revenues,0000892569-99-003207,1999-12-06
 Conexant,past,1998,capex,269686000.0,text,cf:Capital expenditures,0000892569-99-003207,1999-12-06
+Conexant,past,1998,cip,114043000.0,text,note:construction in progress (net ties to balance sheet),0000892569-99-003207,1999-12-06
 Conexant,past,1998,current_assets,586952000.0,text,bs:Total current assets,0000892569-99-003207,1999-12-06
 Conexant,past,1998,current_liabilities,330263000.0,text,bs:Total current liabilities,0000892569-99-003207,1999-12-06
 Conexant,past,1998,distressed_debt,0.0,text,bs:none on the balance sheet,0000892569-99-003207,1999-12-06
@@ -5244,6 +5320,7 @@ Conexant,past,1998,total_assets,1418530000.0,text,bs:Total assets,0000892569-99-
 Conexant,past,1998,total_liabilities,409155000.0,text,bs:Total liabilities,0000892569-99-003207,1999-12-06
 Conexant,past,1999,accum_depr,877009000.0,ex27,DEPRECIATION,0000892569-99-003207,1999-12-06
 Conexant,past,1999,capex,213756000.0,text,cf:Capital expenditures,0000892569-99-003207,1999-12-06
+Conexant,past,1999,cip,166399000.0,text,note:construction in progress (net ties to balance sheet),0000892569-99-003207,1999-12-06
 Conexant,past,1999,current_assets,979174000.0,ex27,CURRENT-ASSETS,0000892569-99-003207,1999-12-06
 Conexant,past,1999,current_liabilities,374721000.0,ex27,CURRENT-LIABILITIES,0000892569-99-003207,1999-12-06
 Conexant,past,1999,distressed_debt,0.0,text,bs:none on the balance sheet,0000892569-99-003207,1999-12-06
@@ -5262,6 +5339,7 @@ Conexant,past,1999,total_assets,1841950000.0,ex27,TOTAL-ASSETS,0000892569-99-003
 Conexant,past,1999,total_liabilities,806797000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000892569-99-003207,1999-12-06
 Conexant,past,2000,accum_depr,1046550000.0,ex27,DEPRECIATION,0001095811-00-005265,2000-12-13
 Conexant,past,2000,capex,315118000.0,text,cf:Capital expenditures,0001095811-00-005265,2000-12-13
+Conexant,past,2000,cip,99334000.0,text,note:construction in progress (net ties to balance sheet),0001095811-00-005265,2000-12-13
 Conexant,past,2000,current_assets,1774142000.0,ex27,CURRENT-ASSETS,0001095811-00-005265,2000-12-13
 Conexant,past,2000,current_liabilities,455008000.0,ex27,CURRENT-LIABILITIES,0001095811-00-005265,2000-12-13
 Conexant,past,2000,distressed_debt,0.0,text,bs:none on the balance sheet,0001095811-00-005265,2000-12-13
@@ -5279,6 +5357,7 @@ Conexant,past,2000,revenue,2103599000.0,ex27,TOTAL-REVENUES,0001095811-00-005265
 Conexant,past,2000,total_assets,4416197000.0,ex27,TOTAL-ASSETS,0001095811-00-005265,2000-12-13
 Conexant,past,2000,total_liabilities,1509438000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0001095811-00-005265,2000-12-13
 Conexant,past,2001,capex,158414000.0,text,cf:Capital expenditures,0000892569-01-501224,2001-12-04
+Conexant,past,2001,cip,51227000.0,text,note:construction in progress (net ties to balance sheet),0000892569-01-501224,2001-12-04
 Conexant,past,2001,current_assets,725351000.0,text,bs:Total current assets,0000892569-01-501224,2001-12-04
 Conexant,past,2001,current_liabilities,282997000.0,text,bs:Total current liabilities,0000892569-01-501224,2001-12-04
 Conexant,past,2001,distressed_debt,0.0,text,bs:none on the balance sheet,0000892569-01-501224,2001-12-04
@@ -5295,6 +5374,7 @@ Conexant,past,2001,revenue,1062558000.0,text,is:Net revenues,0000892569-01-50122
 Conexant,past,2001,total_assets,2815480000.0,text,bs:Total assets,0000892569-01-501224,2001-12-04
 Conexant,past,2001,total_liabilities,1042304000.0,text,bs:Total liabilities,0000892569-01-501224,2001-12-04
 Conexant,past,2002,capex,21229000.0,text,cf:Capital expenditures,0000892569-02-002571,2002-12-17
+Conexant,past,2002,cip,4652000.0,text,note:construction in progress (net ties to balance sheet),0000892569-02-002571,2002-12-17
 Conexant,past,2002,current_assets,663633000.0,text,bs:Total current assets,0000892569-02-002571,2002-12-17
 Conexant,past,2002,current_liabilities,222429000.0,text,bs:Total current liabilities,0000892569-02-002571,2002-12-17
 Conexant,past,2002,distressed_debt,0.0,text,bs:none on the balance sheet,0000892569-02-002571,2002-12-17
@@ -5727,6 +5807,7 @@ Exodus,past,1996,ocf,-3116000.0,text,cf:Net cash used for operating activities,0
 Exodus,past,1996,operating_income,-4094000.0,text,is:Operating loss,0001012870-99-000598,1999-02-22
 Exodus,past,1996,revenue,3130000.0,text,is:Total revenues,0001012870-99-000598,1999-02-22
 Exodus,past,1997,capex,22489000.0,text,cf:Capital expenditures,0001012870-99-000598,1999-02-22
+Exodus,past,1997,cip,0.0,text,note:construction in progress (net ties to balance sheet),0001012870-99-000598,1999-02-22
 Exodus,past,1997,current_assets,13484000.0,text,bs:Total current assets,0001012870-99-000598,1999-02-22
 Exodus,past,1997,current_liabilities,17191000.0,text,bs:Total current liabilities,0001012870-99-000598,1999-02-22
 Exodus,past,1997,distressed_debt,0.0,text,bs:none on the balance sheet,0001012870-99-000598,1999-02-22
@@ -5744,6 +5825,7 @@ Exodus,past,1997,total_assets,40973000.0,text,bs:unlabeled total (= liabilities 
 Exodus,past,1997,total_liabilities,32326000.0,text,bs:Total liabilities,0001012870-99-000598,1999-02-22
 Exodus,past,1998,accum_depr,17037000.0,ex27,DEPRECIATION,0001012870-99-000598,1999-02-22
 Exodus,past,1998,capex,44564000.0,text,cf:Capital expenditures,0001012870-99-000598,1999-02-22
+Exodus,past,1998,cip,8497000.0,text,note:construction in progress (net ties to balance sheet),0001012870-99-000598,1999-02-22
 Exodus,past,1998,current_assets,166742000.0,ex27,CURRENT-ASSETS,0001012870-99-000598,1999-02-22
 Exodus,past,1998,current_liabilities,47049000.0,ex27,CURRENT-LIABILITIES,0001012870-99-000598,1999-02-22
 Exodus,past,1998,distressed_debt,0.0,text,bs:none on the balance sheet,0001012870-99-000598,1999-02-22
@@ -5761,6 +5843,7 @@ Exodus,past,1998,revenue,52738000.0,ex27,TOTAL-REVENUES,0001012870-99-000598,199
 Exodus,past,1998,total_assets,293286000.0,ex27,TOTAL-ASSETS,0001012870-99-000598,1999-02-22
 Exodus,past,1998,total_liabilities,274145000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0001012870-99-000598,1999-02-22
 Exodus,past,1999,capex,283468000.0,text,cf:Capital expenditures,0001013740-00-000009,2000-03-30
+Exodus,past,1999,cip,35663000.0,text,note:construction in progress (net ties to balance sheet),0001013740-00-000009,2000-03-30
 Exodus,past,1999,current_assets,1093207000.0,text,bs:Total current assets,0001013740-00-000009,2000-03-30
 Exodus,past,1999,current_liabilities,150548000.0,text,bs:Total current liabilities,0001013740-00-000009,2000-03-30
 Exodus,past,1999,distressed_debt,0.0,text,bs:none on the balance sheet,0001013740-00-000009,2000-03-30
@@ -5779,6 +5862,7 @@ Exodus,past,1999,revenue,242140000.0,text,is:Revenues,0001013740-00-000009,2000-
 Exodus,past,1999,total_assets,1742890000.0,text,bs:unlabeled total (= liabilities + equity),0001013740-00-000009,2000-03-30
 Exodus,past,1999,total_liabilities,1725275000.0,text,bs:Total liabilities,0001013740-00-000009,2000-03-30
 Exodus,past,2000,capex,1284191000.0,text,cf:Capital expenditures,0001012870-01-001433,2001-03-30
+Exodus,past,2000,cip,468155000.0,text,note:construction in progress (net ties to balance sheet),0001012870-01-001433,2001-03-30
 Exodus,past,2000,current_assets,1045833000.0,text,bs:Total current assets,0001012870-01-001433,2001-03-30
 Exodus,past,2000,current_liabilities,635202000.0,text,bs:Total current liabilities,0001012870-01-001433,2001-03-30
 Exodus,past,2000,distressed_debt,0.0,text,bs:none on the balance sheet,0001012870-01-001433,2001-03-30
@@ -5794,6 +5878,7 @@ Exodus,past,2000,retained_earnings,-484554000.0,text,bs:Accumulated deficit,0001
 Exodus,past,2000,revenue,818446000.0,text,is:Revenues,0001012870-01-001433,2001-03-30
 Exodus,past,2000,total_assets,3894358000.0,text,bs:unlabeled total (= liabilities + equity),0001012870-01-001433,2001-03-30
 Exodus,past,2000,total_liabilities,3430449000.0,text,bs:Total liabilities,0001012870-01-001433,2001-03-30
+Fairchild Semiconductor,past,1995,cip,54300000.0,text,note:construction in progress (net ties to balance sheet),0001036960-97-000004,1997-08-29
 Fairchild Semiconductor,past,1995,current_assets,103900000.0,text,bs:Total current assets,0001036960-97-000004,1997-08-29
 Fairchild Semiconductor,past,1995,current_liabilities,83500000.0,text,bs:Total current liabilities,0001036960-97-000004,1997-08-29
 Fairchild Semiconductor,past,1995,distressed_debt,0.0,text,bs:none on the balance sheet,0001036960-97-000004,1997-08-29
@@ -5808,6 +5893,7 @@ Fairchild Semiconductor,past,1995,revenue,776300000.0,text,is:Total revenue,0001
 Fairchild Semiconductor,past,1995,total_assets,432700000.0,text,bs:Total assets,0001036960-97-000004,1997-08-29
 Fairchild Semiconductor,past,1995,total_liabilities,83500000.0,text,bs:Total liabilities,0001036960-97-000004,1997-08-29
 Fairchild Semiconductor,past,1996,accum_depr,393400000.0,ex27,DEPRECIATION,0001036960-97-000004,1997-08-29
+Fairchild Semiconductor,past,1996,cip,16100000.000000002,text,note:construction in progress (net ties to balance sheet),0001036960-97-000004,1997-08-29
 Fairchild Semiconductor,past,1996,current_assets,212100000.0,ex27,CURRENT-ASSETS,0001036960-97-000004,1997-08-29
 Fairchild Semiconductor,past,1996,current_liabilities,130100000.0,ex27,CURRENT-LIABILITIES,0001036960-97-000004,1997-08-29
 Fairchild Semiconductor,past,1996,distressed_debt,0.0,text,bs:none on the balance sheet,0001036960-97-000004,1997-08-29
@@ -5825,6 +5911,7 @@ Fairchild Semiconductor,past,1996,total_assets,555000000.0,ex27,TOTAL-ASSETS,000
 Fairchild Semiconductor,past,1996,total_liabilities,688300000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0001036960-97-000004,1997-08-29
 Fairchild Semiconductor,past,1997,accum_depr,456900000.0,ex27,DEPRECIATION,0001047469-98-032974,1998-08-27
 Fairchild Semiconductor,past,1997,capex,78000000.0,text,cf:Capital expenditures,0000950135-99-004245,1999-08-27
+Fairchild Semiconductor,past,1997,cip,46500000.0,text,note:construction in progress (net ties to balance sheet),0001047469-98-032974,1998-08-27
 Fairchild Semiconductor,past,1997,current_assets,209500000.0,ex27,CURRENT-ASSETS,0001047469-98-032974,1998-08-27
 Fairchild Semiconductor,past,1997,current_liabilities,144500000.0,ex27,CURRENT-LIABILITIES,0001047469-98-032974,1998-08-27
 Fairchild Semiconductor,past,1997,distressed_debt,0.0,text,bs:none on the balance sheet,0001047469-98-032974,1998-08-27
@@ -5844,6 +5931,7 @@ Fairchild Semiconductor,past,1997,total_assets,635700000.0,ex27,TOTAL-ASSETS,000
 Fairchild Semiconductor,past,1997,total_liabilities,752300000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0001047469-98-032974,1998-08-27
 Fairchild Semiconductor,past,1998,accum_depr,536000000.0,ex27,DEPRECIATION,0000950135-99-004245,1999-08-27
 Fairchild Semiconductor,past,1998,capex,46200000.0,text,cf:Capital expenditures,0000950135-99-004245,1999-08-27
+Fairchild Semiconductor,past,1998,cip,18100000.0,text,note:construction in progress (net ties to balance sheet),0000950135-99-004245,1999-08-27
 Fairchild Semiconductor,past,1998,current_assets,406000000.0,ex27,CURRENT-ASSETS,0000950135-99-004245,1999-08-27
 Fairchild Semiconductor,past,1998,current_liabilities,199000000.0,ex27,CURRENT-LIABILITIES,0000950135-99-004245,1999-08-27
 Fairchild Semiconductor,past,1998,distressed_debt,0.0,text,bs:none on the balance sheet,0000950135-99-004245,1999-08-27
@@ -5861,6 +5949,7 @@ Fairchild Semiconductor,past,1998,retained_earnings,-250600000.0,text,bs:Accumul
 Fairchild Semiconductor,past,1998,revenue,735000000.0,ex27,TOTAL-REVENUES,0000950135-99-004245,1999-08-27
 Fairchild Semiconductor,past,1998,total_assets,1096000000.0,ex27,TOTAL-ASSETS,0000950135-99-004245,1999-08-27
 Fairchild Semiconductor,past,1998,total_liabilities,1336000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000950135-99-004245,1999-08-27
+Fairchild Semiconductor,past,1999,cip,49300000.0,text,note:construction in progress (net ties to balance sheet),0000950135-01-000919,2001-03-26
 Fairchild Semiconductor,past,1999,current_assets,459000000.0,text,bs:Total current assets,0000950135-01-000919,2001-03-26
 Fairchild Semiconductor,past,1999,current_liabilities,206700000.0,text,bs:Total current liabilities,0000950135-01-000919,2001-03-26
 Fairchild Semiconductor,past,1999,distressed_debt,0.0,text,bs:none on the balance sheet,0000950135-01-000919,2001-03-26
@@ -5872,6 +5961,7 @@ Fairchild Semiconductor,past,1999,retained_earnings,-231300000.0,text,bs:Accumul
 Fairchild Semiconductor,past,1999,total_assets,1137600000.0,text,bs:Total assets,0000950135-01-000919,2001-03-26
 Fairchild Semiconductor,past,1999,total_liabilities,924400000.0,text,bs:Total liabilities,0000950135-01-000919,2001-03-26
 Fairchild Semiconductor,past,2000,capex,301900000.0,text,cf:Capital expenditures,0000950135-03-001846,2003-03-21
+Fairchild Semiconductor,past,2000,cip,173100000.0,text,note:construction in progress (net ties to balance sheet),0000950135-01-000919,2001-03-26
 Fairchild Semiconductor,past,2000,current_assets,876400000.0,text,bs:Total current assets,0000950135-01-000919,2001-03-26
 Fairchild Semiconductor,past,2000,current_liabilities,292200000.0,text,bs:Total current liabilities,0000950135-01-000919,2001-03-26
 Fairchild Semiconductor,past,2000,distressed_debt,0.0,text,bs:none on the balance sheet,0000950135-01-000919,2001-03-26
@@ -5890,6 +5980,7 @@ Fairchild Semiconductor,past,2000,revenue,1783200000.0,text,is:Total revenue,000
 Fairchild Semiconductor,past,2000,total_assets,1837500000.0,text,bs:Total assets,0000950135-01-000919,2001-03-26
 Fairchild Semiconductor,past,2000,total_liabilities,999800000.0,text,bs:Total liabilities,0000950135-01-000919,2001-03-26
 Fairchild Semiconductor,past,2001,capex,117800000.0,text,cf:Capital expenditures,0000950135-03-001846,2003-03-21
+Fairchild Semiconductor,past,2001,cip,167900000.0,text,note:construction in progress (net ties to balance sheet),0000950135-02-001371,2002-03-15
 Fairchild Semiconductor,past,2001,current_assets,874800000.0,text,bs:Total current assets,0000950135-02-001371,2002-03-15
 Fairchild Semiconductor,past,2001,current_liabilities,199300000.0,text,bs:Total current liabilities,0000950135-02-001371,2002-03-15
 Fairchild Semiconductor,past,2001,distressed_debt,0.0,text,bs:none on the balance sheet,0000950135-02-001371,2002-03-15
@@ -5908,6 +5999,7 @@ Fairchild Semiconductor,past,2001,revenue,1407700000.0,text,is:Total revenue,000
 Fairchild Semiconductor,past,2001,total_assets,2149200000.0,text,bs:Total assets,0000950135-02-001371,2002-03-15
 Fairchild Semiconductor,past,2001,total_liabilities,1341200000.0,text,bs:Total liabilities,0000950135-02-001371,2002-03-15
 Fairchild Semiconductor,past,2002,capex,130000000.0,text,cf:Capital expenditures,0000950135-03-001846,2003-03-21
+Fairchild Semiconductor,past,2002,cip,112300000.0,text,note:construction in progress (net ties to balance sheet),0000950135-03-001846,2003-03-21
 Fairchild Semiconductor,past,2002,current_assets,1020300000.0,text,bs:Total current assets,0000950135-03-001846,2003-03-21
 Fairchild Semiconductor,past,2002,current_liabilities,206900000.0,text,bs:Total current liabilities,0000950135-03-001846,2003-03-21
 Fairchild Semiconductor,past,2002,distressed_debt,0.0,text,bs:none on the balance sheet,0000950135-03-001846,2003-03-21
@@ -5944,6 +6036,7 @@ General Mills,past,1995,total_assets,3295000000.0,ex27,TOTAL-ASSETS,0000912057-9
 General Mills,past,1995,total_liabilities,2988000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000912057-96-018678,1996-08-23
 General Mills,past,1996,accum_depr,1292200000.0,ex27,DEPRECIATION,0000040704-97-000025,1997-08-19
 General Mills,past,1996,capex,162500000.0,text,"cf:Purchases of land, buildings and equipment",0000040704-97-000025,1997-08-19
+General Mills,past,1996,cip,116200000.0,text,note:construction in progress (net ties to balance sheet),0000040704-98-000034,1998-08-21
 General Mills,past,1996,current_assets,1011300000.0,ex27,CURRENT-ASSETS,0000040704-97-000025,1997-08-19
 General Mills,past,1996,current_liabilities,1292500000.0,ex27,CURRENT-LIABILITIES,0000040704-97-000025,1997-08-19
 General Mills,past,1996,distressed_debt,0.0,text,bs:none on the balance sheet,0000040704-97-000025,1997-08-19
@@ -5961,6 +6054,7 @@ General Mills,past,1996,total_assets,3902400000.0,ex27,TOTAL-ASSETS,0000040704-9
 General Mills,past,1996,total_liabilities,3407800000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000040704-97-000025,1997-08-19
 General Mills,past,1997,accum_depr,1302700000.0,ex27,DEPRECIATION,0000040704-98-000034,1998-08-21
 General Mills,past,1997,capex,183600000.0,text,"cf:Purchases of land, buildings and equipment",0000040704-98-000034,1998-08-21
+General Mills,past,1997,cip,140900000.0,text,note:construction in progress (net ties to balance sheet),0000040704-98-000034,1998-08-21
 General Mills,past,1997,current_assets,1035300000.0,ex27,CURRENT-ASSETS,0000040704-98-000034,1998-08-21
 General Mills,past,1997,current_liabilities,1443700000.0,ex27,CURRENT-LIABILITIES,0000040704-98-000034,1998-08-21
 General Mills,past,1997,distressed_debt,0.0,text,bs:none on the balance sheet,0000040704-98-000034,1998-08-21
@@ -5978,6 +6072,7 @@ General Mills,past,1997,total_assets,3861400000.0,ex27,TOTAL-ASSETS,0000040704-9
 General Mills,past,1997,total_liabilities,3671200000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000040704-98-000034,1998-08-21
 General Mills,past,1998,accum_depr,1424200000.0,ex27,DEPRECIATION,0000040704-99-000025,1999-08-23
 General Mills,past,1998,capex,280900000.0,text,"cf:Purchases of land, buildings and equipment",0000040704-99-000025,1999-08-23
+General Mills,past,1998,cip,248100000.0,text,note:construction in progress (net ties to balance sheet),0000040704-99-000025,1999-08-23
 General Mills,past,1998,current_assets,1102500000.0,ex27,CURRENT-ASSETS,0000040704-99-000025,1999-08-23
 General Mills,past,1998,current_liabilities,1700300000.0,ex27,CURRENT-LIABILITIES,0000040704-99-000025,1999-08-23
 General Mills,past,1998,distressed_debt,0.0,text,bs:none on the balance sheet,0000040704-99-000025,1999-08-23
@@ -5995,6 +6090,7 @@ General Mills,past,1998,total_assets,4140700000.0,ex27,TOTAL-ASSETS,0000040704-9
 General Mills,past,1998,total_liabilities,3976500000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000040704-99-000025,1999-08-23
 General Mills,past,1999,accum_depr,1544300000.0,ex27,DEPRECIATION,0000897101-00-000853,2000-08-18
 General Mills,past,1999,capex,267700000.0,text,"cf:Purchases of land, buildings and equipment",0000897101-00-000853,2000-08-18
+General Mills,past,1999,cip,187400000.0,text,note:construction in progress (net ties to balance sheet),0000897101-00-000853,2000-08-18
 General Mills,past,1999,current_assets,1190300000.0,ex27,CURRENT-ASSETS,0000897101-00-000853,2000-08-18
 General Mills,past,1999,current_liabilities,2529100000.0,ex27,CURRENT-LIABILITIES,0000897101-00-000853,2000-08-18
 General Mills,past,1999,distressed_debt,0.0,text,bs:none on the balance sheet,0000897101-00-000853,2000-08-18
@@ -6011,6 +6107,7 @@ General Mills,past,1999,revenue,6700200000.0,ex27,TOTAL-REVENUES,0000897101-00-0
 General Mills,past,1999,total_assets,4573700000.0,ex27,TOTAL-ASSETS,0000897101-00-000853,2000-08-18
 General Mills,past,1999,total_liabilities,4862500000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000897101-00-000853,2000-08-18
 General Mills,past,2000,capex,307500000.0,text,"cf:Purchases of land, buildings and equipment",0000897101-01-500527,2001-08-15
+General Mills,past,2000,cip,292000000.0,text,note:construction in progress (net ties to balance sheet),0000897101-01-500527,2001-08-15
 General Mills,past,2000,current_assets,1408200000.0,text,bs:Total Current Assets,0000897101-01-500527,2001-08-15
 General Mills,past,2000,current_liabilities,2208800000.0,text,bs:Total Current Liabilities,0000897101-01-500527,2001-08-15
 General Mills,past,2000,distressed_debt,0.0,text,bs:none on the balance sheet,0000897101-01-500527,2001-08-15
@@ -6027,6 +6124,7 @@ General Mills,past,2000,revenue,7077700000.0,text,is:Sales,0000897101-01-500527,
 General Mills,past,2000,total_assets,5091200000.0,text,bs:Total Assets,0000897101-01-500527,2001-08-15
 General Mills,past,2000,total_liabilities,5039000000.0,text,bs:Total Liabilities,0000897101-01-500527,2001-08-15
 General Mills,past,2001,capex,506000000.0,text,"cf:Purchases of land, buildings and equipment",0000897101-02-000567,2002-08-14
+General Mills,past,2001,cip,497000000.0,text,note:construction in progress (net ties to balance sheet),0000897101-02-000567,2002-08-14
 General Mills,past,2001,current_assets,3437000000.0,text,bs:Total Current Assets,0000897101-02-000567,2002-08-14
 General Mills,past,2001,current_liabilities,5747000000.0,text,bs:Total Current Liabilities,0000897101-02-000567,2002-08-14
 General Mills,past,2001,distressed_debt,0.0,text,bs:none on the balance sheet,0000897101-02-000567,2002-08-14
@@ -6043,6 +6141,7 @@ General Mills,past,2001,revenue,7949000000.0,text,is:Net Sales,0000897101-02-000
 General Mills,past,2001,total_assets,16540000000.0,text,bs:Total Assets,0000897101-02-000567,2002-08-14
 General Mills,past,2001,total_liabilities,12811000000.0,text,bs:Total Liabilities,0000897101-02-000567,2002-08-14
 General Mills,past,2002,capex,711000000.0,text,"cf:Purchases of land, buildings and equipment",0000897101-03-000909,2003-08-05
+General Mills,past,2002,cip,689000000.0,text,note:construction in progress (net ties to balance sheet),0000897101-03-000909,2003-08-05
 General Mills,past,2002,current_assets,3179000000.0,text,bs:Total Current Assets,0000897101-03-000909,2003-08-05
 General Mills,past,2002,current_liabilities,3444000000.0,text,bs:Total Current Liabilities,0000897101-03-000909,2003-08-05
 General Mills,past,2002,distressed_debt,0.0,text,bs:none on the balance sheet,0000897101-03-000909,2003-08-05
@@ -6185,6 +6284,7 @@ Genuine Parts,past,2002,total_assets,4019843000.0,text,bs:unlabeled total (= lia
 Genuine Parts,past,2002,total_liabilities,1889834000.0,derived,total_assets - equity,,
 Global Crossing,past,1997,accum_depr,0.0,ex27-multi,DEPRECIATION,0000950130-99-001869,1999-03-31
 Global Crossing,past,1997,capex,0.0,text,cf:Purchases of property and equipment,0000950130-00-001357,2000-03-17
+Global Crossing,past,1997,cip,497319000.0,text,bs:Construction in progress,0000950130-99-001869,1999-03-31
 Global Crossing,past,1997,current_assets,27744000.0,text,bs:Total current assets,0000950130-99-001869,1999-03-31
 Global Crossing,past,1997,current_liabilities,90817000.0,text,bs:Total current liabilities,0000950130-99-001869,1999-03-31
 Global Crossing,past,1997,distressed_debt,0.0,text,bs:none on the balance sheet,0000950130-99-001869,1999-03-31
@@ -6203,6 +6303,7 @@ Global Crossing,past,1997,total_assets,572197000.0,text,bs:Total assets,00009501
 Global Crossing,past,1997,total_liabilities,406151000.0,text,bs:Total liabilities,0000950130-99-001869,1999-03-31
 Global Crossing,past,1998,accum_depr,0.0,ex27-multi,DEPRECIATION,0000950130-99-001869,1999-03-31
 Global Crossing,past,1998,capex,0.0,text,cf:Purchases of property and equipment,0000950130-00-001357,2000-03-17
+Global Crossing,past,1998,cip,428207000.0,text,bs:Construction in progress,0000950130-99-001869,1999-03-31
 Global Crossing,past,1998,current_assets,1002115000.0,text,bs:Total current assets,0000950130-99-001869,1999-03-31
 Global Crossing,past,1998,current_liabilities,251890000.0,text,bs:Total current liabilities,0000950130-99-001869,1999-03-31
 Global Crossing,past,1998,distressed_debt,0.0,text,bs:none on the balance sheet,0000950130-99-001869,1999-03-31
@@ -6222,6 +6323,7 @@ Global Crossing,past,1998,total_assets,2639177000.0,text,bs:Total assets,0000950
 Global Crossing,past,1998,total_liabilities,1377482000.0,text,bs:Total liabilities,0000950130-99-001869,1999-03-31
 Global Crossing,past,1999,accum_depr,252495000.0,ex27,DEPRECIATION,0000950130-00-001357,2000-03-17
 Global Crossing,past,1999,capex,193871000.0,text,cf:Purchases of property and equipment,0000950130-00-001357,2000-03-17
+Global Crossing,past,1999,cip,2605630000.0,text,note:construction in progress (net ties to balance sheet),0000950130-00-001357,2000-03-17
 Global Crossing,past,1999,current_assets,2946533000.0,ex27,CURRENT-ASSETS,0000950130-00-001357,2000-03-17
 Global Crossing,past,1999,current_liabilities,1852593000.0,ex27,CURRENT-LIABILITIES,0000950130-00-001357,2000-03-17
 Global Crossing,past,1999,distressed_debt,0.0,text,bs:none on the balance sheet,0000950130-00-001357,2000-03-17
@@ -6240,6 +6342,7 @@ Global Crossing,past,1999,revenue,1664824000.0,ex27,TOTAL-REVENUES,0000950130-00
 Global Crossing,past,1999,total_assets,19705580000.0,ex27,TOTAL-ASSETS,0000950130-00-001357,2000-03-17
 Global Crossing,past,1999,total_liabilities,10487065000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - balance sheet equity,0000950130-00-001357,2000-03-17
 Global Crossing,past,2000,capex,4289000000.0,text,cf:Purchases of property and equipment,0000950130-01-001603,2001-04-02
+Global Crossing,past,2000,cip,2364000000.0,text,note:construction in progress (net ties to balance sheet),0000950130-01-001603,2001-04-02
 Global Crossing,past,2000,current_assets,3182000000.0,text,bs:Total current assets,0000950130-01-001603,2001-04-02
 Global Crossing,past,2000,current_liabilities,4667000000.0,text,bs:Total current liabilities,0000950130-01-001603,2001-04-02
 Global Crossing,past,2000,distressed_debt,0.0,text,bs:none on the balance sheet,0000950130-01-001603,2001-04-02
@@ -6452,6 +6555,7 @@ ICG Communications,past,1996,total_assets,939351000.0,text,bs:Total assets,00010
 ICG Communications,past,1996,total_liabilities,849126000.0,text,bs:Total liabilities,0001013240-98-000008,1998-03-31
 ICG Communications,past,1997,accum_depr,106321000.0,ex27,DEPRECIATION,0001013240-98-000008,1998-03-31
 ICG Communications,past,1997,capex,261318000.0,text,"cf:Acquisition of property, equipment and other assets",0000927356-00-000603,2000-03-30
+ICG Communications,past,1997,cip,185992000.0,text,note:construction in progress (net ties to balance sheet),0001013240-99-000008,1999-03-30
 ICG Communications,past,1997,current_assets,310180000.0,ex27,CURRENT-ASSETS,0001013240-98-000008,1998-03-31
 ICG Communications,past,1997,current_liabilities,99304000.0,ex27,CURRENT-LIABILITIES,0001013240-98-000008,1998-03-31
 ICG Communications,past,1997,distressed_debt,0.0,text,bs:none on the balance sheet,0001013240-98-000008,1998-03-31
@@ -6471,6 +6575,7 @@ ICG Communications,past,1997,total_assets,1107664000.0,ex27,TOTAL-ASSETS,0001013
 ICG Communications,past,1997,total_liabilities,1476982000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0001013240-98-000008,1998-03-31
 ICG Communications,past,1998,accum_depr,177933000.0,ex27,DEPRECIATION,0001013240-99-000008,1999-03-30
 ICG Communications,past,1998,capex,355261000.0,text,"cf:Acquisition of property, equipment and other assets",0000927356-00-000603,2000-03-30
+ICG Communications,past,1998,cip,237394000.0,text,note:construction in progress (net ties to balance sheet),0001013240-99-000008,1999-03-30
 ICG Communications,past,1998,current_assets,422827000.0,ex27,CURRENT-ASSETS,0001013240-99-000008,1999-03-30
 ICG Communications,past,1998,current_liabilities,127893000.0,ex27,CURRENT-LIABILITIES,0001013240-99-000008,1999-03-30
 ICG Communications,past,1998,distressed_debt,0.0,text,bs:none on the balance sheet,0001013240-99-000008,1999-03-30
@@ -6490,6 +6595,7 @@ ICG Communications,past,1998,total_assets,1625425000.0,ex27,TOTAL-ASSETS,0001013
 ICG Communications,past,1998,total_liabilities,2256602000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0001013240-99-000008,1999-03-30
 ICG Communications,past,1999,accum_depr,279698000.0,ex27,DEPRECIATION,0000927356-00-000603,2000-03-30
 ICG Communications,past,1999,capex,591518000.0,text,"cf:Acquisition of property, equipment and other assets",0000927356-00-000603,2000-03-30
+ICG Communications,past,1999,cip,359936000.0,text,note:construction in progress (net ties to balance sheet),0001021408-01-503681,2001-07-23
 ICG Communications,past,1999,current_assets,305626000.0,ex27,CURRENT-ASSETS,0000927356-00-000603,2000-03-30
 ICG Communications,past,1999,current_liabilities,373387000.0,ex27,CURRENT-LIABILITIES,0000927356-00-000603,2000-03-30
 ICG Communications,past,1999,distressed_debt,0.0,text,bs:Liabilities subject to compromise,0001021408-01-503681,2001-07-23
@@ -6508,6 +6614,7 @@ ICG Communications,past,1999,revenue,479226000.0,ex27,TOTAL-REVENUES,0000927356-
 ICG Communications,past,1999,total_assets,2020621000.0,ex27,TOTAL-ASSETS,0000927356-00-000603,2000-03-30
 ICG Communications,past,1999,total_liabilities,2864485000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000927356-00-000603,2000-03-30
 ICG Communications,past,2000,capex,742766000.0,text,"cf:Acquisition of property, equipment and other assets",0001021408-01-503681,2001-07-23
+ICG Communications,past,2000,cip,231714000.0,text,note:construction in progress (net ties to balance sheet),0001021408-01-503681,2001-07-23
 ICG Communications,past,2000,current_assets,361036000.0,text,bs:Total current assets,0001021408-01-503681,2001-07-23
 ICG Communications,past,2000,current_liabilities,82298000.0,text,bs:Total current liabilities not subject to compromise,0001021408-01-503681,2001-07-23
 ICG Communications,past,2000,distressed_debt,2784627000.0,text,bs:Liabilities subject to compromise,0001021408-01-503681,2001-07-23
@@ -6526,6 +6633,7 @@ ICG Communications,past,2000,revenue,598283000.0,text,is:Revenue,0001021408-01-5
 ICG Communications,past,2000,total_assets,980452000.0,text,bs:Total Assets (note 1),0001021408-01-503681,2001-07-23
 ICG Communications,past,2000,total_liabilities,2985799000.0,text,bs:Total liabilities,0001021408-01-503681,2001-07-23
 ICG Communications,past,2001,capex,41463000.0,text,"cf:Acquisition of property, equipment and other assets",0000912057-02-015169,2002-04-16
+ICG Communications,past,2001,cip,95415000.0,text,note:construction in progress (net ties to balance sheet),0000912057-02-015169,2002-04-16
 ICG Communications,past,2001,current_assets,203070000.0,text,bs:Total current assets,0000912057-02-015169,2002-04-16
 ICG Communications,past,2001,current_liabilities,91791000.0,text,bs:Total current liabilities not subject to compromise,0000912057-02-015169,2002-04-16
 ICG Communications,past,2001,distressed_debt,2729590000.0,text,bs:Liabilities subject to compromise,0000912057-02-015169,2002-04-16
@@ -6560,6 +6668,7 @@ ICG Communications,past,2002,total_assets,377458000.0,text,bs:Total Assets,00010
 ICG Communications,past,2002,total_liabilities,296345000.0,text,bs:Total liabilities,0001035704-03-000177,2003-03-28
 Integrated Device Technology,past,1995,accum_depr,245704000.0,ex27,DEPRECIATION,0000950005-96-000325,1996-05-20
 Integrated Device Technology,past,1995,capex,287491000.0,text,"cf:Purchases of property, plant and equipment",0000950005-96-000325,1996-05-20
+Integrated Device Technology,past,1995,cip,15167000.0,text,note:construction in progress (net ties to balance sheet),0000950005-96-000325,1996-05-20
 Integrated Device Technology,past,1995,current_assets,447300000.0,ex27,CURRENT-ASSETS,0000950005-96-000325,1996-05-20
 Integrated Device Technology,past,1995,current_liabilities,161100000.0,ex27,CURRENT-LIABILITIES,0000950005-96-000325,1996-05-20
 Integrated Device Technology,past,1995,distressed_debt,0.0,text,bs:none on the balance sheet,0000950005-96-000325,1996-05-20
@@ -6578,6 +6687,7 @@ Integrated Device Technology,past,1995,total_assets,939434000.0,ex27,TOTAL-ASSET
 Integrated Device Technology,past,1995,total_liabilities,389707000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000950005-96-000325,1996-05-20
 Integrated Device Technology,past,1996,accum_depr,337429000.0,ex27-multi,DEPRECIATION,0000950005-98-000527,1998-06-08
 Integrated Device Technology,past,1996,capex,192747000.0,text,"cf:Purchases of property, plant and equipment",0000950005-97-000555,1997-05-20
+Integrated Device Technology,past,1996,cip,3013000.0,text,note:construction in progress (net ties to balance sheet),0000950005-97-000555,1997-05-20
 Integrated Device Technology,past,1996,current_assets,413810000.0,text,bs:Total current assets,0000950005-97-000555,1997-05-20
 Integrated Device Technology,past,1996,current_liabilities,133642000.0,text,bs:Total current liabilities,0000950005-97-000555,1997-05-20
 Integrated Device Technology,past,1996,distressed_debt,0.0,text,bs:none on the balance sheet,0000950005-97-000555,1997-05-20
@@ -6596,6 +6706,7 @@ Integrated Device Technology,past,1996,total_assets,903584000.0,text,bs:TOTAL AS
 Integrated Device Technology,past,1996,total_liabilities,379346000.0,ex27-multi,TOTAL-LIABILITY-AND-EQUITY - equity,0000950005-98-000527,1998-06-08
 Integrated Device Technology,past,1997,accum_depr,434817000.0,ex27,DEPRECIATION,0000950005-98-000527,1998-06-08
 Integrated Device Technology,past,1997,capex,164206000.0,text,"cf:Purchases of property, plant and equipment",0000950005-98-000527,1998-06-08
+Integrated Device Technology,past,1997,cip,3166000.0,text,note:construction in progress (net ties to balance sheet),0000950005-98-000527,1998-06-08
 Integrated Device Technology,past,1997,current_assets,424603000.0,ex27,CURRENT-ASSETS,0000950005-98-000527,1998-06-08
 Integrated Device Technology,past,1997,current_liabilities,159081000.0,ex27,CURRENT-LIABILITIES,0000950005-98-000527,1998-06-08
 Integrated Device Technology,past,1997,distressed_debt,0.0,text,bs:none on the balance sheet,0000950005-98-000527,1998-06-08
@@ -6614,6 +6725,7 @@ Integrated Device Technology,past,1997,total_assets,968955000.0,ex27,TOTAL-ASSET
 Integrated Device Technology,past,1997,total_liabilities,422564000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000950005-98-000527,1998-06-08
 Integrated Device Technology,past,1998,accum_depr,626189000.0,ex27,DEPRECIATION,0000950005-99-000595,1999-06-28
 Integrated Device Technology,past,1998,capex,111867000.0,text,"cf:Purchases of property, plant and equipment",0000950005-00-000771,2000-06-27
+Integrated Device Technology,past,1998,cip,841000.0,text,note:construction in progress (net ties to balance sheet),0000950005-99-000595,1999-06-28
 Integrated Device Technology,past,1998,current_assets,339559000.0,ex27,CURRENT-ASSETS,0000950005-99-000595,1999-06-28
 Integrated Device Technology,past,1998,current_liabilities,144626000.0,ex27,CURRENT-LIABILITIES,0000950005-99-000595,1999-06-28
 Integrated Device Technology,past,1998,distressed_debt,0.0,text,bs:none on the balance sheet,0000950005-99-000595,1999-06-28
@@ -6632,6 +6744,7 @@ Integrated Device Technology,past,1998,total_assets,674892000.0,ex27,TOTAL-ASSET
 Integrated Device Technology,past,1998,total_liabilities,401856000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000950005-99-000595,1999-06-28
 Integrated Device Technology,past,1999,accum_depr,680785000.0,ex27,DEPRECIATION,0000950005-00-000771,2000-06-27
 Integrated Device Technology,past,1999,capex,84489000.0,text,"cf:Purchases of property, plant and equipment",0000950005-00-000771,2000-06-27
+Integrated Device Technology,past,1999,cip,567000.0,text,note:construction in progress (net ties to balance sheet),0000950005-00-000771,2000-06-27
 Integrated Device Technology,past,1999,current_assets,849817000.0,ex27,CURRENT-ASSETS,0000950005-00-000771,2000-06-27
 Integrated Device Technology,past,1999,current_liabilities,186886000.0,ex27,CURRENT-LIABILITIES,0000950005-00-000771,2000-06-27
 Integrated Device Technology,past,1999,distressed_debt,0.0,text,bs:none on the balance sheet,0000950005-00-000771,2000-06-27
@@ -6649,6 +6762,7 @@ Integrated Device Technology,past,1999,revenue,701722000.0,ex27,TOTAL-REVENUES,0
 Integrated Device Technology,past,1999,total_assets,1162182000.0,ex27,TOTAL-ASSETS,0000950005-00-000771,2000-06-27
 Integrated Device Technology,past,1999,total_liabilities,481031000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000950005-00-000771,2000-06-27
 Integrated Device Technology,past,2000,capex,116195000.0,text,"cf:Purchases of property, plant and equipment",0000912057-01-521987,2001-06-29
+Integrated Device Technology,past,2000,cip,1928000.0,text,note:construction in progress (net ties to balance sheet),0000912057-01-521987,2001-06-29
 Integrated Device Technology,past,2000,current_assets,955217000.0,text,bs:Total current assets,0000912057-01-521987,2001-06-29
 Integrated Device Technology,past,2000,current_liabilities,254486000.0,text,bs:Total current liabilities,0000912057-01-521987,2001-06-29
 Integrated Device Technology,past,2000,distressed_debt,0.0,text,bs:none on the balance sheet,0000912057-01-521987,2001-06-29
@@ -6666,6 +6780,7 @@ Integrated Device Technology,past,2000,revenue,991789000.0,text,is:Revenues,0000
 Integrated Device Technology,past,2000,total_assets,1470401000.0,text,bs:Total assets,0000912057-01-521987,2001-06-29
 Integrated Device Technology,past,2000,total_liabilities,330504000.0,derived,total_assets - equity,,
 Integrated Device Technology,past,2001,capex,45465000.0,text,"cf:Purchases of property, plant and equipment",0000912057-02-025653,2002-06-28
+Integrated Device Technology,past,2001,cip,30000.0,text,note:construction in progress (net ties to balance sheet),0000912057-02-025653,2002-06-28
 Integrated Device Technology,past,2001,current_assets,887375000.0,text,bs:Total current assets,0000912057-02-025653,2002-06-28
 Integrated Device Technology,past,2001,current_liabilities,119889000.0,text,bs:Total current liabilities,0000912057-02-025653,2002-06-28
 Integrated Device Technology,past,2001,distressed_debt,0.0,text,bs:none on the balance sheet,0000912057-02-025653,2002-06-28
@@ -6683,6 +6798,7 @@ Integrated Device Technology,past,2001,revenue,379817000.0,text,is:Revenues,0000
 Integrated Device Technology,past,2001,total_assets,1225819000.0,text,bs:Total assets,0000912057-02-025653,2002-06-28
 Integrated Device Technology,past,2001,total_liabilities,171110000.0,derived,total_assets - equity,,
 Integrated Device Technology,past,2002,capex,43722000.0,text,"cf:Purchases of property, plant and equipment",0001047469-03-021999,2003-06-23
+Integrated Device Technology,past,2002,cip,137000.0,text,note:construction in progress (net ties to balance sheet),0001047469-03-021999,2003-06-23
 Integrated Device Technology,past,2002,current_assets,665545000.0,text,bs:Total current assets,0001047469-03-021999,2003-06-23
 Integrated Device Technology,past,2002,current_liabilities,98845000.0,text,bs:Total current liabilities,0001047469-03-021999,2003-06-23
 Integrated Device Technology,past,2002,distressed_debt,0.0,text,bs:none on the balance sheet,0001047469-03-021999,2003-06-23
@@ -6701,6 +6817,7 @@ Integrated Device Technology,past,2002,total_assets,881312000.0,text,bs:Total as
 Integrated Device Technology,past,2002,total_liabilities,122620000.0,derived,total_assets - equity,,
 Intel,past,1995,accum_depr,4321000000.0,ex27,DEPRECIATION,0000050863-96-000002,1996-03-29
 Intel,past,1995,capex,3550000000.0,text,"cf:Additions to property, plant and equipment",0000050863-96-000002,1996-03-29
+Intel,past,1995,cip,1548000000.0,text,bs:Construction in progress,0000050863-96-000002,1996-03-29
 Intel,past,1995,current_assets,8097000000.0,ex27,CURRENT-ASSETS,0000050863-96-000002,1996-03-29
 Intel,past,1995,current_liabilities,3619000000.0,ex27,CURRENT-LIABILITIES,0000050863-96-000002,1996-03-29
 Intel,past,1995,distressed_debt,0.0,text,bs:none on the balance sheet,0000050863-96-000002,1996-03-29
@@ -6719,6 +6836,7 @@ Intel,past,1995,total_assets,17504000000.0,ex27,TOTAL-ASSETS,0000050863-96-00000
 Intel,past,1995,total_liabilities,5364000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - balance sheet equity,0000050863-96-000002,1996-03-29
 Intel,past,1996,accum_depr,5775000000.0,ex27,DEPRECIATION,0000050863-97-000020,1997-03-28
 Intel,past,1996,capex,3024000000.0,text,"cf:Additions to property, plant and equipment",0000050863-97-000020,1997-03-28
+Intel,past,1996,cip,1161000000.0,text,bs:Construction in progress,0000050863-97-000020,1997-03-28
 Intel,past,1996,current_assets,13684000000.0,ex27,CURRENT-ASSETS,0000050863-97-000020,1997-03-28
 Intel,past,1996,current_liabilities,4863000000.0,ex27,CURRENT-LIABILITIES,0000050863-97-000020,1997-03-28
 Intel,past,1996,distressed_debt,0.0,text,bs:none on the balance sheet,0000050863-97-000020,1997-03-28
@@ -6737,6 +6855,7 @@ Intel,past,1996,total_assets,23735000000.0,ex27,TOTAL-ASSETS,0000050863-97-00002
 Intel,past,1996,total_liabilities,6863000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - balance sheet equity,0000050863-97-000020,1997-03-28
 Intel,past,1997,accum_depr,7461000000.0,ex27-multi,DEPRECIATION,0000050863-98-000031,1998-03-27
 Intel,past,1997,capex,4501000000.0,text,"cf:Additions to property, plant and equipment",0001047469-99-011450,1999-03-26
+Intel,past,1997,cip,2437000000.0,text,bs:Construction in progress,0000050863-98-000031,1998-03-27
 Intel,past,1997,current_assets,15867000000.0,text,bs:Total current assets,0000050863-98-000031,1998-03-27
 Intel,past,1997,current_liabilities,6020000000.0,text,bs:Total current liabilities,0000050863-98-000031,1998-03-27
 Intel,past,1997,distressed_debt,0.0,text,bs:none on the balance sheet,0000050863-98-000031,1998-03-27
@@ -6755,6 +6874,7 @@ Intel,past,1997,total_assets,28880000000.0,text,bs:Total assets,0000050863-98-00
 Intel,past,1997,total_liabilities,9585000000.0,ex27-multi,TOTAL-LIABILITY-AND-EQUITY - equity,0000050863-98-000031,1998-03-27
 Intel,past,1998,accum_depr,9459000000.0,ex27,DEPRECIATION,0001047469-99-011450,1999-03-26
 Intel,past,1998,capex,3557000000.0,text,"cf:Additions to property, plant and equipment",0001047469-99-011450,1999-03-26
+Intel,past,1998,cip,1622000000.0,text,bs:Construction in progress,0001047469-99-011450,1999-03-26
 Intel,past,1998,current_assets,13475000000.0,ex27,CURRENT-ASSETS,0001047469-99-011450,1999-03-26
 Intel,past,1998,current_liabilities,5804000000.0,ex27,CURRENT-LIABILITIES,0001047469-99-011450,1999-03-26
 Intel,past,1998,distressed_debt,0.0,text,bs:none on the balance sheet,0001047469-99-011450,1999-03-26
@@ -6773,6 +6893,7 @@ Intel,past,1998,total_assets,31471000000.0,ex27,TOTAL-ASSETS,0001047469-99-01145
 Intel,past,1998,total_liabilities,8094000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0001047469-99-011450,1999-03-26
 Intel,past,1999,accum_depr,11842000000.0,ex27,DEPRECIATION,0001012870-00-001562,2000-03-23
 Intel,past,1999,capex,3403000000.0,text,"cf:Additions to property, plant and equipment",0001012870-00-001562,2000-03-23
+Intel,past,1999,cip,1460000000.0,text,bs:Construction in progress,0001012870-00-001562,2000-03-23
 Intel,past,1999,current_assets,17819000000.0,ex27,CURRENT-ASSETS,0001012870-00-001562,2000-03-23
 Intel,past,1999,current_liabilities,7099000000.0,ex27,CURRENT-LIABILITIES,0001012870-00-001562,2000-03-23
 Intel,past,1999,distressed_debt,0.0,text,bs:none on the balance sheet,0001012870-00-001562,2000-03-23
@@ -6790,6 +6911,7 @@ Intel,past,1999,revenue,29389000000.0,ex27,TOTAL-REVENUES,0001012870-00-001562,2
 Intel,past,1999,total_assets,43849000000.0,ex27,TOTAL-ASSETS,0001012870-00-001562,2000-03-23
 Intel,past,1999,total_liabilities,11314000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0001012870-00-001562,2000-03-23
 Intel,past,2000,capex,6674000000.0,text,"cf:Additions to property, plant and equipment",0000912057-01-503434,2001-03-13
+Intel,past,2000,cip,4843000000.0,text,bs:Construction in progress,0000912057-01-503434,2001-03-13
 Intel,past,2000,current_assets,21150000000.0,text,bs:Total current assets,0000912057-01-503434,2001-03-13
 Intel,past,2000,current_liabilities,8650000000.0,text,bs:Total current liabilities,0000912057-01-503434,2001-03-13
 Intel,past,2000,distressed_debt,0.0,text,bs:none on the balance sheet,0000912057-01-503434,2001-03-13
@@ -6806,6 +6928,7 @@ Intel,past,2000,revenue,33726000000.0,text,is:Net revenues,0000912057-01-503434,
 Intel,past,2000,total_assets,47945000000.0,text,bs:Total assets,0000912057-01-503434,2001-03-13
 Intel,past,2000,total_liabilities,10623000000.0,derived,total_assets - equity,,
 Intel,past,2001,capex,7309000000.0,text,"cf:Additions to property, plant and equipment",0000912057-02-009698,2002-03-13
+Intel,past,2001,cip,2042000000.0,text,bs:Construction in progress,0000912057-02-009698,2002-03-13
 Intel,past,2001,current_assets,17633000000.0,text,bs:Total current assets,0000912057-02-009698,2002-03-13
 Intel,past,2001,current_liabilities,6570000000.0,text,bs:Total current liabilities,0000912057-02-009698,2002-03-13
 Intel,past,2001,distressed_debt,0.0,text,bs:none on the balance sheet,0000912057-02-009698,2002-03-13
@@ -6822,6 +6945,7 @@ Intel,past,2001,revenue,26539000000.0,text,is:Net revenues,0000912057-02-009698,
 Intel,past,2001,total_assets,44395000000.0,text,bs:Total assets,0000912057-02-009698,2002-03-13
 Intel,past,2001,total_liabilities,8565000000.0,derived,total_assets - equity,,
 Intel,past,2002,capex,4703000000.0,text,"cf:Additions to property, plant and equipment",0001047469-03-008257,2003-03-11
+Intel,past,2002,cip,2738000000.0,text,bs:Construction in progress,0001047469-03-008257,2003-03-11
 Intel,past,2002,current_assets,18925000000.0,text,bs:Total current assets,0001047469-03-008257,2003-03-11
 Intel,past,2002,current_liabilities,6595000000.0,text,bs:Total current liabilities,0001047469-03-008257,2003-03-11
 Intel,past,2002,distressed_debt,0.0,text,bs:none on the balance sheet,0001047469-03-008257,2003-03-11
@@ -6839,6 +6963,7 @@ Intel,past,2002,total_assets,44224000000.0,text,bs:Total assets,0001047469-03-00
 Intel,past,2002,total_liabilities,8756000000.0,derived,total_assets - equity,,
 Johnson & Johnson,past,1995,accum_depr,2979000000.0,ex27,DEPRECIATION,0000950123-96-001496,1996-04-01
 Johnson & Johnson,past,1995,capex,1256000000.0,text,"cf:Additions to property, plant and equipment",0000950123-96-001496,1996-04-01
+Johnson & Johnson,past,1995,cip,1003000000.0,text,note:construction in progress (net ties to balance sheet),0000950123-96-001496,1996-04-01
 Johnson & Johnson,past,1995,current_assets,7938000000.0,ex27,CURRENT-ASSETS,0000950123-96-001496,1996-04-01
 Johnson & Johnson,past,1995,current_liabilities,4388000000.0,ex27,CURRENT-LIABILITIES,0000950123-96-001496,1996-04-01
 Johnson & Johnson,past,1995,distressed_debt,0.0,text,bs:none on the balance sheet,0000950123-96-001496,1996-04-01
@@ -6857,6 +6982,7 @@ Johnson & Johnson,past,1995,total_assets,17873000000.0,ex27,TOTAL-ASSETS,0000950
 Johnson & Johnson,past,1995,total_liabilities,8828000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000950123-96-001496,1996-04-01
 Johnson & Johnson,past,1996,accum_depr,3372000000.0,ex27,DEPRECIATION,0000950123-97-002843,1997-03-31
 Johnson & Johnson,past,1996,capex,1373000000.0,text,"cf:Additions to property, plant and equipment",0000950123-97-002843,1997-03-31
+Johnson & Johnson,past,1996,cip,917000000.0,text,note:construction in progress (net ties to balance sheet),0000950123-97-002843,1997-03-31
 Johnson & Johnson,past,1996,current_assets,9370000000.0,ex27,CURRENT-ASSETS,0000950123-97-002843,1997-03-31
 Johnson & Johnson,past,1996,current_liabilities,5184000000.0,ex27,CURRENT-LIABILITIES,0000950123-97-002843,1997-03-31
 Johnson & Johnson,past,1996,distressed_debt,0.0,text,bs:none on the balance sheet,0000950123-97-002843,1997-03-31
@@ -6875,6 +7001,7 @@ Johnson & Johnson,past,1996,total_assets,20010000000.0,ex27,TOTAL-ASSETS,0000950
 Johnson & Johnson,past,1996,total_liabilities,9174000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000950123-97-002843,1997-03-31
 Johnson & Johnson,past,1997,accum_depr,3634000000.0,ex27,DEPRECIATION,0000950123-98-003008,1998-03-27
 Johnson & Johnson,past,1997,capex,1391000000.0,text,"cf:Additions to property, plant and equipment",0000950123-98-003008,1998-03-27
+Johnson & Johnson,past,1997,cip,918000000.0,text,note:construction in progress (net ties to balance sheet),0000950123-98-003008,1998-03-27
 Johnson & Johnson,past,1997,current_assets,10563000000.0,ex27,CURRENT-ASSETS,0000950123-98-003008,1998-03-27
 Johnson & Johnson,past,1997,current_liabilities,5283000000.0,ex27,CURRENT-LIABILITIES,0000950123-98-003008,1998-03-27
 Johnson & Johnson,past,1997,distressed_debt,0.0,text,bs:none on the balance sheet,0000950123-98-003008,1998-03-27
@@ -6893,6 +7020,7 @@ Johnson & Johnson,past,1997,total_assets,21453000000.0,ex27,TOTAL-ASSETS,0000950
 Johnson & Johnson,past,1997,total_liabilities,9094000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000950123-98-003008,1998-03-27
 Johnson & Johnson,past,1998,accum_depr,3784000000.0,ex27,DEPRECIATION,0000950123-99-002942,1999-04-01
 Johnson & Johnson,past,1998,capex,1460000000.0,text,"cf:Additions to property, plant and equipment",0000950123-99-002942,1999-04-01
+Johnson & Johnson,past,1998,cip,1126000000.0,text,note:construction in progress (net ties to balance sheet),0000950123-00-003132,2000-03-31
 Johnson & Johnson,past,1998,current_assets,11132000000.0,ex27,CURRENT-ASSETS,0000950123-99-002942,1999-04-01
 Johnson & Johnson,past,1998,current_liabilities,8162000000.0,ex27,CURRENT-LIABILITIES,0000950123-99-002942,1999-04-01
 Johnson & Johnson,past,1998,distressed_debt,0.0,text,bs:none on the balance sheet,0000950123-00-003132,2000-03-31
@@ -6911,6 +7039,7 @@ Johnson & Johnson,past,1998,total_assets,26211000000.0,ex27,TOTAL-ASSETS,0000950
 Johnson & Johnson,past,1998,total_liabilities,12621000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000950123-99-002942,1999-04-01
 Johnson & Johnson,past,1999,accum_depr,4327000000.0,ex27,DEPRECIATION,0000950123-00-003132,2000-03-31
 Johnson & Johnson,past,1999,capex,1728000000.0,text,"cf:Additions to property, plant and equipment",0000950123-00-003132,2000-03-31
+Johnson & Johnson,past,1999,cip,1437000000.0,text,note:construction in progress (net ties to balance sheet),0000950123-00-003132,2000-03-31
 Johnson & Johnson,past,1999,current_assets,13200000000.0,ex27,CURRENT-ASSETS,0000950123-00-003132,2000-03-31
 Johnson & Johnson,past,1999,current_liabilities,7454000000.0,ex27,CURRENT-LIABILITIES,0000950123-00-003132,2000-03-31
 Johnson & Johnson,past,1999,distressed_debt,0.0,text,bs:none on the balance sheet,0000950123-00-003132,2000-03-31
@@ -6928,6 +7057,7 @@ Johnson & Johnson,past,1999,revenue,27471000000.0,ex27,TOTAL-REVENUES,0000950123
 Johnson & Johnson,past,1999,total_assets,29163000000.0,ex27,TOTAL-ASSETS,0000950123-00-003132,2000-03-31
 Johnson & Johnson,past,1999,total_liabilities,12950000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000950123-00-003132,2000-03-31
 Johnson & Johnson,past,2000,capex,1646000000.0,text,"cf:Additions to property, plant and equipment",0000950123-01-002941,2001-03-30
+Johnson & Johnson,past,2000,cip,1445000000.0,text,note:construction in progress (net ties to balance sheet),0000950123-01-002941,2001-03-30
 Johnson & Johnson,past,2000,current_assets,15450000000.0,text,bs:Total current assets,0000950123-01-002941,2001-03-30
 Johnson & Johnson,past,2000,current_liabilities,7140000000.0,text,bs:Total current liabilities,0000950123-01-002941,2001-03-30
 Johnson & Johnson,past,2000,distressed_debt,0.0,text,bs:none on the balance sheet,0000950123-01-002941,2001-03-30
@@ -6945,6 +7075,7 @@ Johnson & Johnson,past,2000,revenue,29139000000.0,text,is:Sales to customers,000
 Johnson & Johnson,past,2000,total_assets,31321000000.0,text,bs:Total assets,0000950123-01-002941,2001-03-30
 Johnson & Johnson,past,2000,total_liabilities,12513000000.0,derived,total_assets - equity,,
 Johnson & Johnson,past,2001,capex,1731000000.0,text,"cf:Additions to property, plant and equipment",0000950123-02-002712,2002-03-20
+Johnson & Johnson,past,2001,cip,1283000000.0,text,note:construction in progress (net ties to balance sheet),0000950123-02-002712,2002-03-20
 Johnson & Johnson,past,2001,current_assets,18473000000.0,text,bs:TOTAL CURRENT ASSETS,0000950123-02-002712,2002-03-20
 Johnson & Johnson,past,2001,current_liabilities,8044000000.0,text,bs:TOTAL CURRENT LIABILITIES,0000950123-02-002712,2002-03-20
 Johnson & Johnson,past,2001,distressed_debt,0.0,text,bs:none on the balance sheet,0000950123-02-002712,2002-03-20
@@ -6962,6 +7093,7 @@ Johnson & Johnson,past,2001,revenue,33004000000.0,text,is:SALES TO CUSTOMERS,000
 Johnson & Johnson,past,2001,total_assets,38488000000.0,text,bs:TOTAL ASSETS,0000950123-02-002712,2002-03-20
 Johnson & Johnson,past,2001,total_liabilities,14255000000.0,derived,total_assets - equity,,
 Johnson & Johnson,past,2002,capex,2099000000.0,text,"cf:Additions to property, plant and equipment",0000950123-03-002936,2003-03-18
+Johnson & Johnson,past,2002,cip,1609000000.0,text,note:construction in progress (net ties to balance sheet),0000950123-03-002936,2003-03-18
 Johnson & Johnson,past,2002,current_assets,19266000000.0,text,bs:Total current assets,0000950123-03-002936,2003-03-18
 Johnson & Johnson,past,2002,current_liabilities,11449000000.0,text,bs:Total current liabilities,0000950123-03-002936,2003-03-18
 Johnson & Johnson,past,2002,distressed_debt,0.0,text,bs:none on the balance sheet,0000950123-03-002936,2003-03-18
@@ -6980,6 +7112,7 @@ Johnson & Johnson,past,2002,total_assets,40556000000.0,text,bs:Total assets,0000
 Johnson & Johnson,past,2002,total_liabilities,17859000000.0,derived,total_assets - equity,,
 Kimberly-Clark,past,1995,accum_depr,4866600000.0,ex27,DEPRECIATION,0000055785-96-000012,1996-03-26
 Kimberly-Clark,past,1995,capex,817600000.0,text,cf:Capital spending,0000055785-96-000012,1996-03-26
+Kimberly-Clark,past,1995,cip,301100000.0,text,bs:Construction in progress,0000055785-96-000012,1996-03-26
 Kimberly-Clark,past,1995,current_assets,3813800000.0,ex27,CURRENT-ASSETS,0000055785-96-000012,1996-03-26
 Kimberly-Clark,past,1995,current_liabilities,3869600000.0,ex27,CURRENT-LIABILITIES,0000055785-96-000012,1996-03-26
 Kimberly-Clark,past,1995,distressed_debt,0.0,text,bs:none on the balance sheet,0000055785-96-000012,1996-03-26
@@ -6998,6 +7131,7 @@ Kimberly-Clark,past,1995,total_assets,11439200000.0,ex27,TOTAL-ASSETS,0000055785
 Kimberly-Clark,past,1995,total_liabilities,7788800000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000055785-96-000012,1996-03-26
 Kimberly-Clark,past,1996,accum_depr,5113900000.0,ex27,DEPRECIATION,0000055785-97-000014,1997-03-21
 Kimberly-Clark,past,1996,capex,883700000.0,text,cf:Capital spending,0000055785-97-000014,1997-03-21
+Kimberly-Clark,past,1996,cip,593500000.0,text,bs:Construction in progress,0000055785-97-000014,1997-03-21
 Kimberly-Clark,past,1996,current_assets,3539200000.0,ex27,CURRENT-ASSETS,0000055785-97-000014,1997-03-21
 Kimberly-Clark,past,1996,current_liabilities,3686900000.0,ex27,CURRENT-LIABILITIES,0000055785-97-000014,1997-03-21
 Kimberly-Clark,past,1996,distressed_debt,0.0,text,bs:none on the balance sheet,0000055785-97-000014,1997-03-21
@@ -7016,6 +7150,7 @@ Kimberly-Clark,past,1996,total_assets,11845700000.0,ex27,TOTAL-ASSETS,0000055785
 Kimberly-Clark,past,1996,total_liabilities,7362600000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000055785-97-000014,1997-03-21
 Kimberly-Clark,past,1997,accum_depr,4155600000.0,ex27,DEPRECIATION,0000055785-98-000059,1998-03-26
 Kimberly-Clark,past,1997,capex,944300000.0,text,cf:Capital spending,0000055785-98-000059,1998-03-26
+Kimberly-Clark,past,1997,cip,366600000.0,text,bs:Construction in progress,0000055785-98-000059,1998-03-26
 Kimberly-Clark,past,1997,current_assets,3489000000.0,ex27,CURRENT-ASSETS,0000055785-98-000059,1998-03-26
 Kimberly-Clark,past,1997,current_liabilities,3706300000.0,ex27,CURRENT-LIABILITIES,0000055785-98-000059,1998-03-26
 Kimberly-Clark,past,1997,distressed_debt,0.0,text,bs:none on the balance sheet,0000055785-98-000059,1998-03-26
@@ -7034,6 +7169,7 @@ Kimberly-Clark,past,1997,total_assets,11266000000.0,ex27,TOTAL-ASSETS,0000055785
 Kimberly-Clark,past,1997,total_liabilities,7140700000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000055785-98-000059,1998-03-26
 Kimberly-Clark,past,1998,accum_depr,4702700000.0,ex27,DEPRECIATION,0000055785-99-000011,1999-03-26
 Kimberly-Clark,past,1998,capex,669500000.0,text,cf:Capital spending,0000055785-99-000011,1999-03-26
+Kimberly-Clark,past,1998,cip,263500000.0,text,bs:Construction in progress,0000055785-99-000011,1999-03-26
 Kimberly-Clark,past,1998,current_assets,3366900000.0,ex27,CURRENT-ASSETS,0000055785-99-000011,1999-03-26
 Kimberly-Clark,past,1998,current_liabilities,3790700000.0,ex27,CURRENT-LIABILITIES,0000055785-99-000011,1999-03-26
 Kimberly-Clark,past,1998,distressed_debt,0.0,text,bs:none on the balance sheet,0000055785-99-000011,1999-03-26
@@ -7052,6 +7188,7 @@ Kimberly-Clark,past,1998,total_assets,11510300000.0,ex27,TOTAL-ASSETS,0000055785
 Kimberly-Clark,past,1998,total_liabilities,7623100000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000055785-99-000011,1999-03-26
 Kimberly-Clark,past,1999,accum_depr,4858800000.0,ex27,DEPRECIATION,0000055785-00-000003,2000-03-24
 Kimberly-Clark,past,1999,capex,786400000.0,text,cf:Capital spending,0000055785-00-000003,2000-03-24
+Kimberly-Clark,past,1999,cip,403200000.0,text,bs:Construction in progress,0000055785-00-000003,2000-03-24
 Kimberly-Clark,past,1999,current_assets,3561800000.0,ex27,CURRENT-ASSETS,0000055785-00-000003,2000-03-24
 Kimberly-Clark,past,1999,current_liabilities,3845800000.0,ex27,CURRENT-LIABILITIES,0000055785-00-000003,2000-03-24
 Kimberly-Clark,past,1999,distressed_debt,0.0,text,bs:none on the balance sheet,0000055785-00-000003,2000-03-24
@@ -7069,6 +7206,7 @@ Kimberly-Clark,past,1999,revenue,13006800000.0,ex27,TOTAL-REVENUES,0000055785-00
 Kimberly-Clark,past,1999,total_assets,12815500000.0,ex27,TOTAL-ASSETS,0000055785-00-000003,2000-03-24
 Kimberly-Clark,past,1999,total_liabilities,7722400000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000055785-00-000003,2000-03-24
 Kimberly-Clark,past,2000,capex,1170300000.0,text,cf:Capital spending,0000055785-01-000003,2001-03-23
+Kimberly-Clark,past,2000,cip,786100000.0,text,bs:Construction in progress,0000055785-01-000003,2001-03-23
 Kimberly-Clark,past,2000,current_assets,3789900000.0,text,bs:TOTAL CURRENT ASSETS,0000055785-01-000003,2001-03-23
 Kimberly-Clark,past,2000,current_liabilities,4573900000.0,text,bs:TOTAL CURRENT LIABILITIES,0000055785-01-000003,2001-03-23
 Kimberly-Clark,past,2000,distressed_debt,0.0,text,bs:none on the balance sheet,0000055785-01-000003,2001-03-23
@@ -7086,6 +7224,7 @@ Kimberly-Clark,past,2000,revenue,13982000000.0,text,is:NET SALES,0000055785-01-0
 Kimberly-Clark,past,2000,total_assets,14479800000.0,text,bs:unlabeled total (= liabilities + equity),0000055785-01-000003,2001-03-23
 Kimberly-Clark,past,2000,total_liabilities,8712500000.0,derived,total_assets - equity,,
 Kimberly-Clark,past,2001,capex,1099500000.0,text,cf:Capital spending,0000055785-02-000017,2002-03-18
+Kimberly-Clark,past,2001,cip,477400000.0,text,bs:Construction in progress,0000055785-02-000017,2002-03-18
 Kimberly-Clark,past,2001,current_assets,3922200000.0,text,bs:TOTAL CURRENT ASSETS,0000055785-02-000017,2002-03-18
 Kimberly-Clark,past,2001,current_liabilities,4168300000.0,text,bs:TOTAL CURRENT LIABILITIES,0000055785-02-000017,2002-03-18
 Kimberly-Clark,past,2001,distressed_debt,0.0,text,bs:none on the balance sheet,0000055785-02-000017,2002-03-18
@@ -7103,6 +7242,7 @@ Kimberly-Clark,past,2001,revenue,14524400000.0,text,is:NET SALES,0000055785-02-0
 Kimberly-Clark,past,2001,total_assets,15007600000.0,text,bs:unlabeled total (= liabilities + equity),0000055785-02-000017,2002-03-18
 Kimberly-Clark,past,2001,total_liabilities,9360700000.0,derived,total_assets - equity,,
 Kimberly-Clark,past,2002,capex,870700000.0,text,cf:Capital spending,0000055785-03-000001,2003-03-14
+Kimberly-Clark,past,2002,cip,442600000.0,text,bs:Construction in progress,0000055785-03-000001,2003-03-14
 Kimberly-Clark,past,2002,current_assets,4273899999.9999995,text,bs:Total Current Assets,0000055785-03-000001,2003-03-14
 Kimberly-Clark,past,2002,current_liabilities,4038300000.0,text,bs:Total Current Liabilities,0000055785-03-000001,2003-03-14
 Kimberly-Clark,past,2002,distressed_debt,0.0,text,bs:none on the balance sheet,0000055785-03-000001,2003-03-14
@@ -7121,6 +7261,7 @@ Kimberly-Clark,past,2002,total_assets,15585800000.0,text,bs:unlabeled total (= l
 Kimberly-Clark,past,2002,total_liabilities,9935500000.0,derived,total_assets - equity,,
 LSI Logic,past,1995,accum_depr,510242000.0,ex27,DEPRECIATION,0000891618-96-000146,1996-03-27
 LSI Logic,past,1995,capex,232723000.0,text,"cf:Purchases of property and equipment, net of retirements",0000891618-96-000146,1996-03-27
+LSI Logic,past,1995,cip,44063000.0,text,note:construction in progress (net ties to balance sheet),0000891618-96-000146,1996-03-27
 LSI Logic,past,1995,current_assets,1136730000.0,ex27,CURRENT-ASSETS,0000891618-96-000146,1996-03-27
 LSI Logic,past,1995,current_liabilities,395783000.0,ex27,CURRENT-LIABILITIES,0000891618-96-000146,1996-03-27
 LSI Logic,past,1995,distressed_debt,0.0,text,bs:none on the balance sheet,0000891618-96-000146,1996-03-27
@@ -7139,6 +7280,7 @@ LSI Logic,past,1995,total_assets,1849587000.0,ex27,TOTAL-ASSETS,0000891618-96-00
 LSI Logic,past,1995,total_liabilities,633341000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000891618-96-000146,1996-03-27
 LSI Logic,past,1996,accum_depr,537718000.0,ex27,DEPRECIATION,0000891618-97-001361,1997-03-26
 LSI Logic,past,1996,capex,361776000.0,text,"cf:Purchases of property and equipment, net of retirements",0000891618-97-001361,1997-03-26
+LSI Logic,past,1996,cip,168878000.0,text,note:construction in progress (net ties to balance sheet),0000891618-97-001361,1997-03-26
 LSI Logic,past,1996,current_assets,1051054000.0,ex27,CURRENT-ASSETS,0000891618-97-001361,1997-03-26
 LSI Logic,past,1996,current_liabilities,345338000.0,ex27,CURRENT-LIABILITIES,0000891618-97-001361,1997-03-26
 LSI Logic,past,1996,distressed_debt,0.0,text,bs:none on the balance sheet,0000891618-97-001361,1997-03-26
@@ -7157,6 +7299,7 @@ LSI Logic,past,1996,total_assets,1952714000.0,ex27,TOTAL-ASSETS,0000891618-97-00
 LSI Logic,past,1996,total_liabilities,636495000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000891618-97-001361,1997-03-26
 LSI Logic,past,1997,accum_depr,616639000.0,ex27,DEPRECIATION,0000891618-98-001346,1998-03-27
 LSI Logic,past,1997,capex,513298000.0,text,"cf:Purchases of property and equipment, net of retirements",0000891618-99-000828,1999-03-05
+LSI Logic,past,1997,cip,557350000.0,text,note:construction in progress (net ties to balance sheet),0000891618-98-001346,1998-03-27
 LSI Logic,past,1997,current_assets,870461000.0,ex27,CURRENT-ASSETS,0000891618-98-001346,1998-03-27
 LSI Logic,past,1997,current_liabilities,438231000.0,ex27,CURRENT-LIABILITIES,0000891618-98-001346,1998-03-27
 LSI Logic,past,1997,distressed_debt,0.0,text,bs:none on the balance sheet,0000891618-98-001346,1998-03-27
@@ -7175,6 +7318,7 @@ LSI Logic,past,1997,total_assets,2126912000.0,ex27,TOTAL-ASSETS,0000891618-98-00
 LSI Logic,past,1997,total_liabilities,560939000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000891618-98-001346,1998-03-27
 LSI Logic,past,1998,accum_depr,776429000.0,ex27,DEPRECIATION,0000891618-99-000828,1999-03-05
 LSI Logic,past,1998,capex,329092000.0,text,"cf:Purchases of property and equipment, net of retirements",0000891618-99-000828,1999-03-05
+LSI Logic,past,1998,cip,210426000.0,text,note:construction in progress (net ties to balance sheet),0000891618-99-000828,1999-03-05
 LSI Logic,past,1998,current_assets,819503000.0,ex27,CURRENT-ASSETS,0000891618-99-000828,1999-03-05
 LSI Logic,past,1998,current_liabilities,592844000.0,ex27,CURRENT-LIABILITIES,0000891618-99-000828,1999-03-05
 LSI Logic,past,1998,distressed_debt,0.0,text,bs:none on the balance sheet,0000891618-99-000828,1999-03-05
@@ -7194,6 +7338,7 @@ LSI Logic,past,1998,total_assets,2799997000.0,ex27,TOTAL-ASSETS,0000891618-99-00
 LSI Logic,past,1998,total_liabilities,1289862000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000891618-99-000828,1999-03-05
 LSI Logic,past,1999,accum_depr,1038436000.0,ex27,DEPRECIATION,0000891618-00-001585,2000-03-20
 LSI Logic,past,1999,capex,205172000.0,text,"cf:Purchases of property and equipment, net of retirements",0000891618-00-001585,2000-03-20
+LSI Logic,past,1999,cip,135883000.0,text,note:construction in progress (net ties to balance sheet),0000891618-00-001585,2000-03-20
 LSI Logic,past,1999,current_assets,1288284000.0,ex27,CURRENT-ASSETS,0000891618-00-001585,2000-03-20
 LSI Logic,past,1999,current_liabilities,475331000.0,ex27,CURRENT-LIABILITIES,0000891618-00-001585,2000-03-20
 LSI Logic,past,1999,distressed_debt,0.0,text,bs:none on the balance sheet,0000891618-00-001585,2000-03-20
@@ -7211,6 +7356,7 @@ LSI Logic,past,1999,revenue,2089444000.0,ex27,TOTAL-REVENUES,0000891618-00-00158
 LSI Logic,past,1999,total_assets,3206605000.0,ex27,TOTAL-ASSETS,0000891618-00-001585,2000-03-20
 LSI Logic,past,1999,total_liabilities,1350773000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000891618-00-001585,2000-03-20
 LSI Logic,past,2000,capex,276633000.0,text,"cf:Purchases of property and equipment, net of retirements",0001095811-01-001568,2001-03-08
+LSI Logic,past,2000,cip,164026000.0,text,note:construction in progress (net ties to balance sheet),0001095811-01-001568,2001-03-08
 LSI Logic,past,2000,current_assets,2072240000.0,text,bs:Total current assets,0001095811-01-001568,2001-03-08
 LSI Logic,past,2000,current_liabilities,626934000.0,text,bs:Total current liabilities,0001095811-01-001568,2001-03-08
 LSI Logic,past,2000,distressed_debt,0.0,text,bs:none on the balance sheet,0001095811-01-001568,2001-03-08
@@ -7227,6 +7373,7 @@ LSI Logic,past,2000,revenue,2737667000.0,text,is:Revenues,0001095811-01-001568,2
 LSI Logic,past,2000,total_assets,4197487000.0,text,bs:Total assets,0001095811-01-001568,2001-03-08
 LSI Logic,past,2000,total_liabilities,1699350000.0,derived,total_assets - equity,,
 LSI Logic,past,2001,capex,224252000.0,text,"cf:Purchases of property and equipment, net of retirements",0000891618-02-001449,2002-03-26
+LSI Logic,past,2001,cip,58454000.0,text,note:construction in progress (net ties to balance sheet),0000891618-02-001449,2002-03-26
 LSI Logic,past,2001,current_assets,1768968000.0,text,bs:Total current assets,0000891618-02-001449,2002-03-26
 LSI Logic,past,2001,current_liabilities,509985000.0,text,bs:Total current liabilities,0000891618-02-001449,2002-03-26
 LSI Logic,past,2001,distressed_debt,0.0,text,bs:none on the balance sheet,0000891618-02-001449,2002-03-26
@@ -7244,6 +7391,7 @@ LSI Logic,past,2001,revenue,1784923000.0,text,is:Revenues,0000891618-02-001449,2
 LSI Logic,past,2001,total_assets,4625772000.0,text,bs:Total assets,0000891618-02-001449,2002-03-26
 LSI Logic,past,2001,total_liabilities,2145887000.0,derived,total_assets - equity,,
 LSI Logic,past,2002,capex,38572000.0,text,"cf:Purchases of property and equipment, net of retirements",0001206774-03-000171,2003-03-21
+LSI Logic,past,2002,cip,18747000.0,text,note:construction in progress (net ties to balance sheet),0001206774-03-000171,2003-03-21
 LSI Logic,past,2002,current_assets,1626053000.0,text,bs:Total current assets,0001206774-03-000171,2003-03-21
 LSI Logic,past,2002,current_liabilities,397811000.0,text,bs:Total current liabilities,0001206774-03-000171,2003-03-21
 LSI Logic,past,2002,distressed_debt,0.0,text,bs:none on the balance sheet,0001206774-03-000171,2003-03-21
@@ -7604,6 +7752,7 @@ Metromedia Fiber,past,1999,total_assets,3959985000.0,ex27,TOTAL-ASSETS,000091205
 Metromedia Fiber,past,1999,total_liabilities,2125309000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000912057-00-012227,2000-03-17
 Micron,past,1995,accum_depr,638000000.0,ex27,DEPRECIATION,0000723125-95-000016,1995-10-10
 Micron,past,1995,capex,730000000.0,text,"cf:Expenditures for property, plant, and equipment",0000723125-95-000016,1995-10-10
+Micron,past,1995,cip,259200000.0,text,note:construction in progress (net ties to balance sheet),0000723125-95-000016,1995-10-10
 Micron,past,1995,current_assets,1274000000.0,ex27,CURRENT-ASSETS,0000723125-95-000016,1995-10-10
 Micron,past,1995,current_liabilities,605000000.0,ex27,CURRENT-LIABILITIES,0000723125-95-000016,1995-10-10
 Micron,past,1995,distressed_debt,0.0,text,bs:none on the balance sheet,0000723125-95-000016,1995-10-10
@@ -7622,6 +7771,7 @@ Micron,past,1995,total_assets,2775000000.0,ex27,TOTAL-ASSETS,0000723125-95-00001
 Micron,past,1995,total_liabilities,877000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000723125-95-000016,1995-10-10
 Micron,past,1996,accum_depr,831000000.0,ex27-multi,DEPRECIATION,0000950109-96-006513,1996-10-04
 Micron,past,1996,capex,1425900000.0,text,"cf:Expenditures for property, plant and equipment",0000950109-96-006513,1996-10-04
+Micron,past,1996,cip,753900000.0,text,note:construction in progress (net ties to balance sheet),0000950109-96-006513,1996-10-04
 Micron,past,1996,current_assets,964000000.0,text,bs:Total current assets,0000950109-96-006513,1996-10-04
 Micron,past,1996,current_liabilities,664500000.0,text,bs:Total current liabilities,0000950109-96-006513,1996-10-04
 Micron,past,1996,distressed_debt,0.0,text,bs:none on the balance sheet,0000950109-96-006513,1996-10-04
@@ -7640,6 +7790,7 @@ Micron,past,1996,total_assets,3751500000.0,text,bs:Total assets,0000950109-96-00
 Micron,past,1996,total_liabilities,1195700000.0,text,bs:Total liabilities,0000950109-96-006513,1996-10-04
 Micron,past,1997,accum_depr,1190000000.0,ex27-multi,DEPRECIATION,0001012870-97-001926,1997-10-08
 Micron,past,1997,capex,516900000.0,text,"cf:Expenditures for property, plant and equipment",0001012870-97-001926,1997-10-08
+Micron,past,1997,cip,681900000.0,text,note:construction in progress (net ties to balance sheet),0001012870-97-001926,1997-10-08
 Micron,past,1997,current_assets,1972400000.0,text,bs:Total current assets,0001012870-97-001926,1997-10-08
 Micron,past,1997,current_liabilities,749900000.0,text,bs:Total current liabilities,0001012870-97-001926,1997-10-08
 Micron,past,1997,distressed_debt,0.0,text,bs:none on the balance sheet,0001012870-97-001926,1997-10-08
@@ -7658,6 +7809,7 @@ Micron,past,1997,revenue,3515500000.0,text,is:Net sales,0001012870-97-001926,199
 Micron,past,1997,total_assets,4851300000.0,text,bs:Total assets,0001012870-97-001926,1997-10-08
 Micron,past,1997,total_liabilities,1831700000.0,text,bs:Total liabilities,0001012870-97-001926,1997-10-08
 Micron,past,1998,capex,707100000.0,text,"cf:Expenditures for property, plant and equipment",0001012870-98-002758,1998-11-02
+Micron,past,1998,cip,704600000.0,text,note:construction in progress (net ties to balance sheet),0001012870-98-002758,1998-11-02
 Micron,past,1998,current_assets,1499200000.0,text,bs:Total current assets,0001012870-98-002758,1998-11-02
 Micron,past,1998,current_liabilities,740300000.0,text,bs:Total current liabilities,0001012870-98-002758,1998-11-02
 Micron,past,1998,distressed_debt,0.0,text,bs:none on the balance sheet,0001012870-98-002758,1998-11-02
@@ -7676,6 +7828,7 @@ Micron,past,1998,total_assets,4688300000.0,text,bs:Total assets,0001012870-98-00
 Micron,past,1998,total_liabilities,1843200000.0,text,bs:Total liabilities,0001012870-98-002758,1998-11-02
 Micron,past,1999,accum_depr,2215000000.0,ex27-multi,DEPRECIATION,0000912057-00-045119,2000-10-18
 Micron,past,1999,capex,803900000.0,text,"cf:Expenditures for property, plant and equipment",0001012870-99-004047,1999-11-09
+Micron,past,1999,cip,726000000.0,text,note:construction in progress (net ties to balance sheet),0001012870-99-004047,1999-11-09
 Micron,past,1999,current_assets,2830000000.0,text,bs:Total current assets,0001012870-99-004047,1999-11-09
 Micron,past,1999,current_liabilities,922000000.0,text,bs:Total current liabilities,0001012870-99-004047,1999-11-09
 Micron,past,1999,distressed_debt,0.0,text,bs:none on the balance sheet,0001012870-99-004047,1999-11-09
@@ -7694,6 +7847,7 @@ Micron,past,1999,total_assets,6965200000.0,text,bs:Total assets,0001012870-99-00
 Micron,past,1999,total_liabilities,2832800000.0,text,bs:Total liabilities,0001012870-99-004047,1999-11-09
 Micron,past,2000,accum_depr,2828000000.0,ex27-multi,DEPRECIATION,0000912057-00-045119,2000-10-18
 Micron,past,2000,capex,1188200000.0,text,"cf:Expenditures for property, plant and equipment",0000912057-00-045119,2000-10-18
+Micron,past,2000,cip,627400000.0,text,note:construction in progress (net ties to balance sheet),0000912057-00-045119,2000-10-18
 Micron,past,2000,current_assets,4904400000.0,text,bs:Total current assets,0000912057-00-045119,2000-10-18
 Micron,past,2000,current_liabilities,1647500000.0,text,bs:Total current liabilities,0000912057-00-045119,2000-10-18
 Micron,past,2000,distressed_debt,0.0,text,bs:none on the balance sheet,0000912057-00-045119,2000-10-18
@@ -7711,6 +7865,7 @@ Micron,past,2000,revenue,7336300000.0,text,is:Net sales,0000912057-00-045119,200
 Micron,past,2000,total_assets,9631500000.0,text,bs:Total assets,0000912057-00-045119,2000-10-18
 Micron,past,2000,total_liabilities,3000200000.0,text,bs:Total liabilities,0000912057-00-045119,2000-10-18
 Micron,past,2001,capex,1488600000.0,text,"cf:Expenditures for property, plant and equipment",0000912057-02-038669,2002-10-15
+Micron,past,2001,cip,402300000.0,text,note:construction in progress (net ties to balance sheet),0000912057-01-535432,2001-10-15
 Micron,past,2001,current_assets,3137700000.0,text,bs:Total current assets,0000912057-01-535432,2001-10-15
 Micron,past,2001,current_liabilities,687000000.0,text,bs:Total current liabilities,0000912057-01-535432,2001-10-15
 Micron,past,2001,distressed_debt,0.0,text,bs:none on the balance sheet,0000912057-01-535432,2001-10-15
@@ -7728,6 +7883,7 @@ Micron,past,2001,revenue,3935900000.0,text,is:Net sales,0000912057-01-535432,200
 Micron,past,2001,total_assets,8363200000.000001,text,bs:Total assets,0000912057-01-535432,2001-10-15
 Micron,past,2001,total_liabilities,1228400000.0,text,bs:Total liabilities,0000912057-01-535432,2001-10-15
 Micron,past,2002,capex,759900000.0,text,"cf:Expenditures for property, plant and equipment",0000912057-02-038669,2002-10-15
+Micron,past,2002,cip,294200000.0,text,note:construction in progress (net ties to balance sheet),0000912057-02-038669,2002-10-15
 Micron,past,2002,current_assets,2118800000.0000002,text,bs:Total current assets,0000912057-02-038669,2002-10-15
 Micron,past,2002,current_liabilities,752700000.0,text,bs:Total current liabilities,0000912057-02-038669,2002-10-15
 Micron,past,2002,distressed_debt,0.0,text,bs:none on the balance sheet,0000912057-02-038669,2002-10-15
@@ -7752,6 +7908,7 @@ Mirant,past,1998,ocf,402000000.0,text,cf:Net cash provided by operating activiti
 Mirant,past,1998,operating_income,-5000000.0,text,is:Operating Income (Loss),0001010775-01-500038,2001-03-21
 Mirant,past,1998,revenue,1819000000.0,text,is:Operating Revenues,0001010775-01-500038,2001-03-21
 Mirant,past,1999,capex,747000000.0,text,cf:Capital expenditures,0001010775-01-500038,2001-03-21
+Mirant,past,1999,cip,365000000.0,text,bs:Construction work in progress,0001010775-01-500038,2001-03-21
 Mirant,past,1999,current_assets,1285000000.0,text,bs:Total current assets,0001010775-01-500038,2001-03-21
 Mirant,past,1999,current_liabilities,3228000000.0,text,bs:Total current liabilities,0001010775-01-500038,2001-03-21
 Mirant,past,1999,distressed_debt,0.0,text,bs:none on the balance sheet,0001010775-01-500038,2001-03-21
@@ -7769,6 +7926,7 @@ Mirant,past,1999,revenue,2265000000.0,text,is:Operating Revenues,0001010775-01-5
 Mirant,past,1999,total_assets,13863000000.0,text,bs:Total assets,0001010775-01-500038,2001-03-21
 Mirant,past,1999,total_liabilities,10761000000.0,derived,total_assets - equity,,
 Mirant,past,2000,capex,616000000.0,text,cf:Capital expenditures,0001010775-01-500038,2001-03-21
+Mirant,past,2000,cip,418000000.0,text,bs:Construction work in progress,0001010775-01-500038,2001-03-21
 Mirant,past,2000,current_assets,9152000000.0,text,bs:Total current assets,0001010775-01-500038,2001-03-21
 Mirant,past,2000,current_liabilities,9775000000.0,text,bs:Total current liabilities,0001010775-01-500038,2001-03-21
 Mirant,past,2000,distressed_debt,0.0,text,bs:none on the balance sheet,0001010775-01-500038,2001-03-21
@@ -7786,6 +7944,7 @@ Mirant,past,2000,revenue,13315000000.0,text,is:Operating Revenues,0001010775-01-
 Mirant,past,2000,total_assets,24136000000.0,text,bs:Total assets,0001010775-01-500038,2001-03-21
 Mirant,past,2000,total_liabilities,20000000000.0,derived,total_assets - equity,,
 Mirant,past,2001,capex,1761000000.0,text,cf:Capital expenditures,0001010775-02-000016,2002-03-11
+Mirant,past,2001,cip,1929000000.0,text,bs:Construction work in progress,0001010775-02-000016,2002-03-11
 Mirant,past,2001,current_assets,6767000000.0,text,bs:Total current assets,0001010775-02-000016,2002-03-11
 Mirant,past,2001,current_liabilities,8066000000.0,text,bs:Total current liabilities,0001010775-02-000016,2002-03-11
 Mirant,past,2001,distressed_debt,0.0,text,bs:none on the balance sheet,0001010775-02-000016,2002-03-11
@@ -7803,6 +7962,7 @@ Mirant,past,2001,revenue,31502000000.0,text,is:Operating Revenues,0001010775-02-
 Mirant,past,2001,total_assets,22754000000.0,text,bs:Total assets,0001010775-02-000016,2002-03-11
 Mirant,past,2001,total_liabilities,17256000000.0,derived,total_assets - equity,,
 Mirant,past,2002,capex,1512000000.0,text,cf:Capital expenditures,0000950144-03-005775,2003-04-30
+Mirant,past,2002,cip,754000000.0,text,note:construction in progress (net ties to balance sheet),0000950144-03-005775,2003-04-30
 Mirant,past,2002,current_assets,6501000000.0,text,bs:Total current assets,0000950144-03-005775,2003-04-30
 Mirant,past,2002,current_liabilities,6636000000.0,text,bs:Total current liabilities,0000950144-03-005775,2003-04-30
 Mirant,past,2002,distressed_debt,0.0,text,bs:none on the balance sheet,0000950144-03-005775,2003-04-30
@@ -7903,6 +8063,7 @@ NRG,past,1999,revenue,500018000.0,ex27,TOTAL-REVENUES,0000950124-00-001813,2000-
 NRG,past,1999,total_assets,3431684000.0,ex27,TOTAL-ASSETS,0000950124-00-001813,2000-03-30
 NRG,past,1999,total_liabilities,2538030000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000950124-00-001813,2000-03-30
 NRG,past,2000,capex,223560000.0,text,cf:Capital expenditures,0000950124-01-001739,2001-03-29
+NRG,past,2000,cip,206992000.0,text,note:construction in progress (net ties to balance sheet),0000950137-02-001952,2002-04-01
 NRG,past,2000,current_assets,672658000.0,text,bs:Total current assets,0000950124-01-001739,2001-03-29
 NRG,past,2000,current_liabilities,562990000.0,text,bs:Total current liabilities,0000950124-01-001739,2001-03-29
 NRG,past,2000,distressed_debt,0.0,text,bs:none on the balance sheet,0000950124-01-001739,2001-03-29
@@ -7921,6 +8082,7 @@ NRG,past,2000,revenue,2157986000.0,text,is:Total operating revenues and equity e
 NRG,past,2000,total_assets,5978992000.0,text,bs:TOTAL ASSETS,0000950124-01-001739,2001-03-29
 NRG,past,2000,total_liabilities,4516904000.0,text,bs:Total liabilities,0000950124-01-001739,2001-03-29
 NRG,past,2001,capex,1322130000.0,text,cf:Capital expenditures,0000950137-02-001952,2002-04-01
+NRG,past,2001,cip,2942993000.0,text,note:construction in progress (net ties to balance sheet),0000950137-02-001952,2002-04-01
 NRG,past,2001,current_assets,1187357000.0,text,bs:Total current assets,0000950137-02-001952,2002-04-01
 NRG,past,2001,current_liabilities,1950604000.0,text,bs:Total current liabilities,0000950137-02-001952,2002-04-01
 NRG,past,2001,distressed_debt,0.0,text,bs:none on the balance sheet,0000950137-02-001952,2002-04-01
@@ -7939,6 +8101,7 @@ NRG,past,2001,revenue,3008640000.0,text,is:Total operating revenues and equity e
 NRG,past,2001,total_assets,12894545000.0,text,bs:TOTAL ASSETS,0000950137-02-001952,2002-04-01
 NRG,past,2001,total_liabilities,10657416000.0,text,bs:Total liabilities,0000950137-02-001952,2002-04-01
 NRG,past,2002,capex,1439733000.0,text,cf:Capital expenditures,0000950137-03-001877,2003-03-31
+NRG,past,2002,cip,623750000.0,text,note:construction in progress (net ties to balance sheet),0000950137-03-001877,2003-03-31
 NRG,past,2002,current_assets,1486244000.0,text,bs:Total current assets,0000950137-03-001877,2003-03-31
 NRG,past,2002,current_liabilities,9796835000.0,text,bs:Total current liabilities,0000950137-03-001877,2003-03-31
 NRG,past,2002,distressed_debt,0.0,text,bs:none on the balance sheet,0000950137-03-001877,2003-03-31
@@ -7957,6 +8120,7 @@ NRG,past,2002,total_assets,10883688000.0,text,bs:Total Assets,0000950137-03-0018
 NRG,past,2002,total_liabilities,11579887000.0,text,bs:Total liabilities,0000950137-03-001877,2003-03-31
 National Semiconductor,past,1995,accum_depr,1209000000.0,ex27,DEPRECIATION,0000070530-96-000015,1996-08-05
 National Semiconductor,past,1995,capex,628100000.0,text,"cf:Purchase of property, plant and equipment",0000070530-96-000015,1996-08-05
+National Semiconductor,past,1995,cip,369000000.0,text,note:construction in progress (net ties to balance sheet),0000070530-96-000015,1996-08-05
 National Semiconductor,past,1995,current_assets,1256000000.0,ex27,CURRENT-ASSETS,0000070530-96-000015,1996-08-05
 National Semiconductor,past,1995,current_liabilities,677000000.0,ex27,CURRENT-LIABILITIES,0000070530-96-000015,1996-08-05
 National Semiconductor,past,1995,distressed_debt,0.0,text,bs:none on the balance sheet,0000070530-96-000015,1996-08-05
@@ -7975,6 +8139,7 @@ National Semiconductor,past,1995,total_assets,2658000000.0,ex27,TOTAL-ASSETS,000
 National Semiconductor,past,1995,total_liabilities,1081000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000070530-96-000015,1996-08-05
 National Semiconductor,past,1996,accum_depr,1009000000.0,ex27,DEPRECIATION,0000070530-97-000014,1997-08-06
 National Semiconductor,past,1996,capex,593000000.0,text,"cf:Purchase of property, plant and equipment",0000070530-97-000014,1997-08-06
+National Semiconductor,past,1996,cip,470800000.0,text,note:construction in progress (net ties to balance sheet),0000070530-97-000014,1997-08-06
 National Semiconductor,past,1996,current_assets,1553000000.0,ex27,CURRENT-ASSETS,0000070530-97-000014,1997-08-06
 National Semiconductor,past,1996,current_liabilities,791000000.0,ex27,CURRENT-LIABILITIES,0000070530-97-000014,1997-08-06
 National Semiconductor,past,1996,distressed_debt,0.0,text,bs:none on the balance sheet,0000070530-97-000014,1997-08-06
@@ -7993,6 +8158,7 @@ National Semiconductor,past,1996,total_assets,2914000000.0,ex27,TOTAL-ASSETS,000
 National Semiconductor,past,1996,total_liabilities,1165000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000070530-97-000014,1997-08-06
 National Semiconductor,past,1997,accum_depr,1284000000.0,ex27,DEPRECIATION,0000070530-98-000004,1998-08-10
 National Semiconductor,past,1997,capex,622000000.0,text,"cf:Purchase of property, plant and equipment",0000070530-98-000004,1998-08-10
+National Semiconductor,past,1997,cip,440300000.0,text,note:construction in progress (net ties to balance sheet),0000070530-98-000004,1998-08-10
 National Semiconductor,past,1997,current_assets,1308000000.0,ex27,CURRENT-ASSETS,0000070530-98-000004,1998-08-10
 National Semiconductor,past,1997,current_liabilities,794000000.0,ex27,CURRENT-LIABILITIES,0000070530-98-000004,1998-08-10
 National Semiconductor,past,1997,distressed_debt,0.0,text,bs:none on the balance sheet,0000070530-98-000004,1998-08-10
@@ -8011,6 +8177,7 @@ National Semiconductor,past,1997,total_assets,3101000000.0,ex27,TOTAL-ASSETS,000
 National Semiconductor,past,1997,total_liabilities,1242000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000070530-98-000004,1998-08-10
 National Semiconductor,past,1998,accum_depr,1403000000.0,ex27,DEPRECIATION,0000070530-99-000006,1999-07-29
 National Semiconductor,past,1998,capex,303300000.0,text,"cf:Purchase of property, plant and equipment",0000070530-99-000006,1999-07-29
+National Semiconductor,past,1998,cip,42200000.0,text,note:construction in progress (net ties to balance sheet),0000070530-99-000006,1999-07-29
 National Semiconductor,past,1998,current_assets,989000000.0,ex27,CURRENT-ASSETS,0000070530-99-000006,1999-07-29
 National Semiconductor,past,1998,current_liabilities,665000000.0,ex27,CURRENT-LIABILITIES,0000070530-99-000006,1999-07-29
 National Semiconductor,past,1998,distressed_debt,0.0,text,bs:none on the balance sheet,0000070530-99-000006,1999-07-29
@@ -8028,6 +8195,7 @@ National Semiconductor,past,1998,revenue,1957000000.0,ex27,TOTAL-REVENUES,000007
 National Semiconductor,past,1998,total_assets,2044000000.0,ex27,TOTAL-ASSETS,0000070530-99-000006,1999-07-29
 National Semiconductor,past,1998,total_liabilities,1143000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000070530-99-000006,1999-07-29
 National Semiconductor,past,1999,capex,169900000.0,text,"cf:Purchase of property, plant and equipment",0000070530-00-000010,2000-08-03
+National Semiconductor,past,1999,cip,74500000.0,text,note:construction in progress (net ties to balance sheet),0000070530-00-000010,2000-08-03
 National Semiconductor,past,1999,current_assets,1467600000.0,text,bs:Total current assets,0000070530-00-000010,2000-08-03
 National Semiconductor,past,1999,current_liabilities,627700000.0,text,bs:Total current liabilities,0000070530-00-000010,2000-08-03
 National Semiconductor,past,1999,distressed_debt,0.0,text,bs:none on the balance sheet,0000070530-00-000010,2000-08-03
@@ -8044,6 +8212,7 @@ National Semiconductor,past,1999,revenue,2139900000.0,text,is:Net sales,00000705
 National Semiconductor,past,1999,total_assets,2382200000.0,text,bs:Total assets,0000070530-00-000010,2000-08-03
 National Semiconductor,past,1999,total_liabilities,738900000.0,text,bs:Total liabilities,0000070530-00-000010,2000-08-03
 National Semiconductor,past,2000,capex,227600000.0,text,"cf:Purchase of property, plant and equipment",0000070530-01-500005,2001-08-01
+National Semiconductor,past,2000,cip,98700000.0,text,note:construction in progress (net ties to balance sheet),0000070530-01-500005,2001-08-01
 National Semiconductor,past,2000,current_assets,1275000000.0,text,bs:Total current assets,0000070530-01-500005,2001-08-01
 National Semiconductor,past,2000,current_liabilities,471800000.0,text,bs:Total current liabilities,0000070530-01-500005,2001-08-01
 National Semiconductor,past,2000,distressed_debt,0.0,text,bs:none on the balance sheet,0000070530-01-500005,2001-08-01
@@ -8060,6 +8229,7 @@ National Semiconductor,past,2000,revenue,2112600000.0,text,is:Net sales,00000705
 National Semiconductor,past,2000,total_assets,2362300000.0,text,bs:Total assets,0000070530-01-500005,2001-08-01
 National Semiconductor,past,2000,total_liabilities,594400000.0,text,bs:Total liabilities,0000070530-01-500005,2001-08-01
 National Semiconductor,past,2001,capex,138000000.0,text,"cf:Purchase of property, plant and equipment",0000070530-02-000012,2002-08-16
+National Semiconductor,past,2001,cip,47800000.0,text,note:construction in progress (net ties to balance sheet),0000070530-02-000012,2002-08-16
 National Semiconductor,past,2001,current_assets,1073099999.9999999,text,bs:Total current assets,0000070530-02-000012,2002-08-16
 National Semiconductor,past,2001,current_liabilities,403800000.0,text,bs:Total current liabilities,0000070530-02-000012,2002-08-16
 National Semiconductor,past,2001,distressed_debt,0.0,text,bs:none on the balance sheet,0000070530-02-000012,2002-08-16
@@ -8076,6 +8246,7 @@ National Semiconductor,past,2001,revenue,1494800000.0,text,is:Net sales,00000705
 National Semiconductor,past,2001,total_assets,2288800000.0,text,bs:Total assets,0000070530-02-000012,2002-08-16
 National Semiconductor,past,2001,total_liabilities,507700000.0,text,bs:Total liabilities,0000070530-02-000012,2002-08-16
 National Semiconductor,past,2002,capex,171300000.0,text,"cf:Purchase of property, plant and equipment",0000070530-03-000017,2003-07-22
+National Semiconductor,past,2002,cip,30600000.0,text,note:construction in progress (net ties to balance sheet),0000070530-03-000017,2003-07-22
 National Semiconductor,past,2002,current_assets,1281200000.0,text,bs:Total current assets,0000070530-03-000017,2003-07-22
 National Semiconductor,past,2002,current_liabilities,367400000.0,text,bs:Total current liabilities,0000070530-03-000017,2003-07-22
 National Semiconductor,past,2002,distressed_debt,0.0,text,bs:none on the balance sheet,0000070530-03-000017,2003-07-22
@@ -8174,6 +8345,7 @@ ON Semiconductor,past,2002,revenue,1084500000.0,text,"is:Total revenues (includi
 ON Semiconductor,past,2002,total_assets,1203100000.0,text,bs:Total assets,0000950153-03-000532,2003-03-25
 ON Semiconductor,past,2002,total_liabilities,1751000000.0,text,bs:Total liabilities,0000950153-03-000532,2003-03-25
 Orion Power,past,1999,capex,22835000.0,text,cf:Purchase of property and equipment in operations,0000899681-01-000095,2001-03-19
+Orion Power,past,1999,cip,0.0,text,note:construction in progress (net ties to balance sheet),0000899681-01-000095,2001-03-19
 Orion Power,past,1999,current_assets,197961000.0,text,bs:Total current assets,0000899681-01-000095,2001-03-19
 Orion Power,past,1999,current_liabilities,43716000.0,text,bs:Total current liabilities,0000899681-01-000095,2001-03-19
 Orion Power,past,1999,distressed_debt,0.0,text,bs:none on the balance sheet,0000899681-01-000095,2001-03-19
@@ -8190,6 +8362,7 @@ Orion Power,past,1999,retained_earnings,4120000.0,text,bs:Retained earnings,0000
 Orion Power,past,1999,total_assets,1252007000.0,text,bs:Total assets,0000899681-01-000095,2001-03-19
 Orion Power,past,1999,total_liabilities,856591000.0,text,bs:Total liabilities,0000899681-01-000095,2001-03-19
 Orion Power,past,2000,capex,137881000.0,text,cf:Purchase of property and equipment in operations,0000899681-01-000095,2001-03-19
+Orion Power,past,2000,cip,397302000.0,text,note:construction in progress (net ties to balance sheet),0000899681-01-000095,2001-03-19
 Orion Power,past,2000,current_assets,662145000.0,text,bs:Total current assets,0000899681-01-000095,2001-03-19
 Orion Power,past,2000,current_liabilities,188449000.0,text,bs:Total current liabilities,0000899681-01-000095,2001-03-19
 Orion Power,past,2000,distressed_debt,0.0,text,bs:none on the balance sheet,0000899681-01-000095,2001-03-19
@@ -8206,6 +8379,7 @@ Orion Power,past,2000,retained_earnings,32659000.0,text,bs:Retained earnings,000
 Orion Power,past,2000,total_assets,3870190000.0,text,bs:Total assets,0000899681-01-000095,2001-03-19
 Orion Power,past,2000,total_liabilities,2615408000.0,text,bs:Total liabilities,0000899681-01-000095,2001-03-19
 Orion Power,past,2001,capex,475863000.0,text,cf:Purchase of property and equipment in operations,0000899681-02-000094,2002-04-01
+Orion Power,past,2001,cip,513277000.0,text,note:construction in progress (net ties to balance sheet),0000899681-02-000094,2002-04-01
 Orion Power,past,2001,current_assets,753285000.0,text,bs:Total current assets,0000899681-02-000094,2002-04-01
 Orion Power,past,2001,current_liabilities,1739343000.0,text,bs:Total current liabilities,0000899681-02-000094,2002-04-01
 Orion Power,past,2001,distressed_debt,0.0,text,bs:none on the balance sheet,0000899681-02-000094,2002-04-01
@@ -8331,6 +8505,7 @@ PSINet,past,2000,revenue,995500000.0,text,is:unlabeled total of the rows under t
 PSINet,past,2000,total_assets,2577100000.0,text,bs:Total assets,0000912057-01-509042,2001-04-17
 PSINet,past,2000,total_liabilities,4534100000.0,text,bs:Total liabilities,0000912057-01-509042,2001-04-17
 PepsiCo,past,1995,capex,2104000000.0,text,cf:Capital spending,0000077476-97-000007,1997-03-25
+PepsiCo,past,1995,cip,627000000.0,text,note:construction in progress (net ties to balance sheet),0000077476-96-000023,1996-03-26
 PepsiCo,past,1995,current_assets,5546000000.0,text,bs:TOTAL CURRENT ASSETS,0000077476-96-000023,1996-03-26
 PepsiCo,past,1995,current_liabilities,5230000000.0,text,bs:TOTAL CURRENT LIABILITIES,0000077476-96-000023,1996-03-26
 PepsiCo,past,1995,distressed_debt,0.0,text,bs:none on the balance sheet,0000077476-96-000023,1996-03-26
@@ -8349,6 +8524,7 @@ PepsiCo,past,1995,revenue,30421000000.0,text,is:NET SALES,0000077476-96-000023,1
 PepsiCo,past,1995,total_assets,25432000000.0,text,bs:TOTAL ASSETS,0000077476-96-000023,1996-03-26
 PepsiCo,past,1995,total_liabilities,18119000000.0,derived,total_assets - equity,,
 PepsiCo,past,1996,capex,2287000000.0,text,cf:Capital spending,0000077476-97-000007,1997-03-25
+PepsiCo,past,1996,cip,787000000.0,text,note:construction in progress (net ties to balance sheet),0000077476-97-000007,1997-03-25
 PepsiCo,past,1996,current_assets,5139000000.0,text,bs:Total Current Assets,0000077476-97-000007,1997-03-25
 PepsiCo,past,1996,current_liabilities,5139000000.0,text,bs:Total Current Liabilities,0000077476-97-000007,1997-03-25
 PepsiCo,past,1996,distressed_debt,0.0,text,bs:none on the balance sheet,0000077476-97-000007,1997-03-25
@@ -8367,6 +8543,7 @@ PepsiCo,past,1996,revenue,31645000000.0,text,is:Net Sales,0000077476-97-000007,1
 PepsiCo,past,1996,total_assets,24512000000.0,text,bs:Total Assets,0000077476-97-000007,1997-03-25
 PepsiCo,past,1996,total_liabilities,17889000000.0,derived,total_assets - equity,,
 PepsiCo,past,1997,capex,1506000000.0,text,cf:Capital spending,0000077476-99-000013,1999-03-24
+PepsiCo,past,1997,cip,793000000.0,text,note:construction in progress (net ties to balance sheet),0000077476-98-000014,1998-03-24
 PepsiCo,past,1997,current_assets,6251000000.0,text,bs:Total Current Assets,0000077476-98-000014,1998-03-24
 PepsiCo,past,1997,current_liabilities,4257000000.0,text,bs:Total Current Liabilities,0000077476-98-000014,1998-03-24
 PepsiCo,past,1997,distressed_debt,0.0,text,bs:none on the balance sheet,0000077476-98-000014,1998-03-24
@@ -8384,6 +8561,7 @@ PepsiCo,past,1997,revenue,20917000000.0,text,is:Net Sales,0000077476-98-000014,1
 PepsiCo,past,1997,total_assets,20101000000.0,text,bs:Total Assets,0000077476-98-000014,1998-03-24
 PepsiCo,past,1997,total_liabilities,13165000000.0,derived,total_assets - equity,,
 PepsiCo,past,1998,capex,1405000000.0,text,cf:Capital spending,0000077476-99-000013,1999-03-24
+PepsiCo,past,1998,cip,730000000.0,text,note:construction in progress (net ties to balance sheet),0000077476-99-000013,1999-03-24
 PepsiCo,past,1998,current_assets,4362000000.0,text,bs:Total Current Assets,0000077476-99-000013,1999-03-24
 PepsiCo,past,1998,current_liabilities,7914000000.0,text,bs:Total Current Liabilities,0000077476-99-000013,1999-03-24
 PepsiCo,past,1998,distressed_debt,0.0,text,bs:none on the balance sheet,0000077476-99-000013,1999-03-24
@@ -8401,6 +8579,7 @@ PepsiCo,past,1998,revenue,22348000000.0,text,is:Net Sales,0000077476-99-000013,1
 PepsiCo,past,1998,total_assets,22660000000.0,text,bs:Total Assets,0000077476-99-000013,1999-03-24
 PepsiCo,past,1998,total_liabilities,16259000000.0,derived,total_assets - equity,,
 PepsiCo,past,1999,capex,1118000000.0,text,cf:Capital spending,0000077476-00-000006,2000-03-21
+PepsiCo,past,1999,cip,547000000.0,text,note:construction in progress (net ties to balance sheet),0000077476-00-000006,2000-03-21
 PepsiCo,past,1999,current_assets,4173000000.0,text,bs:Total Current Assets,0000077476-00-000006,2000-03-21
 PepsiCo,past,1999,current_liabilities,3788000000.0,text,bs:Total Current Liabilities,0000077476-00-000006,2000-03-21
 PepsiCo,past,1999,distressed_debt,0.0,text,bs:none on the balance sheet,0000077476-00-000006,2000-03-21
@@ -8418,6 +8597,7 @@ PepsiCo,past,1999,retained_earnings,14066000000.0,text,bs:Retained earnings,0000
 PepsiCo,past,1999,total_assets,17551000000.0,text,bs:Total Assets,0000077476-00-000006,2000-03-21
 PepsiCo,past,1999,total_liabilities,10670000000.0,derived,total_assets - equity,,
 PepsiCo,past,2000,capex,1067000000.0,text,cf:Capital spending,0000077476-01-500016,2001-03-15
+PepsiCo,past,2000,cip,684000000.0,text,note:construction in progress (net ties to balance sheet),0000077476-01-500016,2001-03-15
 PepsiCo,past,2000,current_assets,4604000000.0,text,bs:Total Current Assets,0000077476-01-500016,2001-03-15
 PepsiCo,past,2000,current_liabilities,3935000000.0,text,bs:Total Current Liabilities,0000077476-01-500016,2001-03-15
 PepsiCo,past,2000,distressed_debt,0.0,text,bs:none on the balance sheet,0000077476-01-500016,2001-03-15
@@ -8436,6 +8616,7 @@ PepsiCo,past,2000,revenue,22337000000.0,text,is:Net Sales,0000950130-03-001850,2
 PepsiCo,past,2000,total_assets,18339000000.0,text,bs:Total Assets,0000077476-01-500016,2001-03-15
 PepsiCo,past,2000,total_liabilities,11090000000.0,derived,total_assets - equity,,
 PepsiCo,past,2001,capex,1324000000.0,text,cf:Capital spending,0000077476-02-000024,2002-03-20
+PepsiCo,past,2001,cip,735000000.0,text,note:construction in progress (net ties to balance sheet),0000077476-02-000024,2002-03-20
 PepsiCo,past,2001,current_assets,5853000000.0,text,bs:Total Current Assets,0000077476-02-000024,2002-03-20
 PepsiCo,past,2001,current_liabilities,4998000000.0,text,bs:Total Current Liabilities,0000077476-02-000024,2002-03-20
 PepsiCo,past,2001,distressed_debt,0.0,text,bs:none on the balance sheet,0000077476-02-000024,2002-03-20
@@ -8453,6 +8634,7 @@ PepsiCo,past,2001,revenue,23512000000.0,text,is:Net Sales,0000950130-03-001850,2
 PepsiCo,past,2001,total_assets,21695000000.0,text,bs:Total Assets,0000077476-02-000024,2002-03-20
 PepsiCo,past,2001,total_liabilities,13047000000.0,derived,total_assets - equity,,
 PepsiCo,past,2002,capex,1437000000.0,text,cf:Capital spending,0000950130-03-001850,2003-03-07
+PepsiCo,past,2002,cip,767000000.0,text,note:construction in progress (net ties to balance sheet),0000950130-03-001850,2003-03-07
 PepsiCo,past,2002,current_assets,6413000000.0,text,bs:Total Current Assets,0000950130-03-001850,2003-03-07
 PepsiCo,past,2002,current_liabilities,6052000000.0,text,bs:Total Current Liabilities,0000950130-03-001850,2003-03-07
 PepsiCo,past,2002,distressed_debt,0.0,text,bs:none on the balance sheet,0000950130-03-001850,2003-03-07
@@ -8638,6 +8820,7 @@ Qwest,past,1996,total_assets,262551000.0,text,bs:Total assets,0000927356-98-0003
 Qwest,past,1996,total_liabilities,253109000.0,text,bs:Total liabilities,0000927356-98-000349,1998-03-19
 Qwest,past,1997,accum_depr,42605000.0,ex27,DEPRECIATION,0000927356-98-000349,1998-03-19
 Qwest,past,1997,capex,345788000.0,text,cf:Expenditures for property and equipment,0000927356-98-000349,1998-03-19
+Qwest,past,1997,cip,417000000.0,text,bs:Network construction in progress,0000927356-99-000382,1999-03-23
 Qwest,past,1997,current_assets,723942000.0,ex27,CURRENT-ASSETS,0000927356-98-000349,1998-03-19
 Qwest,past,1997,current_liabilities,315422000.0,ex27,CURRENT-LIABILITIES,0000927356-98-000349,1998-03-19
 Qwest,past,1997,distressed_debt,0.0,text,bs:none on the balance sheet,0000927356-98-000349,1998-03-19
@@ -8656,6 +8839,7 @@ Qwest,past,1997,total_assets,1398105000.0,ex27,TOTAL-ASSETS,0000927356-98-000349
 Qwest,past,1997,total_liabilities,1016361000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - balance sheet equity,0000927356-98-000349,1998-03-19
 Qwest,past,1998,accum_depr,155000000.0,ex27,DEPRECIATION,0000927356-99-000382,1999-03-23
 Qwest,past,1998,capex,1413200000.0,text,cf:Expenditures for property and equipment,0000927356-99-000382,1999-03-23
+Qwest,past,1998,cip,1332900000.0,text,bs:Network construction in progress,0000927356-99-000382,1999-03-23
 Qwest,past,1998,current_assets,1439000000.0,ex27,CURRENT-ASSETS,0000927356-99-000382,1999-03-23
 Qwest,past,1998,current_liabilities,1238000000.0,ex27,CURRENT-LIABILITIES,0000927356-99-000382,1999-03-23
 Qwest,past,1998,distressed_debt,0.0,text,bs:none on the balance sheet,0000927356-99-000382,1999-03-23
@@ -8746,6 +8930,7 @@ RF Micro Devices,past,1995,operating_income,-5244000.0,text,is:Income (loss) fro
 RF Micro Devices,past,1995,pretax_income,-5188000.0,text,is:Income (loss) before income taxes,0000950144-98-007847,1998-06-26
 RF Micro Devices,past,1995,revenue,9515000.0,text,is:Total revenue,0000950144-98-007847,1998-06-26
 RF Micro Devices,past,1996,capex,4793000.0,text,cf:Purchases of property and equipment,0000950144-99-008117,1999-06-25
+RF Micro Devices,past,1996,cip,1233000.0,text,bs:Construction in progress,0000950144-98-007847,1998-06-26
 RF Micro Devices,past,1996,current_assets,13964000.0,text,bs:Total current assets,0000950144-98-007847,1998-06-26
 RF Micro Devices,past,1996,current_liabilities,6651000.0,text,bs:Total current liabilities,0000950144-98-007847,1998-06-26
 RF Micro Devices,past,1996,distressed_debt,0.0,text,bs:none on the balance sheet,0000950144-98-007847,1998-06-26
@@ -8764,6 +8949,7 @@ RF Micro Devices,past,1996,total_assets,36265000.0,text,bs:Total assets,00009501
 RF Micro Devices,past,1996,total_liabilities,45737000.0,derived,total_assets - equity,,
 RF Micro Devices,past,1997,accum_depr,1966000.0,ex27,DEPRECIATION,0000950144-98-007847,1998-06-26
 RF Micro Devices,past,1997,capex,20020000.0,text,cf:Purchases of property and equipment,0000950144-99-008117,1999-06-25
+RF Micro Devices,past,1997,cip,14917000.0,text,bs:Construction in progress,0000950144-98-007847,1998-06-26
 RF Micro Devices,past,1997,current_assets,48303000.0,ex27,CURRENT-ASSETS,0000950144-98-007847,1998-06-26
 RF Micro Devices,past,1997,current_liabilities,14077000.0,ex27,CURRENT-LIABILITIES,0000950144-98-007847,1998-06-26
 RF Micro Devices,past,1997,distressed_debt,0.0,text,bs:none on the balance sheet,0000950144-98-007847,1998-06-26
@@ -8783,6 +8969,7 @@ RF Micro Devices,past,1997,total_assets,93364000.0,ex27,TOTAL-ASSETS,0000950144-
 RF Micro Devices,past,1997,total_liabilities,26601000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000950144-98-007847,1998-06-26
 RF Micro Devices,past,1998,accum_depr,5952000.0,ex27,DEPRECIATION,0000950144-99-008117,1999-06-25
 RF Micro Devices,past,1998,capex,26137000.0,text,cf:Purchases of property and equipment,0000950144-99-008117,1999-06-25
+RF Micro Devices,past,1998,cip,619000.0,text,bs:Construction in progress,0000950144-99-008117,1999-06-25
 RF Micro Devices,past,1998,current_assets,199718000.0,ex27,CURRENT-ASSETS,0000950144-99-008117,1999-06-25
 RF Micro Devices,past,1998,current_liabilities,31800000.0,ex27,CURRENT-LIABILITIES,0000950144-99-008117,1999-06-25
 RF Micro Devices,past,1998,distressed_debt,0.0,text,bs:none on the balance sheet,0000950144-99-008117,1999-06-25
@@ -8802,6 +8989,7 @@ RF Micro Devices,past,1998,total_assets,275758000.0,ex27,TOTAL-ASSETS,0000950144
 RF Micro Devices,past,1998,total_liabilities,44852000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000950144-99-008117,1999-06-25
 RF Micro Devices,past,1999,accum_depr,21702000.0,ex27,DEPRECIATION,0000950144-00-008079,2000-06-23
 RF Micro Devices,past,1999,capex,107495000.0,text,cf:Purchase of property and equipment,0000950144-00-008079,2000-06-23
+RF Micro Devices,past,1999,cip,21388000.0,text,bs:Construction in progress,0000950144-00-008079,2000-06-23
 RF Micro Devices,past,1999,current_assets,169849000.0,ex27,CURRENT-ASSETS,0000950144-00-008079,2000-06-23
 RF Micro Devices,past,1999,current_liabilities,27540000.0,ex27,CURRENT-LIABILITIES,0000950144-00-008079,2000-06-23
 RF Micro Devices,past,1999,distressed_debt,0.0,text,bs:none on the balance sheet,0000950144-00-008079,2000-06-23
@@ -8820,6 +9008,7 @@ RF Micro Devices,past,1999,revenue,288960000.0,ex27,TOTAL-REVENUES,0000950144-00
 RF Micro Devices,past,1999,total_assets,344612000.0,ex27,TOTAL-ASSETS,0000950144-00-008079,2000-06-23
 RF Micro Devices,past,1999,total_liabilities,41459000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000950144-00-008079,2000-06-23
 RF Micro Devices,past,2000,capex,89742000.0,text,cf:Purchase of property and equipment,0000911160-01-500013,2001-06-19
+RF Micro Devices,past,2000,cip,31082000.0,text,bs:Construction in progress,0000911160-01-500013,2001-06-19
 RF Micro Devices,past,2000,current_assets,492314000.0,text,bs:Total current assets,0000911160-01-500013,2001-06-19
 RF Micro Devices,past,2000,current_liabilities,28999000.0,text,bs:Total current liabilities,0000911160-01-500013,2001-06-19
 RF Micro Devices,past,2000,distressed_debt,0.0,text,bs:none on the balance sheet,0000911160-01-500013,2001-06-19
@@ -8838,6 +9027,7 @@ RF Micro Devices,past,2000,revenue,335364000.0,text,is:Total revenue,0000911160-
 RF Micro Devices,past,2000,total_assets,720931000.0,text,bs:Total assets,0000911160-01-500013,2001-06-19
 RF Micro Devices,past,2000,total_liabilities,344433000.0,text,bs:Total liabilities,0000911160-01-500013,2001-06-19
 RF Micro Devices,past,2001,capex,51927000.0,text,cf:Purchase of property and equipment,0000911160-02-000039,2002-06-18
+RF Micro Devices,past,2001,cip,30918000.0,text,bs:Construction in progress,0000911160-02-000039,2002-06-18
 RF Micro Devices,past,2001,current_assets,455970000.0,text,bs:Total current assets,0000911160-02-000039,2002-06-18
 RF Micro Devices,past,2001,current_liabilities,34918000.0,text,bs:Total current liabilities,0000911160-02-000039,2002-06-18
 RF Micro Devices,past,2001,distressed_debt,0.0,text,bs:none on the balance sheet,0000911160-02-000039,2002-06-18
@@ -8856,6 +9046,7 @@ RF Micro Devices,past,2001,revenue,369308000.0,text,is:Total revenue,0000911160-
 RF Micro Devices,past,2001,total_assets,729000000.0,text,bs:Total assets,0000911160-02-000039,2002-06-18
 RF Micro Devices,past,2001,total_liabilities,339315000.0,text,bs:Total liabilities,0000911160-02-000039,2002-06-18
 RF Micro Devices,past,2002,capex,136982000.0,text,cf:Purchase of property and equipment,0000911160-03-000035,2003-06-16
+RF Micro Devices,past,2002,cip,20111000.0,text,bs:Construction in progress,0000911160-03-000035,2003-06-16
 RF Micro Devices,past,2002,current_assets,392621000.0,text,bs:Total current assets,0000911160-03-000035,2003-06-16
 RF Micro Devices,past,2002,current_liabilities,77540000.0,text,bs:Total current liabilities,0000911160-03-000035,2003-06-16
 RF Micro Devices,past,2002,distressed_debt,0.0,text,bs:none on the balance sheet,0000911160-03-000035,2003-06-16
@@ -8934,6 +9125,7 @@ Reliant Resources,past,2002,total_assets,17636820000.0,text,bs:Total Assets,0000
 Reliant Resources,past,2002,total_liabilities,11983932000.0,derived,total_assets - equity,,
 Sherwin-Williams,past,1995,accum_depr,531077000.0,ex27,DEPRECIATION,0000950152-96-000949,1996-03-13
 Sherwin-Williams,past,1995,capex,108392000.0,text,cf:Capital expenditures,0000950152-96-000949,1996-03-13
+Sherwin-Williams,past,1995,cip,30434000.0,text,bs:Construction in progress,0000950152-96-000949,1996-03-13
 Sherwin-Williams,past,1995,current_assets,1238898000.0,ex27,CURRENT-ASSETS,0000950152-96-000949,1996-03-13
 Sherwin-Williams,past,1995,current_liabilities,618937000.0,ex27,CURRENT-LIABILITIES,0000950152-96-000949,1996-03-13
 Sherwin-Williams,past,1995,distressed_debt,0.0,text,bs:none on the balance sheet,0000950152-96-000949,1996-03-13
@@ -8952,6 +9144,7 @@ Sherwin-Williams,past,1995,total_assets,2141053000.0,ex27,TOTAL-ASSETS,000095015
 Sherwin-Williams,past,1995,total_liabilities,928927000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000950152-96-000949,1996-03-13
 Sherwin-Williams,past,1996,accum_depr,584541000.0,ex27,DEPRECIATION,0000950152-97-001793,1997-03-12
 Sherwin-Williams,past,1996,capex,122720000.0,text,cf:Capital expenditures,0000950152-97-001793,1997-03-12
+Sherwin-Williams,past,1996,cip,51258000.0,text,bs:Construction in progress,0000950152-97-001793,1997-03-12
 Sherwin-Williams,past,1996,current_assets,1416187000.0,ex27,CURRENT-ASSETS,0000950152-97-001793,1997-03-12
 Sherwin-Williams,past,1996,current_liabilities,1051007000.0,ex27,CURRENT-LIABILITIES,0000950152-97-001793,1997-03-12
 Sherwin-Williams,past,1996,distressed_debt,0.0,text,bs:none on the balance sheet,0000950152-97-001793,1997-03-12
@@ -8970,6 +9163,7 @@ Sherwin-Williams,past,1996,total_assets,2994590000.0,ex27,TOTAL-ASSETS,000095015
 Sherwin-Williams,past,1996,total_liabilities,1593358000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000950152-97-001793,1997-03-12
 Sherwin-Williams,past,1997,accum_depr,665586000.0,ex27,DEPRECIATION,0000950152-98-001897,1998-03-11
 Sherwin-Williams,past,1997,capex,163955000.0,text,cf:Capital expenditures,0000950152-98-001897,1998-03-11
+Sherwin-Williams,past,1997,cip,68649000.0,text,bs:Construction in progress,0000950152-98-001897,1998-03-11
 Sherwin-Williams,past,1997,current_assets,1532253000.0,ex27,CURRENT-ASSETS,0000950152-98-001897,1998-03-11
 Sherwin-Williams,past,1997,current_liabilities,1115663000.0,ex27,CURRENT-LIABILITIES,0000950152-98-001897,1998-03-11
 Sherwin-Williams,past,1997,distressed_debt,0.0,text,bs:none on the balance sheet,0000950152-98-001897,1998-03-11
@@ -8989,6 +9183,7 @@ Sherwin-Williams,past,1997,total_assets,4035801000.0,ex27,TOTAL-ASSETS,000095015
 Sherwin-Williams,past,1997,total_liabilities,2443621000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000950152-98-001897,1998-03-11
 Sherwin-Williams,past,1998,accum_depr,721387000.0,ex27,DEPRECIATION,0000950152-99-001793,1999-03-10
 Sherwin-Williams,past,1998,capex,146129000.0,text,cf:Capital expenditures,0000950152-99-001793,1999-03-10
+Sherwin-Williams,past,1998,cip,43274000.0,text,bs:Construction in progress,0000950152-99-001793,1999-03-10
 Sherwin-Williams,past,1998,current_assets,1547290000.0,ex27,CURRENT-ASSETS,0000950152-99-001793,1999-03-10
 Sherwin-Williams,past,1998,current_liabilities,1111973000.0,ex27,CURRENT-LIABILITIES,0000950152-99-001793,1999-03-10
 Sherwin-Williams,past,1998,distressed_debt,0.0,text,bs:none on the balance sheet,0000950152-99-001793,1999-03-10
@@ -9008,6 +9203,7 @@ Sherwin-Williams,past,1998,total_assets,4065462000.0,ex27,TOTAL-ASSETS,000095015
 Sherwin-Williams,past,1998,total_liabilities,2349522000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000950152-99-001793,1999-03-10
 Sherwin-Williams,past,1999,accum_depr,736251000.0,ex27,DEPRECIATION,0000950152-00-001692,2000-03-15
 Sherwin-Williams,past,1999,capex,134171000.0,text,cf:CAPITAL EXPENDITURES,0000950152-00-001692,2000-03-15
+Sherwin-Williams,past,1999,cip,40262000.0,text,bs:CONSTRUCTION IN PROGRESS,0000950152-00-001692,2000-03-15
 Sherwin-Williams,past,1999,current_assets,1597377000.0,ex27,CURRENT-ASSETS,0000950152-00-001692,2000-03-15
 Sherwin-Williams,past,1999,current_liabilities,1189862000.0,ex27,CURRENT-LIABILITIES,0000950152-00-001692,2000-03-15
 Sherwin-Williams,past,1999,distressed_debt,0.0,text,bs:none on the balance sheet,0000950152-00-001692,2000-03-15
@@ -9026,6 +9222,7 @@ Sherwin-Williams,past,1999,revenue,5003837000.0,ex27,TOTAL-REVENUES,0000950152-0
 Sherwin-Williams,past,1999,total_assets,4052090000.0,ex27,TOTAL-ASSETS,0000950152-00-001692,2000-03-15
 Sherwin-Williams,past,1999,total_liabilities,2353558000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000950152-00-001692,2000-03-15
 Sherwin-Williams,past,2000,capex,132778000.0,text,cf:Capital expenditures,0000950152-01-500336,2001-03-13
+Sherwin-Williams,past,2000,cip,52779000.0,text,bs:Construction in progress,0000950152-01-500336,2001-03-13
 Sherwin-Williams,past,2000,current_assets,1551539000.0,text,bs:Total current assets,0000950152-01-500336,2001-03-13
 Sherwin-Williams,past,2000,current_liabilities,1115243000.0,text,bs:Total current liabilities,0000950152-01-500336,2001-03-13
 Sherwin-Williams,past,2000,distressed_debt,0.0,text,bs:none on the balance sheet,0000950152-01-500336,2001-03-13
@@ -9044,6 +9241,7 @@ Sherwin-Williams,past,2000,revenue,5211624000.0,text,is:Net sales,0000950152-01-
 Sherwin-Williams,past,2000,total_assets,3750670000.0,text,bs:Total Assets,0000950152-01-500336,2001-03-13
 Sherwin-Williams,past,2000,total_liabilities,2278806000.0,derived,total_assets - equity,,
 Sherwin-Williams,past,2001,capex,82572000.0,text,cf:Capital expenditures,0000950152-02-001777,2002-03-14
+Sherwin-Williams,past,2001,cip,34070000.0,text,bs:Construction in progress,0000950152-02-001777,2002-03-14
 Sherwin-Williams,past,2001,current_assets,1506945000.0,text,bs:Total current assets,0000950152-02-001777,2002-03-14
 Sherwin-Williams,past,2001,current_liabilities,1141353000.0,text,bs:Total current liabilities,0000950152-02-001777,2002-03-14
 Sherwin-Williams,past,2001,distressed_debt,0.0,text,bs:none on the balance sheet,0000950152-02-001777,2002-03-14
@@ -9062,6 +9260,7 @@ Sherwin-Williams,past,2001,revenue,5066005000.0,text,is:Net sales,0000950152-02-
 Sherwin-Williams,past,2001,total_assets,3627925000.0,text,bs:Total Assets,0000950152-02-001777,2002-03-14
 Sherwin-Williams,past,2001,total_liabilities,2140161000.0,derived,total_assets - equity,,
 Sherwin-Williams,past,2002,capex,126530000.0,text,cf:CAPITAL EXPENDITURES,0000950152-03-002867,2003-03-13
+Sherwin-Williams,past,2002,cip,44936000.0,text,bs:CONSTRUCTION IN PROGRESS,0000950152-03-002867,2003-03-13
 Sherwin-Williams,past,2002,current_assets,1505993000.0,text,bs:TOTAL CURRENT ASSETS,0000950152-03-002867,2003-03-13
 Sherwin-Williams,past,2002,current_liabilities,1083496000.0,text,bs:TOTAL CURRENT LIABILITIES,0000950152-03-002867,2003-03-13
 Sherwin-Williams,past,2002,distressed_debt,0.0,text,bs:none on the balance sheet,0000950152-03-002867,2003-03-13
@@ -9716,6 +9915,7 @@ Winstar,past,1997,total_assets,976401000.0,ex27,TOTAL-ASSETS,0000889812-98-00083
 Winstar,past,1997,total_liabilities,1094793000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000889812-98-000830,1998-03-31
 Winstar,past,1998,accum_depr,0.0,ex27,DEPRECIATION,0000889812-99-001046,1999-03-31
 Winstar,past,1998,capex,372660000.0,text,"cf:Purchase of property and equipment, net",0000889812-99-001046,1999-03-31
+Winstar,past,1998,cip,127435000.0,text,note:construction in progress (net ties to balance sheet),0000889812-00-001155,2000-03-10
 Winstar,past,1998,current_assets,427251000.0,ex27,CURRENT-ASSETS,0000889812-99-001046,1999-03-31
 Winstar,past,1998,current_liabilities,234119000.0,ex27,CURRENT-LIABILITIES,0000889812-99-001046,1999-03-31
 Winstar,past,1998,distressed_debt,0.0,text,bs:none on the balance sheet,0000889812-99-001046,1999-03-31
@@ -9735,6 +9935,7 @@ Winstar,past,1998,total_assets,1663182000.0,ex27,TOTAL-ASSETS,0000889812-99-0010
 Winstar,past,1998,total_liabilities,2112674000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - balance sheet equity,0000889812-99-001046,1999-03-31
 Winstar,past,1999,accum_depr,0.0,ex27,DEPRECIATION,0000889812-00-001155,2000-03-10
 Winstar,past,1999,capex,612117000.0,text,"cf:Purchase of property and equipment, net",0000889812-00-001155,2000-03-10
+Winstar,past,1999,cip,770639000.0,text,note:construction in progress (net ties to balance sheet),0000889812-00-001155,2000-03-10
 Winstar,past,1999,current_assets,490820000.0,ex27,CURRENT-ASSETS,0000889812-00-001155,2000-03-10
 Winstar,past,1999,current_liabilities,528459000.0,ex27,CURRENT-LIABILITIES,0000889812-00-001155,2000-03-10
 Winstar,past,1999,distressed_debt,0.0,text,bs:none on the balance sheet,0000889812-00-001155,2000-03-10
@@ -9792,6 +9993,7 @@ WorldCom,past,1996,total_assets,19861977000.0,ex27,TOTAL-ASSETS,0000950134-97-00
 WorldCom,past,1996,total_liabilities,6902001000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000950134-97-001879,1997-03-18
 WorldCom,past,1997,accum_depr,793689000.0,ex27,DEPRECIATION,0000950134-98-002566,1998-03-27
 WorldCom,past,1997,capex,2644915000.0,text,cf:Capital expenditures,0000950134-98-002566,1998-03-27
+WorldCom,past,1997,cip,468000000.0,text,bs:Construction in progress,0000950134-99-002242,1999-03-30
 WorldCom,past,1997,current_assets,1682632000.0,ex27,CURRENT-ASSETS,0000950134-98-002566,1998-03-27
 WorldCom,past,1997,current_liabilities,2047856000.0,ex27,CURRENT-LIABILITIES,0000950134-98-002566,1998-03-27
 WorldCom,past,1997,distressed_debt,0.0,text,bs:none on the balance sheet,0000950134-98-002566,1998-03-27
@@ -9811,6 +10013,7 @@ WorldCom,past,1997,total_assets,22389553000.0,ex27,TOTAL-ASSETS,0000950134-98-00
 WorldCom,past,1997,total_liabilities,8879813000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000950134-98-002566,1998-03-27
 WorldCom,past,1998,accum_depr,2067000000.0,ex27,DEPRECIATION,0000950134-99-002242,1999-03-30
 WorldCom,past,1998,capex,5418000000.0,text,cf:Capital expenditures,0000950134-99-002242,1999-03-30
+WorldCom,past,1998,cip,3080000000.0,text,bs:Construction in progress,0000950134-99-002242,1999-03-30
 WorldCom,past,1998,current_assets,10639000000.0,ex27,CURRENT-ASSETS,0000950134-99-002242,1999-03-30
 WorldCom,past,1998,current_liabilities,16029000000.0,ex27,CURRENT-LIABILITIES,0000950134-99-002242,1999-03-30
 WorldCom,past,1998,distressed_debt,0.0,text,bs:none on the balance sheet,0000950134-99-002242,1999-03-30
@@ -9830,6 +10033,7 @@ WorldCom,past,1998,total_assets,86401000000.0,ex27,TOTAL-ASSETS,0000950134-99-00
 WorldCom,past,1998,total_liabilities,41398000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000950134-99-002242,1999-03-30
 WorldCom,past,1999,accum_depr,5110000000.0,ex27,DEPRECIATION,0000931763-00-000735,2000-03-30
 WorldCom,past,1999,capex,8716000000.0,text,cf:Capital expenditures,0000931763-00-000735,2000-03-30
+WorldCom,past,1999,cip,5397000000.0,text,bs:Construction in progress,0000931763-00-000735,2000-03-30
 WorldCom,past,1999,current_assets,10324000000.0,ex27,CURRENT-ASSETS,0000931763-00-000735,2000-03-30
 WorldCom,past,1999,current_liabilities,17226000000.0,ex27,CURRENT-LIABILITIES,0000931763-00-000735,2000-03-30
 WorldCom,past,1999,distressed_debt,0.0,text,bs:none on the balance sheet,0000931763-00-000735,2000-03-30
@@ -9848,6 +10052,7 @@ WorldCom,past,1999,revenue,37120000000.0,ex27,TOTAL-REVENUES,0000931763-00-00073
 WorldCom,past,1999,total_assets,91072000000.0,ex27,TOTAL-ASSETS,0000931763-00-000735,2000-03-30
 WorldCom,past,1999,total_liabilities,39834000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000931763-00-000735,2000-03-30
 WorldCom,past,2000,capex,9868000000.0,text,cf:Capital expenditures,0000912057-01-505916,2001-03-30
+WorldCom,past,2000,cip,6897000000.0,text,bs:Construction in progress,0000912057-01-505916,2001-03-30
 WorldCom,past,2000,current_assets,9755000000.0,text,bs:Total current assets,0000912057-01-505916,2001-03-30
 WorldCom,past,2000,current_liabilities,17673000000.0,text,bs:Total current liabilities,0000912057-01-505916,2001-03-30
 WorldCom,past,2000,distressed_debt,0.0,text,bs:none on the balance sheet,0000912057-01-505916,2001-03-30
@@ -9866,6 +10071,7 @@ WorldCom,past,2000,revenue,39090000000.0,text,is:Revenues,0000912057-01-505916,2
 WorldCom,past,2000,total_assets,98903000000.0,text,bs:unlabeled total (= liabilities + equity),0000912057-01-505916,2001-03-30
 WorldCom,past,2000,total_liabilities,43494000000.0,derived,total_assets - equity,,
 WorldCom,past,2001,capex,7886000000.0,text,cf:Capital expenditures,0001005477-02-001226,2002-03-13
+WorldCom,past,2001,cip,5706000000.0,text,bs:Construction in progress,0001005477-02-001226,2002-03-13
 WorldCom,past,2001,current_assets,9205000000.0,text,bs:Total current assets,0001005477-02-001226,2002-03-13
 WorldCom,past,2001,current_liabilities,9210000000.0,text,bs:Total current liabilities,0001005477-02-001226,2002-03-13
 WorldCom,past,2001,distressed_debt,0.0,text,bs:none on the balance sheet,0001005477-02-001226,2002-03-13
@@ -9884,6 +10090,7 @@ WorldCom,past,2001,revenue,35179000000.0,text,is:Revenues,0001005477-02-001226,2
 WorldCom,past,2001,total_assets,103914000000.0,text,bs:unlabeled total (= liabilities + equity),0001005477-02-001226,2002-03-13
 WorldCom,past,2001,total_liabilities,45984000000.0,derived,total_assets - equity,,
 WorldCom,past,2002,capex,1660000000.0,text,"cf:Additions to property, plant and equipment",0001193125-04-039709,2004-03-12
+WorldCom,past,2002,cip,775000000.0,text,note:construction in progress (net ties to balance sheet),0001193125-04-039709,2004-03-12
 WorldCom,past,2002,current_assets,9649000000.0,text,bs:Total current assets,0001193125-04-039709,2004-03-12
 WorldCom,past,2002,current_liabilities,7422000000.0,text,bs:Total current liabilities,0001193125-04-039709,2004-03-12
 WorldCom,past,2002,distressed_debt,37154000000.0,text,bs:Liabilities subject to compromise,0001193125-04-039709,2004-03-12
@@ -9907,6 +10114,7 @@ XO / Nextlink,past,1996,ocf,-40563000.0,text,cf:Net cash used in operating activ
 XO / Nextlink,past,1996,operating_income,-51015000.0,text,is:Loss from operations,0001047469-99-012070,1999-03-29
 XO / Nextlink,past,1996,revenue,25686000.0,text,is:Revenue,0001047469-99-012070,1999-03-29
 XO / Nextlink,past,1997,capex,142170000.0,text,cf:Purchase of property and equipment,0001047469-99-012070,1999-03-29
+XO / Nextlink,past,1997,cip,61462000.0,text,note:construction in progress (net ties to balance sheet),0001047469-99-012070,1999-03-29
 XO / Nextlink,past,1997,current_assets,814092000.0,text,bs:Total current assets,0001047469-99-012070,1999-03-29
 XO / Nextlink,past,1997,current_liabilities,69582000.0,text,bs:Total current liabilities,0001047469-99-012070,1999-03-29
 XO / Nextlink,past,1997,distressed_debt,0.0,text,bs:none on the balance sheet,0001047469-99-012070,1999-03-29
@@ -9924,6 +10132,7 @@ XO / Nextlink,past,1997,total_assets,1219978000.0,text,bs:Total assets,000104746
 XO / Nextlink,past,1997,total_liabilities,830424000.0,text,bs:Total liabilities,0001047469-99-012070,1999-03-29
 XO / Nextlink,past,1998,accum_depr,81212000.0,ex27,DEPRECIATION,0001047469-99-012070,1999-03-29
 XO / Nextlink,past,1998,capex,335609000.0,text,cf:Purchase of property and equipment,0001047469-99-012070,1999-03-29
+XO / Nextlink,past,1998,cip,188352000.0,text,note:construction in progress (net ties to balance sheet),0001047469-99-012070,1999-03-29
 XO / Nextlink,past,1998,current_assets,1552157000.0,ex27,CURRENT-ASSETS,0001047469-99-012070,1999-03-29
 XO / Nextlink,past,1998,current_liabilities,143656000.0,ex27,CURRENT-LIABILITIES,0001047469-99-012070,1999-03-29
 XO / Nextlink,past,1998,distressed_debt,0.0,text,bs:none on the balance sheet,0001047469-99-012070,1999-03-29
@@ -9943,6 +10152,7 @@ XO / Nextlink,past,1998,total_assets,2483106000.0,ex27,TOTAL-ASSETS,0001047469-9
 XO / Nextlink,past,1998,total_liabilities,2729569000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0001047469-99-012070,1999-03-29
 XO / Nextlink,past,1999,accum_depr,174134000.0,text,note:net + accumulated depreciation (land and construction below subtotal),0000950133-00-001269,2000-03-30
 XO / Nextlink,past,1999,capex,611511000.0,text,cf:Purchase of property and equipment,0000950133-00-001269,2000-03-30
+XO / Nextlink,past,1999,cip,355800000.0,text,note:construction in progress (net ties to balance sheet),0000950133-00-001269,2000-03-30
 XO / Nextlink,past,1999,current_assets,2027767000.0,ex27,CURRENT-ASSETS,0000950133-00-001269,2000-03-30
 XO / Nextlink,past,1999,current_liabilities,249217000.0,ex27,CURRENT-LIABILITIES,0000950133-00-001269,2000-03-30
 XO / Nextlink,past,1999,distressed_debt,0.0,text,bs:none on the balance sheet,0000950133-00-001269,2000-03-30
@@ -9961,6 +10171,7 @@ XO / Nextlink,past,1999,revenue,274324000.0,ex27,TOTAL-REVENUES,0000950133-00-00
 XO / Nextlink,past,1999,total_assets,4597108000.0,ex27,TOTAL-ASSETS,0000950133-00-001269,2000-03-30
 XO / Nextlink,past,1999,total_liabilities,4610230000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000950133-00-001269,2000-03-30
 XO / Nextlink,past,2000,capex,1380629000.0,text,cf:Purchase of property and equipment,0000950133-01-500362,2001-04-02
+XO / Nextlink,past,2000,cip,864437000.0,text,note:construction in progress (net ties to balance sheet),0000950133-01-500362,2001-04-02
 XO / Nextlink,past,2000,current_assets,2131223000.0,text,bs:Total current assets,0000950133-01-500362,2001-04-02
 XO / Nextlink,past,2000,current_liabilities,707823000.0,text,bs:Total current liabilities,0000950133-01-500362,2001-04-02
 XO / Nextlink,past,2000,distressed_debt,0.0,text,bs:none on the balance sheet,0000950133-01-500362,2001-04-02
@@ -9979,6 +10190,7 @@ XO / Nextlink,past,2000,revenue,723826000.0,text,is:Revenue,0000950133-01-500362
 XO / Nextlink,past,2000,total_assets,9085375000.0,text,bs:Total assets,0000950133-01-500362,2001-04-02
 XO / Nextlink,past,2000,total_liabilities,5149958000.0,text,bs:Total liabilities,0000950133-01-500362,2001-04-02
 XO / Nextlink,past,2001,capex,1433746000.0,text,cf:Purchases of property and equipment,0000950133-02-001269,2002-03-29
+XO / Nextlink,past,2001,cip,947416000.0,text,note:construction in progress (net ties to balance sheet),0000950133-02-001269,2002-03-29
 XO / Nextlink,past,2001,current_assets,1073680000.0,text,bs:Total current assets,0000950133-02-001269,2002-03-29
 XO / Nextlink,past,2001,current_liabilities,5721967000.0,text,bs:Total current liabilities,0000950133-02-001269,2002-03-29
 XO / Nextlink,past,2001,distressed_debt,5109503000.0,text,bs:Long-term debt in default,0000950133-02-001269,2002-03-29

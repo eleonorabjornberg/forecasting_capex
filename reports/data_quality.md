@@ -168,6 +168,7 @@ Retained earnings coverage, past era (read from balance sheet text): control_pas
 |---|---|---|---|---|---|
 | accum_depr | 0 | 157 | 21 | 5 | 0 |
 | capex | 0 | 0 | 0 | 372 | 0 |
+| cip | 0 | 0 | 0 | 180 | 0 |
 | current_assets | 0 | 166 | 5 | 190 | 0 |
 | current_liabilities | 0 | 166 | 5 | 190 | 0 |
 | distressed_debt | 0 | 0 | 0 | 358 | 0 |
@@ -197,6 +198,7 @@ Retained earnings coverage, past era (read from balance sheet text): control_pas
 | capex | PaymentsToAcquireProductiveAssets | 33 | 7 |
 | capex | PaymentsToAcquirePropertyPlantAndEquipment | 139 | 29 |
 | capex | PaymentsToDevelopRealEstateAssets | 5 | 1 |
+| cip | ConstructionInProgressGross | 32 | 7 |
 | current_assets | AssetsCurrent | 172 | 35 |
 | current_liabilities | LiabilitiesCurrent | 172 | 35 |
 | debt_ex_oplease | lt_debt + finance lease liabilities | 177 | 36 |

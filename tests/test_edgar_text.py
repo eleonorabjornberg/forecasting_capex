@@ -801,3 +801,35 @@ def test_operating_income_slash_and_earnings_labels():
         vals, _ = parse_section(block, "is", 1999, 3)
         assert vals[1999]["operating_income"].value == pytest.approx(198172), label
         assert vals[1998]["operating_income"].value == pytest.approx(-128359), label
+
+
+def test_construction_in_progress_rows():
+    from capex.edgar_text import CIP_LABEL, ppe_notes
+    import re
+    ok = ["construction in progress", "construction-in-progress", "construction work in progress",
+          "network construction in progress", "telephone plant under construction", "construction in process"]
+    bad = ["under construction", "allowance for funds used during construction", "contributions in aid of construction",
+           "amounts under construction included above", "construction expenditures"]
+    assert all(re.search(r"^\W*" + CIP_LABEL, s) for s in ok)
+    assert not any(re.search(r"^\W*" + CIP_LABEL, s) for s in bad)
+    # Calpine: construction in progress below the depreciated subtotal
+    body = """
+    Buildings, machinery and equipment        3,000       2,000
+    Less accumulated depreciation               (500)       (400)
+                                              2,500       1,600
+    Land                                         100          90
+    Construction in progress                   4,400       2,000
+                                              7,000       3,690
+    """
+    full = [n for n in ppe_notes(body) if n[2] == [7_000, 3_690]]
+    assert full and full[0][4] == [4_400, 2_000]
+    # components above the gross row
+    body2 = """
+    Land                                         100          90
+    Machinery                                  2,000       1,800
+    Construction in progress                     300         250
+                                              2,400       2,140
+    Less accumulated depreciation               (900)       (800)
+                                              1,500       1,340
+    """
+    assert ppe_notes(body2)[0][4] == [300, 250]
