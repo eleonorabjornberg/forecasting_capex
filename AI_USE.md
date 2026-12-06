@@ -317,3 +317,49 @@ What still differs, and why it stays:
 **CIP column, checked.** Five firm-years per era against the source: Micron FY1995 259.2m, LSI Logic FY1999 135.9m, J&J FY2002 1,609m, Sherwin-Williams FY1997 68.6m and Calpine FY1998 43.2m match the filing rows; Vistra FY2021 486m, Oracle FY2021 512m and FY2022 3,846m, Kimberly-Clark FY2022 676m and General Mills FY2022 746.7m match their XBRL facts and the fiscal-year rule.
 
 **Reproducibility.** A fresh SEC download in a clean environment reproduces `panel.csv`, `history.csv` and both provenance files exactly. It does not reproduce the boom-dating permutation p-values: all groups draw from one random generator, and the comparisons with tied fits depend on floating-point sums, so the p-values move in the third decimal between machines and library versions. No start moves. Merchant power's median-firm p is 0.048 to 0.050 over three seeds with 20,000 permutations, against the 0.05 cutoff, so its own start (1999) rests on a p-value within one standard error of the line. The fix is in its own pull request.
+
+## Round 18: experiments, H1 and H2 (2026-12-06)
+
+**Prompt (summary).** "When does the actual machine learning come into my machine learning capstone?", then "keep building, start the ML".
+
+**Decisions, round 18 (my answers on the decision-card page, 2026-12-06).**
+
+| Item | Decision |
+|---|---|
+| Stakeholder (r16-stakeholder) | A credit analyst at a fixed-income investor lending to AI infrastructure builders |
+| Team name and roles (r17-team) | Later |
+| Construction in progress, dimensional facts (r17-cip-dims) | Fetch them from each 10-K's XBRL instance |
+
+**What Claude built.** `docs/experiment_plan.md`, committed and pushed before any model was fitted: the folds, the metric, the feature sets, the models, the regularization grid and how a model is selected. `capex/model.py` runs it: leave-one-boom-out over telecom/fiber, merchant power and semiconductor fabs, with the controls in every training fold and never held out. Clipping, imputation and scaling are fitted on the training fold only, and the regularization strength is chosen by an inner leave-one-boom-out inside the training booms, so the held-out boom never tunes anything. `capex/similarity.py` runs the H1 and H2 tests. Outputs: `data/experiments.csv`, `data/oof_predictions.csv`, `data/ai_scores.csv`, `data/h1_h2.csv`, `reports/experiments.md` and `reports/h1_h2.md`.
+
+**Experiment table.** 271 held-out builder firm-years, 50 positive. Pooled held-out AUC with a 90% firm-bootstrap interval:
+
+| Model | Features | Pooled AUC | Minus baseline | Telecom AUC | Merchant AUC |
+|---|---|---|---|---|---|
+| B0 | capex / D&A, no fitting | 0.682 (0.556-0.800) | | 0.563 | 0.739 |
+| M1 | logistic, build | 0.700 (0.608-0.789) | +0.018 (-0.089 to +0.137) | 0.565 | 0.703 |
+| M2 | logistic, build + credit | 0.473 | -0.210 | 0.471 | 0.715 |
+| M3 | logistic, build + credit + stage | 0.474 | -0.209 | 0.470 | 0.713 |
+| M4 | boosted trees, build + credit + stage | 0.654 | -0.028 | 0.598 | 0.653 |
+| M5 | M3 without asset life | 0.495 | -0.187 | 0.488 | 0.661 |
+
+No model clears the threshold (0.70 and 0.05 above the baseline), so the selected system is the baseline, as decided in round 17. M1 reaches 0.70 but beats the baseline by only 0.018, with an interval that crosses zero. M4 also fails the negative control.
+
+**What the failures show.**
+- Within a boom the ranking is weak: in telecom, the boom with 37 positives, every model sits between 0.47 and 0.60. Much of the pooled AUC comes from the level difference between booms (45% of labeled telecom firm-years are positive against 3% in semiconductors, and their median capex / D&A is 3.14 against 1.22).
+- The credit features turn the sign between booms. Trained without telecom, M2 picks C = 10 and gives the telecom busts a median score of 0.19 against 0.40 for the survivors: leverage that went with failure in merchant power did not in telecom.
+- The one semiconductor failure, Zilog, ranks between the 2nd and 16th percentile of its boom under the baseline. It failed with low capex / D&A, so the baseline misses it. This is the demo failure case.
+- The negative control holds for the baseline: the median AI application firm has capex / D&A of 0.46, against 1.68 for layers 1 to 3.
+
+**H1 and H2.** An era classifier (logistic, build features, leave-one-firm-out, 200 relabelings by firm) tries to tell each AI layer from its matched past boom at the stages both occupy:
+
+| AI layer | Past boom | Stages | Era AUC | p | Largest difference |
+|---|---|---|---|---|---|
+| Energy | Merchant power | -1 to 3 | 0.832 | 0.010 | implied asset life (AI shorter) |
+| Chips | Semiconductor fabs | 4 to 8 | 0.764 | 0.025 | ROIC (AI higher) |
+| Data centers | Telecom/fiber | 0 to 2 | 0.750 | 0.010 | ROIC (AI higher) |
+| Applications (control) | All three | -1 to 3 | 0.970 | 0.005 | implied asset life |
+
+H1 (the AI layers look like their past booms) is rejected for all three layers at these sample sizes. H2 (asset life is the main difference) holds only for energy, where the AI firms' median implied asset life is 10 years against 27; for chips and data centers the AI firms earn higher returns on capital, and dropping ROIC moves the era AUC most. The applications control separates almost perfectly, as it should. The era and the data source change together (filed 10-Ks against XBRL), so part of each difference can be the source; `reports/h1_h2.md` lists this with the other limits.
+
+**Verification.** 97 tests pass, including that no fold trains on its held-out boom, that preparation is fitted on the training rows only, and that the C choice never sees the held-out boom.
