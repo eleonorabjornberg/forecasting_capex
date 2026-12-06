@@ -63,6 +63,10 @@ xbrl:
   finance_lease_liab:
     duration: false
     tags: [FinanceLeaseLiabilityNoncurrent]
+  # construction in progress: part of ppe_gross, also stored apart (decision 2026-12-06)
+  cip:
+    duration: false
+    tags: [ConstructionInProgressGross, PublicUtilitiesPropertyPlantAndEquipmentConstructionWorkInProgress]
   ppe_gross:
     duration: false
     tags: [PropertyPlantAndEquipmentGross,
