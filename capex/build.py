@@ -294,26 +294,8 @@ def text_fallback(client: SECClient, firm: dict, out: dict, prov: list, checks: 
 
 # ---------------------------------------------------------------- main
 
-def build(offline: bool = False) -> None:
-    logging.basicConfig(level=logging.INFO, format="%(message)s")
-    firms, cfg = load_universe(ROOT / "firms.yaml")
-    tags = yaml.safe_load((ROOT / "config" / "tags.yaml").read_text())
-    client = SECClient(offline=offline)
-    rows, prov, dropped, checks = [], [], [], []
-    for f in firms:
-        era = cfg["eras"][f["era"]]
-        lo, hi = era["years"]
-        # extra history before the panel window: growth rates and the boom-start estimate need it
-        span = (era["history_from"], hi)
-        log.info("%-30s %s", f["firm"], f["era"])
-        if era["source"] == "edgar_text":
-            vals = past_values(client, f, span, prov, dropped, checks)
-        else:
-            vals = ai_values(client, f, span, tags["xbrl"], prov, dropped, checks)
-        for y, v in vals.items():
-            rows.append({"firm": f["firm"], "cik": f["ciks"][-1], "group": f["group"], "layer": f["layer"],
-                         "era": f["era"], "fiscal_year": y, **{k: v.get(k) for k in RAW_FIELDS}})
-    df = pd.DataFrame(rows)
+def clean(df: pd.DataFrame, cfg: dict, checks: list, prov: list) -> pd.DataFrame:
+    """Exclusions, cross-field checks and derived totals, shared by the build and capex.score."""
     # firm-years excluded by decision (firms.yaml, exclude)
     for ex in cfg.get("exclude", []):
         hit = (df.firm == ex["firm"]) & df.fiscal_year.isin(ex["years"])
@@ -348,6 +330,30 @@ def build(offline: bool = False) -> None:
         prov.append({"firm": r.firm, "era": r.era, "fiscal_year": r.fiscal_year, "field": "total_liabilities",
                      "value": r.total_liabilities, "source": "derived", "detail": "total_assets - equity",
                      "accession": "", "filed": ""})
+    return df
+
+
+def build(offline: bool = False) -> None:
+    logging.basicConfig(level=logging.INFO, format="%(message)s")
+    firms, cfg = load_universe(ROOT / "firms.yaml")
+    tags = yaml.safe_load((ROOT / "config" / "tags.yaml").read_text())
+    client = SECClient(offline=offline)
+    rows, prov, dropped, checks = [], [], [], []
+    for f in firms:
+        era = cfg["eras"][f["era"]]
+        lo, hi = era["years"]
+        # extra history before the panel window: growth rates and the boom-start estimate need it
+        span = (era["history_from"], hi)
+        log.info("%-30s %s", f["firm"], f["era"])
+        if era["source"] == "edgar_text":
+            vals = past_values(client, f, span, prov, dropped, checks)
+        else:
+            vals = ai_values(client, f, span, tags["xbrl"], prov, dropped, checks)
+        for y, v in vals.items():
+            rows.append({"firm": f["firm"], "cik": f["ciks"][-1], "group": f["group"], "layer": f["layer"],
+                         "era": f["era"], "fiscal_year": y, **{k: v.get(k) for k in RAW_FIELDS}})
+    df = pd.DataFrame(rows)
+    df = clean(df, cfg, checks, prov)
     (ROOT / "data").mkdir(exist_ok=True)
     hist = df[["firm", "cik", "group", "layer", "era", "fiscal_year"] + RAW_FIELDS].copy()
     for c in RAW_FIELDS:

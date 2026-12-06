@@ -47,3 +47,23 @@ The build also dates each group's boom from `data/history.csv` (`python -m capex
 - D&A is depreciation plus amortization of intangibles in both eras. The text parser adds a separate amortization row to a depreciation-only row; XBRL takes the largest D&A tag each year and, when the only one is depreciation (Intel, Oracle, Texas Instruments, Intuit), adds the amortization tag. Microsoft tags its cash flow line with its own tag, so its D&A is the note figures (depreciation plus intangibles amortization, rounded to $0.1bn), without the "other" items the cash flow line includes.
 - Firm-years excluded by decision are listed under `exclude` in `firms.yaml` (Allegheny Energy FY2000-02, where the combined 10-K hides the parent's statements).
 - `bust_label` is 1 when the firm files a bankruptcy petition (Chapter 11 or 7, prepackaged included) within 3 years after the firm-year's own 10-K, 0 when it does not, and empty where the 10-K came out after the petition and in the AI era, whose outcome is not known yet. `capex/labels.py` finds the petitions in each firm's 8-Ks (item 3 before August 2004, item 1.03 after), keeps only those whose text describes a petition by the registrant, and cross-checks the dates against the Florida-UCLA-LoPucki Bankruptcy Research Database; the events are in `data/bust_events.csv`. The bust wave is the petitions up to the largest gap between petitions after the last panel 10-K (it ends with Calpine, December 2005), and 3 years is the shortest horizon that gives every one of them a positive year. Details and the 8-K text behind each petition: `reports/bust_label.md`.
+
+## Experiments
+
+```bash
+python -m capex.model        # leave-one-boom-out experiments, reports/experiments.md
+python -m capex.similarity   # H1, H2 and the negative control, reports/h1_h2.md (about 7 minutes)
+```
+
+Both read only `data/panel.csv` and make no network requests. The plan they follow, written before the first fit, is `docs/experiment_plan.md`. No model beat the baseline by the margin the plan set, so the selected system is the baseline: capex / D&A, higher is riskier.
+
+## Scoring a firm
+
+```bash
+python -m capex.score --ticker AVGO --layer chips
+python -m capex.score --cik 1326801 --layer infrastructure --offline
+```
+
+The scorer downloads the firm's XBRL facts (two requests, cached in `data/raw/`, so it needs `SEC_USER_AGENT` the first time) and runs them through the same extraction, cleaning and feature code as the AI-era panel. For each fiscal year from 2021 it prints the build features, the score (capex / D&A), its percentile among the labeled past builders at the same boom stage, the share of those past firm-years at or above it that filed for bankruptcy within 3 years, and the three past builder firm-years closest on the build features. `--layer` (energy, chips, infrastructure, applications) sets the boom stage from the AI boom start the build estimated for that layer; without it, the firm is compared with every past builder. `--out file.csv` saves the table. `--offline` works for any firm whose facts are already in `data/raw/`.
+
+The score ranks; it is not a probability. Its held-out AUC is 0.68 pooled over the three past booms and 0.56 within telecom (`reports/experiments.md`). D&A includes the amortization of acquired intangibles, so a firm that grew by acquisition (Broadcom) shows a low ratio for a reason unrelated to its building.
