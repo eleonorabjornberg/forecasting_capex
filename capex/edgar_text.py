@@ -284,6 +284,7 @@ LABELS = {
         "revenue": [r"total (operating )?revenues?", r"total net revenues?", r"(net )?revenues?", r"(net )?sales",
                     r"(net )?operating revenues?"],  # Coca-Cola: "Net operating revenues"
         "operating_income": [r"operating income", r"(income|earnings) \(loss\) from operations", r"(loss|income|earnings) from operations",  # Qwest: "Earnings (loss)"
+                             r"\(loss\) (income|earnings) from operations",  # LSI 2001: "(Loss)/income"
                              r"operating \(loss\) income", r"operating loss", r"(total )?operating (profit|earnings)"],
         "interest_expense": [r"interest expense", r"interest charges", r"interest and debt expense",  # El Paso
                              r"interest,? net\W*$"],  # General Mills: net interest listed with costs

@@ -788,3 +788,16 @@ def test_distressed_debt_column():
                      "Total assets                         3,000.0  5,000.0"], 2000)
     t = parse_filing(psinet)["text"]
     assert t[2000]["distressed_debt"].value == 3_680_100_000 and t[1999]["distressed_debt"].value == 0
+
+
+def test_operating_income_slash_and_earnings_labels():
+    # LSI Logic: "Income/(loss) from operations" and "(Loss)/income ..."; Qwest: "Earnings (loss) from operations"
+    from capex.edgar_text import parse_section
+    for label in ("Income/(loss) from operations", "(Loss)/income from operations", "Earnings (loss) from operations"):
+        block = ["(In thousands)                 1999        1998        1997",
+                 "Revenues                   2,089,444   1,516,891   1,322,626",
+                 f"{label}             198,172    (128,359)     194,936",
+                 "Income taxes                  40,000      10,000      50,000"]
+        vals, _ = parse_section(block, "is", 1999, 3)
+        assert vals[1999]["operating_income"].value == pytest.approx(198172), label
+        assert vals[1998]["operating_income"].value == pytest.approx(-128359), label

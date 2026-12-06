@@ -76,7 +76,7 @@ Cell = core fields present out of 14 (revenue, capex, dna, ocf, ppe_gross, total
 | semi_fab | Fairchild Semiconductor | 10 | 11 | 14 | 14 | 8 | 14 | 14 | 14 |
 | semi_fab | Integrated Device Technology | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
 | semi_fab | Intel | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
-| semi_fab | LSI Logic | 14 | 14 | 14 | 13 | 13 | 12 | 13 | 13 |
+| semi_fab | LSI Logic | 14 | 14 | 14 | 14 | 14 | 13 | 14 | 14 |
 | semi_fab | Micron | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
 | semi_fab | National Semiconductor | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
 | semi_fab | ON Semiconductor |  |  |  | 9 | 13 | 14 | 14 | 14 |
@@ -92,7 +92,7 @@ Cell = core fields present out of 14 (revenue, capex, dna, ocf, ppe_gross, total
 | telecom_fiber | McLeodUSA | 12 | 14 | 14 | 14 | 14 | 14 | 14 | 6 |
 | telecom_fiber | Metromedia Fiber | 3 | 14 | 14 | 14 | 14 |  |  |  |
 | telecom_fiber | PSINet | 13 | 14 | 14 | 14 | 14 | 13 |  |  |
-| telecom_fiber | Qwest | 5 | 13 | 13 | 13 | 13 | 14 | 14 | 13 |
+| telecom_fiber | Qwest | 6 | 14 | 14 | 14 | 14 | 14 | 14 | 13 |
 | telecom_fiber | Teligent |  | 6 | 13 | 14 | 14 | 13 |  |  |
 | telecom_fiber | Williams Communications |  |  | 13 | 14 | 14 | 14 | 14 |  |
 | telecom_fiber | Winstar | 6 | 14 | 14 | 14 | 14 |  |  |  |
@@ -157,7 +157,7 @@ Cell = core fields present out of 14 (revenue, capex, dna, ocf, ppe_gross, total
 | equity | 0 | 0.063 |
 | total_liabilities | 0.011 | 0.056 |
 | retained_earnings | 0.011 | 0.066 |
-| operating_income | 0.101 | 0.175 |
+| operating_income | 0.101 | 0.148 |
 | ebit | 0.006 | 0.013 |
 
 Retained earnings coverage, past era (read from balance sheet text): control_past 100%, merchant_power 84%, semi_fab 96%, telecom_fiber 89%
@@ -177,7 +177,7 @@ Retained earnings coverage, past era (read from balance sheet text): control_pas
 | lt_debt | 0 | 148 | 5 | 201 | 0 |
 | net_income | 0 | 167 | 2 | 207 | 0 |
 | ocf | 0 | 0 | 0 | 368 | 0 |
-| operating_income | 0 | 0 | 0 | 312 | 0 |
+| operating_income | 0 | 0 | 0 | 322 | 0 |
 | operating_lease_liab | 0 | 0 | 0 | 0 | 160 |
 | ppe_gross | 0 | 156 | 12 | 187 | 0 |
 | pretax_income | 0 | 166 | 2 | 194 | 0 |
@@ -262,7 +262,7 @@ Coverage share of firm-years for each definition, and how often they differ by m
 | era | firm_years | pretax_plus_interest | operating_income | both | differ_over_10pct |
 |---|---|---|---|---|---|
 | ai | 179 | 0.888 | 0.899 | 142 | 60 |
-| past | 378 | 0.881 | 0.825 | 272 | 143 |
+| past | 378 | 0.881 | 0.852 | 282 | 148 |
 
 ## Sanity checks
 

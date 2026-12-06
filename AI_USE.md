@@ -254,3 +254,13 @@ What still differs, and why it stays:
 **Boom start.** Under the decided rule (median firm), the corrected Qwest capex moves the telecom start from 1996 to 1995 (p = 0.006; 1995 was already in the 90% set, 1994-1996). Following my merchant power answer (apply the rule), Claude kept the rule's result. Merchant power stays 1999.
 
 **Result.** 81 tests pass; an offline rebuild makes zero network requests.
+
+## Round 15: operating income labels (2026-12-06)
+
+**Prompt.** "keep building". The card on construction in progress is still unanswered, so nothing waits on it.
+
+**What Claude changed.** Operating income was missing for every LSI Logic year from FY1998 and every Qwest year to FY1999, because the parser did not know their labels: "Income/(loss) from operations", "(Loss)/income from operations" (LSI) and "Earnings (loss) from operations" (Qwest). It now reads them. Ten firm-years gain operating income, each checked against the filing: LSI FY1998-2002 (-125.5m, 198.2m, 289.5m, -1,005.6m, -264.8m) and Qwest FY1995-99 (-36.1m, -12.0m, 23.5m, -753.7m, 323.6m). LSI FY1998 comes from its own 10-K; its FY2000 10-K restates the year to -128.4m, which the as-filed rule ignores.
+
+**Still open.** The other past-era operating income gaps are consumer controls with single-step income statements (Clorox, General Mills, Genuine Parts, Hershey, J&J, and Colgate to FY1999), Aquila FY1999-2002, whose utility statements show no operating subtotal, and AES FY1998 and ON Semiconductor FY1998, whose 10-Ks hold no income statement for that year. EBIT for all of them comes from pretax income plus interest.
+
+**Result.** No other value changed and the boom starts did not move. 82 tests pass; an offline rebuild makes zero network requests.

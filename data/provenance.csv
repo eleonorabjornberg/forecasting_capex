@@ -7184,6 +7184,7 @@ LSI Logic,past,1998,interest_expense,8477000.0,ex27,INTEREST-EXPENSE,0000891618-
 LSI Logic,past,1998,lt_debt,691780000.0,text,bs:Long-term obligations and deferred income taxes,0000891618-99-000828,1999-03-05
 LSI Logic,past,1998,net_income,-131642000.0,ex27,NET-INCOME,0000891618-99-000828,1999-03-05
 LSI Logic,past,1998,ocf,229216000.0,text,cf:Net cash provided by operating activities,0000891618-99-000828,1999-03-05
+LSI Logic,past,1998,operating_income,-125453000.0,text,is:----------     ----------     ---------- (Loss)/income from ,0000891618-99-000828,1999-03-05
 LSI Logic,past,1998,operating_lease_liab,1920000.0,text-lease,PV of footnote schedule at 5.0%; not validated,0000891618-99-000828,1999-03-05
 LSI Logic,past,1998,ppe_gross,2256542000.0,ex27,PP&E,0000891618-99-000828,1999-03-05
 LSI Logic,past,1998,pretax_income,-123648000.0,ex27,INCOME-PRETAX,0000891618-99-000828,1999-03-05
@@ -7202,6 +7203,7 @@ LSI Logic,past,1999,interest_expense,39988000.0,ex27,INTEREST-EXPENSE,0000891618
 LSI Logic,past,1999,lt_debt,0.0,ex27,BONDS,0000891618-00-001585,2000-03-20
 LSI Logic,past,1999,net_income,67174000.0,ex27,NET-INCOME,0000891618-00-001585,2000-03-20
 LSI Logic,past,1999,ocf,443811000.0,text,cf:Net cash provided by operating activities,0000891618-00-001585,2000-03-20
+LSI Logic,past,1999,operating_income,198172000.0,text,is:Income/(loss) from operations,0000891618-00-001585,2000-03-20
 LSI Logic,past,1999,ppe_gross,2361937000.0,ex27,PP&E,0000891618-00-001585,2000-03-20
 LSI Logic,past,1999,pretax_income,223978000.0,ex27,INCOME-PRETAX,0000891618-00-001585,2000-03-20
 LSI Logic,past,1999,retained_earnings,435552000.0,text,bs:Retained earnings,0000891618-00-001585,2000-03-20
@@ -7217,8 +7219,9 @@ LSI Logic,past,2000,equity,2498137000.0,text,bs:Total stockholders' equity,00010
 LSI Logic,past,2000,interest_expense,41573000.0,text,is:Interest expense,0001095811-01-001568,2001-03-08
 LSI Logic,past,2000,net_income,236600000.0,text,is:Net income/(loss),0001095811-01-001568,2001-03-08
 LSI Logic,past,2000,ocf,565417000.0,text,cf:Net cash provided by operating activities,0001095811-01-001568,2001-03-08
+LSI Logic,past,2000,operating_income,289457000.0,text,is:Income/(loss) from operations,0001095811-01-001568,2001-03-08
 LSI Logic,past,2000,ppe_gross,2425766000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0001095811-01-001568,2001-03-08
-LSI Logic,past,2000,pretax_income,379750000.0,text,is:-----------    ----------    ---------- (Loss)/income before,0000891618-02-001449,2002-03-26
+LSI Logic,past,2000,pretax_income,379750000.0,text,"is:Income/(loss) before income taxes, minority interest and cum",0001095811-01-001568,2001-03-08
 LSI Logic,past,2000,retained_earnings,672152000.0,text,bs:Retained earnings,0001095811-01-001568,2001-03-08
 LSI Logic,past,2000,revenue,2737667000.0,text,is:Revenues,0001095811-01-001568,2001-03-08
 LSI Logic,past,2000,total_assets,4197487000.0,text,bs:Total assets,0001095811-01-001568,2001-03-08
@@ -7233,6 +7236,7 @@ LSI Logic,past,2001,interest_expense,44578000.0,text,is:Interest expense,0000891
 LSI Logic,past,2001,lt_debt,1335806000.0,text,bs:Long-term debt and capital lease obligations,0001206774-03-000171,2003-03-21
 LSI Logic,past,2001,net_income,-991955000.0,text,is:Net (loss)/income,0000891618-02-001449,2002-03-26
 LSI Logic,past,2001,ocf,119451000.0,text,cf:Net cash provided by operating activities,0000891618-02-001449,2002-03-26
+LSI Logic,past,2001,operating_income,-1005608000.0,text,is:-----------    ----------    ---------- (Loss)/income from o,0000891618-02-001449,2002-03-26
 LSI Logic,past,2001,ppe_gross,2020487000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000891618-02-001449,2002-03-26
 LSI Logic,past,2001,pretax_income,-1030355000.0,text,is:-----------    ----------    ---------- (Loss)/income before,0000891618-02-001449,2002-03-26
 LSI Logic,past,2001,retained_earnings,-319803000.0,text,bs:(Accumulated deficit)/retained earnings,0000891618-02-001449,2002-03-26
@@ -7249,6 +7253,7 @@ LSI Logic,past,2002,interest_expense,51977000.0,text,is:Interest expense,0001206
 LSI Logic,past,2002,lt_debt,1241217000.0,text,bs:Long-term debt and capital lease obligations,0001206774-03-000171,2003-03-21
 LSI Logic,past,2002,net_income,-292440000.0,text,is:Net (loss)/income,0001206774-03-000171,2003-03-21
 LSI Logic,past,2002,ocf,153648000.0,text,cf:Net cash provided by operating activities,0001206774-03-000171,2003-03-21
+LSI Logic,past,2002,operating_income,-264813000.0,text,is:-----------      ------------     ---------- (Loss)/income f,0001206774-03-000171,2003-03-21
 LSI Logic,past,2002,ppe_gross,1878783000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0001206774-03-000171,2003-03-21
 LSI Logic,past,2002,pretax_income,-290404000.0,text,is:-----------      ------------     ---------- (Loss)/income b,0001206774-03-000171,2003-03-21
 LSI Logic,past,2002,retained_earnings,-612243000.0,text,bs:Accumulated deficit,0001206774-03-000171,2003-03-21
@@ -7319,7 +7324,7 @@ Level 3,past,1998,interest_expense,132000000.0,text,"is:Interest expense, net",0
 Level 3,past,1998,lt_debt,2641000000.0,text,"bs:Long-Term Debt, less current portion",0000794323-99-000018,1999-03-31
 Level 3,past,1998,net_income,804000000.0,text,is:Net Earnings,0000794323-99-000018,1999-03-31
 Level 3,past,1998,ocf,170000000.0,text,cf:Net Cash Provided by Continuing Operations,0000794323-99-000018,1999-03-31
-Level 3,past,1998,operating_income,-235000000.0,text,is:Loss from Operations,0000950130-01-001198,2001-03-08
+Level 3,past,1998,operating_income,-235000000.0,text,is:Earnings (Loss) from Operations,0000794323-99-000018,1999-03-31
 Level 3,past,1998,ppe_gross,1315000000.0,text,note:cost column of cost / accumulated depreciation / net table (net ties to balance sheet),0000794323-99-000018,1999-03-31
 Level 3,past,1998,pretax_income,-153000000.0,text,is:Earnings (Loss) Before Income Taxes and Discontinued Operati,0000794323-99-000018,1999-03-31
 Level 3,past,1998,retained_earnings,1393000000.0,text,bs:Retained earnings,0000794323-99-000018,1999-03-31
@@ -7337,7 +7342,7 @@ Level 3,past,1999,interest_expense,174000000.0,ex27,INTEREST-EXPENSE,0000940180-
 Level 3,past,1999,lt_debt,3989000000.0,ex27,BONDS,0000940180-00-000164,2000-02-15
 Level 3,past,1999,net_income,-487000000.0,ex27,NET-INCOME,0000940180-00-000164,2000-02-15
 Level 3,past,1999,ocf,438000000.0,text,cf:Net Cash Provided by Continuing Operations,0000940180-00-000164,2000-02-15
-Level 3,past,1999,operating_income,-741000000.0,text,is:Loss from Operations,0000950130-01-001198,2001-03-08
+Level 3,past,1999,operating_income,-741000000.0,text,is:Earnings (Loss) from Operations,0000940180-00-000164,2000-02-15
 Level 3,past,1999,ppe_gross,4725000000.0,ex27,PP&E,0000940180-00-000164,2000-02-15
 Level 3,past,1999,pretax_income,-707000000.0,ex27,INCOME-PRETAX,0000940180-00-000164,2000-02-15
 Level 3,past,1999,retained_earnings,906000000.0,text,bs:Retained earnings,0000940180-00-000164,2000-02-15
@@ -8611,6 +8616,7 @@ Qwest,past,1995,dna,9994000.0,text,cf:Depreciation and amortization,0000927356-9
 Qwest,past,1995,interest_expense,4248000.0,text,"is:Interest expense, net",0000927356-98-000349,1998-03-19
 Qwest,past,1995,net_income,-25131000.0,text,is:Net earnings (loss),0000927356-98-000349,1998-03-19
 Qwest,past,1995,ocf,-56635000.0,text,cf:Net cash (used in) provided by operating activities,0000927356-98-000349,1998-03-19
+Qwest,past,1995,operating_income,-36056000.0,text,is:Earnings (loss) from operations,0000927356-98-000349,1998-03-19
 Qwest,past,1995,pretax_income,-38467000.0,text,is:Earnings (loss) before income taxes,0000927356-98-000349,1998-03-19
 Qwest,past,1995,revenue,125102000.0,text,is:unlabeled total of the rows under the revenue heading,0000927356-98-000349,1998-03-19
 Qwest,past,1996,capex,57122000.0,text,cf:Expenditures for property and equipment,0000927356-98-000349,1998-03-19
@@ -8623,6 +8629,7 @@ Qwest,past,1996,interest_expense,6827000.0,text,"is:Interest expense, net",00009
 Qwest,past,1996,lt_debt,109268000.0,text,bs:Long-term debt,0000927356-98-000349,1998-03-19
 Qwest,past,1996,net_income,-6967000.0,text,is:Net earnings (loss),0000927356-98-000349,1998-03-19
 Qwest,past,1996,ocf,32524000.0,text,cf:Net cash (used in) provided by operating activities,0000927356-98-000349,1998-03-19
+Qwest,past,1996,operating_income,-12014000.0,text,is:Earnings (loss) from operations,0000927356-98-000349,1998-03-19
 Qwest,past,1996,ppe_gross,212451000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000927356-98-000349,1998-03-19
 Qwest,past,1996,pretax_income,-10201000.0,text,is:Earnings (loss) before income taxes,0000927356-98-000349,1998-03-19
 Qwest,past,1996,retained_earnings,-46450000.0,text,bs:Accumulated deficit,0000927356-98-000349,1998-03-19
@@ -8640,6 +8647,7 @@ Qwest,past,1997,interest_expense,18895000.0,ex27,INTEREST-EXPENSE,0000927356-98-
 Qwest,past,1997,lt_debt,606908000.0,ex27,BONDS,0000927356-98-000349,1998-03-19
 Qwest,past,1997,net_income,14523000.0,ex27,NET-INCOME,0000927356-98-000349,1998-03-19
 Qwest,past,1997,ocf,-36488000.0,text,cf:Net cash (used in) provided by operating activities,0000927356-98-000349,1998-03-19
+Qwest,past,1997,operating_income,23481000.0,text,is:Earnings (loss) from operations,0000927356-98-000349,1998-03-19
 Qwest,past,1997,ppe_gross,657245000.0,ex27,PP&E,0000927356-98-000349,1998-03-19
 Qwest,past,1997,pretax_income,23580000.0,ex27,INCOME-PRETAX,0000927356-98-000349,1998-03-19
 Qwest,past,1997,retained_earnings,-31927000.0,text,bs:Accumulated deficit,0000927356-98-000349,1998-03-19
@@ -8657,6 +8665,7 @@ Qwest,past,1998,interest_expense,97000000.0,ex27,INTEREST-EXPENSE,0000927356-99-
 Qwest,past,1998,lt_debt,2280000000.0,ex27,BONDS,0000927356-99-000382,1999-03-23
 Qwest,past,1998,net_income,-844000000.0,ex27,NET-INCOME,0000927356-99-000382,1999-03-23
 Qwest,past,1998,ocf,44500000.0,text,cf:Net cash provided by (used in) operating activities,0000927356-99-000382,1999-03-23
+Qwest,past,1998,operating_income,-753700000.0,text,is:Earnings (loss) from operations,0000927356-99-000382,1999-03-23
 Qwest,past,1998,ppe_gross,2810000000.0,ex27,PP&E,0000927356-99-000382,1999-03-23
 Qwest,past,1998,pretax_income,-850000000.0,ex27,INCOME-PRETAX,0000927356-99-000382,1999-03-23
 Qwest,past,1998,retained_earnings,-875900000.0,text,bs:Accumulated deficit,0000927356-99-000382,1999-03-23
@@ -8674,6 +8683,7 @@ Qwest,past,1999,interest_expense,151000000.0,ex27,INTEREST-EXPENSE,0000927356-00
 Qwest,past,1999,lt_debt,2344000000.0,ex27,BONDS,0000927356-00-000463,2000-03-17
 Qwest,past,1999,net_income,459000000.0,ex27,NET-INCOME,0000927356-00-000463,2000-03-17
 Qwest,past,1999,ocf,-38200000.0,text,cf:Net cash provided by (used in) operating activities,0000927356-00-000463,2000-03-17
+Qwest,past,1999,operating_income,323600000.0,text,is:Earnings (loss) from operations,0000927356-00-000463,2000-03-17
 Qwest,past,1999,ppe_gross,4469000000.0,ex27,PP&E,0000927356-00-000463,2000-03-17
 Qwest,past,1999,pretax_income,584000000.0,ex27,INCOME-PRETAX,0000927356-00-000463,2000-03-17
 Qwest,past,1999,retained_earnings,-417400000.0,text,bs:Accumulated deficit,0000927356-00-000463,2000-03-17
@@ -8837,7 +8847,7 @@ RF Micro Devices,past,2001,interest_expense,17195000.0,text,is:Interest expense,
 RF Micro Devices,past,2001,lt_debt,294248000.0,text,"bs:Long-term debt, net of amortized discount of $5,752 and $7,3",0000911160-02-000039,2002-06-18
 RF Micro Devices,past,2001,net_income,-20584000.0,text,is:Net (loss) income,0000911160-02-000039,2002-06-18
 RF Micro Devices,past,2001,ocf,69070000.0,text,cf:Net cash provided by operating activities,0000911160-02-000039,2002-06-18
-RF Micro Devices,past,2001,operating_income,-18205000.0,text,is:Income (loss) from operations,0000911160-03-000035,2003-06-16
+RF Micro Devices,past,2001,operating_income,-18205000.0,text,is:------------------------------------------------------ (Loss,0000911160-02-000039,2002-06-18
 RF Micro Devices,past,2001,operating_lease_liab,135786985.48497608,text-lease,PV of footnote schedule at 5.8%; not validated,0000911160-02-000039,2002-06-18
 RF Micro Devices,past,2001,ppe_gross,274970000.0,text,bs:row above accumulated depreciation,0000911160-02-000039,2002-06-18
 RF Micro Devices,past,2001,pretax_income,-27413000.0,text,is:------------------------------------------------------ (Loss,0000911160-02-000039,2002-06-18
