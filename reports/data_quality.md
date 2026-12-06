@@ -1,10 +1,10 @@
 # Data quality report
 
-Built 2026-12-05 by `python -m capex.build`. Values in $ millions. Generated file: edit the code, not this report.
+Built 2026-12-06 by `python -m capex.build`. Values in $ millions. Generated file: edit the code, not this report.
 
 ## Summary
 
-555 firm-years from 89 firm-era series (90 in firms.yaml). Network requests this run: 0; cache hits: 642.
+557 firm-years from 89 firm-era series (90 in firms.yaml). Network requests this run: 0; cache hits: 642.
 
 | era | group | firms | rows |
 |---|---|---|---|
@@ -13,7 +13,7 @@ Built 2026-12-05 by `python -m capex.build`. Values in $ millions. Generated fil
 | ai | ai_datacenter | 8 | 39 |
 | ai | ai_energy | 3 | 15 |
 | ai | control_ai | 12 | 60 |
-| past | control_past | 12 | 94 |
+| past | control_past | 12 | 96 |
 | past | merchant_power | 10 | 64 |
 | past | semi_fab | 17 | 126 |
 | past | telecom_fiber | 14 | 92 |
@@ -45,32 +45,32 @@ Cell = core fields present out of 14 (revenue, capex, dna, ocf, ppe_gross, total
 
 | group | firm | 1995 | 1996 | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 |
 |---|---|---|---|---|---|---|---|---|---|
-| control_past | Clorox | 13 | 13 | 13 | 13 | 9 | 9 |  |  |
+| control_past | Clorox | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 |
 | control_past | Coca-Cola | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
 | control_past | Colgate-Palmolive | 13 | 13 | 13 | 13 | 13 | 14 | 14 | 14 |
-| control_past | General Mills | 13 | 13 | 13 | 13 | 13 | 12 | 12 | 12 |
-| control_past | Genuine Parts | 13 | 13 | 13 | 13 | 13 | 11 | 11 | 10 |
+| control_past | General Mills | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 |
+| control_past | Genuine Parts | 13 | 13 | 13 | 13 | 13 | 11 | 11 | 11 |
 | control_past | Hershey | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 12 |
-| control_past | Johnson & Johnson | 13 | 13 | 5 | 13 | 13 | 12 | 9 | 9 |
+| control_past | Johnson & Johnson | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 |
 | control_past | Kimberly-Clark | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
-| control_past | PepsiCo | 13 | 13 | 14 | 14 | 13 | 6 | 14 | 14 |
+| control_past | PepsiCo | 14 | 14 | 14 | 14 | 13 | 14 | 14 | 14 |
 | control_past | Procter & Gamble | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
 | control_past | Sherwin-Williams | 13 | 13 | 14 | 14 | 14 | 14 | 14 | 13 |
-| control_past | W.W. Grainger | 14 | 14 | 14 | 14 | 14 | 14 | 13 | 13 |
-| merchant_power | AES | 6 | 14 | 14 | 13 | 14 | 13 | 13 | 13 |
-| merchant_power | Allegheny Energy | 10 | 10 | 10 | 10 | 10 |  |  |  |
-| merchant_power | Aquila | 12 | 13 | 13 | 13 | 12 | 9 | 9 | 8 |
-| merchant_power | Calpine | 13 | 14 | 14 | 14 | 14 | 13 | 13 | 13 |
+| control_past | W.W. Grainger | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
+| merchant_power | AES | 12 | 14 | 14 | 13 | 14 | 13 | 13 | 13 |
+| merchant_power | Allegheny Energy | 13 | 13 | 13 | 13 | 13 |  |  |  |
+| merchant_power | Aquila | 13 | 14 | 14 | 14 | 13 | 12 | 12 | 11 |
+| merchant_power | Calpine | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
 | merchant_power | Dynegy | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
-| merchant_power | El Paso |  | 5 | 14 | 14 | 14 | 12 | 14 | 12 |
-| merchant_power | Mirant |  |  |  | 6 | 13 | 13 | 14 | 13 |
-| merchant_power | NRG | 6 | 14 | 14 | 14 | 14 | 13 | 14 | 13 |
-| merchant_power | Orion Power |  |  |  |  | 5 | 12 | 12 |  |
-| merchant_power | Reliant Resources |  |  |  |  | 6 | 13 | 13 | 13 |
-| semi_fab | AMD | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 6 |
-| semi_fab | Agere Systems |  |  |  |  | 5 | 13 | 14 | 14 |
+| merchant_power | El Paso |  | 6 | 14 | 14 | 14 | 14 | 14 | 14 |
+| merchant_power | Mirant |  |  |  | 6 | 14 | 14 | 14 | 14 |
+| merchant_power | NRG | 6 | 14 | 14 | 14 | 14 | 14 | 14 | 13 |
+| merchant_power | Orion Power |  |  |  |  | 13 | 13 | 13 |  |
+| merchant_power | Reliant Resources |  |  |  |  | 6 | 14 | 14 | 14 |
+| semi_fab | AMD | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
+| semi_fab | Agere Systems |  |  |  |  | 5 | 14 | 14 | 14 |
 | semi_fab | Amkor |  | 6 | 14 | 14 | 14 | 14 | 14 | 14 |
-| semi_fab | Atmel | 13 | 13 | 14 | 14 | 14 | 14 | 14 | 14 |
+| semi_fab | Atmel | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
 | semi_fab | Conexant |  |  | 6 | 14 | 14 | 14 | 14 | 13 |
 | semi_fab | Cypress Semiconductor | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
 | semi_fab | Fairchild Semiconductor | 10 | 11 | 14 | 14 | 8 | 14 | 14 | 14 |
@@ -83,21 +83,21 @@ Cell = core fields present out of 14 (revenue, capex, dna, ocf, ppe_gross, total
 | semi_fab | RF Micro Devices | 3 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
 | semi_fab | TriQuint | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
 | semi_fab | Vitesse | 11 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
-| semi_fab | Zilog | 11 | 14 | 12 | 12 | 11 | 11 | 13 | 12 |
+| semi_fab | Zilog | 11 | 14 | 13 | 13 | 12 | 12 | 14 | 12 |
 | telecom_fiber | Broadwing | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 13 |
 | telecom_fiber | Exodus |  | 6 | 14 | 14 | 14 | 14 |  |  |
-| telecom_fiber | Global Crossing |  |  | 13 | 13 | 14 | 13 | 12 | 12 |
-| telecom_fiber | ICG Communications | 6 | 11 | 14 | 14 | 14 | 14 | 13 | 13 |
-| telecom_fiber | Level 3 | 14 | 14 | 14 | 13 | 14 | 13 | 13 | 11 |
+| telecom_fiber | Global Crossing |  |  | 13 | 13 | 14 | 14 | 12 | 12 |
+| telecom_fiber | ICG Communications | 8 | 13 | 14 | 14 | 14 | 14 | 14 | 13 |
+| telecom_fiber | Level 3 | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
 | telecom_fiber | McLeodUSA | 12 | 14 | 14 | 14 | 14 | 14 | 14 | 6 |
 | telecom_fiber | Metromedia Fiber | 3 | 14 | 14 | 14 | 14 |  |  |  |
-| telecom_fiber | PSINet | 13 | 14 | 14 | 14 | 14 | 12 |  |  |
-| telecom_fiber | Qwest | 4 | 13 | 13 | 13 | 13 | 12 | 12 | 12 |
+| telecom_fiber | PSINet | 13 | 14 | 14 | 14 | 14 | 13 |  |  |
+| telecom_fiber | Qwest | 5 | 13 | 13 | 13 | 13 | 14 | 14 | 13 |
 | telecom_fiber | Teligent |  | 6 | 13 | 14 | 14 | 13 |  |  |
-| telecom_fiber | Williams Communications |  |  | 13 | 14 | 14 | 13 | 13 |  |
+| telecom_fiber | Williams Communications |  |  | 13 | 14 | 14 | 14 | 14 |  |
 | telecom_fiber | Winstar | 6 | 14 | 14 | 14 | 14 |  |  |  |
 | telecom_fiber | WorldCom | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
-| telecom_fiber | XO / Nextlink |  | 6 | 13 | 14 | 11 | 14 | 13 | 6 |
+| telecom_fiber | XO / Nextlink |  | 6 | 14 | 14 | 14 | 14 | 14 | 6 |
 
 
 ### Era: ai
@@ -145,45 +145,45 @@ Cell = core fields present out of 14 (revenue, capex, dna, ocf, ppe_gross, total
 
 | field | ai | past |
 |---|---|---|
-| revenue | 0.006 | 0.045 |
-| capex | 0.006 | 0.053 |
-| dna | 0.006 | 0.053 |
-| ocf | 0.006 | 0.061 |
-| ppe_gross | 0.039 | 0.181 |
-| total_assets | 0.011 | 0.059 |
-| lt_debt | 0.045 | 0.109 |
-| current_assets | 0.039 | 0.059 |
-| current_liabilities | 0.039 | 0.059 |
-| equity | 0 | 0.085 |
-| total_liabilities | 0.011 | 0.077 |
-| retained_earnings | 0.011 | 0.106 |
-| operating_income | 0.101 | 0.17 |
+| revenue | 0.006 | 0.032 |
+| capex | 0.006 | 0.016 |
+| dna | 0.006 | 0.016 |
+| ocf | 0.006 | 0.026 |
+| ppe_gross | 0.039 | 0.087 |
+| total_assets | 0.011 | 0.045 |
+| lt_debt | 0.045 | 0.063 |
+| current_assets | 0.039 | 0.045 |
+| current_liabilities | 0.039 | 0.045 |
+| equity | 0 | 0.063 |
+| total_liabilities | 0.011 | 0.056 |
+| retained_earnings | 0.011 | 0.066 |
+| operating_income | 0.101 | 0.175 |
 | ebit | 0.006 | 0.013 |
 
-Retained earnings coverage, past era (read from balance sheet text): control_past 96%, merchant_power 69%, semi_fab 95%, telecom_fiber 89%
+Retained earnings coverage, past era (read from balance sheet text): control_past 100%, merchant_power 84%, semi_fab 96%, telecom_fiber 89%
 
 ## Sources, past era (EX-27 vs statement text)
 
 | field | derived | ex27 | ex27-multi | text | text-lease |
 |---|---|---|---|---|---|
-| accum_depr | 0 | 166 | 21 | 0 | 0 |
-| capex | 0 | 0 | 0 | 356 | 0 |
-| current_assets | 0 | 165 | 5 | 184 | 0 |
-| current_liabilities | 0 | 165 | 5 | 184 | 0 |
-| dna | 0 | 0 | 0 | 356 | 0 |
-| equity | 0 | 166 | 6 | 172 | 0 |
-| interest_expense | 0 | 167 | 7 | 176 | 0 |
-| lt_debt | 0 | 147 | 5 | 183 | 0 |
-| net_income | 0 | 166 | 2 | 198 | 0 |
-| ocf | 0 | 0 | 0 | 353 | 0 |
+| accum_depr | 0 | 167 | 21 | 0 | 0 |
+| capex | 0 | 0 | 0 | 372 | 0 |
+| current_assets | 0 | 166 | 5 | 190 | 0 |
+| current_liabilities | 0 | 166 | 5 | 190 | 0 |
+| dna | 0 | 0 | 0 | 372 | 0 |
+| equity | 0 | 167 | 6 | 181 | 0 |
+| interest_expense | 0 | 167 | 7 | 182 | 0 |
+| lt_debt | 0 | 148 | 5 | 201 | 0 |
+| net_income | 0 | 167 | 2 | 207 | 0 |
+| ocf | 0 | 0 | 0 | 368 | 0 |
 | operating_income | 0 | 0 | 0 | 312 | 0 |
-| operating_lease_liab | 0 | 0 | 0 | 0 | 147 |
-| ppe_gross | 0 | 166 | 13 | 132 | 0 |
-| pretax_income | 0 | 165 | 2 | 172 | 0 |
-| retained_earnings | 0 | 0 | 0 | 336 | 0 |
-| revenue | 0 | 167 | 2 | 190 | 0 |
-| total_assets | 0 | 166 | 1 | 187 | 0 |
-| total_liabilities | 74 | 166 | 12 | 95 | 0 |
+| operating_lease_liab | 0 | 0 | 0 | 0 | 160 |
+| ppe_gross | 0 | 166 | 12 | 170 | 0 |
+| pretax_income | 0 | 166 | 2 | 194 | 0 |
+| retained_earnings | 0 | 0 | 0 | 353 | 0 |
+| revenue | 0 | 167 | 2 | 197 | 0 |
+| total_assets | 0 | 167 | 1 | 193 | 0 |
+| total_liabilities | 82 | 167 | 12 | 96 | 0 |
 
 ## XBRL tags used (AI era and controls)
 
@@ -249,9 +249,9 @@ Past era: present value of the 10-K footnote schedule of future minimum payments
 | era | firm-years | operating leases found | share | median op. leases / debt ex leases |
 |---|---|---|---|---|
 | ai | 179 | 160 | 0.894 | 0.0945 |
-| past | 376 | 147 | 0.391 | 0.123 |
+| past | 378 | 160 | 0.423 | 0.122 |
 
-Past-era schedules validated against the table's own total: 43% of 147; read from prose: 7%.
+Past-era schedules validated against the table's own total: 45% of 160; read from prose: 7%.
 
 ## EBIT definitions compared
 
@@ -260,12 +260,12 @@ Coverage share of firm-years for each definition, and how often they differ by m
 | era | firm_years | pretax_plus_interest | operating_income | both | differ_over_10pct |
 |---|---|---|---|---|---|
 | ai | 179 | 0.888 | 0.899 | 142 | 60 |
-| past | 376 | 0.824 | 0.83 | 251 | 132 |
+| past | 378 | 0.881 | 0.825 | 272 | 143 |
 
 ## Sanity checks
 
-- capex <= 0: 4 firm-years; capex missing: 21
-- D&A <= 0: 0 firm-years; D&A missing: 21
+- capex <= 0: 4 firm-years; capex missing: 7
+- D&A <= 0: 0 firm-years; D&A missing: 7
 - assets vs liabilities + equity off by more than 5%: 25 firm-years (minority interest and mezzanine preferred explain small gaps)
 
 
@@ -274,62 +274,46 @@ Coverage share of firm-years for each definition, and how often they differ by m
 | feature | range | outside | examples |
 |---|---|---|---|
 | capex_to_revenue | [0, 3] | 12 | CoreWeave 2023: 12.9; CoreWeave 2024: 4.54; Level 3 1999: 6.67; Level 3 2000: 5.02 |
-| capex_to_dna | [0, 10] | 19 | C3.ai 2022: 11.6; CoreWeave 2023: 28.6; CoreWeave 2024: 10.1; Calpine 1999: 10.7 |
+| capex_to_dna | [0, 10] | 17 | C3.ai 2022: 11.6; CoreWeave 2023: 28.6; CoreWeave 2024: 10.1; Calpine 1999: 10.7 |
 | asset_turnover | [0.01, 5] | 3 | Global Crossing 1997: 0; Teligent 1997: 0.00545; Teligent 1998: 0.00126 |
 | implied_asset_life | [2, 60] | 8 | Salesforce 2021: 1.58; Salesforce 2022: 1.69; Salesforce 2023: 1.73; Salesforce 2024: 1.99 |
 | funding_gap | [-20, 5] | 24 | Adobe 2024: -43; Adobe 2025: -55; C3.ai 2021: 23.8; C3.ai 2024: 14.6 |
 | roic | [-1, 1] | 5 | NRG 2002: -4.1; Agere Systems 2001: -1.38; Agere Systems 2002: -1.05; McLeodUSA 2001: -48.2 |
 | wc_to_ta | [-1, 1] | 4 | Zilog 2001: -2.65; Global Crossing 2001: -1.75; Metromedia Fiber 1996: -1.62; PSINet 2000: -1.38 |
 | re_to_ta | [-5, 1] | 29 | Adobe 2022: 1.04; Adobe 2023: 1.12; Adobe 2024: 1.27; Adobe 2025: 1.54 |
-| ebit_to_ta | [-1, 1] | 4 | Broadwing 2002: -1.47; Global Crossing 2001: -4.68; ICG Communications 2000: -2.19; PSINet 2000: -1.31 |
+| ebit_to_ta | [-1, 1] | 4 | Broadwing 2002: -1.47; Global Crossing 2001: -5.18; ICG Communications 2000: -2.3; PSINet 2000: -1.31 |
 | equity_to_liabilities | [-2, 20] | 0 |  |
 
 
 ### EX-27 vs statement text, same filing
 
-360 comparisons; 1 differ by more than 2%.
+373 comparisons; 1 differ by more than 2%.
 
 | firm | accession | fiscal_year | issue | ratio |
 |---|---|---|---|---|
 | Cypress Semiconductor | 0000891618-96-000181 | 1995 | ex27_vs_text_revenue | 1.42 |
 
 
-### Parse, units and cross-field problems (67)
+### Parse, units and cross-field problems (52)
 
 | firm | fiscal_year | accession | issue |
 |---|---|---|---|
 | WorldCom | 2001 | 0001193125-04-039709 | later 10-K reports a different entity for this year: it and later 10-Ks not used to fill it |
 | Qwest | 1999 | 0001035704-01-000204 | later 10-K reports a different entity for this year: it and later 10-Ks not used to fill it |
-| XO / Nextlink |  | 0000950133-00-001269 | units: {'bs': 'matched to EX-27', 'is': 'unknown', 'cf': 'balance sheet units'} |
-| XO / Nextlink |  | 0000950133-01-500362 | units: {'bs': 'unknown', 'is': 'unknown', 'cf': 'unknown'} |
 | Teligent |  | 0001047021-98-000004 | units: {'bs': 'unknown', 'is': 'unknown', 'cf': 'EX-27 multiplier'} |
 | ICG Communications | 1996 | 0001013240-97-000003 | transition-period 10-K: balance sheet used, flows dropped |
 | Metromedia Fiber |  | 0000912057-01-505707 | units: {'bs': 'unknown', 'is': 'unknown', 'cf': 'unknown'} |
 | Metromedia Fiber |  | 0001047469-98-013039 | units: {'bs': 'matched to EX-27', 'is': 'unknown', 'cf': 'balance sheet units'} |
-| Exodus |  | 0001013740-00-000009 | units: {'bs': 'unknown', 'is': 'units line', 'cf': 'income statement units'} |
-| Broadwing |  | 0001047469-98-012403 | units: {'bs': 'units line', 'is': 'unknown', 'cf': 'balance sheet units'} |
 | AES |  | 0001005150-99-000212 | units: {'bs': 'unknown', 'is': 'unknown', 'cf': 'EX-27 multiplier'} |
-| AES |  | 0001005150-97-000210 | units: {'bs': 'unknown', 'is': 'unknown', 'cf': 'EX-27 multiplier'} |
 | El Paso | 2000 | 0000950129-02-001319 | later 10-K reports a different entity for this year: it and later 10-Ks not used to fill it |
 | Allegheny Energy | 2001 | 0001193125-03-054105 | later 10-K reports a different entity for this year: it and later 10-Ks not used to fill it |
-| Orion Power |  | 0000899681-01-000095 | units: {'bs': 'unknown', 'is': 'unknown', 'cf': 'unknown'} |
-| AMD |  | 0001012870-03-001181 | units: {'bs': 'unknown', 'is': 'units line', 'cf': 'units line'} |
-| Intel |  | 0000912057-01-503434 | units: {'bs': 'units line', 'is': 'unknown', 'cf': 'units line'} |
+| Orion Power |  | 0000899681-01-000095 | units: {'bs': 'units line', 'is': 'unknown', 'cf': 'units line'} |
 | Intel |  | 0000891618-94-000087 | units: {'bs': 'units line', 'is': 'unknown', 'cf': 'balance sheet units'} |
 | LSI Logic |  | 0000891618-97-001361 | units: {'bs': 'matched to EX-27', 'is': 'unknown', 'cf': 'units line'} |
 | Fairchild Semiconductor | 1999 | 0000950135-00-001659 | transition-period 10-K: balance sheet used, flows dropped |
 | Fairchild Semiconductor |  | 0001036960-97-000004 | units: {'bs': 'units line', 'is': 'unknown', 'cf': 'balance sheet units'} |
-| Zilog |  | 0000319450-01-500008 | units: {'bs': 'unknown', 'is': 'units line', 'cf': 'income statement units'} |
-| PepsiCo |  | 0000077476-02-000024 | units: {'bs': 'unknown', 'is': 'unknown', 'cf': 'unknown'} |
-| PepsiCo |  | 0000077476-01-500016 | units: {'bs': 'unknown', 'is': 'unknown', 'cf': 'unknown'} |
-| Johnson & Johnson |  | 0000950123-02-002712 | units: {'bs': 'units line', 'is': 'unknown', 'cf': 'balance sheet units'} |
-| Johnson & Johnson |  | 0000950123-99-002942 | units: {'bs': 'unknown', 'is': 'unknown', 'cf': 'EX-27 multiplier'} |
-| Johnson & Johnson |  | 0000950123-98-003008 | units: {'bs': 'unknown', 'is': 'unknown', 'cf': 'EX-27 multiplier'} |
 | Kimberly-Clark |  | 0000055785-94-000032 | units: {'bs': 'units line', 'is': 'unknown', 'cf': 'balance sheet units'} |
 | Kimberly-Clark | 1994 | 0000055785-96-000012 | later 10-K reports a different entity for this year: it and later 10-Ks not used to fill it |
-| Clorox |  | 0000021076-02-000019 | units: {'bs': 'unknown', 'is': 'unknown', 'cf': 'unknown'} |
-| Clorox |  | 0000950149-01-501457 | units: {'bs': 'unknown', 'is': 'unknown', 'cf': 'unknown'} |
-| Clorox |  | 0000021076-00-000003 | units: {'bs': 'unknown', 'is': 'unknown', 'cf': 'EX-27 multiplier'} |
 | Clorox |  | 0000021076-99-000008 | units: {'bs': 'unknown', 'is': 'unknown', 'cf': 'EX-27 multiplier'} |
 | Clorox |  | 0000021076-96-000004 | units: {'bs': 'units line', 'is': 'unknown', 'cf': 'units line'} |
 | Clorox |  | 0000021076-95-000005 | units: {'bs': 'units line', 'is': 'unknown', 'cf': 'balance sheet units'} |
@@ -338,6 +322,7 @@ Coverage share of firm-years for each definition, and how often they differ by m
 | Allegheny Energy | 2000 |  | excluded: combined 10-K; without EX-27 the text parser reads a subsidiary (card r2-allegheny) |
 | Global Crossing | 1998 |  | ppe_gross 0m < D&A 0.541m: ppe_gross dropped |
 | Global Crossing | 1997 |  | ppe_gross 0m < D&A 0.039m: ppe_gross dropped |
+| Allegheny Energy | 1993 |  | ppe_gross 0.698m < D&A 210.4m: ppe_gross dropped |
 | Conexant | 2002 |  | ppe_gross 290.7m < D&A 382.9m: ppe_gross dropped |
 | Metromedia Fiber | 1998 |  | interest_expense negative (-1.927m): dropped |
 | AMD | 1997 |  | interest_expense negative (-45.28m): dropped |

@@ -3501,28 +3501,34 @@ Workday,ai,2025,retained_earnings,-512000000.0,xbrl,RetainedEarningsAccumulatedD
 Workday,ai,2025,revenue,9552000000.0,xbrl,RevenueFromContractWithCustomerExcludingAssessedTax (0001327811-26-000014),0001327811-26-000014,
 Workday,ai,2025,total_assets,18074000000.0,xbrl,Assets (0001327811-26-000014),0001327811-26-000014,
 Workday,ai,2025,total_liabilities,10269000000.0,xbrl,Liabilities (0001327811-26-000014),0001327811-26-000014,
-AES,past,1995,capex,171000000.0,text,cf:Property additions,0001005150-98-000277,1998-03-31
-AES,past,1995,dna,55000000.0,text,cf:Depreciation and amortization,0001005150-98-000277,1998-03-31
-AES,past,1995,interest_expense,127000000.0,text,is:Interest expense,0001005150-98-000277,1998-03-31
-AES,past,1995,net_income,107000000.0,text,is:NET INCOME,0001005150-98-000277,1998-03-31
-AES,past,1995,ocf,200000000.0,text,cf:Net cash provided by operating activities,0001005150-98-000277,1998-03-31
-AES,past,1995,operating_income,253000000.0,text,is:OPERATING INCOME,0001005150-98-000277,1998-03-31
-AES,past,1995,pretax_income,167000000.0,text,"is:INCOME BEFORE INCOME TAXES, MINORITY INTEREST, AND EXTRAORDI",0001005150-98-000277,1998-03-31
-AES,past,1995,revenue,679000000.0,text,is:Total revenues,0001005150-98-000277,1998-03-31
+AES,past,1995,capex,171000000.0,text,cf:Property additions,0001005150-97-000210,1997-03-31
+AES,past,1995,current_assets,446000000.0,text,bs:Total current assets,0001005150-97-000210,1997-03-31
+AES,past,1995,current_liabilities,228000000.0,text,bs:Total current liabilities,0001005150-97-000210,1997-03-31
+AES,past,1995,dna,55000000.0,text,cf:Depreciation and amortization,0001005150-97-000210,1997-03-31
+AES,past,1995,equity,549000000.0,text,bs:Total stockholders' equity,0001005150-97-000210,1997-03-31
+AES,past,1995,interest_expense,127000000.0,text,is:Interest expense,0001005150-97-000210,1997-03-31
+AES,past,1995,net_income,107000000.0,text,is:NET INCOME,0001005150-97-000210,1997-03-31
+AES,past,1995,ocf,197000000.0,text,cf:Net cash provided by operating activities,0001005150-97-000210,1997-03-31
+AES,past,1995,operating_income,253000000.0,text,is:OPERATING INCOME,0001005150-97-000210,1997-03-31
+AES,past,1995,pretax_income,167000000.0,text,"is:INCOME BEFORE INCOME TAXES, MINORITY INTEREST, AND EXTRAORDI",0001005150-97-000210,1997-03-31
+AES,past,1995,retained_earnings,271000000.0,text,bs:Retained earnings,0001005150-97-000210,1997-03-31
+AES,past,1995,revenue,679000000.0,text,is:Total revenues,0001005150-97-000210,1997-03-31
+AES,past,1995,total_assets,2341000000.0,text,bs:unlabeled total (= liabilities + equity),0001005150-97-000210,1997-03-31
+AES,past,1995,total_liabilities,1792000000.0,derived,total_assets - equity,,
 AES,past,1996,accum_depr,282000000.0,ex27,DEPRECIATION,0001005150-97-000210,1997-03-31
-AES,past,1996,capex,506000000.0,text,cf:Property additions,0001005150-98-000277,1998-03-31
+AES,past,1996,capex,506000000.0,text,cf:Property additions,0001005150-97-000210,1997-03-31
 AES,past,1996,current_assets,502000000.0,ex27,CURRENT-ASSETS,0001005150-97-000210,1997-03-31
 AES,past,1996,current_liabilities,382000000.0,ex27,CURRENT-LIABILITIES,0001005150-97-000210,1997-03-31
-AES,past,1996,dna,65000000.0,text,cf:Depreciation and amortization,0001005150-98-000277,1998-03-31
+AES,past,1996,dna,65000000.0,text,cf:Depreciation and amortization,0001005150-97-000210,1997-03-31
 AES,past,1996,equity,721000000.0,ex27,PREFERRED+COMMON+OTHER-SE,0001005150-97-000210,1997-03-31
 AES,past,1996,interest_expense,144000000.0,ex27,INTEREST-EXPENSE,0001005150-97-000210,1997-03-31
 AES,past,1996,lt_debt,2008000000.0,ex27,BONDS,0001005150-97-000210,1997-03-31
 AES,past,1996,net_income,125000000.0,ex27,NET-INCOME,0001005150-97-000210,1997-03-31
-AES,past,1996,ocf,195000000.0,text,cf:Net cash provided by operating activities,0001005150-98-000277,1998-03-31
-AES,past,1996,operating_income,278000000.0,text,is:OPERATING INCOME,0001005150-98-000277,1998-03-31
+AES,past,1996,ocf,182000000.0,text,cf:Net cash provided by operating activities,0001005150-97-000210,1997-03-31
+AES,past,1996,operating_income,278000000.0,text,is:OPERATING INCOME,0001005150-97-000210,1997-03-31
 AES,past,1996,ppe_gross,2502000000.0,ex27,PP&E,0001005150-97-000210,1997-03-31
 AES,past,1996,pretax_income,193000000.0,ex27,INCOME-PRETAX,0001005150-97-000210,1997-03-31
-AES,past,1996,retained_earnings,396000000.0,text,bs:Retained earnings,0001005150-98-000277,1998-03-31
+AES,past,1996,retained_earnings,396000000.0,text,bs:Retained earnings,0001005150-97-000210,1997-03-31
 AES,past,1996,revenue,835000000.0,ex27,TOTAL-REVENUES,0001005150-97-000210,1997-03-31
 AES,past,1996,total_assets,3622000000.0,ex27,TOTAL-ASSETS,0001005150-97-000210,1997-03-31
 AES,past,1996,total_liabilities,2901000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0001005150-97-000210,1997-03-31
@@ -3615,6 +3621,7 @@ AES,past,2002,dna,837000000.0,text,cf:Depreciation and amortization — continui
 AES,past,2002,equity,-341000000.0,text,bs:Total stockholders' (deficit) equity,0001047469-03-010240,2003-03-26
 AES,past,2002,interest_expense,2031000000.0,text,is:Interest expense,0001047469-03-010240,2003-03-26
 AES,past,2002,lt_debt,16706000000.0,text,bs:Non-recourse debt + Recourse debt,0001047469-03-010240,2003-03-26
+AES,past,2002,net_income,-3509000000.0,text,is:Net (loss) income,0001047469-03-010240,2003-03-26
 AES,past,2002,ocf,1444000000.0,text,cf:Net cash provided by operating activities,0001047469-03-010240,2003-03-26
 AES,past,2002,operating_income,-573000000.0,text,is:Loss from operations of discontinued businesses (net of inco,0001047469-03-010240,2003-03-26
 AES,past,2002,operating_lease_liab,480395709.76958233,text-lease,PV of footnote schedule at 12.2%; validated against table total,0001047469-03-010240,2003-03-26
@@ -3747,13 +3754,22 @@ AMD,past,2001,revenue,3891754000.0,text,is:Net sales,0001012870-02-001071,2002-0
 AMD,past,2001,total_assets,5647242000.0,text,bs:unlabeled total (= liabilities + equity),0001012870-02-001071,2002-03-07
 AMD,past,2001,total_liabilities,2092187000.0,derived,total_assets - equity,,
 AMD,past,2002,capex,705147000.0,text,"cf:Purchases of property, plant and equipment",0001012870-03-001181,2003-03-14
+AMD,past,2002,current_assets,2019678000.0,text,bs:Total current assets,0001012870-03-001181,2003-03-14
+AMD,past,2002,current_liabilities,1372079000.0,text,bs:Total current liabilities,0001012870-03-001181,2003-03-14
 AMD,past,2002,dna,756169000.0,text,cf:Depreciation + Amortization,0001012870-03-001181,2003-03-14
+AMD,past,2002,equity,2467265000.0,text,bs:Total stockholders’ equity,0001012870-03-001181,2003-03-14
 AMD,past,2002,interest_expense,71349000.0,text,is:Interest expense,0001012870-03-001181,2003-03-14
+AMD,past,2002,lt_debt,1779837000.0,text,"bs:Long-term debt, capital lease obligations and other, less cu",0001012870-03-001181,2003-03-14
 AMD,past,2002,net_income,-1303012000.0,text,is:Net income (loss),0001012870-03-001181,2003-03-14
 AMD,past,2002,ocf,-88910000.0,text,cf:Net cash (used in) provided by operating activities,0001012870-03-001181,2003-03-14
 AMD,past,2002,operating_income,-1225386000.0,text,is:Operating income (loss),0001012870-03-001181,2003-03-14
+AMD,past,2002,operating_lease_liab,1397183182.8101113,text-lease,PV of footnote schedule at 5.0%; not validated,0001012870-03-001181,2003-03-14
+AMD,past,2002,ppe_gross,7039663000.0,text,bs:row above accumulated depreciation,0001012870-03-001181,2003-03-14
 AMD,past,2002,pretax_income,-1264603000.0,text,"is:Income (loss) before income taxes, equity in net income of j",0001012870-03-001181,2003-03-14
+AMD,past,2002,retained_earnings,492668000.0,text,bs:Retained earnings,0001012870-03-001181,2003-03-14
 AMD,past,2002,revenue,2697029000.0,text,is:Net sales,0001012870-03-001181,2003-03-14
+AMD,past,2002,total_assets,5619181000.0,text,bs:unlabeled total (= liabilities + equity),0001012870-03-001181,2003-03-14
+AMD,past,2002,total_liabilities,3151916000.0,derived,total_assets - equity,,
 Agere Systems,past,1999,capex,656000000.0,text,cf:Capital expenditures,0000950123-01-509126,2001-12-10
 Agere Systems,past,1999,dna,398000000.0,text,cf:Depreciation and amortization,0000950123-01-509126,2001-12-10
 Agere Systems,past,1999,interest_expense,38000000.0,text,is:Interest expense,0000950123-01-509126,2001-12-10
@@ -3771,6 +3787,7 @@ Agere Systems,past,2000,lt_debt,46000000.0,text,bs:Long-term debt,0000950123-01-
 Agere Systems,past,2000,net_income,-76000000.0,text,is:NET INCOME (LOSS),0000950123-01-509126,2001-12-10
 Agere Systems,past,2000,ocf,762000000.0,text,cf:NET CASH PROVIDED BY OPERATING ACTIVITIES,0000950123-01-509126,2001-12-10
 Agere Systems,past,2000,operating_income,156000000.0,text,is:OPERATING INCOME (LOSS),0000950123-01-509126,2001-12-10
+Agere Systems,past,2000,ppe_gross,4440000000.0,text,"note:Total property, plant and equipment (net ties to balance sheet)",0000950123-01-509126,2001-12-10
 Agere Systems,past,2000,pretax_income,131000000.0,text,is:Income (loss) before provision for income taxes,0000950123-01-509126,2001-12-10
 Agere Systems,past,2000,retained_earnings,0.0,text,bs:Accumulated deficit,0000950123-01-509126,2001-12-10
 Agere Systems,past,2000,revenue,4708000000.0,text,is:REVENUE,0001206774-02-000003,2002-12-12
@@ -3787,7 +3804,7 @@ Agere Systems,past,2001,net_income,-4616000000.0,text,is:NET INCOME (LOSS),00009
 Agere Systems,past,2001,ocf,269000000.0,text,cf:NET CASH PROVIDED BY OPERATING ACTIVITIES,0000950123-01-509126,2001-12-10
 Agere Systems,past,2001,operating_income,-4391000000.0,text,is:OPERATING INCOME (LOSS),0000950123-01-509126,2001-12-10
 Agere Systems,past,2001,operating_lease_liab,297012881.38310844,text-lease,PV of footnote schedule at 15.0%; not validated,0000950123-01-509126,2001-12-10
-Agere Systems,past,2001,ppe_gross,4176000000.0,text,"note:Total property, plant and equipment (net ties to balance sheet)",0001206774-02-000003,2002-12-12
+Agere Systems,past,2001,ppe_gross,4270000000.0,text,"note:Total property, plant and equipment (net ties to balance sheet)",0000950123-01-509126,2001-12-10
 Agere Systems,past,2001,pretax_income,-4507000000.0,text,is:Income (loss) before provision for income taxes,0000950123-01-509126,2001-12-10
 Agere Systems,past,2001,retained_earnings,-4542000000.0,text,bs:Accumulated deficit,0000950123-01-509126,2001-12-10
 Agere Systems,past,2001,revenue,4080000000.0,text,is:REVENUE,0001206774-02-000003,2002-12-12
@@ -3811,12 +3828,15 @@ Agere Systems,past,2002,revenue,2177000000.0,text,is:REVENUE,0001206774-02-00000
 Agere Systems,past,2002,total_assets,2864000000.0,text,bs:TOTAL ASSETS,0001206774-02-000003,2002-12-12
 Agere Systems,past,2002,total_liabilities,2132000000.0,text,bs:TOTAL LIABILITIES,0001206774-02-000003,2002-12-12
 Allegheny Energy,past,1995,accum_depr,2700077000.0,ex27,DEPRECIATION,0000003673-96-000019,1996-03-12
+Allegheny Energy,past,1995,capex,319050000.0,text,cf:Construction expenditures,0000003673-96-000019,1996-03-12
 Allegheny Energy,past,1995,current_assets,571321000.0,ex27,CURRENT-ASSETS,0000003673-96-000019,1996-03-12
 Allegheny Energy,past,1995,current_liabilities,596529000.0,ex27,CURRENT-LIABILITIES,0000003673-96-000019,1996-03-12
+Allegheny Energy,past,1995,dna,256316000.0,text,cf:Depreciation,0000003673-96-000019,1996-03-12
 Allegheny Energy,past,1995,equity,2300003000.0,ex27,PREFERRED+COMMON+OTHER-SE,0000003673-96-000019,1996-03-12
 Allegheny Energy,past,1995,interest_expense,177903000.0,ex27,INTEREST-EXPENSE,0000003673-96-000019,1996-03-12
 Allegheny Energy,past,1995,lt_debt,2273226000.0,ex27,BONDS,0000003673-96-000019,1996-03-12
 Allegheny Energy,past,1995,net_income,239692000.0,ex27,NET-INCOME,0000003673-96-000019,1996-03-12
+Allegheny Energy,past,1995,ocf,478435000.0,text,cf:unlabeled subtotal of the operating rows,0000003673-96-000019,1996-03-12
 Allegheny Energy,past,1995,operating_income,422113000.0,text,is:Operating Income,0000003673-96-000019,1996-03-12
 Allegheny Energy,past,1995,ppe_gross,7812670000.0,ex27,PP&E,0000003673-96-000019,1996-03-12
 Allegheny Energy,past,1995,pretax_income,393895000.0,ex27,INCOME-PRETAX,0000003673-96-000019,1996-03-12
@@ -3824,12 +3844,15 @@ Allegheny Energy,past,1995,revenue,2647808000.0,ex27,TOTAL-REVENUES,0000003673-9
 Allegheny Energy,past,1995,total_assets,6447315000.0,ex27,TOTAL-ASSETS,0000003673-96-000019,1996-03-12
 Allegheny Energy,past,1995,total_liabilities,4147312000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000003673-96-000019,1996-03-12
 Allegheny Energy,past,1996,accum_depr,2910022000.0,ex27,DEPRECIATION,0000003673-97-000020,1997-03-24
+Allegheny Energy,past,1996,capex,289454000.0,text,cf:Utility construction expenditures,0000003673-97-000020,1997-03-24
 Allegheny Energy,past,1996,current_assets,582258000.0,ex27,CURRENT-ASSETS,0000003673-97-000020,1997-03-24
 Allegheny Energy,past,1996,current_liabilities,577037000.0,ex27,CURRENT-LIABILITIES,0000003673-97-000020,1997-03-24
+Allegheny Energy,past,1996,dna,263246000.0,text,cf:Depreciation,0000003673-97-000020,1997-03-24
 Allegheny Energy,past,1996,equity,2339177000.0,ex27,PREFERRED+COMMON+OTHER-SE,0000003673-97-000020,1997-03-24
 Allegheny Energy,past,1996,interest_expense,179054000.0,ex27,INTEREST-EXPENSE,0000003673-97-000020,1997-03-24
 Allegheny Energy,past,1996,lt_debt,2397149000.0,ex27,BONDS,0000003673-97-000020,1997-03-24
 Allegheny Energy,past,1996,net_income,210047000.0,ex27,NET-INCOME,0000003673-97-000020,1997-03-24
+Allegheny Energy,past,1996,ocf,590921000.0,text,cf:unlabeled subtotal of the operating rows,0000003673-97-000020,1997-03-24
 Allegheny Energy,past,1996,operating_income,390854000.0,text,is:Operating Income,0000003673-97-000020,1997-03-24
 Allegheny Energy,past,1996,ppe_gross,8206213000.0,ex27,PP&E,0000003673-97-000020,1997-03-24
 Allegheny Energy,past,1996,pretax_income,338039000.0,ex27,INCOME-PRETAX,0000003673-97-000020,1997-03-24
@@ -3837,12 +3860,15 @@ Allegheny Energy,past,1996,revenue,2327649000.0,ex27,TOTAL-REVENUES,0000003673-9
 Allegheny Energy,past,1996,total_assets,6618510000.0,ex27,TOTAL-ASSETS,0000003673-97-000020,1997-03-24
 Allegheny Energy,past,1996,total_liabilities,4279333000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000003673-97-000020,1997-03-24
 Allegheny Energy,past,1997,accum_depr,3155210000.0,ex27,DEPRECIATION,0000003673-98-000028,1998-03-23
+Allegheny Energy,past,1997,capex,280255000.0,text,cf:Utility construction expenditures (less allowance for equity,0000003673-98-000028,1998-03-23
 Allegheny Energy,past,1997,current_assets,554694000.0,ex27,CURRENT-ASSETS,0000003673-98-000028,1998-03-23
 Allegheny Energy,past,1997,current_liabilities,701841000.0,ex27,CURRENT-LIABILITIES,0000003673-98-000028,1998-03-23
+Allegheny Energy,past,1997,dna,265750000.0,text,cf:Depreciation,0000003673-98-000028,1998-03-23
 Allegheny Energy,past,1997,equity,2426984000.0,ex27,PREFERRED+COMMON+OTHER-SE,0000003673-98-000028,1998-03-23
 Allegheny Energy,past,1997,interest_expense,184070000.0,ex27,INTEREST-EXPENSE,0000003673-98-000028,1998-03-23
 Allegheny Energy,past,1997,lt_debt,2193153000.0,ex27,BONDS,0000003673-98-000028,1998-03-23
 Allegheny Energy,past,1997,net_income,281296000.0,ex27,NET-INCOME,0000003673-98-000028,1998-03-23
+Allegheny Energy,past,1997,ocf,478626000.0,text,cf:unlabeled subtotal of the operating rows,0000003673-98-000028,1998-03-23
 Allegheny Energy,past,1997,operating_income,452237000.0,text,is:Operating Income,0000003673-98-000028,1998-03-23
 Allegheny Energy,past,1997,ppe_gross,8451424000.0,ex27,PP&E,0000003673-98-000028,1998-03-23
 Allegheny Energy,past,1997,pretax_income,449369000.0,ex27,INCOME-PRETAX,0000003673-98-000028,1998-03-23
@@ -3850,12 +3876,15 @@ Allegheny Energy,past,1997,revenue,2369491000.0,ex27,TOTAL-REVENUES,0000003673-9
 Allegheny Energy,past,1997,total_assets,6654091000.0,ex27,TOTAL-ASSETS,0000003673-98-000028,1998-03-23
 Allegheny Energy,past,1997,total_liabilities,4227107000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000003673-98-000028,1998-03-23
 Allegheny Energy,past,1998,accum_depr,3395603000.0,ex27,DEPRECIATION,0000003673-99-000017,1999-03-29
+Allegheny Energy,past,1998,capex,227809000.0,text,cf:Utility construction expenditures (less allowance for other ,0000003673-99-000017,1999-03-29
 Allegheny Energy,past,1998,current_assets,555083000.0,ex27,CURRENT-ASSETS,0000003673-99-000017,1999-03-29
 Allegheny Energy,past,1998,current_liabilities,695212000.0,ex27,CURRENT-LIABILITIES,0000003673-99-000017,1999-03-29
+Allegheny Energy,past,1998,dna,270379000.0,text,cf:Depreciation,0000003673-99-000017,1999-03-29
 Allegheny Energy,past,1998,equity,2203975000.0,ex27,PREFERRED+COMMON+OTHER-SE,0000003673-99-000017,1999-03-29
 Allegheny Energy,past,1998,interest_expense,176981000.0,ex27,INTEREST-EXPENSE,0000003673-99-000017,1999-03-29
 Allegheny Energy,past,1998,lt_debt,2179288000.0,ex27,BONDS,0000003673-99-000017,1999-03-29
 Allegheny Energy,past,1998,net_income,-12418000.0,ex27,NET-INCOME,0000003673-99-000017,1999-03-29
+Allegheny Energy,past,1998,ocf,591182000.0,text,cf:unlabeled subtotal of the operating rows,0000003673-99-000017,1999-03-29
 Allegheny Energy,past,1998,operating_income,439507000.0,text,is:Operating Income,0000003673-99-000017,1999-03-29
 Allegheny Energy,past,1998,ppe_gross,8629733000.0,ex27,PP&E,0000003673-99-000017,1999-03-29
 Allegheny Energy,past,1998,pretax_income,431404000.0,ex27,INCOME-PRETAX,0000003673-99-000017,1999-03-29
@@ -3863,12 +3892,15 @@ Allegheny Energy,past,1998,revenue,2576436000.0,ex27,TOTAL-REVENUES,0000003673-9
 Allegheny Energy,past,1998,total_assets,6747793000.0,ex27,TOTAL-ASSETS,0000003673-99-000017,1999-03-29
 Allegheny Energy,past,1998,total_liabilities,4543818000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000003673-99-000017,1999-03-29
 Allegheny Energy,past,1999,accum_depr,3632568000.0,ex27,DEPRECIATION,0000003673-00-000027,2000-03-29
+Allegheny Energy,past,1999,capex,264365000.0,text,cf:Utility construction expenditures (less allowance for other ,0000003673-00-000027,2000-03-29
 Allegheny Energy,past,1999,current_assets,709310000.0,ex27,CURRENT-ASSETS,0000003673-00-000027,2000-03-29
 Allegheny Energy,past,1999,current_liabilities,1308535000.0,ex27,CURRENT-LIABILITIES,0000003673-00-000027,2000-03-29
+Allegheny Energy,past,1999,dna,257456000.0,text,cf:Depreciation and amortization,0000003673-00-000027,2000-03-29
 Allegheny Energy,past,1999,equity,1769325000.0,ex27,PREFERRED+COMMON+OTHER-SE,0000003673-00-000027,2000-03-29
 Allegheny Energy,past,1999,interest_expense,181740000.0,ex27,INTEREST-EXPENSE,0000003673-00-000027,2000-03-29
 Allegheny Energy,past,1999,lt_debt,2254463000.0,ex27,BONDS,0000003673-00-000027,2000-03-29
 Allegheny Energy,past,1999,net_income,258421000.0,ex27,NET-INCOME,0000003673-00-000027,2000-03-29
+Allegheny Energy,past,1999,ocf,618260000.0,text,cf:unlabeled subtotal of the operating rows,0000003673-00-000027,2000-03-29
 Allegheny Energy,past,1999,operating_income,474647000.0,text,is:Operating income,0000003673-00-000027,2000-03-29
 Allegheny Energy,past,1999,ppe_gross,8839719000.0,ex27,PP&E,0000003673-00-000027,2000-03-29
 Allegheny Energy,past,1999,pretax_income,449830000.0,ex27,INCOME-PRETAX,0000003673-00-000027,2000-03-29
@@ -3998,6 +4030,7 @@ Aquila,past,1995,ocf,261200000.0,text,cf:Cash provided from operating activities
 Aquila,past,1995,operating_income,225100000.0,text,is:Income from operations,0000912057-96-002824,1996-02-21
 Aquila,past,1995,operating_lease_liab,169011334.41612157,text-lease,PV of footnote schedule at 8.3%; not validated,0000912057-96-002824,1996-02-21
 Aquila,past,1995,pretax_income,131800000.00000001,text,is:Earnings before income taxes,0000912057-96-002824,1996-02-21
+Aquila,past,1995,retained_earnings,106200000.0,text,bs:equity statement: retained earnings balance end of year,0000912057-96-002824,1996-02-21
 Aquila,past,1995,revenue,2799000000.0,ex27,GROSS-OPERATING-REVENUE,0000912057-96-002824,1996-02-21
 Aquila,past,1995,total_assets,3886000000.0,ex27,TOTAL-ASSETS,0000912057-96-002824,1996-02-21
 Aquila,past,1995,total_liabilities,2939700000.0,derived,total_assets - equity,,
@@ -4015,6 +4048,7 @@ Aquila,past,1996,operating_income,223400000.0,text,is:Income from operations,000
 Aquila,past,1996,operating_lease_liab,147191262.45382395,text-lease,PV of footnote schedule at 9.2%; not validated,0000912057-97-008803,1997-03-14
 Aquila,past,1996,ppe_gross,3658000000.0,ex27,PP&E,0000912057-97-008803,1997-03-14
 Aquila,past,1996,pretax_income,187000000.0,ex27,INCOME-PRETAX,0000912057-97-008803,1997-03-14
+Aquila,past,1996,retained_earnings,125300000.0,text,bs:equity statement: retained earnings balance end of year,0000912057-97-008803,1997-03-14
 Aquila,past,1996,revenue,4332000000.0,ex27,TOTAL-REVENUES,0000912057-97-008803,1997-03-14
 Aquila,past,1996,total_assets,4705000000.0,ex27,TOTAL-ASSETS,0000912057-97-008803,1997-03-14
 Aquila,past,1996,total_liabilities,3547000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - balance sheet equity,0000912057-97-008803,1997-03-14
@@ -4032,6 +4066,7 @@ Aquila,past,1997,operating_income,243300000.0,text,is:INCOME FROM OPERATIONS,000
 Aquila,past,1997,operating_lease_liab,150536760.095519,text-lease,PV of footnote schedule at 9.0%; not validated,0001047469-98-010573,1998-03-19
 Aquila,past,1997,ppe_gross,2480000000.0,ex27,PP&E,0001047469-98-010573,1998-03-19
 Aquila,past,1997,pretax_income,224000000.0,ex27,INCOME-PRETAX,0001047469-98-010573,1998-03-19
+Aquila,past,1997,retained_earnings,152800000.0,text,bs:equity statement: retained earnings balance end of year,0001047469-98-010573,1998-03-19
 Aquila,past,1997,revenue,8926000000.0,ex27,TOTAL-REVENUES,0001047469-98-010573,1998-03-19
 Aquila,past,1997,total_assets,5113000000.0,ex27,TOTAL-ASSETS,0001047469-98-010573,1998-03-19
 Aquila,past,1997,total_liabilities,3949000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0001047469-98-010573,1998-03-19
@@ -4049,6 +4084,7 @@ Aquila,past,1998,operating_income,240800000.0,text,is:INCOME FROM OPERATIONS,000
 Aquila,past,1998,operating_lease_liab,142530988.4427421,text-lease,PV of footnote schedule at 9.0%; not validated,0001047469-99-011637,1999-03-26
 Aquila,past,1998,ppe_gross,3314000000.0,ex27,PP&E,0001047469-99-011637,1999-03-26
 Aquila,past,1998,pretax_income,219000000.0,ex27,INCOME-PRETAX,0001047469-99-011637,1999-03-26
+Aquila,past,1998,retained_earnings,190000000.0,text,bs:equity statement: retained earnings balance end of year,0001047469-99-011637,1999-03-26
 Aquila,past,1998,revenue,12563000000.0,ex27,TOTAL-REVENUES,0001047469-99-011637,1999-03-26
 Aquila,past,1998,total_assets,5992000000.0,ex27,TOTAL-ASSETS,0001047469-99-011637,1999-03-26
 Aquila,past,1998,total_liabilities,4546000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0001047469-99-011637,1999-03-26
@@ -4065,6 +4101,7 @@ Aquila,past,1999,ocf,475100000.0,text,cf:CASH PROVIDED FROM OPERATING ACTIVITIES
 Aquila,past,1999,operating_lease_liab,141502285.55166563,text-lease,PV of footnote schedule at 8.4%; not validated,0000912057-00-014482,2000-03-29
 Aquila,past,1999,ppe_gross,5210000000.0,ex27,PP&E,0000912057-00-014482,2000-03-29
 Aquila,past,1999,pretax_income,229000000.0,ex27,INCOME-PRETAX,0000912057-00-014482,2000-03-29
+Aquila,past,1999,retained_earnings,239300000.0,text,bs:equity statement: retained earnings balance end of year,0000912057-00-014482,2000-03-29
 Aquila,past,1999,revenue,18622000000.0,ex27,TOTAL-REVENUES,0000912057-00-014482,2000-03-29
 Aquila,past,1999,total_assets,7539000000.0,ex27,TOTAL-ASSETS,0000912057-00-014482,2000-03-29
 Aquila,past,1999,total_liabilities,6014000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000912057-00-014482,2000-03-29
@@ -4072,35 +4109,44 @@ Aquila,past,2000,capex,138700000.0,text,cf:Additions to utility plant,0000912057
 Aquila,past,2000,current_assets,6868600000.0,text,bs:Total current assets,0000912057-01-008681,2001-03-29
 Aquila,past,2000,current_liabilities,7484400000.0,text,bs:Total current liabilities,0000912057-01-008681,2001-03-29
 Aquila,past,2000,dna,225000000.0,text,cf:Depreciation and amortization expense,0000912057-01-008681,2001-03-29
+Aquila,past,2000,equity,1799600000.0,text,bs:Common shareholders' equity,0000912057-01-008681,2001-03-29
 Aquila,past,2000,interest_expense,166200000.0,text,is:Interest expense--long-term debt,0000912057-01-008681,2001-03-29
 Aquila,past,2000,lt_debt,2345900000.0,text,"bs:Long-term debt, net",0000912057-01-008681,2001-03-29
 Aquila,past,2000,net_income,206800000.0,text,is:Net Income and Earnings Available for Common Shares,0000912057-01-008681,2001-03-29
 Aquila,past,2000,ocf,789900000.0,text,cf:Cash provided from operating activities,0000912057-01-008681,2001-03-29
 Aquila,past,2000,operating_lease_liab,246858175.51875928,text-lease,PV of footnote schedule at 7.1%; not validated,0000912057-01-008681,2001-03-29
 Aquila,past,2000,pretax_income,325000000.0,text,is:Earnings before income taxes,0000912057-01-008681,2001-03-29
+Aquila,past,2000,retained_earnings,334500000.0,text,bs:equity statement: retained earnings balance end of year,0000912057-01-008681,2001-03-29
 Aquila,past,2000,revenue,28974900000.0,text,is:Sales,0000912057-01-008681,2001-03-29
 Aquila,past,2000,total_assets,14115600000.0,text,bs:Total Assets,0000912057-01-008681,2001-03-29
+Aquila,past,2000,total_liabilities,12316000000.0,derived,total_assets - equity,,
 Aquila,past,2001,capex,252400000.0,text,cf:Additions to utility plant,0000912057-02-010869,2002-03-21
 Aquila,past,2001,current_assets,4807400000.0,text,bs:TOTAL CURRENT ASSETS,0000912057-02-010869,2002-03-21
 Aquila,past,2001,current_liabilities,5677700000.0,text,bs:TOTAL CURRENT LIABILITIES,0000912057-02-010869,2002-03-21
 Aquila,past,2001,dna,272900000.0,text,cf:Depreciation and amortization expense,0000912057-02-010869,2002-03-21
+Aquila,past,2001,equity,2551600000.0,text,bs:Common shareholders' equity,0000912057-02-010869,2002-03-21
 Aquila,past,2001,interest_expense,182400000.0,text,is:Interest expense--long-term debt,0000912057-02-010869,2002-03-21
 Aquila,past,2001,lt_debt,1747900000.0,text,"bs:Long-term debt, net",0000912057-02-010869,2002-03-21
 Aquila,past,2001,net_income,279400000.0,text,is:NET INCOME AND EARNINGS AVAILABLE FOR COMMON SHARES,0000912057-02-010869,2002-03-21
 Aquila,past,2001,ocf,223700000.0,text,cf:CASH PROVIDED FROM OPERATING ACTIVITIES,0000912057-02-010869,2002-03-21
 Aquila,past,2001,ppe_gross,5057200000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0001047469-03-013308,2003-04-15
 Aquila,past,2001,pretax_income,481600000.0,text,is:EARNINGS BEFORE INCOME TAXES,0000912057-02-010869,2002-03-21
+Aquila,past,2001,retained_earnings,479300000.0,text,bs:equity statement: retained earnings balance end of year,0000912057-02-010869,2002-03-21
 Aquila,past,2001,total_assets,11948300000.0,text,bs:TOTAL ASSETS,0000912057-02-010869,2002-03-21
+Aquila,past,2001,total_liabilities,9396700000.0,derived,total_assets - equity,,
 Aquila,past,2002,capex,266899999.99999997,text,cf:Additions to utility plant,0001047469-03-013308,2003-04-15
 Aquila,past,2002,current_assets,4074200000.0,text,bs:Total current assets,0001047469-03-013308,2003-04-15
 Aquila,past,2002,current_liabilities,3596900000.0,text,bs:Total current liabilities,0001047469-03-013308,2003-04-15
 Aquila,past,2002,dna,238000000.0,text,cf:Depreciation and amortization expense,0001047469-03-013308,2003-04-15
+Aquila,past,2002,equity,1607900000.0,text,bs:Common shareholders' equity,0001047469-03-013308,2003-04-15
 Aquila,past,2002,interest_expense,230600000.0,text,is:Interest expense,0001047469-03-013308,2003-04-15
 Aquila,past,2002,lt_debt,2398000000.0,text,"bs:Long-term debt, net",0001047469-03-013308,2003-04-15
 Aquila,past,2002,net_income,-2075100000.0,text,is:Net income (loss),0001047469-03-013308,2003-04-15
 Aquila,past,2002,ppe_gross,5440000000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0001047469-03-013308,2003-04-15
 Aquila,past,2002,pretax_income,-1857900000.0,text,is:Earnings (loss) from continuing operations before income tax,0001047469-03-013308,2003-04-15
+Aquila,past,2002,retained_earnings,-1711500000.0,text,bs:equity statement: retained earnings balance end of year,0001047469-03-013308,2003-04-15
 Aquila,past,2002,total_assets,9259200000.0,text,bs:Total Assets,0001047469-03-013308,2003-04-15
+Aquila,past,2002,total_liabilities,7651300000.0,derived,total_assets - equity,,
 Atmel,past,1995,capex,229097000.0,text,cf:Acquisition of fixed assets,0000950005-97-000340,1997-03-27
 Atmel,past,1995,current_assets,366062000.0,text,bs:Total current assets,0000950005-97-000340,1997-03-27
 Atmel,past,1995,current_liabilities,233465000.0,text,bs:Total current liabilities,0000950005-97-000340,1997-03-27
@@ -4111,6 +4157,7 @@ Atmel,past,1995,lt_debt,88455000.0,text,bs:Long-term debt,0000950005-97-000340,1
 Atmel,past,1995,net_income,113693000.0,text,is:Net income,0000950005-97-000340,1997-03-27
 Atmel,past,1995,ocf,172362000.0,text,cf:Net cash provided by operating activities,0000950005-97-000340,1997-03-27
 Atmel,past,1995,operating_income,167442000.0,text,is:Operating income,0000950005-97-000340,1997-03-27
+Atmel,past,1995,ppe_gross,590391000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000950005-97-000340,1997-03-27
 Atmel,past,1995,pretax_income,172262000.0,text,is:Income before taxes,0000950005-97-000340,1997-03-27
 Atmel,past,1995,retained_earnings,248608000.0,text,bs:Retained earnings,0000950005-97-000340,1997-03-27
 Atmel,past,1995,revenue,634241000.0,text,is:Net revenues,0000950005-97-000340,1997-03-27
@@ -4126,6 +4173,7 @@ Atmel,past,1996,lt_debt,278576000.0,text,bs:Long-term debt,0000950005-97-000340,
 Atmel,past,1996,net_income,201722000.0,text,is:Net income,0000950005-97-000340,1997-03-27
 Atmel,past,1996,ocf,300335000.0,text,cf:Net cash provided by operating activities,0000950005-97-000340,1997-03-27
 Atmel,past,1996,operating_income,305472000.0,text,is:Operating income,0000950005-97-000340,1997-03-27
+Atmel,past,1996,ppe_gross,1081028000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000950005-97-000340,1997-03-27
 Atmel,past,1996,pretax_income,309153000.0,text,is:Income before taxes,0000950005-97-000340,1997-03-27
 Atmel,past,1996,retained_earnings,450330000.0,text,bs:Retained earnings,0000950005-97-000340,1997-03-27
 Atmel,past,1996,revenue,1070288000.0,text,is:Net revenues,0000950005-97-000340,1997-03-27
@@ -4192,7 +4240,7 @@ Atmel,past,2000,lt_debt,668503000.0,text,bs:Long-term debt + Convertible notes,0
 Atmel,past,2000,net_income,265976000.0,text,is:NET INCOME (LOSS),0000891618-01-000233,2001-03-14
 Atmel,past,2000,ocf,693838000.0,text,cf:NET CASH PROVIDED BY OPERATING ACTIVITIES,0000891618-01-000233,2001-03-14
 Atmel,past,2000,operating_income,415627000.0,text,is:OPERATING INCOME (LOSS),0000891618-01-000233,2001-03-14
-Atmel,past,2000,ppe_gross,2685854000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000891618-02-001255,2002-03-18
+Atmel,past,2000,ppe_gross,2685854000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000891618-01-000233,2001-03-14
 Atmel,past,2000,pretax_income,415586000.0,text,is:INCOME (LOSS) BEFORE TAXES,0000891618-01-000233,2001-03-14
 Atmel,past,2000,retained_earnings,721448000.0,text,bs:Retained earnings,0000891618-01-000233,2001-03-14
 Atmel,past,2000,revenue,2012672000.0,text,is:NET REVENUES,0000891618-01-000233,2001-03-14
@@ -4205,6 +4253,7 @@ Atmel,past,2001,dna,302016000.0,text,cf:Depreciation and amortization,0000891618
 Atmel,past,2001,equity,1486527000.0,text,bs:Total stockholders’ equity,0000891618-02-001255,2002-03-18
 Atmel,past,2001,interest_expense,56671000.0,text,is:Interest expense,0000891618-02-001255,2002-03-18
 Atmel,past,2001,lt_debt,693212000.0,text,bs:Long-term debt + Convertible notes,0000891618-02-001255,2002-03-18
+Atmel,past,2001,net_income,-418348000.0,text,is:Net (loss) income,0000891618-02-001255,2002-03-18
 Atmel,past,2001,ocf,297116000.0,text,cf:Net cash provided by operating activities,0000891618-02-001255,2002-03-18
 Atmel,past,2001,operating_income,-516890000.0,text,is:Operating (loss) income,0000891618-02-001255,2002-03-18
 Atmel,past,2001,ppe_gross,2388846000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000891618-02-001255,2002-03-18
@@ -4220,6 +4269,7 @@ Atmel,past,2002,dna,253588000.0,text,cf:Depreciation and amortization,0000891618
 Atmel,past,2002,equity,969143000.0,text,bs:Total stockholders’ equity,0000891618-03-001385,2003-03-24
 Atmel,past,2002,interest_expense,50051000.0,text,is:Interest expense,0000891618-03-001385,2003-03-24
 Atmel,past,2002,lt_debt,391746000.0,text,bs:Long-term debt less current portion + Convertible notes,0000891618-03-001385,2003-03-24
+Atmel,past,2002,net_income,-641796000.0,text,is:Net (loss) income,0000891618-03-001385,2003-03-24
 Atmel,past,2002,ocf,195904000.0,text,cf:Net cash provided by operating activities,0000891618-03-001385,2003-03-24
 Atmel,past,2002,operating_income,-532701000.0,text,is:Operating (loss) income,0000891618-03-001385,2003-03-24
 Atmel,past,2002,operating_lease_liab,21308863.81966317,text-lease,PV of footnote schedule at 12.8%; not validated,0000891618-03-001385,2003-03-24
@@ -4230,7 +4280,7 @@ Atmel,past,2002,revenue,1193814000.0,text,is:Net revenues,0000891618-03-001385,2
 Atmel,past,2002,total_assets,2302559000.0,text,bs:Total assets,0000891618-03-001385,2003-03-24
 Atmel,past,2002,total_liabilities,1333416000.0,text,bs:Total liabilities,0000891618-03-001385,2003-03-24
 Broadwing,past,1995,accum_depr,792000000.0,ex27,DEPRECIATION,0000912057-96-005518,1996-03-29
-Broadwing,past,1995,capex,90300000.0,text,cf:Capital expenditures - telephone plant,0000912057-96-005518,1996-03-29
+Broadwing,past,1995,capex,115300000.0,text,cf:Capital expenditures (sum of 2 rows by kind),0000912057-96-005518,1996-03-29
 Broadwing,past,1995,current_assets,341400000.0,ex27,CURRENT-ASSETS,0000912057-96-005518,1996-03-29
 Broadwing,past,1995,current_liabilities,453300000.0,ex27,CURRENT-LIABILITIES,0000912057-96-005518,1996-03-29
 Broadwing,past,1995,dna,162200000.0,text,cf:Depreciation and amortization,0000912057-96-005518,1996-03-29
@@ -4248,7 +4298,7 @@ Broadwing,past,1995,revenue,1336100000.0,ex27,TOTAL-REVENUES,0000912057-96-00551
 Broadwing,past,1995,total_assets,1591700000.0,ex27,TOTAL-ASSETS,0000912057-96-005518,1996-03-29
 Broadwing,past,1995,total_liabilities,1113600000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000912057-96-005518,1996-03-29
 Broadwing,past,1996,accum_depr,907000000.0,ex27,DEPRECIATION,0000912057-97-010511,1997-03-27
-Broadwing,past,1996,capex,99300000.0,text,cf:Capital expenditures - telephone plant,0000912057-97-010511,1997-03-27
+Broadwing,past,1996,capex,156200000.0,text,cf:Capital expenditures (sum of 2 rows by kind),0000912057-97-010511,1997-03-27
 Broadwing,past,1996,current_assets,390600000.0,ex27,CURRENT-ASSETS,0000912057-97-010511,1997-03-27
 Broadwing,past,1996,current_liabilities,512300000.0,ex27,CURRENT-LIABILITIES,0000912057-97-010511,1997-03-27
 Broadwing,past,1996,dna,172800000.0,text,cf:Depreciation and amortization,0000912057-97-010511,1997-03-27
@@ -4266,16 +4316,16 @@ Broadwing,past,1996,revenue,1573700000.0,ex27,TOTAL-REVENUES,0000912057-97-01051
 Broadwing,past,1996,total_assets,1670900000.0,ex27,TOTAL-ASSETS,0000912057-97-010511,1997-03-27
 Broadwing,past,1996,total_liabilities,1036500000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000912057-97-010511,1997-03-27
 Broadwing,past,1997,accum_depr,1308600000.0,ex27,DEPRECIATION,0001047469-98-012403,1998-03-30
-Broadwing,past,1997,capex,143900000.0,text,cf:Capital expenditures - telephone plant,0001047469-99-012839,1999-03-31
+Broadwing,past,1997,capex,232800000.0,text,cf:Capital expenditures (sum of 2 rows by kind),0001047469-98-012403,1998-03-30
 Broadwing,past,1997,current_assets,450000000.0,ex27,CURRENT-ASSETS,0001047469-98-012403,1998-03-30
 Broadwing,past,1997,current_liabilities,534900000.0,ex27,CURRENT-LIABILITIES,0001047469-98-012403,1998-03-30
-Broadwing,past,1997,dna,124300000.0,text,cf:Depreciation and amortization,0001047469-99-012839,1999-03-31
+Broadwing,past,1997,dna,185400000.0,text,cf:Depreciation and amortization,0001047469-98-012403,1998-03-30
 Broadwing,past,1997,equity,579700000.0,ex27,PREFERRED+COMMON+OTHER-SE,0001047469-98-012403,1998-03-30
 Broadwing,past,1997,interest_expense,35500000.0,ex27,INTEREST-EXPENSE,0001047469-98-012403,1998-03-30
 Broadwing,past,1997,lt_debt,269200000.0,ex27,BONDS,0001047469-98-012403,1998-03-30
 Broadwing,past,1997,net_income,-16400000.0,ex27,NET-INCOME,0001047469-98-012403,1998-03-30
-Broadwing,past,1997,ocf,197400000.0,text,cf:Net cash provided by operating activities of continuing oper,0001047469-99-012839,1999-03-31
-Broadwing,past,1997,operating_income,191400000.0,text,is:OPERATING INCOME,0001047469-99-012839,1999-03-31
+Broadwing,past,1997,ocf,329400000.0,text,cf:Net cash provided by operating activities,0001047469-98-012403,1998-03-30
+Broadwing,past,1997,operating_income,313100000.0,text,is:Operating Income,0001047469-98-012403,1998-03-30
 Broadwing,past,1997,operating_lease_liab,199852436.15173012,text-lease,PV of footnote schedule at 13.2%; validated against table total,0001047469-98-012403,1998-03-30
 Broadwing,past,1997,ppe_gross,2011800000.0,ex27,PP&E,0001047469-98-012403,1998-03-30
 Broadwing,past,1997,pretax_income,296900000.0,ex27,INCOME-PRETAX,0001047469-98-012403,1998-03-30
@@ -4379,6 +4429,7 @@ Calpine,past,1995,lt_debt,105000000.0,text,bs:Senior Notes,0000891618-97-001499,
 Calpine,past,1995,net_income,7378000.0,text,is:Net income,0000891618-97-001499,1997-03-31
 Calpine,past,1995,ocf,26653000.0,text,cf:Net cash provided by operating activities,0000891618-97-001499,1997-03-31
 Calpine,past,1995,operating_income,42686000.0,text,is:Income from operations,0000891618-97-001499,1997-03-31
+Calpine,past,1995,ppe_gross,508262000.0,text,note:net + accumulated depreciation (land and construction below subtotal) (net ties to balance sheet),0000891618-97-001499,1997-03-31
 Calpine,past,1995,pretax_income,12427000.0,text,is:Income before provision for income taxes,0000891618-97-001499,1997-03-31
 Calpine,past,1995,retained_earnings,19034000.0,text,bs:Retained earnings,0000891618-97-001499,1997-03-31
 Calpine,past,1995,revenue,132098000.0,text,is:Total revenue,0000891618-97-001499,1997-03-31
@@ -4467,6 +4518,7 @@ Calpine,past,2000,net_income,323452000.0,text,is:Net income,0000891618-01-000234
 Calpine,past,2000,ocf,650330000.0,text,cf:Net cash provided by operating activities,0000891618-01-000234,2001-03-15
 Calpine,past,2000,operating_income,602448000.0,text,is:Income from operations,0000891618-01-000234,2001-03-15
 Calpine,past,2000,operating_lease_liab,2361933852.037161,text-lease,PV of footnote schedule at 5.0%; validated against table total,0000891618-01-000234,2001-03-15
+Calpine,past,2000,ppe_gross,7787516000.0,text,note:net + accumulated depreciation (land and construction below subtotal) (net ties to balance sheet),0000891618-01-000234,2001-03-15
 Calpine,past,2000,pretax_income,543638000.0,text,is:Income before provision for income taxes,0000891618-01-000234,2001-03-15
 Calpine,past,2000,retained_earnings,536617000.0,text,bs:Retained earnings,0000891618-01-000234,2001-03-15
 Calpine,past,2000,revenue,2282793000.0,text,is:Total revenue,0000891618-01-000234,2001-03-15
@@ -4483,6 +4535,7 @@ Calpine,past,2001,net_income,648105000.0,text,is:Net income,0000891618-02-001569
 Calpine,past,2001,ocf,557198000.0,text,cf:Net cash provided by operating activities,0000891618-02-001569,2002-03-29
 Calpine,past,2001,operating_income,1096663000.0,text,is:Income from operations,0000891618-02-001569,2002-03-29
 Calpine,past,2001,operating_lease_liab,3009947582.7724137,text-lease,PV of footnote schedule at 5.0%; validated against table total,0000891618-02-001569,2002-03-29
+Calpine,past,2001,ppe_gross,16334436000.0,text,note:net + accumulated depreciation (land and construction below subtotal) (net ties to balance sheet),0000891618-02-001569,2002-03-29
 Calpine,past,2001,pretax_income,986323000.0,text,is:Income before provision for income taxes,0000891618-02-001569,2002-03-29
 Calpine,past,2001,retained_earnings,1196000000.0,text,bs:Retained earnings,0000891618-02-001569,2002-03-29
 Calpine,past,2001,revenue,7589978000.0,text,is:Total revenue,0000891618-02-001569,2002-03-29
@@ -4499,6 +4552,8 @@ Calpine,past,2002,net_income,118618000.0,text,is:Net income,0000891618-03-001561
 Calpine,past,2002,ocf,1068466000.0,text,cf:Net cash provided by operating activities,0000891618-03-001561,2003-03-31
 Calpine,past,2002,operating_income,313699000.0,text,is:Income from operations,0000891618-03-001561,2003-03-31
 Calpine,past,2002,operating_lease_liab,3324848340.700621,text-lease,PV of footnote schedule at 6.0%; validated against table total,0000891618-03-001561,2003-03-31
+Calpine,past,2002,ppe_gross,20071392000.0,text,note:net + accumulated depreciation (land and construction below subtotal) (net ties to balance sheet),0000891618-03-001561,2003-03-31
+Calpine,past,2002,pretax_income,29996000.0,text,is:Income before provision (benefit) for income taxes,0000891618-03-001561,2003-03-31
 Calpine,past,2002,retained_earnings,1286487000.0,text,bs:Retained earnings,0000891618-03-001561,2003-03-31
 Calpine,past,2002,revenue,7457899000.0,text,is:Total revenue,0000891618-03-001561,2003-03-31
 Calpine,past,2002,total_assets,23226992000.0,text,bs:Total assets,0000891618-03-001561,2003-03-31
@@ -4568,29 +4623,69 @@ Clorox,past,1998,revenue,2741270000.0,ex27,TOTAL-REVENUES,0000021076-98-000006,1
 Clorox,past,1998,total_assets,3029992000.0,ex27,TOTAL-ASSETS,0000021076-98-000006,1998-09-28
 Clorox,past,1998,total_liabilities,1944757000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000021076-98-000006,1998-09-28
 Clorox,past,1999,accum_depr,787000000.0,ex27,DEPRECIATION,0000021076-99-000008,1999-09-28
+Clorox,past,1999,capex,176000000.0,text,"cf:Purchases of property, plant and equipment",0000021076-00-000003,2000-09-26
 Clorox,past,1999,current_assets,1116000000.0,ex27,CURRENT-ASSETS,0000021076-99-000008,1999-09-28
 Clorox,past,1999,current_liabilities,1368000000.0,ex27,CURRENT-LIABILITIES,0000021076-99-000008,1999-09-28
+Clorox,past,1999,dna,202000000.0,text,cf:Depreciation and amortization,0000021076-00-000003,2000-09-26
 Clorox,past,1999,equity,1570000000.0,ex27,PREFERRED+COMMON+OTHER-SE,0000021076-99-000008,1999-09-28
 Clorox,past,1999,interest_expense,97000000.0,ex27,INTEREST-EXPENSE,0000021076-99-000008,1999-09-28
 Clorox,past,1999,lt_debt,702000000.0,ex27,BONDS,0000021076-99-000008,1999-09-28
 Clorox,past,1999,net_income,246000000.0,ex27,NET-INCOME,0000021076-99-000008,1999-09-28
+Clorox,past,1999,ocf,588000000.0,text,cf:Net cash provided by operations,0000021076-00-000003,2000-09-26
 Clorox,past,1999,ppe_gross,1841000000.0,ex27,PP&E,0000021076-99-000008,1999-09-28
 Clorox,past,1999,pretax_income,430000000.0,ex27,INCOME-PRETAX,0000021076-99-000008,1999-09-28
+Clorox,past,1999,retained_earnings,1842000000.0,text,bs:Retained earnings,0000021076-00-000003,2000-09-26
 Clorox,past,1999,revenue,4003000000.0,ex27,TOTAL-REVENUES,0000021076-99-000008,1999-09-28
 Clorox,past,1999,total_assets,4132000000.0,ex27,TOTAL-ASSETS,0000021076-99-000008,1999-09-28
 Clorox,past,1999,total_liabilities,2562000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000021076-99-000008,1999-09-28
 Clorox,past,2000,accum_depr,878000000.0,ex27,DEPRECIATION,0000021076-00-000003,2000-09-26
+Clorox,past,2000,capex,158000000.0,text,"cf:Purchases of property, plant and equipment",0000021076-00-000003,2000-09-26
 Clorox,past,2000,current_assets,1454000000.0,ex27,CURRENT-ASSETS,0000021076-00-000003,2000-09-26
 Clorox,past,2000,current_liabilities,1541000000.0,ex27,CURRENT-LIABILITIES,0000021076-00-000003,2000-09-26
+Clorox,past,2000,dna,201000000.0,text,cf:Depreciation and amortization,0000021076-00-000003,2000-09-26
 Clorox,past,2000,equity,1794000000.0,ex27,PREFERRED+COMMON+OTHER-SE,0000021076-00-000003,2000-09-26
 Clorox,past,2000,interest_expense,98000000.0,ex27,INTEREST-EXPENSE,0000021076-00-000003,2000-09-26
 Clorox,past,2000,lt_debt,590000000.0,ex27,BONDS,0000021076-00-000003,2000-09-26
 Clorox,past,2000,net_income,394000000.0,ex27,NET-INCOME,0000021076-00-000003,2000-09-26
+Clorox,past,2000,ocf,658000000.0,text,cf:Net cash provided by operations,0000021076-00-000003,2000-09-26
 Clorox,past,2000,ppe_gross,1957000000.0,ex27,PP&E,0000021076-00-000003,2000-09-26
 Clorox,past,2000,pretax_income,622000000.0,ex27,INCOME-PRETAX,0000021076-00-000003,2000-09-26
+Clorox,past,2000,retained_earnings,2068000000.0,text,bs:Retained earnings,0000021076-00-000003,2000-09-26
 Clorox,past,2000,revenue,4083000000.0,ex27,TOTAL-REVENUES,0000021076-00-000003,2000-09-26
 Clorox,past,2000,total_assets,4353000000.0,ex27,TOTAL-ASSETS,0000021076-00-000003,2000-09-26
 Clorox,past,2000,total_liabilities,2559000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000021076-00-000003,2000-09-26
+Clorox,past,2001,capex,192000000.0,text,cf:Capital expenditures,0000950149-01-501457,2001-09-28
+Clorox,past,2001,current_assets,1103000000.0,text,bs:Total Current Assets,0000950149-01-501457,2001-09-28
+Clorox,past,2001,current_liabilities,1069000000.0,text,bs:Total Current Liabilities,0000950149-01-501457,2001-09-28
+Clorox,past,2001,dna,225000000.0,text,cf:Depreciation and amortization,0000950149-01-501457,2001-09-28
+Clorox,past,2001,equity,1900000000.0,text,bs:Stockholders’ equity,0000021076-02-000019,2002-09-26
+Clorox,past,2001,interest_expense,88000000.0,text,is:Interest expense,0000950149-01-501457,2001-09-28
+Clorox,past,2001,lt_debt,685000000.0,text,bs:Long-term Debt,0000950149-01-501457,2001-09-28
+Clorox,past,2001,net_income,323000000.0,text,is:Net Earnings,0000950149-01-501457,2001-09-28
+Clorox,past,2001,ocf,747000000.0,text,cf:Net cash provided by operations,0000950149-01-501457,2001-09-28
+Clorox,past,2001,operating_lease_liab,77725599.36118394,text-lease,PV of footnote schedule at 12.8%; validated against table total,0000950149-01-501457,2001-09-28
+Clorox,past,2001,ppe_gross,1971000000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000950149-01-501457,2001-09-28
+Clorox,past,2001,pretax_income,487000000.0,text,is:Earnings before income taxes and cumulative effect of change,0000950149-01-501457,2001-09-28
+Clorox,past,2001,retained_earnings,2142000000.0,text,bs:Retained earnings,0000950149-01-501457,2001-09-28
+Clorox,past,2001,revenue,3903000000.0,text,is:Net Sales,0000950149-01-501457,2001-09-28
+Clorox,past,2001,total_assets,3995000000.0,text,bs:unlabeled total (= liabilities + equity),0000950149-01-501457,2001-09-28
+Clorox,past,2001,total_liabilities,2095000000.0,derived,total_assets - equity,,
+Clorox,past,2002,capex,177000000.0,text,cf:Capital expenditures,0000021076-02-000019,2002-09-26
+Clorox,past,2002,current_assets,1002000000.0,text,bs:Total current assets,0000021076-02-000019,2002-09-26
+Clorox,past,2002,current_liabilities,1225000000.0,text,bs:Total current liabilities,0000021076-02-000019,2002-09-26
+Clorox,past,2002,dna,190000000.0,text,cf:Depreciation and amortization,0000021076-02-000019,2002-09-26
+Clorox,past,2002,equity,1354000000.0,text,bs:Stockholders’ equity,0000021076-02-000019,2002-09-26
+Clorox,past,2002,interest_expense,39000000.0,text,is:Interest expense,0000021076-02-000019,2002-09-26
+Clorox,past,2002,lt_debt,678000000.0,text,bs:Long-term debt,0000021076-02-000019,2002-09-26
+Clorox,past,2002,net_income,322000000.0,text,is:Net earnings,0000021076-02-000019,2002-09-26
+Clorox,past,2002,ocf,876000000.0,text,cf:Net cash provided by operations,0000021076-02-000019,2002-09-26
+Clorox,past,2002,operating_lease_liab,91133439.9654502,text-lease,PV of footnote schedule at 5.8%; validated against table total,0000021076-02-000019,2002-09-26
+Clorox,past,2002,ppe_gross,1870000000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000021076-02-000019,2002-09-26
+Clorox,past,2002,pretax_income,498000000.0,text,is:Earnings before income taxes and cumulative effect of change,0000021076-02-000019,2002-09-26
+Clorox,past,2002,retained_earnings,2270000000.0,text,bs:Retained earnings,0000021076-02-000019,2002-09-26
+Clorox,past,2002,revenue,4061000000.0,text,is:Net sales,0000021076-02-000019,2002-09-26
+Clorox,past,2002,total_assets,3630000000.0,text,bs:Total assets,0000021076-02-000019,2002-09-26
+Clorox,past,2002,total_liabilities,2276000000.0,derived,total_assets - equity,,
 Coca-Cola,past,1995,accum_depr,2321000000.0,ex27,DEPRECIATION,0000021344-96-000006,1996-03-14
 Coca-Cola,past,1995,capex,937000000.0,text,"cf:Purchases of property, plant and equipment",0000021344-96-000006,1996-03-14
 Coca-Cola,past,1995,current_assets,5450000000.0,ex27,CURRENT-ASSETS,0000021344-96-000006,1996-03-14
@@ -4863,6 +4958,7 @@ Conexant,past,1997,dna,181000000.0,text,cf:Depreciation and amortization,0000892
 Conexant,past,1997,net_income,125824000.0,text,is:Net income (loss),0000892569-99-003207,1999-12-06
 Conexant,past,1997,ocf,296373000.0,text,cf:Net cash provided by operating activities,0000892569-99-003207,1999-12-06
 Conexant,past,1997,operating_income,168789000.0,text,is:Operating (loss) income,0000892569-99-003207,1999-12-06
+Conexant,past,1997,pretax_income,179762000.0,text,is:Income (loss) before (benefit) provision for income taxes,0000892569-99-003207,1999-12-06
 Conexant,past,1997,revenue,1412325000.0,text,is:Net revenues,0000892569-99-003207,1999-12-06
 Conexant,past,1998,capex,269686000.0,text,cf:Capital expenditures,0000892569-99-003207,1999-12-06
 Conexant,past,1998,current_assets,586952000.0,text,bs:Total current assets,0000892569-99-003207,1999-12-06
@@ -4874,6 +4970,7 @@ Conexant,past,1998,net_income,-262216000.0,text,is:Net income (loss),0000892569-
 Conexant,past,1998,ocf,98305000.0,text,cf:Net cash provided by operating activities,0000892569-99-003207,1999-12-06
 Conexant,past,1998,operating_income,-440158000.0,text,is:Operating (loss) income,0000892569-99-003207,1999-12-06
 Conexant,past,1998,ppe_gross,1395487000.0,text,"note:Property, plant and equipment (net ties to balance sheet)",0000892569-99-003207,1999-12-06
+Conexant,past,1998,pretax_income,-430328000.0,text,is:Income (loss) before (benefit) provision for income taxes,0000892569-99-003207,1999-12-06
 Conexant,past,1998,retained_earnings,0.0,text,bs:Retained earnings,0000892569-99-003207,1999-12-06
 Conexant,past,1998,revenue,1200231000.0,text,is:Net revenues,0000892569-99-003207,1999-12-06
 Conexant,past,1998,total_assets,1418530000.0,text,bs:Total assets,0000892569-99-003207,1999-12-06
@@ -5220,25 +5317,27 @@ Dynegy,past,2002,total_assets,20030000000.0,text,bs:Total Assets,0000899243-03-0
 Dynegy,past,2002,total_liabilities,16374000000.0,text,bs:Total Liabilities,0000899243-03-000863,2003-04-11
 El Paso,past,1996,capex,119000000.0,text,cf:Capital expenditures,0000950129-99-000910,1999-03-10
 El Paso,past,1996,dna,101000000.0,text,"cf:Depreciation, depletion, and amortization",0000950129-99-000910,1999-03-10
+El Paso,past,1996,interest_expense,110000000.0,text,is:Interest and debt expense,0000950129-99-000910,1999-03-10
 El Paso,past,1996,net_income,38000000.0,text,is:Net income,0000950129-99-000910,1999-03-10
 El Paso,past,1996,ocf,291000000.0,text,cf:Net cash provided by operating activities,0000950129-99-000910,1999-03-10
 El Paso,past,1996,operating_income,170000000.0,text,is:Operating income,0000950129-99-000910,1999-03-10
 El Paso,past,1996,pretax_income,65000000.0,text,is:Income before income taxes and minority interest,0000950129-99-000910,1999-03-10
+El Paso,past,1996,revenue,3012000000.0,text,is:unlabeled total of the rows under the revenue heading,0000950129-99-000910,1999-03-10
 El Paso,past,1997,accum_depr,0.0,ex27,DEPRECIATION,0000950129-00-000732,2000-02-22
 El Paso,past,1997,capex,293000000.0,text,cf:Capital expenditures,0000950129-99-000910,1999-03-10
 El Paso,past,1997,current_assets,1629000000.0,text,bs:Total current assets,0000950129-99-000910,1999-03-10
 El Paso,past,1997,current_liabilities,2464000000.0,text,bs:Total current liabilities,0000950129-99-000910,1999-03-10
 El Paso,past,1997,dna,236000000.0,text,"cf:Depreciation, depletion, and amortization",0000950129-99-000910,1999-03-10
 El Paso,past,1997,equity,1959000000.0,text,bs:Total stockholders' equity,0000950129-99-000910,1999-03-10
-El Paso,past,1997,interest_expense,344000000.0,ex27,INTEREST-EXPENSE,0000950129-00-000732,2000-02-22
+El Paso,past,1997,interest_expense,238000000.0,text,is:Interest and debt expense,0000950129-99-000910,1999-03-10
 El Paso,past,1997,lt_debt,2119000000.0,text,"bs:Long-term debt, less current maturities",0000950129-99-000910,1999-03-10
 El Paso,past,1997,net_income,186000000.0,text,is:Net income,0000950129-99-000910,1999-03-10
 El Paso,past,1997,ocf,571000000.0,text,cf:Net cash provided by operating activities,0000950129-99-000910,1999-03-10
 El Paso,past,1997,operating_income,521000000.0,text,is:Operating income,0000950129-99-000910,1999-03-10
-El Paso,past,1997,ppe_gross,10799000000.0,ex27,PP&E,0000950129-00-000732,2000-02-22
+El Paso,past,1997,ppe_gross,8511000000.0,text,note:net + accumulated depreciation (land and construction below subtotal) (net ties to balance sheet),0000950129-99-000910,1999-03-10
 El Paso,past,1997,pretax_income,340000000.0,text,is:Income before income taxes and minority interest,0000950129-99-000910,1999-03-10
 El Paso,past,1997,retained_earnings,327000000.0,text,bs:Retained earnings,0000950129-99-000910,1999-03-10
-El Paso,past,1997,revenue,10015000000.0,ex27,TOTAL-REVENUES,0000950129-00-000732,2000-02-22
+El Paso,past,1997,revenue,5638000000.0,text,is:unlabeled total of the rows under the revenue heading,0000950129-99-000910,1999-03-10
 El Paso,past,1997,total_assets,9532000000.0,text,bs:Total assets,0000950129-99-000910,1999-03-10
 El Paso,past,1997,total_liabilities,11136000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000950129-00-000732,2000-02-22
 El Paso,past,1998,accum_depr,0.0,ex27,DEPRECIATION,0000950129-99-000910,1999-03-10
@@ -5282,12 +5381,15 @@ El Paso,past,2000,current_assets,10076000000.0,text,bs:Total current assets,0000
 El Paso,past,2000,current_liabilities,10467000000.0,text,bs:Total current liabilities,0000950129-01-001563,2001-03-22
 El Paso,past,2000,dna,589000000.0,text,"cf:Depreciation, depletion, and amortization",0000950129-01-001563,2001-03-22
 El Paso,past,2000,equity,3569000000.0,text,bs:Total stockholders' equity,0000950129-01-001563,2001-03-22
+El Paso,past,2000,interest_expense,538000000.0,text,is:Interest and debt expense,0000950129-01-001563,2001-03-22
 El Paso,past,2000,lt_debt,5606000000.0,text,"bs:Long-term debt, less current maturities",0000950129-01-001563,2001-03-22
 El Paso,past,2000,net_income,652000000.0,text,is:Net income (loss),0000950129-01-001563,2001-03-22
 El Paso,past,2000,ocf,-1040000000.0,text,cf:Net cash provided by (used in) operating activities,0000950129-01-001563,2001-03-22
 El Paso,past,2000,operating_income,1331000000.0,text,is:Operating income(loss),0000950129-01-001563,2001-03-22
-El Paso,past,2000,operating_lease_liab,161502640.8738186,text-lease,PV of footnote schedule at 8.0%; validated against table total,0000950129-01-001563,2001-03-22
+El Paso,past,2000,operating_lease_liab,153521181.4606086,text-lease,PV of footnote schedule at 9.6%; validated against table total,0000950129-01-001563,2001-03-22
+El Paso,past,2000,ppe_gross,19436000000.0,text,note:net + accumulated depreciation (land and construction below subtotal) (net ties to balance sheet),0000950129-01-001563,2001-03-22
 El Paso,past,2000,retained_earnings,1670000000.0,text,bs:Retained earnings,0000950129-01-001563,2001-03-22
+El Paso,past,2000,revenue,21950000000.0,text,is:unlabeled total of the rows under the revenue heading,0000950129-01-001563,2001-03-22
 El Paso,past,2000,total_assets,27445000000.0,text,bs:Total assets,0000950129-01-001563,2001-03-22
 El Paso,past,2000,total_liabilities,23876000000.0,derived,total_assets - equity,,
 El Paso,past,2001,capex,4079000000.0,text,"cf:Additions to property, plant and equipment",0000950129-02-001319,2002-03-15
@@ -5295,11 +5397,12 @@ El Paso,past,2001,current_assets,12659000000.0,text,bs:Total current assets,0000
 El Paso,past,2001,current_liabilities,13565000000.0,text,bs:Total current liabilities,0000950129-02-001319,2002-03-15
 El Paso,past,2001,dna,1359000000.0,text,"cf:Depreciation, depletion and amortization",0000950129-02-001319,2002-03-15
 El Paso,past,2001,equity,9356000000.0,text,bs:Total stockholders' equity,0000950129-02-001319,2002-03-15
+El Paso,past,2001,interest_expense,1155000000.0,text,is:Interest and debt expense,0000950129-02-001319,2002-03-15
 El Paso,past,2001,lt_debt,12816000000.0,text,bs:Long-term debt and other financing obligations,0000950129-02-001319,2002-03-15
 El Paso,past,2001,net_income,93000000.0,text,is:Net income,0000950129-02-001319,2002-03-15
 El Paso,past,2001,ocf,4120000000.0,text,cf:Net cash provided by operating activities,0000950129-02-001319,2002-03-15
 El Paso,past,2001,operating_income,833000000.0,text,is:Operating income,0000950129-02-001319,2002-03-15
-El Paso,past,2001,operating_lease_liab,485175673.5223604,text-lease,PV of footnote schedule at 8.0%; validated against table total,0000950129-02-001319,2002-03-15
+El Paso,past,2001,operating_lease_liab,467435759.9117263,text-lease,PV of footnote schedule at 9.0%; validated against table total,0000950129-02-001319,2002-03-15
 El Paso,past,2001,ppe_gross,38970000000.0,text,bs:row above accumulated depreciation,0000950129-02-001319,2002-03-15
 El Paso,past,2001,pretax_income,256000000.0,text,is:Income (loss) before income taxes,0000950129-03-001717,2003-03-31
 El Paso,past,2001,retained_earnings,4902000000.0,text,bs:Retained earnings,0000950129-02-001319,2002-03-15
@@ -5311,12 +5414,16 @@ El Paso,past,2002,current_assets,11924000000.0,text,bs:Total current assets,0000
 El Paso,past,2002,current_liabilities,10350000000.0,text,bs:Total current liabilities,0000950129-03-001717,2003-03-31
 El Paso,past,2002,dna,1405000000.0,text,"cf:Depreciation, depletion and amortization",0000950129-03-001717,2003-03-31
 El Paso,past,2002,equity,8377000000.0,text,bs:Total stockholders' equity,0000950129-03-001717,2003-03-31
+El Paso,past,2002,interest_expense,1400000000.0,text,is:Interest and debt expense,0000950129-03-001717,2003-03-31
+El Paso,past,2002,lt_debt,16106000000.0,text,bs:Long-term financing obligations,0000950129-03-001717,2003-03-31
 El Paso,past,2002,net_income,-1467000000.0,text,is:Net income (loss),0000950129-03-001717,2003-03-31
 El Paso,past,2002,ocf,436000000.0,text,cf:Net cash provided by operating activities,0000950129-03-001717,2003-03-31
 El Paso,past,2002,operating_income,-72000000.0,text,is:Operating income (loss),0000950129-03-001717,2003-03-31
+El Paso,past,2002,operating_lease_liab,611411594.3276827,text-lease,PV of footnote schedule at 8.7%; validated against table total,0000950129-03-001717,2003-03-31
 El Paso,past,2002,ppe_gross,38355000000.0,text,bs:row above accumulated depreciation,0000950129-03-001717,2003-03-31
 El Paso,past,2002,pretax_income,-1784000000.0,text,is:Income (loss) before income taxes,0000950129-03-001717,2003-03-31
 El Paso,past,2002,retained_earnings,2942000000.0,text,bs:Retained earnings,0000950129-03-001717,2003-03-31
+El Paso,past,2002,revenue,12194000000.0,text,is:unlabeled total of the rows under the revenue heading,0000950129-03-001717,2003-03-31
 El Paso,past,2002,total_assets,46224000000.0,text,bs:Total assets,0000950129-03-001717,2003-03-31
 El Paso,past,2002,total_liabilities,37847000000.0,derived,total_assets - equity,,
 Exodus,past,1996,capex,3499000.0,text,cf:Capital expenditures,0001012870-99-000598,1999-02-22
@@ -5358,21 +5465,23 @@ Exodus,past,1998,retained_earnings,-97019000.0,text,bs:Accumulated deficit,00010
 Exodus,past,1998,revenue,52738000.0,ex27,TOTAL-REVENUES,0001012870-99-000598,1999-02-22
 Exodus,past,1998,total_assets,293286000.0,ex27,TOTAL-ASSETS,0001012870-99-000598,1999-02-22
 Exodus,past,1998,total_liabilities,274145000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0001012870-99-000598,1999-02-22
-Exodus,past,1999,capex,283468000.0,text,cf:Capital expenditures,0001012870-01-001433,2001-03-30
-Exodus,past,1999,current_assets,1093207000.0,text,bs:Total current assets,0001012870-01-001433,2001-03-30
-Exodus,past,1999,current_liabilities,146409000.0,text,bs:Total current liabilities,0001012870-01-001433,2001-03-30
-Exodus,past,1999,dna,50881000.0,text,cf:Depreciation and amortization,0001012870-01-001433,2001-03-30
-Exodus,past,1999,equity,17615000.0,text,bs:Total stockholders' equity,0001012870-01-001433,2001-03-30
-Exodus,past,1999,interest_expense,48964000.0,text,is:Interest expense,0001012870-01-001433,2001-03-30
-Exodus,past,1999,lt_debt,1526031000.0,text,bs:Senior notes + Convertible subordinated notes,0001012870-01-001433,2001-03-30
-Exodus,past,1999,net_income,-130323000.0,text,is:Net loss,0001012870-01-001433,2001-03-30
-Exodus,past,1999,ocf,-46726000.0,text,cf:Net cash provided by (used for) operating activities,0001012870-01-001433,2001-03-30
-Exodus,past,1999,operating_income,-97216000.0,text,is:Operating loss,0001012870-01-001433,2001-03-30
-Exodus,past,1999,ppe_gross,423545000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0001012870-01-001433,2001-03-30
-Exodus,past,1999,retained_earnings,-228216000.0,text,bs:Accumulated deficit,0001012870-01-001433,2001-03-30
-Exodus,past,1999,revenue,242140000.0,text,is:Revenues,0001012870-01-001433,2001-03-30
-Exodus,past,1999,total_assets,1742890000.0,text,bs:unlabeled total (= liabilities + equity),0001012870-01-001433,2001-03-30
-Exodus,past,1999,total_liabilities,1725275000.0,text,bs:Total liabilities,0001012870-01-001433,2001-03-30
+Exodus,past,1999,capex,283468000.0,text,cf:Capital expenditures,0001013740-00-000009,2000-03-30
+Exodus,past,1999,current_assets,1093207000.0,text,bs:Total current assets,0001013740-00-000009,2000-03-30
+Exodus,past,1999,current_liabilities,150548000.0,text,bs:Total current liabilities,0001013740-00-000009,2000-03-30
+Exodus,past,1999,dna,50881000.0,text,cf:Depreciation and amortization,0001013740-00-000009,2000-03-30
+Exodus,past,1999,equity,17615000.0,text,bs:Total stockholders' equity,0001013740-00-000009,2000-03-30
+Exodus,past,1999,interest_expense,49035000.0,text,is:Interest expense,0001013740-00-000009,2000-03-30
+Exodus,past,1999,lt_debt,1526031000.0,text,bs:Senior notes + Convertible subordinated notes,0001013740-00-000009,2000-03-30
+Exodus,past,1999,net_income,-130323000.0,text,is:Net loss,0001013740-00-000009,2000-03-30
+Exodus,past,1999,ocf,-46726000.0,text,cf:Net cash used for operating activities,0001013740-00-000009,2000-03-30
+Exodus,past,1999,operating_income,-97216000.0,text,is:Operating loss,0001013740-00-000009,2000-03-30
+Exodus,past,1999,operating_lease_liab,61468300.03959256,text-lease,PV of footnote schedule at 5.0%; validated against table total,0001013740-00-000009,2000-03-30
+Exodus,past,1999,ppe_gross,423545000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0001013740-00-000009,2000-03-30
+Exodus,past,1999,pretax_income,-130323000.0,text,is:Loss before cumulative effect of change in accounting princi (no income tax),0001012870-01-001433,2001-03-30
+Exodus,past,1999,retained_earnings,-228216000.0,text,bs:Accumulated deficit,0001013740-00-000009,2000-03-30
+Exodus,past,1999,revenue,242140000.0,text,is:Revenues,0001013740-00-000009,2000-03-30
+Exodus,past,1999,total_assets,1742890000.0,text,bs:unlabeled total (= liabilities + equity),0001013740-00-000009,2000-03-30
+Exodus,past,1999,total_liabilities,1725275000.0,text,bs:Total liabilities,0001013740-00-000009,2000-03-30
 Exodus,past,2000,capex,1284191000.0,text,cf:Capital expenditures,0001012870-01-001433,2001-03-30
 Exodus,past,2000,current_assets,1045833000.0,text,bs:Total current assets,0001012870-01-001433,2001-03-30
 Exodus,past,2000,current_liabilities,635202000.0,text,bs:Total current liabilities,0001012870-01-001433,2001-03-30
@@ -5600,6 +5709,7 @@ General Mills,past,2000,interest_expense,206100000.0,text,"is:Interest, net",000
 General Mills,past,2000,lt_debt,2221000000.0,text,bs:Long-term Debt,0000897101-01-500527,2001-08-15
 General Mills,past,2000,net_income,665100000.0,text,is:Net Earnings,0000897101-01-500527,2001-08-15
 General Mills,past,2000,ocf,736900000.0,text,cf:Net Cash Provided by Operating Activities,0000897101-01-500527,2001-08-15
+General Mills,past,2000,ppe_gross,3179300000.0,text,"note:Total land, buildings and equipment (net ties to balance sheet)",0000897101-01-500527,2001-08-15
 General Mills,past,2000,pretax_income,998300000.0,text,is:Earnings before Taxes and Earnings (Losses) from Joint Ventu,0000897101-01-500527,2001-08-15
 General Mills,past,2000,retained_earnings,2467600000.0,text,bs:Retained earnings,0000897101-01-500527,2001-08-15
 General Mills,past,2000,revenue,7077700000.0,text,is:Sales,0000897101-01-500527,2001-08-15
@@ -5614,6 +5724,7 @@ General Mills,past,2001,interest_expense,416000000.0,text,"is:Interest, net",000
 General Mills,past,2001,lt_debt,5591000000.0,text,bs:Long-term Debt,0000897101-02-000567,2002-08-14
 General Mills,past,2001,net_income,458000000.0,text,is:Net Earnings,0000897101-02-000567,2002-08-14
 General Mills,past,2001,ocf,913000000.0,text,cf:Net Cash Provided by Operating Activities,0000897101-02-000567,2002-08-14
+General Mills,past,2001,ppe_gross,4618000000.0,text,"note:Total land, buildings and equipment (net ties to balance sheet)",0000897101-02-000567,2002-08-14
 General Mills,past,2001,pretax_income,667000000.0,text,is:Earnings before Taxes and Earnings from Joint Ventures,0000897101-02-000567,2002-08-14
 General Mills,past,2001,retained_earnings,2568000000.0,text,bs:Retained earnings,0000897101-02-000567,2002-08-14
 General Mills,past,2001,revenue,7949000000.0,text,is:Net Sales,0000897101-02-000567,2002-08-14
@@ -5628,6 +5739,7 @@ General Mills,past,2002,interest_expense,547000000.0,text,"is:Interest, net",000
 General Mills,past,2002,lt_debt,7516000000.0,text,bs:Long-term Debt,0000897101-03-000909,2003-08-05
 General Mills,past,2002,net_income,917000000.0,text,is:Net Earnings,0000897101-03-000909,2003-08-05
 General Mills,past,2002,ocf,1631000000.0,text,cf:Net Cash Provided by Operating Activities,0000897101-03-000909,2003-08-05
+General Mills,past,2002,ppe_gross,4929000000.0,text,"note:Total land, buildings and equipment (net ties to balance sheet)",0000897101-03-000909,2003-08-05
 General Mills,past,2002,pretax_income,1316000000.0,text,is:Earnings before Taxes and Earnings from Joint Ventures,0000897101-03-000909,2003-08-05
 General Mills,past,2002,retained_earnings,3079000000.0,text,bs:Retained earnings,0000897101-03-000909,2003-08-05
 General Mills,past,2002,revenue,10506000000.0,text,is:Net Sales,0000897101-03-000909,2003-08-05
@@ -5739,11 +5851,13 @@ Genuine Parts,past,2001,retained_earnings,2201663000.0,text,bs:Retained earnings
 Genuine Parts,past,2001,revenue,8220668000.0,text,is:Net sales,0000950144-02-002108,2002-03-07
 Genuine Parts,past,2001,total_assets,4206646000.0,text,bs:unlabeled total (= liabilities + equity),0000950144-02-002108,2002-03-07
 Genuine Parts,past,2001,total_liabilities,1861523000.0,derived,total_assets - equity,,
+Genuine Parts,past,2002,capex,64758000.0,text,"cf:Purchases of properly, plant and equipment",0000950144-03-003508,2003-03-21
 Genuine Parts,past,2002,current_assets,3335775000.0,text,bs:Total Current Assets,0000950144-03-003508,2003-03-21
 Genuine Parts,past,2002,current_liabilities,1069718000.0,text,bs:Total Current Liabilities,0000950144-03-003508,2003-03-21
 Genuine Parts,past,2002,dna,70151000.0,text,cf:Depreciation and amortization,0000950144-03-003508,2003-03-21
 Genuine Parts,past,2002,equity,2130009000.0,text,bs:Total Shareholders’ Equity,0000950144-03-003508,2003-03-21
 Genuine Parts,past,2002,lt_debt,674796000.0,text,bs:Long-Term Debt,0000950144-03-003508,2003-03-21
+Genuine Parts,past,2002,net_income,-27590000.0,text,is:Net (loss) income after cumulative effect of a change in acc,0000950144-03-003508,2003-03-21
 Genuine Parts,past,2002,ocf,272408000.0,text,cf:Net cash provided by operating activities,0000950144-03-003508,2003-03-21
 Genuine Parts,past,2002,pretax_income,605736000.0,text,is:Income before taxes and accounting change,0000950144-03-003508,2003-03-21
 Genuine Parts,past,2002,retained_earnings,1971779000.0,text,bs:Retained earnings,0000950144-03-003508,2003-03-21
@@ -5814,6 +5928,7 @@ Global Crossing,past,2000,net_income,-1667000000.0,text,is:NET LOSS,0000950130-0
 Global Crossing,past,2000,ocf,911000000.0,text,cf:Net cash provided by operating activities,0000950130-01-001603,2001-04-02
 Global Crossing,past,2000,operating_income,-1396000000.0,text,is:OPERATING LOSS,0000950130-01-001603,2001-04-02
 Global Crossing,past,2000,operating_lease_liab,1280766943.2206428,text-lease,PV of footnote schedule at 6.2%; validated against table total,0000950130-01-001603,2001-04-02
+Global Crossing,past,2000,ppe_gross,10753000000.0,text,note:net + accumulated depreciation (land and construction below subtotal) (net ties to balance sheet),0000950130-01-001603,2001-04-02
 Global Crossing,past,2000,pretax_income,-1453000000.0,text,is:-----------  -----------  ----------- (LOSS) INCOME FROM CON,0000950130-01-001603,2001-04-02
 Global Crossing,past,2000,retained_earnings,-1866000000.0,text,bs:Accumulated deficit,0000950130-01-001603,2001-04-02
 Global Crossing,past,2000,revenue,3789000000.0,text,is:REVENUES,0000950130-01-001603,2001-04-02
@@ -5828,6 +5943,7 @@ Global Crossing,past,2001,lt_debt,6589000000.0,text,bs:Long-term debt in default
 Global Crossing,past,2001,net_income,-22394000000.0,text,is:NET INCOME (LOSS),0001193125-03-090817,2003-12-08
 Global Crossing,past,2001,ocf,-1224000000.0,text,cf:Net cash provided by (used in) operating activities,0001193125-03-090817,2003-12-08
 Global Crossing,past,2001,operating_income,-19712000000.0,text,is:OPERATING LOSS,0001193125-03-090817,2003-12-08
+Global Crossing,past,2001,pretax_income,-22325000000.0,text,is:LOSS FROM CONTINUING OPERATIONS BEFORE BENEFIT (PROVISION) F,0001193125-03-090817,2003-12-08
 Global Crossing,past,2001,retained_earnings,-25395000000.0,text,bs:Accumulated deficit,0001193125-03-090817,2003-12-08
 Global Crossing,past,2001,revenue,3659000000.0,text,is:REVENUES,0001193125-03-090817,2003-12-08
 Global Crossing,past,2001,total_assets,4214000000.0,text,bs:Total assets,0001193125-03-090817,2003-12-08
@@ -5842,6 +5958,7 @@ Global Crossing,past,2002,net_income,654000000.0,text,is:NET INCOME (LOSS),00011
 Global Crossing,past,2002,ocf,49000000.0,text,cf:Net cash provided by (used in) operating activities,0001193125-03-090817,2003-12-08
 Global Crossing,past,2002,operating_income,-434000000.0,text,is:OPERATING LOSS,0001193125-03-090817,2003-12-08
 Global Crossing,past,2002,operating_lease_liab,935607023.8789725,text-lease,PV of footnote schedule at 8.0%; validated against table total,0001193125-03-090817,2003-12-08
+Global Crossing,past,2002,pretax_income,-398000000.0,text,is:LOSS FROM CONTINUING OPERATIONS BEFORE BENEFIT (PROVISION) F,0001193125-03-090817,2003-12-08
 Global Crossing,past,2002,retained_earnings,-24741000000.0,text,bs:Accumulated deficit,0001193125-03-090817,2003-12-08
 Global Crossing,past,2002,revenue,3116000000.0,text,is:REVENUES,0001193125-03-090817,2003-12-08
 Global Crossing,past,2002,total_assets,2635000000.0,text,bs:Total assets,0001193125-03-090817,2003-12-08
@@ -5972,6 +6089,8 @@ Hershey,past,2002,pretax_income,637565000.0,text,is:Income before Income Taxes,0
 Hershey,past,2002,retained_earnings,2991090000.0,text,bs:Retained earnings,0000047111-03-000085,2003-03-26
 Hershey,past,2002,total_assets,3480551000.0,text,bs:Total assets,0000047111-03-000085,2003-03-26
 Hershey,past,2002,total_liabilities,2108848000.0,text,bs:Total liabilities,0000047111-03-000085,2003-03-26
+ICG Communications,past,1995,capex,49825000.0,text,"cf:Acquisition of property, equipment and other assets, net of ",0001013240-96-000013,1996-12-20
+ICG Communications,past,1995,dna,16624000.0,text,cf:Depreciation and amortization,0001013240-96-000013,1996-12-20
 ICG Communications,past,1995,interest_expense,24368000.0,text,is:Interest expense,0001013240-96-000013,1996-12-20
 ICG Communications,past,1995,lt_debt,405535000.0,text,"bs:Long-term debt and capital lease obligations, less current p",0001013240-96-000013,1996-12-20
 ICG Communications,past,1995,net_income,-76648000.0,text,is:Net loss,0001013240-96-000013,1996-12-20
@@ -5980,8 +6099,10 @@ ICG Communications,past,1995,ppe_gross,383435000.0,text,bs:row above accumulated
 ICG Communications,past,1995,pretax_income,-76648000.0,text,is:Loss before income taxes and cumulative effect of change in ,0001013240-96-000013,1996-12-20
 ICG Communications,past,1995,revenue,111610000.0,text,is:Total revenue,0001013240-96-000013,1996-12-20
 ICG Communications,past,1995,total_assets,583553000.0,text,bs:Total assets,0001013240-96-000013,1996-12-20
+ICG Communications,past,1996,capex,120118000.0,text,"cf:Acquisition of property, equipment and other assets, net of ",0001013240-96-000013,1996-12-20
 ICG Communications,past,1996,current_assets,449223000.0,text,bs:Total current assets,0001013240-98-000008,1998-03-31
 ICG Communications,past,1996,current_liabilities,87622000.0,text,bs:Total current liabilities,0001013240-98-000008,1998-03-31
+ICG Communications,past,1996,dna,30368000.0,text,cf:Depreciation and amortization,0001013240-96-000013,1996-12-20
 ICG Communications,past,1996,equity,-66080000.0,text,bs:Total stockholders' deficit,0001013240-98-000008,1998-03-31
 ICG Communications,past,1996,interest_expense,85714000.0,text,is:Interest expense,0001013240-96-000013,1996-12-20
 ICG Communications,past,1996,lt_debt,739827000.0,text,"bs:Long-term debt and capital lease obligations, less current p",0001013240-96-000013,1996-12-20
@@ -6060,6 +6181,7 @@ ICG Communications,past,2000,ocf,88400000.0,text,cf:Net cash provided (used) by 
 ICG Communications,past,2000,operating_income,-2150117000.0,text,is:Operating loss,0001021408-01-503681,2001-07-23
 ICG Communications,past,2000,operating_lease_liab,96307232.64733176,text-lease,PV of footnote schedule at 15.0%; not validated,0001021408-01-503681,2001-07-23
 ICG Communications,past,2000,ppe_gross,592980000.0,text,bs:row above accumulated depreciation,0001021408-01-503681,2001-07-23
+ICG Communications,past,2000,pretax_income,-2490496000.0,text,is:Loss from continuing operations before extraordinary gain an (no income tax),0001021408-01-503681,2001-07-23
 ICG Communications,past,2000,retained_earnings,-4254669000.0,text,bs:Accumulated deficit,0001021408-01-503681,2001-07-23
 ICG Communications,past,2000,revenue,598283000.0,text,is:Revenue,0001021408-01-503681,2001-07-23
 ICG Communications,past,2000,total_assets,980452000.0,text,bs:Total Assets (note 1),0001021408-01-503681,2001-07-23
@@ -6070,10 +6192,13 @@ ICG Communications,past,2001,current_liabilities,91791000.0,text,bs:Total curren
 ICG Communications,past,2001,dna,67768000.0,text,cf:Depreciation and amortization,0000912057-02-015169,2002-04-16
 ICG Communications,past,2001,equity,-3444757000.0,text,bs:Total stockholders' deficit,0000912057-02-015169,2002-04-16
 ICG Communications,past,2001,interest_expense,32214000.0,text,is:Interest expense (contractual interest of $30.3 million and ,0000912057-02-015169,2002-04-16
+ICG Communications,past,2001,lt_debt,0.0,text,"bs:Long-term debt, net of discount (notes 9 and 15)",0000912057-02-015169,2002-04-16
 ICG Communications,past,2001,net_income,-112665000.0,text,is:Net loss,0000912057-02-015169,2002-04-16
 ICG Communications,past,2001,ocf,74321000.0,text,cf:Net cash provided (used) by operating activities before reor,0000912057-02-015169,2002-04-16
 ICG Communications,past,2001,operating_income,-68028000.0,text,is:Operating loss,0000912057-02-015169,2002-04-16
+ICG Communications,past,2001,operating_lease_liab,97885061.5489458,text-lease,PV of footnote schedule at 8.0%; not validated,0000912057-02-015169,2002-04-16
 ICG Communications,past,2001,ppe_gross,592195000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000912057-02-015169,2002-04-16
+ICG Communications,past,2001,pretax_income,-112665000.0,text,is:Net loss before extraordinary gain and cumulative effect of  (no income tax),0000912057-02-015169,2002-04-16
 ICG Communications,past,2001,retained_earnings,-4367334000.0,text,bs:Accumulated deficit,0000912057-02-015169,2002-04-16
 ICG Communications,past,2001,revenue,499996000.0,text,is:Revenue,0000912057-02-015169,2002-04-16
 ICG Communications,past,2001,total_assets,755165000.0,text,bs:Total Assets (note 1),0000912057-02-015169,2002-04-16
@@ -6316,13 +6441,13 @@ Intel,past,2000,current_liabilities,8650000000.0,text,bs:Total current liabiliti
 Intel,past,2000,dna,4835000000.0,text,cf:Depreciation + Amortization of goodwill and other acquisition-related intan,0000912057-01-503434,2001-03-13
 Intel,past,2000,equity,37322000000.0,text,bs:Total stockholders' equity,0000912057-01-503434,2001-03-13
 Intel,past,2000,lt_debt,707000000.0,text,bs:Long-term debt,0000912057-01-503434,2001-03-13
-Intel,past,2000,net_income,10535000000.0,text,is:Net income,0000912057-02-009698,2002-03-13
+Intel,past,2000,net_income,10535000000.0,text,is:Net income,0000912057-01-503434,2001-03-13
 Intel,past,2000,ocf,12827000000.0,text,cf:Net cash provided by operating activities,0000912057-01-503434,2001-03-13
-Intel,past,2000,operating_income,10395000000.0,text,is:Operating income,0000912057-02-009698,2002-03-13
+Intel,past,2000,operating_income,10395000000.0,text,is:Operating income,0000912057-01-503434,2001-03-13
 Intel,past,2000,ppe_gross,28253000000.0,text,bs:row above accumulated depreciation,0000912057-01-503434,2001-03-13
-Intel,past,2000,pretax_income,15141000000.0,text,is:Income before taxes,0000912057-02-009698,2002-03-13
+Intel,past,2000,pretax_income,15141000000.0,text,is:Income before taxes,0000912057-01-503434,2001-03-13
 Intel,past,2000,retained_earnings,28738000000.0,text,bs:Retained earnings,0000912057-01-503434,2001-03-13
-Intel,past,2000,revenue,33726000000.0,text,is:Net revenues,0000912057-02-009698,2002-03-13
+Intel,past,2000,revenue,33726000000.0,text,is:Net revenues,0000912057-01-503434,2001-03-13
 Intel,past,2000,total_assets,47945000000.0,text,bs:Total assets,0000912057-01-503434,2001-03-13
 Intel,past,2000,total_liabilities,10623000000.0,derived,total_assets - equity,,
 Intel,past,2001,capex,7309000000.0,text,"cf:Additions to property, plant and equipment",0000912057-02-009698,2002-03-13
@@ -6389,23 +6514,34 @@ Johnson & Johnson,past,1996,retained_earnings,11012000000.0,text,bs:Retained ear
 Johnson & Johnson,past,1996,revenue,21620000000.0,ex27,TOTAL-REVENUES,0000950123-97-002843,1997-03-31
 Johnson & Johnson,past,1996,total_assets,20010000000.0,ex27,TOTAL-ASSETS,0000950123-97-002843,1997-03-31
 Johnson & Johnson,past,1996,total_liabilities,9174000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000950123-97-002843,1997-03-31
-Johnson & Johnson,past,1997,capex,1415000000.0,text,"cf:Additions to property, plant and equipment",0000950123-00-003132,2000-03-31
-Johnson & Johnson,past,1997,dna,1082000000.0,text,cf:Depreciation and amortization of property and intangibles,0000950123-00-003132,2000-03-31
-Johnson & Johnson,past,1997,interest_expense,124000000.0,text,"is:Interest expense, net of portion capitalized (Note 3)",0000950123-00-003132,2000-03-31
-Johnson & Johnson,past,1997,net_income,3311000000.0,text,is:NET EARNINGS,0000950123-00-003132,2000-03-31
-Johnson & Johnson,past,1997,ocf,4396000000.0,text,cf:NET CASH FLOWS FROM OPERATING ACTIVITIES,0000950123-00-003132,2000-03-31
-Johnson & Johnson,past,1997,pretax_income,4587000000.0,text,is:Earnings before provision for taxes on income,0000950123-00-003132,2000-03-31
-Johnson & Johnson,past,1997,revenue,22830000000.0,text,is:SALES TO CUSTOMERS,0000950123-00-003132,2000-03-31
+Johnson & Johnson,past,1997,accum_depr,3634000000.0,ex27,DEPRECIATION,0000950123-98-003008,1998-03-27
+Johnson & Johnson,past,1997,capex,1391000000.0,text,"cf:Additions to property, plant and equipment",0000950123-98-003008,1998-03-27
+Johnson & Johnson,past,1997,current_assets,10563000000.0,ex27,CURRENT-ASSETS,0000950123-98-003008,1998-03-27
+Johnson & Johnson,past,1997,current_liabilities,5283000000.0,ex27,CURRENT-LIABILITIES,0000950123-98-003008,1998-03-27
+Johnson & Johnson,past,1997,dna,1067000000.0,text,cf:Depreciation and amortization of property and intangibles,0000950123-98-003008,1998-03-27
+Johnson & Johnson,past,1997,equity,12359000000.0,ex27,PREFERRED+COMMON+OTHER-SE,0000950123-98-003008,1998-03-27
+Johnson & Johnson,past,1997,interest_expense,120000000.0,ex27,INTEREST-EXPENSE,0000950123-98-003008,1998-03-27
+Johnson & Johnson,past,1997,lt_debt,1394000000.0,ex27,BONDS,0000950123-98-003008,1998-03-27
+Johnson & Johnson,past,1997,net_income,3303000000.0,ex27,NET-INCOME,0000950123-98-003008,1998-03-27
+Johnson & Johnson,past,1997,ocf,4343000000.0,text,cf:Net cash flows from operating activities,0000950123-98-003008,1998-03-27
+Johnson & Johnson,past,1997,operating_lease_liab,250554638.26966202,text-lease,PV of footnote schedule at 8.6%; not validated,0000950123-98-003008,1998-03-27
+Johnson & Johnson,past,1997,ppe_gross,9444000000.0,ex27,PP&E,0000950123-98-003008,1998-03-27
+Johnson & Johnson,past,1997,pretax_income,4576000000.0,ex27,INCOME-PRETAX,0000950123-98-003008,1998-03-27
+Johnson & Johnson,past,1997,retained_earnings,12694000000.0,text,bs:Retained earnings,0000950123-98-003008,1998-03-27
+Johnson & Johnson,past,1997,revenue,22629000000.0,ex27,TOTAL-REVENUES,0000950123-98-003008,1998-03-27
+Johnson & Johnson,past,1997,total_assets,21453000000.0,ex27,TOTAL-ASSETS,0000950123-98-003008,1998-03-27
+Johnson & Johnson,past,1997,total_liabilities,9094000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000950123-98-003008,1998-03-27
 Johnson & Johnson,past,1998,accum_depr,3784000000.0,ex27,DEPRECIATION,0000950123-99-002942,1999-04-01
-Johnson & Johnson,past,1998,capex,1545000000.0,text,"cf:Additions to property, plant and equipment",0000950123-00-003132,2000-03-31
+Johnson & Johnson,past,1998,capex,1460000000.0,text,"cf:Additions to property, plant and equipment",0000950123-99-002942,1999-04-01
 Johnson & Johnson,past,1998,current_assets,11132000000.0,ex27,CURRENT-ASSETS,0000950123-99-002942,1999-04-01
 Johnson & Johnson,past,1998,current_liabilities,8162000000.0,ex27,CURRENT-LIABILITIES,0000950123-99-002942,1999-04-01
-Johnson & Johnson,past,1998,dna,1285000000.0,text,cf:Depreciation and amortization of property and intangibles,0000950123-00-003132,2000-03-31
+Johnson & Johnson,past,1998,dna,1246000000.0,text,cf:Depreciation and amortization of property and intangibles,0000950123-99-002942,1999-04-01
 Johnson & Johnson,past,1998,equity,13590000000.0,ex27,PREFERRED+COMMON+OTHER-SE,0000950123-99-002942,1999-04-01
 Johnson & Johnson,past,1998,interest_expense,110000000.0,ex27,INTEREST-EXPENSE,0000950123-99-002942,1999-04-01
 Johnson & Johnson,past,1998,lt_debt,1304000000.0,ex27,BONDS,0000950123-99-002942,1999-04-01
 Johnson & Johnson,past,1998,net_income,3059000000.0,ex27,NET-INCOME,0000950123-99-002942,1999-04-01
-Johnson & Johnson,past,1998,ocf,4895000000.0,text,cf:NET CASH FLOWS FROM OPERATING ACTIVITIES,0000950123-00-003132,2000-03-31
+Johnson & Johnson,past,1998,ocf,4886000000.0,text,cf:Net cash flows from operating activities,0000950123-99-002942,1999-04-01
+Johnson & Johnson,past,1998,operating_lease_liab,242289512.1852078,text-lease,PV of footnote schedule at 8.4%; not validated,0000950123-99-002942,1999-04-01
 Johnson & Johnson,past,1998,ppe_gross,10024000000.0,ex27,PP&E,0000950123-99-002942,1999-04-01
 Johnson & Johnson,past,1998,pretax_income,4269000000.0,ex27,INCOME-PRETAX,0000950123-99-002942,1999-04-01
 Johnson & Johnson,past,1998,retained_earnings,13968000000.0,text,bs:Retained earnings,0000950123-00-003132,2000-03-31
@@ -6439,30 +6575,39 @@ Johnson & Johnson,past,2000,lt_debt,2037000000.0,text,bs:Long-term debt (Note 6)
 Johnson & Johnson,past,2000,net_income,4800000000.0,text,is:Net earnings,0000950123-01-002941,2001-03-30
 Johnson & Johnson,past,2000,ocf,6563000000.0,text,cf:Net cash flows from operating activities,0000950123-01-002941,2001-03-30
 Johnson & Johnson,past,2000,operating_lease_liab,319291780.9261063,text-lease,PV of footnote schedule at 7.2%; not validated,0000950123-01-002941,2001-03-30
+Johnson & Johnson,past,2000,ppe_gross,11248000000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000950123-01-002941,2001-03-30
 Johnson & Johnson,past,2000,pretax_income,6622000000.0,text,is:Earnings before provision for taxes on income,0000950123-01-002941,2001-03-30
 Johnson & Johnson,past,2000,retained_earnings,18812000000.0,text,bs:Retained earnings,0000950123-01-002941,2001-03-30
 Johnson & Johnson,past,2000,revenue,29139000000.0,text,is:Sales to customers,0000950123-01-002941,2001-03-30
 Johnson & Johnson,past,2000,total_assets,31321000000.0,text,bs:Total assets,0000950123-01-002941,2001-03-30
 Johnson & Johnson,past,2000,total_liabilities,12513000000.0,derived,total_assets - equity,,
+Johnson & Johnson,past,2001,capex,1731000000.0,text,"cf:Additions to property, plant and equipment",0000950123-02-002712,2002-03-20
 Johnson & Johnson,past,2001,current_assets,18473000000.0,text,bs:TOTAL CURRENT ASSETS,0000950123-02-002712,2002-03-20
 Johnson & Johnson,past,2001,current_liabilities,8044000000.0,text,bs:TOTAL CURRENT LIABILITIES,0000950123-02-002712,2002-03-20
+Johnson & Johnson,past,2001,dna,1605000000.0,text,cf:Depreciation and amortization of property and intangibles,0000950123-02-002712,2002-03-20
 Johnson & Johnson,past,2001,equity,24233000000.0,text,bs:TOTAL SHAREOWNERS' EQUITY,0000950123-02-002712,2002-03-20
-Johnson & Johnson,past,2001,interest_expense,153000000.0,text,"is:Interest expense, net of portion capitalized (Note 3)",0000950123-03-002936,2003-03-18
+Johnson & Johnson,past,2001,interest_expense,153000000.0,text,"is:Interest expense, net of portion capitalized (Note 3)",0000950123-02-002712,2002-03-20
 Johnson & Johnson,past,2001,lt_debt,2217000000.0,text,bs:Long-term debt (Note 6),0000950123-02-002712,2002-03-20
-Johnson & Johnson,past,2001,net_income,5668000000.0,text,is:Net earnings,0000950123-03-002936,2003-03-18
+Johnson & Johnson,past,2001,net_income,5668000000.0,text,is:NET EARNINGS,0000950123-02-002712,2002-03-20
+Johnson & Johnson,past,2001,ocf,8864000000.0,text,cf:NET CASH FLOWS FROM OPERATING ACTIVITIES,0000950123-02-002712,2002-03-20
 Johnson & Johnson,past,2001,operating_lease_liab,483178855.7822254,text-lease,PV of footnote schedule at 6.9%; not validated,0000950123-02-002712,2002-03-20
-Johnson & Johnson,past,2001,pretax_income,7898000000.0,text,is:Earnings before provision for taxes on income,0000950123-03-002936,2003-03-18
+Johnson & Johnson,past,2001,ppe_gross,12458000000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000950123-02-002712,2002-03-20
+Johnson & Johnson,past,2001,pretax_income,7898000000.0,text,is:Earnings before provision for taxes on income,0000950123-02-002712,2002-03-20
 Johnson & Johnson,past,2001,retained_earnings,23066000000.0,text,bs:Retained earnings,0000950123-02-002712,2002-03-20
-Johnson & Johnson,past,2001,revenue,32317000000.0,text,is:Sales to customers,0000950123-03-002936,2003-03-18
+Johnson & Johnson,past,2001,revenue,33004000000.0,text,is:SALES TO CUSTOMERS,0000950123-02-002712,2002-03-20
 Johnson & Johnson,past,2001,total_assets,38488000000.0,text,bs:TOTAL ASSETS,0000950123-02-002712,2002-03-20
 Johnson & Johnson,past,2001,total_liabilities,14255000000.0,derived,total_assets - equity,,
+Johnson & Johnson,past,2002,capex,2099000000.0,text,"cf:Additions to property, plant and equipment",0000950123-03-002936,2003-03-18
 Johnson & Johnson,past,2002,current_assets,19266000000.0,text,bs:Total current assets,0000950123-03-002936,2003-03-18
 Johnson & Johnson,past,2002,current_liabilities,11449000000.0,text,bs:Total current liabilities,0000950123-03-002936,2003-03-18
+Johnson & Johnson,past,2002,dna,1662000000.0,text,cf:Depreciation and amortization of property and intangibles,0000950123-03-002936,2003-03-18
 Johnson & Johnson,past,2002,equity,22697000000.0,text,bs:Total shareholders' equity,0000950123-03-002936,2003-03-18
 Johnson & Johnson,past,2002,interest_expense,160000000.0,text,"is:Interest expense, net of portion capitalized (Note 3)",0000950123-03-002936,2003-03-18
 Johnson & Johnson,past,2002,lt_debt,2022000000.0,text,bs:Long-term debt (Note 6),0000950123-03-002936,2003-03-18
 Johnson & Johnson,past,2002,net_income,6597000000.0,text,is:Net earnings,0000950123-03-002936,2003-03-18
+Johnson & Johnson,past,2002,ocf,8176000000.0,text,cf:Net cash flows from operating Activities,0000950123-03-002936,2003-03-18
 Johnson & Johnson,past,2002,operating_lease_liab,484907433.3236954,text-lease,PV of footnote schedule at 7.9%; not validated,0000950123-03-002936,2003-03-18
+Johnson & Johnson,past,2002,ppe_gross,14314000000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000950123-03-002936,2003-03-18
 Johnson & Johnson,past,2002,pretax_income,9291000000.0,text,is:Earnings before provision for taxes on income,0000950123-03-002936,2003-03-18
 Johnson & Johnson,past,2002,retained_earnings,26571000000.0,text,bs:Retained earnings,0000950123-03-002936,2003-03-18
 Johnson & Johnson,past,2002,revenue,36298000000.0,text,is:Sales to customers,0000950123-03-002936,2003-03-18
@@ -6706,7 +6851,7 @@ LSI Logic,past,2001,dna,532562000.0,text,cf:Depreciation and amortization,000089
 LSI Logic,past,2001,equity,2479885000.0,text,bs:Total stockholders' equity,0000891618-02-001449,2002-03-26
 LSI Logic,past,2001,interest_expense,44578000.0,text,is:Interest expense,0000891618-02-001449,2002-03-26
 LSI Logic,past,2001,lt_debt,1335806000.0,text,bs:Long-term debt and capital lease obligations,0001206774-03-000171,2003-03-21
-LSI Logic,past,2001,net_income,67174000.0,text,is:Net income,0000891618-02-001449,2002-03-26
+LSI Logic,past,2001,net_income,-991955000.0,text,is:Net (loss)/income,0000891618-02-001449,2002-03-26
 LSI Logic,past,2001,ocf,119451000.0,text,cf:Net cash provided by operating activities,0000891618-02-001449,2002-03-26
 LSI Logic,past,2001,ppe_gross,2020487000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000891618-02-001449,2002-03-26
 LSI Logic,past,2001,pretax_income,-1030355000.0,text,is:-----------    ----------    ---------- (Loss)/income before,0000891618-02-001449,2002-03-26
@@ -6721,7 +6866,7 @@ LSI Logic,past,2002,dna,349326000.0,text,cf:Depreciation and amortization,000120
 LSI Logic,past,2002,equity,2300355000.0,text,bs:Total stockholders' equity,0001206774-03-000171,2003-03-21
 LSI Logic,past,2002,interest_expense,51977000.0,text,is:Interest expense,0001206774-03-000171,2003-03-21
 LSI Logic,past,2002,lt_debt,1241217000.0,text,bs:Long-term debt and capital lease obligations,0001206774-03-000171,2003-03-21
-LSI Logic,past,2002,net_income,236600000.0,text,is:Net income,0001206774-03-000171,2003-03-21
+LSI Logic,past,2002,net_income,-292440000.0,text,is:Net (loss)/income,0001206774-03-000171,2003-03-21
 LSI Logic,past,2002,ocf,153648000.0,text,cf:Net cash provided by operating activities,0001206774-03-000171,2003-03-21
 LSI Logic,past,2002,ppe_gross,1878783000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0001206774-03-000171,2003-03-21
 LSI Logic,past,2002,pretax_income,-290404000.0,text,is:-----------      ------------     ---------- (Loss)/income b,0001206774-03-000171,2003-03-21
@@ -6790,6 +6935,7 @@ Level 3,past,1998,lt_debt,2641000000.0,text,"bs:Long-Term Debt, less current por
 Level 3,past,1998,net_income,804000000.0,text,is:Net Earnings,0000794323-99-000018,1999-03-31
 Level 3,past,1998,ocf,170000000.0,text,cf:Net Cash Provided by Continuing Operations,0000794323-99-000018,1999-03-31
 Level 3,past,1998,operating_income,-235000000.0,text,is:Loss from Operations,0000950130-01-001198,2001-03-08
+Level 3,past,1998,ppe_gross,1315000000.0,text,note:cost column of cost / accumulated depreciation / net table (net ties to balance sheet),0000794323-99-000018,1999-03-31
 Level 3,past,1998,pretax_income,-153000000.0,text,is:Earnings (Loss) Before Income Taxes and Discontinued Operati,0000794323-99-000018,1999-03-31
 Level 3,past,1998,retained_earnings,1393000000.0,text,bs:Retained earnings,0000794323-99-000018,1999-03-31
 Level 3,past,1998,revenue,392000000.0,text,is:Revenue,0000794323-99-000018,1999-03-31
@@ -6822,6 +6968,8 @@ Level 3,past,2000,lt_debt,7318000000.0,text,"bs:Long-Term Debt, less current por
 Level 3,past,2000,net_income,-1455000000.0,text,is:Net Earnings (Loss),0000950130-01-001198,2001-03-08
 Level 3,past,2000,ocf,1000000000.0,text,cf:Net Cash Provided by Continuing Operations,0000950130-01-001198,2001-03-08
 Level 3,past,2000,operating_income,-1345000000.0,text,is:Loss from Operations,0000950130-01-001198,2001-03-08
+Level 3,past,2000,ppe_gross,10317000000.0,text,note:cost column of cost / accumulated depreciation / net table (net ties to balance sheet),0000950130-01-001198,2001-03-08
+Level 3,past,2000,pretax_income,-1504000000.0,text,is:Loss Before Income Tax Benefit and Discontinued Operations,0000950130-01-001198,2001-03-08
 Level 3,past,2000,retained_earnings,-549000000.0,text,bs:Retained earnings (accumulated deficit),0000950130-01-001198,2001-03-08
 Level 3,past,2000,revenue,1185000000.0,text,is:Revenue,0000950130-01-001198,2001-03-08
 Level 3,past,2000,total_assets,14919000000.0,text,bs:unlabeled total (= liabilities + equity),0000950130-01-001198,2001-03-08
@@ -6833,21 +6981,27 @@ Level 3,past,2001,dna,1122000000.0,text,cf:Depreciation and amortization,0000794
 Level 3,past,2001,equity,-65000000.0,text,bs:Total Stockholders' Equity (Deficit),0000794323-02-000015,2002-03-19
 Level 3,past,2001,interest_expense,646000000.0,text,"is:Interest expense, net",0000794323-02-000015,2002-03-19
 Level 3,past,2001,lt_debt,6209000000.0,text,"bs:Long-Term Debt, less current portion",0000794323-02-000015,2002-03-19
-Level 3,past,2001,net_income,-5448000000.0,text,is:Net Loss from Continuing Operations,0000794323-02-000015,2002-03-19
+Level 3,past,2001,net_income,-4978000000.0,text,is:Net Loss,0000794323-02-000015,2002-03-19
 Level 3,past,2001,ocf,141000000.0,text,cf:Net Cash Provided by Continuing Operations,0000794323-02-000015,2002-03-19
 Level 3,past,2001,operating_income,-4981000000.0,text,is:Loss from Operations,0000794323-02-000015,2002-03-19
+Level 3,past,2001,ppe_gross,7728000000.0,text,note:cost column of cost / accumulated depreciation / net table (net ties to balance sheet),0000794323-02-000015,2002-03-19
+Level 3,past,2001,pretax_income,-5448000000.0,text,is:Loss from Continuing Operations Before Income Tax,0000794323-02-000015,2002-03-19
 Level 3,past,2001,retained_earnings,-5527000000.0,text,bs:Accumulated deficit,0000794323-02-000015,2002-03-19
 Level 3,past,2001,revenue,1533000000.0,text,is:Revenue,0000794323-02-000015,2002-03-19
 Level 3,past,2001,total_assets,9316000000.0,text,bs:unlabeled total (= liabilities + equity),0000794323-02-000015,2002-03-19
 Level 3,past,2001,total_liabilities,9381000000.0,derived,total_assets - equity,,
+Level 3,past,2002,capex,218000000.0,text,cf:Capital expenditures,0001047469-03-010185,2003-03-26
 Level 3,past,2002,current_assets,1934000000.0,text,bs:Total Current Assets,0001047469-03-010185,2003-03-26
 Level 3,past,2002,current_liabilities,1353000000.0,text,bs:Total Current Liabilities,0001047469-03-010185,2003-03-26
 Level 3,past,2002,dna,802000000.0,text,cf:Depreciation and amortization,0001047469-03-010185,2003-03-26
 Level 3,past,2002,equity,-240000000.0,text,bs:Total Stockholders' Deficit,0001047469-03-010185,2003-03-26
 Level 3,past,2002,interest_expense,560000000.0,text,"is:Interest expense, net",0001047469-03-010185,2003-03-26
 Level 3,past,2002,lt_debt,6102000000.0,text,"bs:Long-Term Debt, less current portion",0001047469-03-010185,2003-03-26
-Level 3,past,2002,net_income,-1113000000.0,text,is:Net Loss from Continuing Operations,0001047469-03-010185,2003-03-26
+Level 3,past,2002,net_income,-858000000.0,text,is:Net Loss,0001047469-03-010185,2003-03-26
+Level 3,past,2002,ocf,-427000000.0,text,cf:Net Cash Provided by (Used in) Continuing Operations,0001047469-03-010185,2003-03-26
 Level 3,past,2002,operating_income,-811000000.0,text,is:Loss from Operations,0001047469-03-010185,2003-03-26
+Level 3,past,2002,ppe_gross,7533000000.0,text,note:cost column of cost / accumulated depreciation / net table (net ties to balance sheet),0001047469-03-010185,2003-03-26
+Level 3,past,2002,pretax_income,-1234000000.0,text,is:Loss from Continuing Operations Before Income Tax,0001047469-03-010185,2003-03-26
 Level 3,past,2002,retained_earnings,-6385000000.0,text,bs:Accumulated deficit,0001047469-03-010185,2003-03-26
 Level 3,past,2002,revenue,3148000000.0,text,is:Total revenue,0001047469-03-010185,2003-03-26
 Level 3,past,2002,total_assets,8963000000.0,text,bs:unlabeled total (= liabilities + equity),0001047469-03-010185,2003-03-26
@@ -6968,6 +7122,7 @@ McLeodUSA,past,2001,total_liabilities,4728100000.0,derived,total_assets - equity
 McLeodUSA,past,2002,capex,125200000.0,text,cf:Purchases of property and equipment (predecessor + successor,0001047469-03-011275,2003-03-31
 McLeodUSA,past,2002,dna,344200000.0,text,cf:Depreciation and amortization (predecessor + successor perio,0001047469-03-011275,2003-03-31
 McLeodUSA,past,2002,interest_expense,65300000.0,text,"is:Interest expense, net of amounts capitalized (predecessor + ",0001047469-03-011275,2003-03-31
+McLeodUSA,past,2002,net_income,582300000.0000001,text,is:Net (loss) income (predecessor + successor periods),0001047469-03-011275,2003-03-31
 McLeodUSA,past,2002,ocf,-110700000.0,text,cf:Net cash provided by (used in) operating activities (predece,0001047469-03-011275,2003-03-31
 McLeodUSA,past,2002,operating_income,-1912800000.0,text,is:Operating loss (predecessor + successor periods),0001047469-03-011275,2003-03-31
 McLeodUSA,past,2002,revenue,992100000.0,text,is:Revenues (predecessor + successor periods),0001047469-03-011275,2003-03-31
@@ -7189,6 +7344,7 @@ Mirant,past,1999,current_liabilities,3228000000.0,text,bs:Total current liabilit
 Mirant,past,1999,dna,286000000.0,text,cf:Depreciation and amortization,0001010775-01-500038,2001-03-21
 Mirant,past,1999,equity,3102000000.0,text,bs:Total stockholders' equity,0001010775-01-500038,2001-03-21
 Mirant,past,1999,interest_expense,501000000.0,text,is:Interest expense,0001010775-01-500038,2001-03-21
+Mirant,past,1999,lt_debt,4954000000.0,text,bs:Notes payable (Notes 7 and 9) (noncurrent) + Other long-term debt (Notes 7 and 9),0001010775-01-500038,2001-03-21
 Mirant,past,1999,net_income,372000000.0,text,is:Net Income,0001010775-01-500038,2001-03-21
 Mirant,past,1999,ocf,515000000.0,text,cf:Net cash provided by operating activities,0001010775-01-500038,2001-03-21
 Mirant,past,1999,operating_income,444000000.0,text,is:Operating Income (Loss),0001010775-01-500038,2001-03-21
@@ -7204,6 +7360,7 @@ Mirant,past,2000,current_liabilities,9775000000.0,text,bs:Total current liabilit
 Mirant,past,2000,dna,333000000.0,text,cf:Depreciation and amortization,0001010775-01-500038,2001-03-21
 Mirant,past,2000,equity,4136000000.0,text,bs:Total stockholders' equity,0001010775-01-500038,2001-03-21
 Mirant,past,2000,interest_expense,615000000.0,text,is:Interest expense,0001010775-01-500038,2001-03-21
+Mirant,past,2000,lt_debt,5596000000.0,text,bs:Notes payable (Notes 7 and 9) (noncurrent) + Other long-term debt (Notes 7 and 9),0001010775-01-500038,2001-03-21
 Mirant,past,2000,net_income,359000000.0,text,is:Net Income,0001010775-01-500038,2001-03-21
 Mirant,past,2000,ocf,908000000.0,text,cf:Net cash provided by operating activities,0001010775-01-500038,2001-03-21
 Mirant,past,2000,operating_income,664000000.0,text,is:Operating Income (Loss),0001010775-01-500038,2001-03-21
@@ -7219,7 +7376,7 @@ Mirant,past,2001,current_liabilities,8066000000.0,text,bs:Total current liabilit
 Mirant,past,2001,dna,427000000.0,text,cf:Depreciation and amortization,0001010775-02-000016,2002-03-11
 Mirant,past,2001,equity,5498000000.0,text,bs:Total stockholders' equity,0001010775-02-000016,2002-03-11
 Mirant,past,2001,interest_expense,560000000.0,text,is:Interest expense,0001010775-02-000016,2002-03-11
-Mirant,past,2001,lt_debt,5825000000.0,text,bs:Long-term debt,0000950144-03-005775,2003-04-30
+Mirant,past,2001,lt_debt,5824000000.0,text,bs:Notes payable (Note 7) (noncurrent) + Other long-term debt (Note 7),0001010775-02-000016,2002-03-11
 Mirant,past,2001,net_income,568000000.0,text,is:Net Income,0001010775-02-000016,2002-03-11
 Mirant,past,2001,ocf,311000000.0,text,cf:Net cash provided by operating activities,0001010775-02-000016,2002-03-11
 Mirant,past,2001,operating_income,1019000000.0,text,is:Operating Income,0001010775-02-000016,2002-03-11
@@ -7240,6 +7397,7 @@ Mirant,past,2002,net_income,-2438000000.0,text,is:NET INCOME (LOSS),0000950144-0
 Mirant,past,2002,ocf,580000000.0,text,cf:Net cash provided by operating activities,0000950144-03-005775,2003-04-30
 Mirant,past,2002,operating_income,-908000000.0,text,is:OPERATING INCOME (LOSS),0000950144-03-005775,2003-04-30
 Mirant,past,2002,operating_lease_liab,286286740.8152747,text-lease,PV of footnote schedule at 7.0%; not validated; prose,0000950144-03-005775,2003-04-30
+Mirant,past,2002,ppe_gross,9325000000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000950144-03-005775,2003-04-30
 Mirant,past,2002,pretax_income,-1325000000.0,text,is:INCOME (LOSS) FROM CONTINUING OPERATIONS BEFORE INCOME TAXES,0000950144-03-005775,2003-04-30
 Mirant,past,2002,retained_earnings,-1844000000.0,text,bs:Retained earnings (accumulated deficit),0000950144-03-005775,2003-04-30
 Mirant,past,2002,revenue,6436000000.0,text,is:Total operating revenues,0000950144-03-005775,2003-04-30
@@ -7329,9 +7487,11 @@ NRG,past,2000,current_liabilities,562990000.0,text,bs:Total current liabilities,
 NRG,past,2000,dna,122953000.0,text,cf:Depreciation and amortization,0000950124-01-001739,2001-03-29
 NRG,past,2000,equity,1462088000.0,text,bs:Total Stockholders' Equity,0000950124-01-001739,2001-03-29
 NRG,past,2000,interest_expense,293922000.0,text,is:Interest expense,0000950124-01-001739,2001-03-29
+NRG,past,2000,lt_debt,3650849000.0,text,"bs:Consolidated project-level, long-term, non-recourse debt + Corporate level long-term, recourse debt",0000950124-01-001739,2001-03-29
 NRG,past,2000,net_income,182935000.0,text,is:NET INCOME,0000950124-01-001739,2001-03-29
 NRG,past,2000,ocf,361984000.0,text,cf:NET CASH PROVIDED BY (USED IN) OPERATING ACTIVITIES,0000950124-01-001739,2001-03-29
 NRG,past,2000,operating_income,573073000.0,text,is:OPERATING INCOME,0000950124-01-001739,2001-03-29
+NRG,past,2000,operating_lease_liab,17670889.274798047,text-lease,PV of footnote schedule at 8.1%; validated against table total,0000950124-01-001739,2001-03-29
 NRG,past,2000,ppe_gross,4313645000.0,text,bs:row above accumulated depreciation,0000950124-01-001739,2001-03-29
 NRG,past,2000,pretax_income,275673000.0,text,is:INCOME BEFORE INCOME TAXES,0000950124-01-001739,2001-03-29
 NRG,past,2000,retained_earnings,370145000.0,text,bs:Retained earnings,0000950124-01-001739,2001-03-29
@@ -7344,11 +7504,11 @@ NRG,past,2001,current_liabilities,1950604000.0,text,bs:Total current liabilities
 NRG,past,2001,dna,212493000.0,text,cf:Depreciation and amortization,0000950137-02-001952,2002-04-01
 NRG,past,2001,equity,2237129000.0,text,bs:Total Stockholders' Equity,0000950137-02-001952,2002-04-01
 NRG,past,2001,interest_expense,443734000.0,text,is:Interest expense,0000950137-02-001952,2002-04-01
-NRG,past,2001,lt_debt,4309505000.0,text,bs:Long-term debt,0000950137-03-001877,2003-03-31
+NRG,past,2001,lt_debt,7843832000.0,text,"bs:Project-level, long-term, non-recourse debt + Corporate level long-term, recourse debt",0000950137-02-001952,2002-04-01
 NRG,past,2001,net_income,265204000.0,text,is:NET INCOME,0000950137-02-001952,2002-04-01
 NRG,past,2001,ocf,276014000.0,text,cf:NET CASH PROVIDED BY (USED IN) OPERATING ACTIVITIES,0000950137-02-001952,2002-04-01
 NRG,past,2001,operating_income,714822000.0,text,is:OPERATING INCOME,0000950137-02-001952,2002-04-01
-NRG,past,2001,operating_lease_liab,54218273.81074363,text-lease,PV of footnote schedule at 10.3%; validated against table total,0000950137-02-001952,2002-04-01
+NRG,past,2001,operating_lease_liab,66281460.178397365,text-lease,PV of footnote schedule at 5.7%; validated against table total,0000950137-02-001952,2002-04-01
 NRG,past,2001,ppe_gross,9948673000.0,text,bs:row above accumulated depreciation,0000950137-02-001952,2002-04-01
 NRG,past,2001,pretax_income,298608000.0,text,is:INCOME BEFORE INCOME TAXES,0000950137-02-001952,2002-04-01
 NRG,past,2001,retained_earnings,635349000.0,text,bs:Retained earnings,0000950137-02-001952,2002-04-01
@@ -7362,6 +7522,7 @@ NRG,past,2002,dna,286623000.0,text,cf:Depreciation and amortization,0000950137-0
 NRG,past,2002,equity,-696199000.0,text,bs:Total Stockholder’s (Deficit)/ Equity,0000950137-03-001877,2003-03-31
 NRG,past,2002,interest_expense,493956000.0,text,is:Interest expense,0000950137-03-001877,2003-03-31
 NRG,past,2002,lt_debt,1192630000.0,text,bs:Long-term debt,0000950137-03-001877,2003-03-31
+NRG,past,2002,net_income,-3464282000.0,text,is:Net (Loss)/ Income,0000950137-03-001877,2003-03-31
 NRG,past,2002,ocf,430043000.0,text,cf:Net Cash Provided by Operating Activities,0000950137-03-001877,2003-03-31
 NRG,past,2002,operating_income,-2588016000.0,text,is:Operating (Loss)/ Income,0000950137-03-001877,2003-03-31
 NRG,past,2002,operating_lease_liab,45607604.62173416,text-lease,PV of footnote schedule at 15.0%; validated against table total,0000950137-03-001877,2003-03-31
@@ -7576,26 +7737,37 @@ ON Semiconductor,past,2002,retained_earnings,-1367000000.0,text,bs:Accumulated d
 ON Semiconductor,past,2002,revenue,1084500000.0,text,"is:Total revenues (including $87.7, $98.9 and $206.0 from Motor",0000950153-03-000532,2003-03-25
 ON Semiconductor,past,2002,total_assets,1203100000.0,text,bs:Total assets,0000950153-03-000532,2003-03-25
 ON Semiconductor,past,2002,total_liabilities,1751000000.0,text,bs:Total liabilities,0000950153-03-000532,2003-03-25
-Orion Power,past,1999,capex,1024332000.0,text,"cf:Purchase of property, equipment and related assets in acquis",0000899681-02-000094,2002-04-01
-Orion Power,past,1999,dna,21116000.0,text,cf:Depreciation and amortization,0000899681-02-000094,2002-04-01
+Orion Power,past,1999,capex,22835000.0,text,cf:Purchase of property and equipment in operations,0000899681-01-000095,2001-03-19
+Orion Power,past,1999,current_assets,197961000.0,text,bs:Total current assets,0000899681-01-000095,2001-03-19
+Orion Power,past,1999,current_liabilities,43716000.0,text,bs:Total current liabilities,0000899681-01-000095,2001-03-19
+Orion Power,past,1999,dna,21116000.0,text,cf:Depreciation and amortization,0000899681-01-000095,2001-03-19
+Orion Power,past,1999,equity,395416000.0,text,bs:Total stockholders' equity,0000899681-01-000095,2001-03-19
 Orion Power,past,1999,interest_expense,25767000.0,text,is:INTEREST EXPENSE,0000899681-02-000094,2002-04-01
+Orion Power,past,1999,lt_debt,716000000.0,text,bs:Long-term debt,0000899681-01-000095,2001-03-19
 Orion Power,past,1999,net_income,5662000.0,text,is:NET INCOME,0000899681-02-000094,2002-04-01
-Orion Power,past,1999,ocf,10456000.0,text,cf:Net cash provided by (used in) operating activities,0000899681-02-000094,2002-04-01
+Orion Power,past,1999,ocf,10456000.0,text,cf:Net cash (used in) provided by operating activities,0000899681-01-000095,2001-03-19
 Orion Power,past,1999,operating_income,34401000.0,text,is:OPERATING INCOME,0000899681-02-000094,2002-04-01
-Orion Power,past,2000,capex,1975252000.0,text,"cf:Purchase of property, equipment and related assets in acquis",0000899681-02-000094,2002-04-01
-Orion Power,past,2000,current_assets,662145000.0,text,bs:Total current assets,0000899681-02-000094,2002-04-01
-Orion Power,past,2000,current_liabilities,188449000.0,text,bs:Total current liabilities,0000899681-02-000094,2002-04-01
-Orion Power,past,2000,dna,114496000.0,text,cf:Depreciation and amortization,0000899681-02-000094,2002-04-01
-Orion Power,past,2000,equity,1254782000.0,text,bs:Total stockholders' equity,0000899681-02-000094,2002-04-01
+Orion Power,past,1999,ppe_gross,993910000.0,text,note:net + accumulated depreciation (land and construction below subtotal) (net ties to balance sheet),0000899681-01-000095,2001-03-19
+Orion Power,past,1999,pretax_income,10458000.0,text,is:INCOME BEFORE PROVISION FOR INCOME TAX,0000899681-02-000094,2002-04-01
+Orion Power,past,1999,retained_earnings,4120000.0,text,bs:Retained earnings,0000899681-01-000095,2001-03-19
+Orion Power,past,1999,total_assets,1252007000.0,text,bs:Total assets,0000899681-01-000095,2001-03-19
+Orion Power,past,1999,total_liabilities,856591000.0,text,bs:Total liabilities,0000899681-01-000095,2001-03-19
+Orion Power,past,2000,capex,137881000.0,text,cf:Purchase of property and equipment in operations,0000899681-01-000095,2001-03-19
+Orion Power,past,2000,current_assets,662145000.0,text,bs:Total current assets,0000899681-01-000095,2001-03-19
+Orion Power,past,2000,current_liabilities,188449000.0,text,bs:Total current liabilities,0000899681-01-000095,2001-03-19
+Orion Power,past,2000,dna,114496000.0,text,cf:Depreciation and amortization,0000899681-01-000095,2001-03-19
+Orion Power,past,2000,equity,1254782000.0,text,bs:Total stockholders' equity,0000899681-01-000095,2001-03-19
 Orion Power,past,2000,interest_expense,168670000.0,text,is:INTEREST EXPENSE,0000899681-02-000094,2002-04-01
-Orion Power,past,2000,lt_debt,2367637000.0,text,bs:Long-term debt,0000899681-02-000094,2002-04-01
+Orion Power,past,2000,lt_debt,2367637000.0,text,bs:Long-term debt,0000899681-01-000095,2001-03-19
 Orion Power,past,2000,net_income,28539000.0,text,is:NET INCOME,0000899681-02-000094,2002-04-01
-Orion Power,past,2000,ocf,-2756000.0,text,cf:Net cash provided by (used in) operating activities,0000899681-02-000094,2002-04-01
+Orion Power,past,2000,ocf,-2756000.0,text,cf:Net cash (used in) provided by operating activities,0000899681-01-000095,2001-03-19
 Orion Power,past,2000,operating_income,202170000.0,text,is:OPERATING INCOME,0000899681-02-000094,2002-04-01
-Orion Power,past,2000,retained_earnings,32659000.0,text,bs:Retained earnings,0000899681-02-000094,2002-04-01
-Orion Power,past,2000,total_assets,3870190000.0,text,bs:Total assets,0000899681-02-000094,2002-04-01
-Orion Power,past,2000,total_liabilities,2615408000.0,text,bs:Total liabilities,0000899681-02-000094,2002-04-01
-Orion Power,past,2001,capex,26336000.0,text,"cf:Purchase of property, equipment and related assets in acquis",0000899681-02-000094,2002-04-01
+Orion Power,past,2000,ppe_gross,3200407000.0,text,note:net + accumulated depreciation (land and construction below subtotal) (net ties to balance sheet),0000899681-01-000095,2001-03-19
+Orion Power,past,2000,pretax_income,48781000.0,text,is:INCOME BEFORE PROVISION FOR INCOME TAX,0000899681-02-000094,2002-04-01
+Orion Power,past,2000,retained_earnings,32659000.0,text,bs:Retained earnings,0000899681-01-000095,2001-03-19
+Orion Power,past,2000,total_assets,3870190000.0,text,bs:Total assets,0000899681-01-000095,2001-03-19
+Orion Power,past,2000,total_liabilities,2615408000.0,text,bs:Total liabilities,0000899681-01-000095,2001-03-19
+Orion Power,past,2001,capex,475863000.0,text,cf:Purchase of property and equipment in operations,0000899681-02-000094,2002-04-01
 Orion Power,past,2001,current_assets,753285000.0,text,bs:Total current assets,0000899681-02-000094,2002-04-01
 Orion Power,past,2001,current_liabilities,1739343000.0,text,bs:Total current liabilities,0000899681-02-000094,2002-04-01
 Orion Power,past,2001,dna,154429000.0,text,cf:Depreciation and amortization,0000899681-02-000094,2002-04-01
@@ -7605,6 +7777,8 @@ Orion Power,past,2001,lt_debt,870000000.0,text,bs:Long-term debt,0000899681-02-0
 Orion Power,past,2001,net_income,100603000.0,text,is:NET INCOME,0000899681-02-000094,2002-04-01
 Orion Power,past,2001,ocf,171227000.0,text,cf:Net cash provided by (used in) operating activities,0000899681-02-000094,2002-04-01
 Orion Power,past,2001,operating_income,336818000.0,text,is:OPERATING INCOME,0000899681-02-000094,2002-04-01
+Orion Power,past,2001,ppe_gross,3598436000.0,text,note:net + accumulated depreciation (land and construction below subtotal) (net ties to balance sheet),0000899681-02-000094,2002-04-01
+Orion Power,past,2001,pretax_income,155522000.0,text,is:INCOME BEFORE PROVISION FOR INCOME TAX,0000899681-02-000094,2002-04-01
 Orion Power,past,2001,retained_earnings,133262000.0,text,bs:Retained earnings,0000899681-02-000094,2002-04-01
 Orion Power,past,2001,total_assets,4328298000.0,text,bs:Total assets,0000899681-02-000094,2002-04-01
 Orion Power,past,2001,total_liabilities,2746668000.0,text,bs:Total liabilities,0000899681-02-000094,2002-04-01
@@ -7642,15 +7816,15 @@ PSINet,past,1996,revenue,84351000.0,ex27,TOTAL-REVENUES,0000912057-97-011333,199
 PSINet,past,1996,total_assets,177112000.0,ex27,TOTAL-ASSETS,0000912057-97-011333,1997-03-31
 PSINet,past,1996,total_liabilities,87329000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000912057-97-011333,1997-03-31
 PSINet,past,1997,accum_depr,53644000.0,ex27,DEPRECIATION,0000940180-98-000308,1998-03-23
-PSINet,past,1997,capex,12613000.0,text,cf:Purchases of property and equipment,0000950130-99-001864,1999-03-31
+PSINet,past,1997,capex,12613000.0,text,"cf:Purchases of property and equipment, net",0000940180-98-000308,1998-03-23
 PSINet,past,1997,current_assets,78898000.0,ex27,CURRENT-ASSETS,0000940180-98-000308,1998-03-23
 PSINet,past,1997,current_liabilities,77626000.0,ex27,CURRENT-LIABILITIES,0000940180-98-000308,1998-03-23
-PSINet,past,1997,dna,28347000.0,text,cf:Depreciation and amortization,0000950130-99-001864,1999-03-31
+PSINet,past,1997,dna,28347000.0,text,cf:Depreciation and amortization,0000940180-98-000308,1998-03-23
 PSINet,past,1997,equity,73429000.0,ex27,PREFERRED+COMMON+OTHER-SE,0000940180-98-000308,1998-03-23
 PSINet,past,1997,interest_expense,5362000.0,ex27,INTEREST-EXPENSE,0000940180-98-000308,1998-03-23
 PSINet,past,1997,lt_debt,33820000.0,ex27,BONDS,0000940180-98-000308,1998-03-23
 PSINet,past,1997,net_income,-45602000.0,ex27,NET-INCOME,0000940180-98-000308,1998-03-23
-PSINet,past,1997,ocf,-15568000.0,text,cf:Net cash used in operating activities,0000950130-99-001864,1999-03-31
+PSINet,past,1997,ocf,-15457000.0,text,cf:Net cash used in operating activities,0000940180-98-000308,1998-03-23
 PSINet,past,1997,operating_income,-49586000.0,text,is:Loss from operations,0000940180-98-000308,1998-03-23
 PSINet,past,1997,operating_lease_liab,37054828.067807265,text-lease,PV of footnote schedule at 15.0%; not validated,0000940180-98-000308,1998-03-23
 PSINet,past,1997,ppe_gross,149263000.0,ex27,PP&E,0000940180-98-000308,1998-03-23
@@ -7702,12 +7876,13 @@ PSINet,past,2000,dna,562000000.0,text,cf:Depreciation and amortization,000091205
 PSINet,past,2000,equity,-2022200000.0,text,bs:Total shareholders' equity (deficit),0000912057-01-509042,2001-04-17
 PSINet,past,2000,interest_expense,398200000.0,text,is:Interest expense,0000912057-01-509042,2001-04-17
 PSINet,past,2000,lt_debt,0.0,text,bs:Long-term debt,0000912057-01-509042,2001-04-17
-PSINet,past,2000,net_income,-3766200000.0,text,is:Net loss from continuing operations,0000912057-01-509042,2001-04-17
+PSINet,past,2000,net_income,-4965100000.0,text,is:Net loss,0000912057-01-509042,2001-04-17
 PSINet,past,2000,ocf,-329800000.0,text,cf:Net cash used in operating activities,0000912057-01-509042,2001-04-17
 PSINet,past,2000,operating_income,-3403000000.0,text,is:Loss from operations,0000912057-01-509042,2001-04-17
 PSINet,past,2000,operating_lease_liab,375466465.32791495,text-lease,PV of footnote schedule at 8.0%; not validated,0000912057-01-509042,2001-04-17
 PSINet,past,2000,pretax_income,-3766200000.0,text,is:Loss from continuing operations before income taxes,0000912057-01-509042,2001-04-17
 PSINet,past,2000,retained_earnings,-5893500000.0,text,bs:Accumulated deficit,0000912057-01-509042,2001-04-17
+PSINet,past,2000,revenue,995500000.0,text,is:unlabeled total of the rows under the revenue heading,0000912057-01-509042,2001-04-17
 PSINet,past,2000,total_assets,2577100000.0,text,bs:Total assets,0000912057-01-509042,2001-04-17
 PSINet,past,2000,total_liabilities,4534100000.0,text,bs:Total liabilities,0000912057-01-509042,2001-04-17
 PepsiCo,past,1995,capex,2104000000.0,text,cf:Capital spending,0000077476-97-000007,1997-03-25
@@ -7718,6 +7893,7 @@ PepsiCo,past,1995,equity,7313000000.0,text,bs:TOTAL SHAREHOLDERS' EQUITY,0000077
 PepsiCo,past,1995,interest_expense,682000000.0,text,is:Interest expense,0000077476-96-000023,1996-03-26
 PepsiCo,past,1995,lt_debt,8509000000.0,text,bs:LONG-TERM DEBT,0000077476-96-000023,1996-03-26
 PepsiCo,past,1995,net_income,1606000000.0,text,is:NET INCOME,0000077476-96-000023,1996-03-26
+PepsiCo,past,1995,ocf,3742000000.0,text,cf:Net Cash Provided by Operating Activities,0000077476-97-000007,1997-03-25
 PepsiCo,past,1995,operating_income,2987000000.0,text,is:OPERATING PROFIT,0000077476-96-000023,1996-03-26
 PepsiCo,past,1995,operating_lease_liab,1116612088.3369339,text-lease,PV of footnote schedule at 8.0%; not validated,0000077476-96-000023,1996-03-26
 PepsiCo,past,1995,ppe_gross,16751000000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000077476-96-000023,1996-03-26
@@ -7734,6 +7910,7 @@ PepsiCo,past,1996,equity,6623000000.0,text,bs:Total Shareholders' Equity,0000077
 PepsiCo,past,1996,interest_expense,600000000.0,text,is:Interest expense,0000077476-97-000007,1997-03-25
 PepsiCo,past,1996,lt_debt,8439000000.0,text,bs:Long-term Debt,0000077476-97-000007,1997-03-25
 PepsiCo,past,1996,net_income,1149000000.0,text,is:Net Income,0000077476-97-000007,1997-03-25
+PepsiCo,past,1996,ocf,4194000000.0,text,cf:Net Cash Provided by Operating Activities,0000077476-97-000007,1997-03-25
 PepsiCo,past,1996,operating_income,2546000000.0,text,is:Operating Profit,0000077476-97-000007,1997-03-25
 PepsiCo,past,1996,operating_lease_liab,1173965780.8627489,text-lease,PV of footnote schedule at 7.1%; not validated,0000077476-97-000007,1997-03-25
 PepsiCo,past,1996,ppe_gross,17840000000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000077476-97-000007,1997-03-25
@@ -7750,7 +7927,7 @@ PepsiCo,past,1997,equity,6936000000.0,text,bs:Total Shareholders' Equity,0000077
 PepsiCo,past,1997,interest_expense,478000000.0,text,is:Interest expense,0000077476-98-000014,1998-03-24
 PepsiCo,past,1997,lt_debt,4946000000.0,text,bs:Long-term Debt,0000077476-98-000014,1998-03-24
 PepsiCo,past,1997,net_income,2142000000.0,text,is:Net Income,0000077476-98-000014,1998-03-24
-PepsiCo,past,1997,ocf,3419000000.0,text,cf:Net Cash Provided by Operating Activities,0000077476-00-000006,2000-03-21
+PepsiCo,past,1997,ocf,3419000000.0,text,cf:Net Cash Provided by Operating Activities,0000077476-99-000013,1999-03-24
 PepsiCo,past,1997,operating_income,2662000000.0,text,is:Operating Profit,0000077476-98-000014,1998-03-24
 PepsiCo,past,1997,ppe_gross,11294000000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000077476-98-000014,1998-03-24
 PepsiCo,past,1997,pretax_income,2309000000.0,text,is:Income from Continuing Operations Before Income Taxes,0000077476-98-000014,1998-03-24
@@ -7766,7 +7943,7 @@ PepsiCo,past,1998,equity,6401000000.0,text,bs:Total Shareholders' Equity,0000077
 PepsiCo,past,1998,interest_expense,395000000.0,text,is:Interest expense,0000077476-99-000013,1999-03-24
 PepsiCo,past,1998,lt_debt,4028000000.0,text,bs:Long-Term Debt,0000077476-99-000013,1999-03-24
 PepsiCo,past,1998,net_income,1993000000.0,text,is:Net Income,0000077476-99-000013,1999-03-24
-PepsiCo,past,1998,ocf,3211000000.0,text,cf:Net Cash Provided by Operating Activities,0000077476-00-000006,2000-03-21
+PepsiCo,past,1998,ocf,3211000000.0,text,cf:Net Cash Provided by Operating Activities,0000077476-99-000013,1999-03-24
 PepsiCo,past,1998,operating_income,2584000000.0,text,is:Operating Profit,0000077476-99-000013,1999-03-24
 PepsiCo,past,1998,ppe_gross,13110000000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000077476-99-000013,1999-03-24
 PepsiCo,past,1998,pretax_income,2263000000.0,text,is:Income from Continuing Operations Before Income Taxes,0000077476-99-000013,1999-03-24
@@ -7790,29 +7967,38 @@ PepsiCo,past,1999,pretax_income,3656000000.0,text,is:Income from Continuing Oper
 PepsiCo,past,1999,retained_earnings,14066000000.0,text,bs:Retained earnings,0000077476-00-000006,2000-03-21
 PepsiCo,past,1999,total_assets,17551000000.0,text,bs:Total Assets,0000077476-00-000006,2000-03-21
 PepsiCo,past,1999,total_liabilities,10670000000.0,derived,total_assets - equity,,
-PepsiCo,past,2000,capex,1352000000.0,text,cf:Capital spending,0000950130-03-001850,2003-03-07
-PepsiCo,past,2000,dna,1093000000.0,text,cf:Depreciation and amortization,0000950130-03-001850,2003-03-07
-PepsiCo,past,2000,interest_expense,272000000.0,text,is:Interest expense,0000950130-03-001850,2003-03-07
-PepsiCo,past,2000,net_income,2543000000.0,text,is:Net Income,0000950130-03-001850,2003-03-07
-PepsiCo,past,2000,ocf,4178000000.0,text,cf:Net Cash Provided by Operating Activities,0000950130-03-001850,2003-03-07
-PepsiCo,past,2000,operating_income,3818000000.0,text,is:Operating Profit,0000950130-03-001850,2003-03-07
-PepsiCo,past,2000,pretax_income,3761000000.0,text,is:Income before Income Taxes,0000950130-03-001850,2003-03-07
+PepsiCo,past,2000,capex,1067000000.0,text,cf:Capital spending,0000077476-01-500016,2001-03-15
+PepsiCo,past,2000,current_assets,4604000000.0,text,bs:Total Current Assets,0000077476-01-500016,2001-03-15
+PepsiCo,past,2000,current_liabilities,3935000000.0,text,bs:Total Current Liabilities,0000077476-01-500016,2001-03-15
+PepsiCo,past,2000,dna,960000000.0,text,cf:Depreciation and amortization,0000077476-01-500016,2001-03-15
+PepsiCo,past,2000,equity,7249000000.0,text,bs:Total Shareholders' Equity,0000077476-01-500016,2001-03-15
+PepsiCo,past,2000,interest_expense,221000000.0,text,is:Interest expense,0000077476-01-500016,2001-03-15
+PepsiCo,past,2000,lt_debt,2346000000.0,text,bs:Long-Term Debt,0000077476-01-500016,2001-03-15
+PepsiCo,past,2000,net_income,2183000000.0,text,is:Net Income,0000077476-01-500016,2001-03-15
+PepsiCo,past,2000,ocf,3911000000.0,text,cf:Net Cash Provided by Operating Activities,0000077476-01-500016,2001-03-15
+PepsiCo,past,2000,operating_income,3225000000.0,text,is:Total Operating Profit,0000077476-01-500016,2001-03-15
+PepsiCo,past,2000,operating_lease_liab,299968621.83711314,text-lease,PV of footnote schedule at 9.4%; validated against table total,0000077476-01-500016,2001-03-15
+PepsiCo,past,2000,ppe_gross,9539000000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000077476-01-500016,2001-03-15
+PepsiCo,past,2000,pretax_income,3210000000.0,text,is:Income Before Income Taxes,0000077476-01-500016,2001-03-15
+PepsiCo,past,2000,retained_earnings,15448000000.0,text,bs:Retained earnings,0000077476-01-500016,2001-03-15
 PepsiCo,past,2000,revenue,22337000000.0,text,is:Net Sales,0000950130-03-001850,2003-03-07
-PepsiCo,past,2001,capex,1324000000.0,text,cf:Capital spending,0000950130-03-001850,2003-03-07
-PepsiCo,past,2001,current_assets,5853000000.0,text,bs:Total Current Assets,0000950130-03-001850,2003-03-07
-PepsiCo,past,2001,current_liabilities,4998000000.0,text,bs:Total Current Liabilities,0000950130-03-001850,2003-03-07
-PepsiCo,past,2001,dna,1082000000.0,text,cf:Depreciation and amortization,0000950130-03-001850,2003-03-07
-PepsiCo,past,2001,equity,8648000000.0,text,bs:Total Common Shareholders’ Equity,0000950130-03-001850,2003-03-07
-PepsiCo,past,2001,interest_expense,219000000.0,text,is:Interest expense,0000950130-03-001850,2003-03-07
-PepsiCo,past,2001,lt_debt,2651000000.0,text,bs:Long-Term Debt Obligations,0000950130-03-001850,2003-03-07
-PepsiCo,past,2001,net_income,2662000000.0,text,is:Net Income,0000950130-03-001850,2003-03-07
-PepsiCo,past,2001,ocf,3820000000.0,text,cf:Net Cash Provided by Operating Activities,0000950130-03-001850,2003-03-07
-PepsiCo,past,2001,operating_income,4021000000.0,text,is:Operating Profit,0000950130-03-001850,2003-03-07
-PepsiCo,past,2001,ppe_gross,12180000000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000950130-03-001850,2003-03-07
-PepsiCo,past,2001,pretax_income,4029000000.0,text,is:Income before Income Taxes,0000950130-03-001850,2003-03-07
-PepsiCo,past,2001,retained_earnings,11519000000.0,text,bs:Retained earnings,0000950130-03-001850,2003-03-07
+PepsiCo,past,2000,total_assets,18339000000.0,text,bs:Total Assets,0000077476-01-500016,2001-03-15
+PepsiCo,past,2000,total_liabilities,11090000000.0,derived,total_assets - equity,,
+PepsiCo,past,2001,capex,1324000000.0,text,cf:Capital spending,0000077476-02-000024,2002-03-20
+PepsiCo,past,2001,current_assets,5853000000.0,text,bs:Total Current Assets,0000077476-02-000024,2002-03-20
+PepsiCo,past,2001,current_liabilities,4998000000.0,text,bs:Total Current Liabilities,0000077476-02-000024,2002-03-20
+PepsiCo,past,2001,dna,1082000000.0,text,cf:Depreciation and amortization,0000077476-02-000024,2002-03-20
+PepsiCo,past,2001,equity,8648000000.0,text,bs:Total Common Shareholders' Equity,0000077476-02-000024,2002-03-20
+PepsiCo,past,2001,interest_expense,219000000.0,text,is:Interest expense,0000077476-02-000024,2002-03-20
+PepsiCo,past,2001,lt_debt,2651000000.0,text,bs:Long-Term Debt,0000077476-02-000024,2002-03-20
+PepsiCo,past,2001,net_income,2662000000.0,text,is:Net Income,0000077476-02-000024,2002-03-20
+PepsiCo,past,2001,ocf,4201000000.0,text,cf:Net Cash Provided by Operating Activities,0000077476-02-000024,2002-03-20
+PepsiCo,past,2001,operating_income,4021000000.0,text,is:Total Operating Profit,0000077476-02-000024,2002-03-20
+PepsiCo,past,2001,ppe_gross,12180000000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000077476-02-000024,2002-03-20
+PepsiCo,past,2001,pretax_income,4029000000.0,text,is:Income Before Income Taxes,0000077476-02-000024,2002-03-20
+PepsiCo,past,2001,retained_earnings,11519000000.0,text,bs:Retained earnings,0000077476-02-000024,2002-03-20
 PepsiCo,past,2001,revenue,23512000000.0,text,is:Net Sales,0000950130-03-001850,2003-03-07
-PepsiCo,past,2001,total_assets,21695000000.0,text,bs:Total Assets,0000950130-03-001850,2003-03-07
+PepsiCo,past,2001,total_assets,21695000000.0,text,bs:Total Assets,0000077476-02-000024,2002-03-20
 PepsiCo,past,2001,total_liabilities,13047000000.0,derived,total_assets - equity,,
 PepsiCo,past,2002,capex,1437000000.0,text,cf:Capital spending,0000950130-03-001850,2003-03-07
 PepsiCo,past,2002,current_assets,6413000000.0,text,bs:Total Current Assets,0000950130-03-001850,2003-03-07
@@ -7970,6 +8156,7 @@ Qwest,past,1995,interest_expense,4248000.0,text,"is:Interest expense, net",00009
 Qwest,past,1995,net_income,-25131000.0,text,is:Net earnings (loss),0000927356-98-000349,1998-03-19
 Qwest,past,1995,ocf,-56635000.0,text,cf:Net cash (used in) provided by operating activities,0000927356-98-000349,1998-03-19
 Qwest,past,1995,pretax_income,-38467000.0,text,is:Earnings (loss) before income taxes,0000927356-98-000349,1998-03-19
+Qwest,past,1995,revenue,125102000.0,text,is:unlabeled total of the rows under the revenue heading,0000927356-98-000349,1998-03-19
 Qwest,past,1996,capex,0.0,text,cf:Capital expenditures financed with equipment credit facility,0000927356-98-000349,1998-03-19
 Qwest,past,1996,current_assets,56404000.0,text,bs:Total current assets,0000927356-98-000349,1998-03-19
 Qwest,past,1996,current_liabilities,132143000.0,text,bs:Total current liabilities,0000927356-98-000349,1998-03-19
@@ -7982,7 +8169,7 @@ Qwest,past,1996,ocf,32524000.0,text,cf:Net cash (used in) provided by operating 
 Qwest,past,1996,ppe_gross,212451000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000927356-98-000349,1998-03-19
 Qwest,past,1996,pretax_income,-10201000.0,text,is:Earnings (loss) before income taxes,0000927356-98-000349,1998-03-19
 Qwest,past,1996,retained_earnings,-46450000.0,text,bs:Accumulated deficit,0000927356-98-000349,1998-03-19
-Qwest,past,1996,revenue,231000000.0,text,is:Total revenue,0000927356-99-000382,1999-03-23
+Qwest,past,1996,revenue,230996000.0,text,is:unlabeled total of the rows under the revenue heading,0000927356-98-000349,1998-03-19
 Qwest,past,1996,total_assets,262551000.0,text,bs:Total assets,0000927356-98-000349,1998-03-19
 Qwest,past,1996,total_liabilities,253109000.0,text,bs:Total liabilities,0000927356-98-000349,1998-03-19
 Qwest,past,1997,accum_depr,42605000.0,ex27,DEPRECIATION,0000927356-98-000349,1998-03-19
@@ -8039,9 +8226,11 @@ Qwest,past,2000,current_liabilities,9893000000.0,text,bs:Total current liabiliti
 Qwest,past,2000,dna,3342000000.0,text,cf:Depreciation and amortization,0001035704-01-000204,2001-03-16
 Qwest,past,2000,equity,41304000000.0,text,bs:Total stockholders' equity,0001035704-01-000204,2001-03-16
 Qwest,past,2000,interest_expense,1041000000.0,text,is:Interest expense -- net,0001035704-01-000204,2001-03-16
-Qwest,past,2000,net_income,-1037000000.0,text,is:Net loss,0001047469-03-033514,2003-10-16
+Qwest,past,2000,lt_debt,15421000000.0,text,bs:Long-term borrowings,0001035704-01-000204,2001-03-16
+Qwest,past,2000,net_income,-81000000.0,text,is:Net (loss) income,0001035704-01-000204,2001-03-16
 Qwest,past,2000,ocf,3681000000.0,text,cf:Cash provided by operating activities,0001035704-01-000204,2001-03-16
 Qwest,past,2000,operating_income,1823000000.0,text,is:Operating income,0001035704-01-000204,2001-03-16
+Qwest,past,2000,ppe_gross,48318000000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0001035704-01-000204,2001-03-16
 Qwest,past,2000,pretax_income,126000000.0,text,is:Income before income taxes and cumulative effect of change i,0001035704-01-000204,2001-03-16
 Qwest,past,2000,retained_earnings,24000000.0,text,bs:Retained earnings,0001035704-01-000204,2001-03-16
 Qwest,past,2000,revenue,16610000000.0,text,is:Total revenues,0001035704-01-000204,2001-03-16
@@ -8053,9 +8242,11 @@ Qwest,past,2001,current_liabilities,9989000000.0,text,bs:Total current liabiliti
 Qwest,past,2001,dna,5335000000.0,text,cf:Depreciation and amortization,0001035704-02-000198,2002-04-01
 Qwest,past,2001,equity,36655000000.0,text,bs:Total stockholders' equity,0001035704-02-000198,2002-04-01
 Qwest,past,2001,interest_expense,1442000000.0,text,is:Interest expense -- net,0001035704-02-000198,2002-04-01
-Qwest,past,2001,net_income,-5603000000.0,text,is:Net loss,0001047469-03-033514,2003-10-16
+Qwest,past,2001,lt_debt,20197000000.0,text,bs:Long-term borrowings,0001035704-02-000198,2002-04-01
+Qwest,past,2001,net_income,-4023000000.0,text,is:Net (loss) income,0001035704-02-000198,2002-04-01
 Qwest,past,2001,ocf,4034000000.0,text,cf:Cash provided by operating activities,0001035704-02-000198,2002-04-01
 Qwest,past,2001,operating_income,820000000.0,text,is:Operating income,0001035704-02-000198,2002-04-01
+Qwest,past,2001,ppe_gross,55099000000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0001035704-02-000198,2002-04-01
 Qwest,past,2001,pretax_income,-3958000000.0,text,is:---------   ---------   ------- (Loss) income before income ,0001035704-02-000198,2002-04-01
 Qwest,past,2001,retained_earnings,-4082000000.0,text,bs:(Accumulated deficit) retained earnings,0001035704-02-000198,2002-04-01
 Qwest,past,2001,revenue,19695000000.0,text,is:Total operating revenues,0001035704-02-000198,2002-04-01
@@ -8067,6 +8258,7 @@ Qwest,past,2002,current_liabilities,6895000000.0,text,bs:Total current liabiliti
 Qwest,past,2002,dna,3847000000.0,text,cf:Depreciation and amortization,0001047469-03-033514,2003-10-16
 Qwest,past,2002,equity,-2830000000.0,text,bs:Total stockholders' (deficit) equity,0001047469-03-033514,2003-10-16
 Qwest,past,2002,interest_expense,1789000000.0,text,is:Interest expense—net,0001047469-03-033514,2003-10-16
+Qwest,past,2002,lt_debt,19754000000.0,text,bs:Long-term borrowings (net of unamortized debt discount of $1,0001047469-03-033514,2003-10-16
 Qwest,past,2002,net_income,-38468000000.0,text,is:Net loss,0001047469-03-033514,2003-10-16
 Qwest,past,2002,ocf,2334000000.0,text,cf:Cash provided by operating activities,0001047469-03-033514,2003-10-16
 Qwest,past,2002,operating_income,-18897000000.0,text,is:Operating loss,0001047469-03-033514,2003-10-16
@@ -8174,6 +8366,7 @@ RF Micro Devices,past,2001,dna,38872000.0,text,cf:Depreciation + Amortization,00
 RF Micro Devices,past,2001,equity,389685000.0,text,bs:Total shareholders' equity,0000911160-02-000039,2002-06-18
 RF Micro Devices,past,2001,interest_expense,17195000.0,text,is:Interest expense,0000911160-02-000039,2002-06-18
 RF Micro Devices,past,2001,lt_debt,294248000.0,text,"bs:Long-term debt, net of amortized discount of $5,752 and $7,3",0000911160-02-000039,2002-06-18
+RF Micro Devices,past,2001,net_income,-20584000.0,text,is:Net (loss) income,0000911160-02-000039,2002-06-18
 RF Micro Devices,past,2001,ocf,69070000.0,text,cf:Net cash provided by operating activities,0000911160-02-000039,2002-06-18
 RF Micro Devices,past,2001,operating_income,-18205000.0,text,is:Income (loss) from operations,0000911160-03-000035,2003-06-16
 RF Micro Devices,past,2001,operating_lease_liab,135786985.48497608,text-lease,PV of footnote schedule at 5.8%; not validated,0000911160-02-000039,2002-06-18
@@ -8190,6 +8383,7 @@ RF Micro Devices,past,2002,dna,52498000.0,text,cf:Depreciation + Amortization,00
 RF Micro Devices,past,2002,equity,557400000.0,text,bs:Total shareholders' equity,0000911160-03-000035,2003-06-16
 RF Micro Devices,past,2002,interest_expense,24433000.0,text,is:Interest expense,0000911160-03-000035,2003-06-16
 RF Micro Devices,past,2002,lt_debt,295865000.0,text,"bs:Long-term debt, net of unamortized discount of $4,135 and $5",0000911160-03-000035,2003-06-16
+RF Micro Devices,past,2002,net_income,-9335000.0,text,is:Net (loss) income,0000911160-03-000035,2003-06-16
 RF Micro Devices,past,2002,ocf,51973000.0,text,cf:Net cash provided by operating activities,0000911160-03-000035,2003-06-16
 RF Micro Devices,past,2002,operating_income,11757000.0,text,is:Income (loss) from operations,0000911160-03-000035,2003-06-16
 RF Micro Devices,past,2002,operating_lease_liab,34618476.96318741,text-lease,PV of footnote schedule at 8.3%; not validated,0000911160-03-000035,2003-06-16
@@ -8217,6 +8411,7 @@ Reliant Resources,past,2000,lt_debt,891736000.0,text,bs:LONG-TERM DEBT,000095012
 Reliant Resources,past,2000,net_income,209965000.0,text,is:NET INCOME,0000950129-02-001932,2002-04-15
 Reliant Resources,past,2000,ocf,327542000.0,text,cf:Net cash provided by (used in) operating activities,0000950129-02-001932,2002-04-15
 Reliant Resources,past,2000,operating_income,437662000.0,text,is:OPERATING INCOME,0000950129-02-001932,2002-04-15
+Reliant Resources,past,2000,ppe_gross,4200000000.0,text,note:Total (net ties to balance sheet),0000950129-02-001932,2002-04-15
 Reliant Resources,past,2000,pretax_income,291113000.0,text,"is:INCOME BEFORE INCOME TAXES, CUMULATIVE EFFECT OF ACCOUNTING ",0000950129-02-001932,2002-04-15
 Reliant Resources,past,2000,retained_earnings,0.0,text,bs:Retained earnings,0000950129-02-001932,2002-04-15
 Reliant Resources,past,2000,revenue,19791922000.0,text,is:REVENUES,0000950129-02-001932,2002-04-15
@@ -8232,6 +8427,7 @@ Reliant Resources,past,2001,lt_debt,867712000.0,text,bs:LONG-TERM DEBT,000095012
 Reliant Resources,past,2001,net_income,557451000.0,text,is:NET INCOME,0000950129-02-001932,2002-04-15
 Reliant Resources,past,2001,ocf,-127021000.0,text,cf:Net cash provided by (used in) operating activities,0000950129-02-001932,2002-04-15
 Reliant Resources,past,2001,operating_income,761759000.0,text,is:OPERATING INCOME,0000950129-02-001932,2002-04-15
+Reliant Resources,past,2001,ppe_gross,4878000000.0,text,note:Total (net ties to balance sheet),0000950129-02-001932,2002-04-15
 Reliant Resources,past,2001,pretax_income,825983000.0,text,"is:INCOME BEFORE INCOME TAXES, CUMULATIVE EFFECT OF ACCOUNTING ",0000950129-02-001932,2002-04-15
 Reliant Resources,past,2001,retained_earnings,557451000.0,text,bs:Retained earnings,0000950129-02-001932,2002-04-15
 Reliant Resources,past,2001,revenue,36545739000.0,text,is:REVENUES,0000950129-02-001932,2002-04-15
@@ -8247,6 +8443,7 @@ Reliant Resources,past,2002,lt_debt,6045080000.0,text,bs:Long-term Debt,00008992
 Reliant Resources,past,2002,net_income,-559812000.0,text,is:Net Income (Loss),0000899243-03-000824,2003-04-04
 Reliant Resources,past,2002,ocf,610516000.0,text,cf:Net cash provided by (used in) operating activities,0000899243-03-000824,2003-04-04
 Reliant Resources,past,2002,operating_income,120081000.0,text,is:Operating Income,0000899243-03-000824,2003-04-04
+Reliant Resources,past,2002,ppe_gross,9567000000.0,text,note:Total (net ties to balance sheet),0000899243-03-000824,2003-04-04
 Reliant Resources,past,2002,pretax_income,-112107000.0,text,"is:Income (Loss) Before Income Taxes, Cumulative Effect of Acco",0000899243-03-000824,2003-04-04
 Reliant Resources,past,2002,retained_earnings,3539000.0,text,bs:Retained earnings,0000899243-03-000824,2003-04-04
 Reliant Resources,past,2002,revenue,11248486000.0,text,is:Revenues,0000899243-03-000824,2003-04-04
@@ -8471,7 +8668,7 @@ TriQuint,past,1995,lt_debt,7392000.0,ex27-multi,BONDS,0001047469-98-013070,1998-
 TriQuint,past,1995,net_income,3062000.0,text,is:Net income (loss),0000912057-97-011298,1997-03-31
 TriQuint,past,1995,ocf,2748000.0,text,cf:Net cash provided by operating activities,0000912057-97-011298,1997-03-31
 TriQuint,past,1995,operating_income,2215000.0,text,is:Income (loss) from operations,0000912057-97-011298,1997-03-31
-TriQuint,past,1995,ppe_gross,44271000.0,ex27-multi,PP&E,0001047469-98-013070,1998-03-31
+TriQuint,past,1995,ppe_gross,44271000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000912057-97-011298,1997-03-31
 TriQuint,past,1995,pretax_income,3145000.0,text,is:Income (loss) before income taxes,0000912057-97-011298,1997-03-31
 TriQuint,past,1995,retained_earnings,-35169000.0,text,bs:Accumulated deficit,0000912057-97-011298,1997-03-31
 TriQuint,past,1995,revenue,45943000.0,text,is:Total Revenues,0000912057-97-011298,1997-03-31
@@ -8577,6 +8774,7 @@ TriQuint,past,2001,ocf,146995000.0,text,cf:Net cash provided by operating activi
 TriQuint,past,2001,operating_income,-47524000.0,text,is:Income (loss) from operations,0000912057-02-011980,2002-03-27
 TriQuint,past,2001,operating_lease_liab,1829955.7283230752,text-lease,PV of footnote schedule at 5.0%; validated against table total,0000912057-02-011980,2002-03-27
 TriQuint,past,2001,ppe_gross,312913000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000912057-02-011980,2002-03-27
+TriQuint,past,2001,pretax_income,-49944000.0,text,is:Income (loss) before income tax and extraordinary item,0000912057-02-011980,2002-03-27
 TriQuint,past,2001,retained_earnings,230872000.0,text,bs:Retained earnings,0000912057-02-011980,2002-03-27
 TriQuint,past,2001,revenue,334972000.0,text,is:Revenues,0000912057-02-011980,2002-03-27
 TriQuint,past,2001,total_assets,1020873000.0,text,bs:Total assets,0000912057-02-011980,2002-03-27
@@ -8593,6 +8791,7 @@ TriQuint,past,2002,ocf,30544000.0,text,cf:Net cash provided by operating activit
 TriQuint,past,2002,operating_income,-110646000.0,text,is:Income (loss) from operations,0001047469-03-010573,2003-03-27
 TriQuint,past,2002,operating_lease_liab,7878327.597676942,text-lease,PV of footnote schedule at 5.0%; validated against table total,0001047469-03-010573,2003-03-27
 TriQuint,past,2002,ppe_gross,285715000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0001047469-03-010573,2003-03-27
+TriQuint,past,2002,pretax_income,-124319000.0,text,is:Income (loss) before income tax,0001047469-03-010573,2003-03-27
 TriQuint,past,2002,retained_earnings,72312000.0,text,bs:Retained earnings,0001047469-03-010573,2003-03-27
 TriQuint,past,2002,revenue,267313000.0,text,is:Revenues,0001047469-03-010573,2003-03-27
 TriQuint,past,2002,total_assets,840666000.0,text,bs:Total assets,0001047469-03-010573,2003-03-27
@@ -8822,7 +9021,7 @@ W.W. Grainger,past,1999,total_liabilities,1084297000.0,ex27,TOTAL-LIABILITY-AND-
 W.W. Grainger,past,2000,capex,65507000.0,text,"cf:Additions to property, buildings, and equipment",0000277135-01-000003,2001-03-21
 W.W. Grainger,past,2000,current_assets,1483002000.0,text,bs:Total current assets,0000277135-01-000003,2001-03-21
 W.W. Grainger,past,2000,current_liabilities,747324000.0,text,bs:Total current liabilities,0000277135-01-000003,2001-03-21
-W.W. Grainger,past,2000,dna,110091000.0,text,cf:Depreciation and amortization (sum of parts),0000277135-01-000003,2001-03-21
+W.W. Grainger,past,2000,dna,106893000.0,text,cf:Depreciation and amortization (sum of parts),0000277135-01-000003,2001-03-21
 W.W. Grainger,past,2000,equity,1537386000.0,text,bs:Total shareholders' equity,0000277135-01-000003,2001-03-21
 W.W. Grainger,past,2000,interest_expense,24403000.0,text,is:Interest expense,0000277135-01-000003,2001-03-21
 W.W. Grainger,past,2000,lt_debt,125258000.0,text,bs:LONG-TERM DEBT (less current maturities),0000277135-01-000003,2001-03-21
@@ -8835,24 +9034,26 @@ W.W. Grainger,past,2000,retained_earnings,1837298000.0,text,bs:Retained earnings
 W.W. Grainger,past,2000,revenue,4977044000.0,text,is:Net sales,0000277135-01-000003,2001-03-21
 W.W. Grainger,past,2000,total_assets,2459601000.0,text,bs:TOTAL ASSETS,0000277135-01-000003,2001-03-21
 W.W. Grainger,past,2000,total_liabilities,922215000.0,derived,total_assets - equity,,
-W.W. Grainger,past,2001,capex,100451000.0,text,"cf:Additions to property, buildings, and equipment",0000277135-03-000003,2003-03-20
-W.W. Grainger,past,2001,current_assets,1392611000.0,text,bs:Total current assets,0000277135-03-000003,2003-03-20
-W.W. Grainger,past,2001,current_liabilities,553811000.0,text,bs:Total current liabilities,0000277135-03-000003,2003-03-20
-W.W. Grainger,past,2001,equity,1603189000.0,text,bs:Total shareholders' equity,0000277135-03-000003,2003-03-20
-W.W. Grainger,past,2001,interest_expense,10674000.0,text,is:Interest expense,0000277135-03-000003,2003-03-20
-W.W. Grainger,past,2001,lt_debt,118219000.0,text,bs:Long-Term Debt  (less current maturities),0000277135-03-000003,2003-03-20
-W.W. Grainger,past,2001,net_income,174530000.0,text,is:Net earnings,0000277135-03-000003,2003-03-20
-W.W. Grainger,past,2001,ocf,509181000.0,text,cf:Net cash provided by operating activities,0000277135-03-000003,2003-03-20
-W.W. Grainger,past,2001,operating_income,338573000.0,text,is:Operating earnings,0000277135-03-000003,2003-03-20
-W.W. Grainger,past,2001,ppe_gross,1308027000.0,text,bs:row above accumulated depreciation,0000277135-03-000003,2003-03-20
-W.W. Grainger,past,2001,pretax_income,297280000.0,text,is:Earnings before income taxes and cumulative effect of accoun,0000277135-03-000003,2003-03-20
-W.W. Grainger,past,2001,retained_earnings,1937972000.0,text,bs:Retained earnings,0000277135-03-000003,2003-03-20
-W.W. Grainger,past,2001,revenue,4754317000.0,text,is:Net sales,0000277135-03-000003,2003-03-20
-W.W. Grainger,past,2001,total_assets,2331246000.0,text,bs:Total Assets,0000277135-03-000003,2003-03-20
+W.W. Grainger,past,2001,capex,100451000.0,text,"cf:Additions to property, buildings, and equipment",0000277135-02-000003,2002-03-20
+W.W. Grainger,past,2001,current_assets,1392611000.0,text,bs:Total current assets,0000277135-02-000003,2002-03-20
+W.W. Grainger,past,2001,current_liabilities,553811000.0,text,bs:Total current liabilities,0000277135-02-000003,2002-03-20
+W.W. Grainger,past,2001,dna,103209000.0,text,cf:Depreciation and amortization (sum of parts),0000277135-02-000003,2002-03-20
+W.W. Grainger,past,2001,equity,1603189000.0,text,bs:Total shareholders' equity,0000277135-02-000003,2002-03-20
+W.W. Grainger,past,2001,interest_expense,10674000.0,text,is:Interest expense,0000277135-02-000003,2002-03-20
+W.W. Grainger,past,2001,lt_debt,118219000.0,text,bs:LONG-TERM DEBT (less current maturities),0000277135-02-000003,2002-03-20
+W.W. Grainger,past,2001,net_income,174530000.0,text,is:Net earnings,0000277135-02-000003,2002-03-20
+W.W. Grainger,past,2001,ocf,510794000.0,text,cf:Net cash provided by operating activities,0000277135-02-000003,2002-03-20
+W.W. Grainger,past,2001,operating_income,338573000.0,text,is:Operating earnings,0000277135-02-000003,2002-03-20
+W.W. Grainger,past,2001,ppe_gross,1308027000.0,text,bs:row above accumulated depreciation,0000277135-02-000003,2002-03-20
+W.W. Grainger,past,2001,pretax_income,297280000.0,text,is:Earnings before income taxes,0000277135-02-000003,2002-03-20
+W.W. Grainger,past,2001,retained_earnings,1937972000.0,text,bs:Retained earnings,0000277135-02-000003,2002-03-20
+W.W. Grainger,past,2001,revenue,4754317000.0,text,is:Net sales,0000277135-02-000003,2002-03-20
+W.W. Grainger,past,2001,total_assets,2331246000.0,text,bs:TOTAL ASSETS,0000277135-02-000003,2002-03-20
 W.W. Grainger,past,2001,total_liabilities,728057000.0,derived,total_assets - equity,,
 W.W. Grainger,past,2002,capex,133978000.0,text,"cf:Additions to property, buildings, and equipment",0000277135-03-000003,2003-03-20
 W.W. Grainger,past,2002,current_assets,1484947000.0,text,bs:Total current assets,0000277135-03-000003,2003-03-20
 W.W. Grainger,past,2002,current_liabilities,586266000.0,text,bs:Total current liabilities,0000277135-03-000003,2003-03-20
+W.W. Grainger,past,2002,dna,93488000.0,text,cf:Depreciation and amortization (sum of parts),0000277135-03-000003,2003-03-20
 W.W. Grainger,past,2002,equity,1667698000.0,text,bs:Total shareholders' equity,0000277135-03-000003,2003-03-20
 W.W. Grainger,past,2002,interest_expense,6163000.0,text,is:Interest expense,0000277135-03-000003,2003-03-20
 W.W. Grainger,past,2002,lt_debt,119693000.0,text,bs:Long-Term Debt  (less current maturities),0000277135-03-000003,2003-03-20
@@ -8924,6 +9125,7 @@ Williams Communications,past,2000,lt_debt,4526706000.0,text,bs:Long-term debt,00
 Williams Communications,past,2000,net_income,-817688000.0,text,is:Net loss,0000950134-01-002061,2001-03-12
 Williams Communications,past,2000,ocf,-176933000.0,text,cf:Net cash provided by (used in) operating activities,0000950134-01-002061,2001-03-12
 Williams Communications,past,2000,operating_income,-448671000.0,text,is:Loss from operations,0000950134-01-002061,2001-03-12
+Williams Communications,past,2000,ppe_gross,5469920000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000950134-01-002061,2001-03-12
 Williams Communications,past,2000,pretax_income,-311795000.0,text,is:Loss before income taxes,0000950134-01-002061,2001-03-12
 Williams Communications,past,2000,retained_earnings,-1494549000.0,text,bs:Accumulated deficit,0000950134-01-002061,2001-03-12
 Williams Communications,past,2000,revenue,839077000.0,text,is:Total revenues,0000950134-01-002061,2001-03-12
@@ -8938,6 +9140,7 @@ Williams Communications,past,2001,lt_debt,5838779000.0,text,bs:Long-term debt,00
 Williams Communications,past,2001,net_income,-3810357000.0,text,is:Net loss,0000950134-02-003048,2002-04-01
 Williams Communications,past,2001,ocf,-516705000.0,text,cf:Net cash provided by (used in) operating activities,0000950134-02-003048,2002-04-01
 Williams Communications,past,2001,operating_income,-3544366000.0,text,is:Loss from operations,0000950134-02-003048,2002-04-01
+Williams Communications,past,2001,ppe_gross,4954032000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000950134-02-003048,2002-04-01
 Williams Communications,past,2001,pretax_income,-4057132000.0,text,is:Loss before income taxes,0000950134-02-003048,2002-04-01
 Williams Communications,past,2001,retained_earnings,-5304906000.0,text,bs:Accumulated deficit,0000950134-02-003048,2002-04-01
 Williams Communications,past,2001,revenue,1185521000.0,text,is:Total revenues,0000950134-02-003048,2002-04-01
@@ -8949,6 +9152,7 @@ Winstar,past,1995,interest_expense,7186000.0,text,is:Interest expense,0000889812
 Winstar,past,1995,net_income,-15857000.0,text,is:Net loss,0000889812-98-000830,1998-03-31
 Winstar,past,1995,ocf,-10339000.0,text,cf:Net cash used in operating activities,0000889812-98-000830,1998-03-31
 Winstar,past,1995,operating_income,-10932000.0,text,is:Operating loss,0000889812-98-000830,1998-03-31
+Winstar,past,1995,pretax_income,-16094000.0,text,is:Loss from continuing operations before income tax benefit,0000889812-98-000830,1998-03-31
 Winstar,past,1995,revenue,15785000.0,text,is:Total operating revenues,0000889812-98-000830,1998-03-31
 Winstar,past,1996,capex,47842000.0,text,"cf:Purchase of property and equipment, net",0000889812-98-000830,1998-03-31
 Winstar,past,1996,current_assets,161117000.0,text,bs:Total current assets,0000889812-98-000830,1998-03-31
@@ -8962,6 +9166,7 @@ Winstar,past,1996,ocf,-52751000.0,text,cf:Net cash used in operating activities,
 Winstar,past,1996,operating_income,-56480000.0,text,is:Operating loss,0000889812-98-000830,1998-03-31
 Winstar,past,1996,operating_lease_liab,28725858.99359474,text-lease,PV of footnote schedule at 13.9%; not validated,0000912057-97-011219,1997-03-31
 Winstar,past,1996,ppe_gross,66987000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000889812-98-000830,1998-03-31
+Winstar,past,1996,pretax_income,-82713000.0,text,is:Loss from continuing operations before income tax benefit,0000889812-98-000830,1998-03-31
 Winstar,past,1996,retained_earnings,-125034000.0,text,bs:Accumulated deficit,0000889812-98-000830,1998-03-31
 Winstar,past,1996,revenue,48619000.0,text,is:Total operating revenues,0000889812-98-000830,1998-03-31
 Winstar,past,1996,total_assets,278789000.0,text,bs:Total assets,0000889812-98-000830,1998-03-31
@@ -9176,6 +9381,7 @@ XO / Nextlink,past,1997,lt_debt,750000000.0,text,bs:Long-term debt,0001047469-99
 XO / Nextlink,past,1997,net_income,-129004000.0,text,is:Net loss,0001047469-99-012070,1999-03-29
 XO / Nextlink,past,1997,ocf,-97320000.0,text,cf:Net cash used in operating activities,0001047469-99-012070,1999-03-29
 XO / Nextlink,past,1997,operating_income,-102621000.0,text,is:Loss from operations,0001047469-99-012070,1999-03-29
+XO / Nextlink,past,1997,ppe_gross,290070000.0,text,note:net + accumulated depreciation (land and construction below subtotal) (net ties to balance sheet),0001047469-99-012070,1999-03-29
 XO / Nextlink,past,1997,retained_earnings,-252505000.0,text,bs:Accumulated deficit,0001047469-99-012070,1999-03-29
 XO / Nextlink,past,1997,revenue,57579000.0,text,is:Revenue,0001047469-99-012070,1999-03-29
 XO / Nextlink,past,1997,total_assets,1219978000.0,text,bs:Total assets,0001047469-99-012070,1999-03-29
@@ -9199,13 +9405,16 @@ XO / Nextlink,past,1998,revenue,139667000.0,ex27,TOTAL-REVENUES,0001047469-99-01
 XO / Nextlink,past,1998,total_assets,2483106000.0,ex27,TOTAL-ASSETS,0001047469-99-012070,1999-03-29
 XO / Nextlink,past,1998,total_liabilities,2729569000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0001047469-99-012070,1999-03-29
 XO / Nextlink,past,1999,accum_depr,174134000.0,ex27,DEPRECIATION,0000950133-00-001269,2000-03-30
+XO / Nextlink,past,1999,capex,611511000.0,text,cf:Purchase of property and equipment,0000950133-00-001269,2000-03-30
 XO / Nextlink,past,1999,current_assets,2027767000.0,ex27,CURRENT-ASSETS,0000950133-00-001269,2000-03-30
 XO / Nextlink,past,1999,current_liabilities,249217000.0,ex27,CURRENT-LIABILITIES,0000950133-00-001269,2000-03-30
+XO / Nextlink,past,1999,dna,108475000.0,text,cf:Depreciation and amortization,0000950133-00-001269,2000-03-30
 XO / Nextlink,past,1999,equity,-13122000.0,ex27,PREFERRED+COMMON+OTHER-SE,0000950133-00-001269,2000-03-30
 XO / Nextlink,past,1999,interest_expense,283123000.0,ex27,INTEREST-EXPENSE,0000950133-00-001269,2000-03-30
 XO / Nextlink,past,1999,lt_debt,3733342000.0,ex27,BONDS,0000950133-00-001269,2000-03-30
 XO / Nextlink,past,1999,net_income,-558692000.0,ex27,NET-INCOME,0000950133-00-001269,2000-03-30
-XO / Nextlink,past,1999,operating_income,-366530000.0,text,is:Loss from operations,0000950133-02-001269,2002-03-29
+XO / Nextlink,past,1999,ocf,-358916000.0,text,cf:Net cash used in operating activities,0000950133-00-001269,2000-03-30
+XO / Nextlink,past,1999,operating_income,-366530000.0,text,is:Loss from operations,0000950133-00-001269,2000-03-30
 XO / Nextlink,past,1999,operating_lease_liab,200283450.4576955,text-lease,PV of footnote schedule at 7.6%; validated against table total,0000950133-00-001269,2000-03-30
 XO / Nextlink,past,1999,ppe_gross,1180021000.0,ex27,PP&E,0000950133-00-001269,2000-03-30
 XO / Nextlink,past,1999,pretax_income,-558692000.0,ex27,INCOME-PRETAX,0000950133-00-001269,2000-03-30
@@ -9213,33 +9422,36 @@ XO / Nextlink,past,1999,retained_earnings,-1217499000.0,text,bs:Accumulated defi
 XO / Nextlink,past,1999,revenue,274324000.0,ex27,TOTAL-REVENUES,0000950133-00-001269,2000-03-30
 XO / Nextlink,past,1999,total_assets,4597108000.0,ex27,TOTAL-ASSETS,0000950133-00-001269,2000-03-30
 XO / Nextlink,past,1999,total_liabilities,4610230000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000950133-00-001269,2000-03-30
-XO / Nextlink,past,2000,capex,1380629000.0,text,"cf:Purchases of property and equipment, net",0000950133-03-000857,2003-03-21
-XO / Nextlink,past,2000,current_assets,2131223000.0,text,bs:Total current assets,0000950133-02-001269,2002-03-29
-XO / Nextlink,past,2000,current_liabilities,707823000.0,text,bs:Total current liabilities,0000950133-02-001269,2002-03-29
-XO / Nextlink,past,2000,dna,617714000.0,text,cf:Depreciation and amortization,0000950133-03-000857,2003-03-21
-XO / Nextlink,past,2000,equity,1838401000.0,text,bs:Total stockholders’ equity,0000950133-02-001269,2002-03-29
-XO / Nextlink,past,2000,interest_expense,434122000.0,text,"is:Interest expense, net",0000950133-02-001269,2002-03-29
-XO / Nextlink,past,2000,lt_debt,0.0,text,bs:Long-term debt in default,0000950133-02-001269,2002-03-29
-XO / Nextlink,past,2000,net_income,-1101299000.0,text,is:Net loss,0000950133-02-001269,2002-03-29
-XO / Nextlink,past,2000,ocf,-559414000.0,text,cf:Net cash provided by (used in) operating activities,0000950133-03-000857,2003-03-21
-XO / Nextlink,past,2000,operating_income,-1011652000.0,text,is:Loss from operations,0000950133-02-001269,2002-03-29
-XO / Nextlink,past,2000,operating_lease_liab,436758607.4624181,text-lease,PV of footnote schedule at 8.0%; validated against table total,0000950133-01-500362,2001-04-02
-XO / Nextlink,past,2000,ppe_gross,3590900000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000950133-02-001269,2002-03-29
-XO / Nextlink,past,2000,retained_earnings,-2465154000.0,text,bs:Accumulated deficit,0000950133-02-001269,2002-03-29
-XO / Nextlink,past,2000,revenue,723826000.0,text,is:Revenue,0000950133-02-001269,2002-03-29
-XO / Nextlink,past,2000,total_assets,9085375000.0,text,bs:Total assets,0000950133-02-001269,2002-03-29
-XO / Nextlink,past,2000,total_liabilities,5149958000.0,text,bs:Total liabilities,0000950133-02-001269,2002-03-29
-XO / Nextlink,past,2001,capex,1433746000.0,text,"cf:Purchases of property and equipment, net",0000950133-03-000857,2003-03-21
+XO / Nextlink,past,2000,capex,1380629000.0,text,cf:Purchase of property and equipment,0000950133-01-500362,2001-04-02
+XO / Nextlink,past,2000,current_assets,2131223000.0,text,bs:Total current assets,0000950133-01-500362,2001-04-02
+XO / Nextlink,past,2000,current_liabilities,707823000.0,text,bs:Total current liabilities,0000950133-01-500362,2001-04-02
+XO / Nextlink,past,2000,dna,617714000.0,text,cf:Depreciation and amortization,0000950133-01-500362,2001-04-02
+XO / Nextlink,past,2000,equity,1838401000.0,text,bs:Total stockholders’ equity (deficit),0000950133-01-500362,2001-04-02
+XO / Nextlink,past,2000,interest_expense,434122000.0,text,is:Interest expense,0000950133-01-500362,2001-04-02
+XO / Nextlink,past,2000,lt_debt,4396596000.0,text,bs:Long-term debt,0000950133-01-500362,2001-04-02
+XO / Nextlink,past,2000,net_income,-1101299000.0,text,is:Net loss,0000950133-01-500362,2001-04-02
+XO / Nextlink,past,2000,ocf,-559414000.0,text,cf:Net cash used in operating activities,0000950133-01-500362,2001-04-02
+XO / Nextlink,past,2000,operating_income,-1011652000.0,text,is:Loss from operations,0000950133-01-500362,2001-04-02
+XO / Nextlink,past,2000,operating_lease_liab,396756403.8113435,text-lease,PV of footnote schedule at 9.9%; validated against table total,0000950133-01-500362,2001-04-02
+XO / Nextlink,past,2000,ppe_gross,3191096000.0,text,note:net + accumulated depreciation (land and construction below subtotal) (net ties to balance sheet),0000950133-01-500362,2001-04-02
+XO / Nextlink,past,2000,pretax_income,-1101299000.0,text,is:Net loss before extraordinary item (no income tax),0000950133-02-001269,2002-03-29
+XO / Nextlink,past,2000,retained_earnings,-2465154000.0,text,bs:Accumulated deficit,0000950133-01-500362,2001-04-02
+XO / Nextlink,past,2000,revenue,723826000.0,text,is:Revenue,0000950133-01-500362,2001-04-02
+XO / Nextlink,past,2000,total_assets,9085375000.0,text,bs:Total assets,0000950133-01-500362,2001-04-02
+XO / Nextlink,past,2000,total_liabilities,5149958000.0,text,bs:Total liabilities,0000950133-01-500362,2001-04-02
+XO / Nextlink,past,2001,capex,1433746000.0,text,cf:Purchases of property and equipment,0000950133-02-001269,2002-03-29
 XO / Nextlink,past,2001,current_assets,1073680000.0,text,bs:Total current assets,0000950133-02-001269,2002-03-29
 XO / Nextlink,past,2001,current_liabilities,5721967000.0,text,bs:Total current liabilities,0000950133-02-001269,2002-03-29
-XO / Nextlink,past,2001,dna,1162671000.0,text,cf:Depreciation and amortization,0000950133-03-000857,2003-03-21
+XO / Nextlink,past,2001,dna,1162671000.0,text,cf:Depreciation and amortization,0000950133-02-001269,2002-03-29
 XO / Nextlink,past,2001,equity,297416000.0,text,bs:Total stockholders’ equity,0000950133-02-001269,2002-03-29
 XO / Nextlink,past,2001,interest_expense,465401000.0,text,"is:Interest expense, net",0000950133-02-001269,2002-03-29
 XO / Nextlink,past,2001,lt_debt,5109503000.0,text,bs:Long-term debt in default,0000950133-02-001269,2002-03-29
 XO / Nextlink,past,2001,net_income,-2086125000.0,text,is:Net loss,0000950133-02-001269,2002-03-29
-XO / Nextlink,past,2001,ocf,-560877000.0,text,cf:Net cash provided by (used in) operating activities,0000950133-03-000857,2003-03-21
+XO / Nextlink,past,2001,ocf,-560877000.0,text,cf:Net cash used in operating activities,0000950133-02-001269,2002-03-29
 XO / Nextlink,past,2001,operating_income,-1949891000.0,text,is:Loss from operations,0000950133-02-001269,2002-03-29
 XO / Nextlink,past,2001,operating_lease_liab,767876737.5677851,text-lease,PV of footnote schedule at 9.1%; validated against table total,0000950133-02-001269,2002-03-29
+XO / Nextlink,past,2001,ppe_gross,4538316000.0,text,note:net + accumulated depreciation (land and construction below subtotal) (net ties to balance sheet),0000950133-02-001269,2002-03-29
+XO / Nextlink,past,2001,pretax_income,-2431135000.0,text,is:Net loss before extraordinary item (no income tax),0000950133-02-001269,2002-03-29
 XO / Nextlink,past,2001,retained_earnings,-4304071000.0,text,bs:Accumulated deficit,0000950133-02-001269,2002-03-29
 XO / Nextlink,past,2001,revenue,1258567000.0,text,is:Revenue,0000950133-02-001269,2002-03-29
 XO / Nextlink,past,2001,total_assets,7930465000.0,text,bs:Total assets,0000950133-02-001269,2002-03-29
@@ -9249,6 +9461,7 @@ XO / Nextlink,past,2002,dna,699806000.0,text,cf:Depreciation and amortization,00
 XO / Nextlink,past,2002,net_income,-3386818000.0,text,is:Net loss,0000950133-03-000857,2003-03-21
 XO / Nextlink,past,2002,ocf,17602000.0,text,cf:Net cash provided by (used in) operating activities,0000950133-03-000857,2003-03-21
 XO / Nextlink,past,2002,operating_income,-1208898000.0,text,is:Loss from operations,0000950133-03-000857,2003-03-21
+XO / Nextlink,past,2002,pretax_income,-1510192000.0,text,is:Net loss before extraordinary item and cumulative effect of  (no income tax),0000950133-03-000857,2003-03-21
 XO / Nextlink,past,2002,revenue,1259853000.0,text,is:Revenue,0000950133-03-000857,2003-03-21
 Zilog,past,1995,current_assets,168892000.0,text,bs:Total current assets,0000891618-97-001515,1997-03-31
 Zilog,past,1995,current_liabilities,66131000.0,text,bs:Total current liabilities,0000891618-97-001515,1997-03-31
@@ -9285,6 +9498,7 @@ Zilog,past,1997,current_liabilities,59087000.0,text,bs:Total current liabilities
 Zilog,past,1997,dna,63750000.0,text,cf:Depreciation,0000319450-99-000005,1999-03-31
 Zilog,past,1997,equity,340482000.0,text,bs:Total shareholders' equity (deficiency),0000319450-99-000005,1999-03-31
 Zilog,past,1997,interest_expense,275000.0,text,is:Interest expense,0000319450-99-000005,1999-03-31
+Zilog,past,1997,lt_debt,0.0,text,bs:Notes payable (noncurrent),0000319450-99-000005,1999-03-31
 Zilog,past,1997,net_income,11861000.0,text,is:Net income (loss),0000319450-99-000005,1999-03-31
 Zilog,past,1997,operating_income,11102000.0,text,is:Operating income (loss),0000319450-99-000005,1999-03-31
 Zilog,past,1997,ppe_gross,415458000.0,text,bs:row above accumulated depreciation,0000319450-99-000005,1999-03-31
@@ -9299,6 +9513,7 @@ Zilog,past,1998,current_liabilities,58953000.0,text,bs:Total current liabilities
 Zilog,past,1998,dna,61795000.0,text,cf:Depreciation,0000319450-99-000005,1999-03-31
 Zilog,past,1998,equity,-48231000.0,text,bs:Total shareholders' equity (deficiency),0000319450-99-000005,1999-03-31
 Zilog,past,1998,interest_expense,24375000.0,text,is:Interest expense,0000319450-99-000005,1999-03-31
+Zilog,past,1998,lt_debt,280000000.0,text,bs:Notes payable (noncurrent),0000319450-99-000005,1999-03-31
 Zilog,past,1998,net_income,-87528000.0,text,is:Net income (loss),0000319450-99-000005,1999-03-31
 Zilog,past,1998,operating_income,-80360000.0,text,is:Operating income (loss),0000319450-99-000005,1999-03-31
 Zilog,past,1998,ppe_gross,424401000.0,text,bs:row above accumulated depreciation,0000319450-99-000005,1999-03-31
@@ -9312,36 +9527,42 @@ Zilog,past,1999,current_assets,134013000.0,text,bs:Total current assets,00003194
 Zilog,past,1999,current_liabilities,78451000.0,text,bs:Total current liabilities,0000319450-00-000011,2000-03-30
 Zilog,past,1999,dna,52368000.0,text,cf:Depreciation and amortization,0000319450-00-000011,2000-03-30
 Zilog,past,1999,interest_expense,28954000.0,text,is:Interest expense,0000319450-00-000011,2000-03-30
+Zilog,past,1999,lt_debt,280000000.0,text,bs:Notes payable (noncurrent),0000319450-00-000011,2000-03-30
 Zilog,past,1999,net_income,-37890000.0,text,is:Net income (loss),0000319450-00-000011,2000-03-30
 Zilog,past,1999,ocf,24379000.0,text,cf:Cash provided (used) by operating activities,0000950172-02-000735,2002-04-12
 Zilog,past,1999,operating_income,-10175000.0,text,is:Operating income (loss),0000319450-00-000011,2000-03-30
+Zilog,past,1999,operating_lease_liab,17283590.156015027,text-lease,PV of footnote schedule at 10.3%; validated against table total,0000319450-00-000011,2000-03-30
 Zilog,past,1999,ppe_gross,413716000.0,text,bs:row above accumulated depreciation,0000319450-00-000011,2000-03-30
 Zilog,past,1999,pretax_income,-36886000.0,text,is:Income (loss) before income taxes,0000319450-00-000011,2000-03-30
 Zilog,past,1999,retained_earnings,-116286000.0,text,bs:Accumulated deficit,0000319450-00-000011,2000-03-30
 Zilog,past,1999,revenue,245138000.0,text,is:Net sales,0000319450-00-000011,2000-03-30
 Zilog,past,1999,total_assets,284286000.0,text,bs:unlabeled total (= liabilities + equity),0000319450-00-000011,2000-03-30
-Zilog,past,2000,capex,21926000.0,text,cf:Capital Expenditures,0000950172-02-000735,2002-04-12
-Zilog,past,2000,current_assets,111656000.0,text,bs:Total current assets,0000950172-02-000735,2002-04-12
-Zilog,past,2000,current_liabilities,87964000.0,text,bs:Total current liabilities,0000950172-02-000735,2002-04-12
-Zilog,past,2000,dna,41954000.0,text,cf:Depreciation and amortization,0000950172-02-000735,2002-04-12
-Zilog,past,2000,interest_expense,29062000.0,text,is:Interest expense,0000950172-02-000735,2002-04-12
-Zilog,past,2000,net_income,-58177000.0,text,is:Net loss,0000950172-02-000735,2002-04-12
+Zilog,past,2000,capex,21926000.0,text,cf:Capital expenditures,0000319450-01-500008,2001-04-02
+Zilog,past,2000,current_assets,111656000.0,text,bs:Total current assets,0000319450-01-500008,2001-04-02
+Zilog,past,2000,current_liabilities,87964000.0,text,bs:Total current liabilities,0000319450-01-500008,2001-04-02
+Zilog,past,2000,dna,41954000.0,text,cf:Depreciation and amortization,0000319450-01-500008,2001-04-02
+Zilog,past,2000,interest_expense,29062000.0,text,is:Interest expense,0000319450-01-500008,2001-04-02
+Zilog,past,2000,lt_debt,280000000.0,text,bs:Notes payable (noncurrent),0000319450-01-500008,2001-04-02
+Zilog,past,2000,net_income,-58177000.0,text,is:Net loss,0000319450-01-500008,2001-04-02
 Zilog,past,2000,ocf,8493000.0,text,cf:Cash provided (used) by operating activities,0000950172-02-000735,2002-04-12
-Zilog,past,2000,operating_income,-21331000.0,text,is:Operating loss,0000950172-02-000735,2002-04-12
-Zilog,past,2000,ppe_gross,315330000.0,text,bs:row above accumulated depreciation,0000950172-02-000735,2002-04-12
-Zilog,past,2000,pretax_income,-48442000.0,text,"is:Loss before income taxes, equity investment and cumulative e",0000950172-02-000735,2002-04-12
-Zilog,past,2000,retained_earnings,-178991000.0,text,bs:Accumulated deficit,0000950172-02-000735,2002-04-12
-Zilog,past,2000,revenue,239213000.0,text,is:Net sales,0000950172-02-000735,2002-04-12
-Zilog,past,2000,total_assets,239747000.0,text,bs:unlabeled total (= liabilities + equity),0000950172-02-000735,2002-04-12
+Zilog,past,2000,operating_income,-21331000.0,text,is:Operating loss,0000319450-01-500008,2001-04-02
+Zilog,past,2000,operating_lease_liab,15481246.787080314,text-lease,PV of footnote schedule at 10.4%; validated against table total,0000319450-01-500008,2001-04-02
+Zilog,past,2000,ppe_gross,315330000.0,text,bs:row above accumulated depreciation,0000319450-01-500008,2001-04-02
+Zilog,past,2000,pretax_income,-48442000.0,text,"is:Loss before income taxes, equity investment and cumulative e",0000319450-01-500008,2001-04-02
+Zilog,past,2000,retained_earnings,-178991000.0,text,bs:Accumulated deficit,0000319450-01-500008,2001-04-02
+Zilog,past,2000,revenue,239213000.0,text,is:Net sales,0000319450-01-500008,2001-04-02
+Zilog,past,2000,total_assets,239747000.0,text,bs:unlabeled total (= liabilities + equity),0000319450-01-500008,2001-04-02
 Zilog,past,2001,capex,4075000.0,text,cf:Capital Expenditures,0000950172-02-000735,2002-04-12
 Zilog,past,2001,current_assets,68638000.0,text,bs:Total current assets,0000950172-02-000735,2002-04-12
 Zilog,past,2001,current_liabilities,375455000.0,text,bs:Total current liabilities,0000950172-02-000735,2002-04-12
 Zilog,past,2001,dna,37888000.0,text,cf:Depreciation and amortization,0000950172-02-000735,2002-04-12
 Zilog,past,2001,equity,-274100000.0,text,bs:Total stockholders' equity (deficiency),0000950172-03-001069,2003-04-01
 Zilog,past,2001,interest_expense,33710000.0,text,is:Interest expense,0000950172-02-000735,2002-04-12
+Zilog,past,2001,lt_debt,0.0,text,bs:Notes payable (noncurrent),0000950172-02-000735,2002-04-12
 Zilog,past,2001,net_income,-127964000.0,text,is:Net loss,0000950172-02-000735,2002-04-12
 Zilog,past,2001,ocf,-18811000.0,text,cf:Cash provided (used) by operating activities,0000950172-02-000735,2002-04-12
 Zilog,past,2001,operating_income,-86894000.0,text,is:Operating loss,0000950172-02-000735,2002-04-12
+Zilog,past,2001,operating_lease_liab,6331589.827067716,text-lease,PV of footnote schedule at 8.0%; validated against table total,0000950172-02-000735,2002-04-12
 Zilog,past,2001,ppe_gross,94492000.0,text,bs:row above accumulated depreciation,0000950172-02-000735,2002-04-12
 Zilog,past,2001,pretax_income,-120287000.0,text,"is:Loss before income taxes, equity investment and cumulative e",0000950172-02-000735,2002-04-12
 Zilog,past,2001,retained_earnings,-312128000.0,text,bs:Accumulated deficit,0000950172-02-000735,2002-04-12

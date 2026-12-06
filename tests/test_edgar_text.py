@@ -365,3 +365,342 @@ def test_unconsolidated_parent_statements_are_skipped():
     text = "\n".join(["STATEMENTS OF UNCONSOLIDATED BALANCE SHEETS", "    2001   2000",
                       "Total assets   4,080   3,233", "Total liabilities  100  90"])
     assert find_sections(text, "bs") == []
+
+
+def test_pretax_label_variants_and_interest_and_debt_expense():
+    from capex.edgar_text import parse_section
+    head = ["CONSOLIDATED STATEMENTS OF OPERATIONS", "(In millions)",
+            "                                    2002      2001      2000",
+            "Total revenues                     3,116     3,659     3,505"]
+    for label in ("Loss from Continuing Operations Before Income Tax",  # Level 3
+                  "LOSS FROM CONTINUING OPERATIONS BEFORE BENEFIT (PROVISION) FOR INCOME TAXES"):  # Global Crossing
+        v = parse_section(head + [f"{label} ....   (398)   (22,325)   (1,409)"], "is", 2002, 3)[0][2002]
+        assert v["pretax_income"].value == -398
+    v = parse_section(head + ["Interest and debt expense ....   1,155   1,040   776"], "is", 2002, 3)[0][2002]
+    assert v["interest_expense"].value == 1_155  # El Paso
+
+
+def _statement_text(rows):
+    return "\n".join(["<DOCUMENT>", "<TYPE>10-K", "<TEXT>", "CONFORMED PERIOD OF REPORT: 20011231",
+                      "CONSOLIDATED STATEMENTS OF OPERATIONS", "(In thousands)",
+                      "                                    2001          2000          1999"] + rows
+                     + ["</TEXT>", "</DOCUMENT>"])
+
+
+def test_loss_with_no_tax_row_is_pretax():
+    # XO: no income tax row at all, so the loss before extraordinary items is pretax income
+    from capex.edgar_text import parse_filing
+    rows = ["Total revenue                 1,259,000       747,000       274,000",
+            "Interest expense, net          (465,401)     (304,817)     (230,000)",
+            "Net loss before extraordinary item   (2,431,135)   (1,101,299)   (558,692)",
+            "Net loss                      (2,431,135)   (1,101,299)   (558,692)"]
+    r = parse_filing(_statement_text(rows))
+    assert r["text"][2001]["pretax_income"].value == -2_431_135_000
+    # with a tax row the rule does not apply
+    r = parse_filing(_statement_text(rows[:2] + ["Income tax benefit    10,000   5,000   1,000"] + rows[2:]))
+    assert "pretax_income" not in r["text"][2001]
+
+
+def test_revenue_as_unlabeled_total_under_its_heading():
+    # Qwest FY1997: parts, a subtotal, another part, then the total; El Paso has one level
+    from capex.edgar_text import parse_section
+    block = ["CONSOLIDATED STATEMENTS OF OPERATIONS", "(In thousands)",
+             "                                        1997      1996      1995",
+             "Revenue:",
+             "  Carrier services.............. $ 55,644  $ 57,573  $  67,789",
+             "  Commercial services...........   59,649    34,265     20,412",
+             "                                  115,293    91,838     88,201",
+             "  Network construction services.  581,410   139,158     36,901",
+             "                                  696,703   230,996    125,102",
+             "Operating expenses:",
+             "  Telecommunications services...   91,166    80,368     81,215",
+             "                                  673,222   243,010    161,158",
+             "Net earnings (loss)..............  14,523    (6,967)   (25,131)"]
+    v = parse_section(block, "is", 1997, 3)[0]
+    assert v[1997]["revenue"].value == 696_703 and v[1995]["revenue"].value == 125_102
+    # a total that is not the sum of the rows above it is not revenue
+    block[8] = "                                  700,000   230,996    125,102"
+    assert parse_section(block, "is", 1997, 3)[0][1997]["revenue"].value == 115_293
+
+
+def test_several_note_references_stay_in_the_label():
+    assert _row("Property, plant and equipment, net (Notes 1 and 3)      7,719      7,409") == \
+        ("Property, plant and equipment, net (Notes 1 and 3)", [7_719, 7_409])
+
+
+def test_statement_heading_followed_by_company_name():
+    # J&J FY2001: "Consolidated Statements of Earnings      Johnson & Johnson and Subsidiaries"
+    from capex.edgar_text import find_sections
+    text = "\n".join(["Consolidated Statements of Earnings           Johnson & Johnson and Subsidiaries",
+                      "(Dollars in Millions)      2001     2000     1999",
+                      "SALES TO CUSTOMERS       $ 33,004   29,846   28,007",
+                      "NET EARNINGS             $  5,668    4,953    4,273"])
+    assert len(find_sections(text, "is")) == 1
+
+
+def test_property_note_with_wrapped_accumulated_depreciation_row():
+    from capex.edgar_text import ppe_notes
+    body = "\n".join(["Construction in progress      346,385    2,313,128",
+                      "                            4,954,032    5,469,920",
+                      "  Less accumulated depreciation and",
+                      "     amortization........            (600,819)    (330,936)",
+                      "                           $4,353,213   $5,138,984"])
+    assert ppe_notes(body)[0][0] == [4_954_032, 5_469_920]
+
+
+def test_net_ppe_label_variants():
+    from capex.edgar_text import parse_section
+    for label in ("Property, plant and equipment -- net", "Land, Buildings and Equipment at cost, net"):
+        block = ["CONSOLIDATED BALANCE SHEETS", "            2001      2000",
+                 f"{label} ......   29,977    25,760", "Total assets    73,781    73,501"]
+        assert parse_section(block, "bs", 2001, 2)[0][2001]["_ppe_net"].value == 29_977
+
+
+def test_capex_split_by_kind_is_summed():
+    from capex.edgar_text import parse_section
+    block = ["CONSOLIDATED STATEMENTS OF CASH FLOWS", "(Millions)        1997      1996      1995",
+             "Net cash provided by operating activities   329.4   300.0   280.0",
+             "Cash Flows From Investing Activities:",
+             "  Capital expenditures - telephone plant      (143.9)    (99.3)   (90.3)",
+             "  Capital expenditures - other                 (88.9)    (56.9)   (25.0)",
+             "  Acquisitions, net of cash acquired            (13.9)    (62.7)       --"]
+    v = parse_section(block, "cf", 1997, 3)[0]
+    assert abs(v[1997]["capex"].value - 232.8) < 1e-9 and abs(v[1996]["capex"].value - 156.2) < 1e-9
+
+
+def test_net_loss_from_continuing_operations_is_not_net_income():
+    from capex.edgar_text import parse_section
+    block = ["CONSOLIDATED STATEMENTS OF OPERATIONS", "(dollars in millions)",
+             "                                  2002      2001      2000",
+             "Revenue                          3,148     3,535     2,958",
+             "Net Loss from Continuing Operations   (1,113)   (5,448)   (1,409)",
+             "Net Loss                         $(858)  $(4,978)  $(1,455)"]
+    assert parse_section(block, "is", 2002, 3)[0][2002]["net_income"].value == -858
+
+
+def test_split_dna_parts_stop_at_the_heading_level():
+    # Grainger: three indented parts, then "Tax benefit of stock incentive plans" at the heading's level
+    from capex.edgar_text import _sum_split_dna
+    rows = ["  Depreciation and amortization:",
+            "    Property, buildings, and equipment ....     81,898     72,446     58,212",
+            "    Intangibles and goodwill ..............      8,746     15,941     15,900",
+            "    Capitalized software ..................     16,249      9,840      4,600",
+            "  Tax benefit of stock incentive plans ....      3,198      3,424      4,100"]
+    out = _sum_split_dna(rows)
+    assert out[0].split()[-3:] == ["106893", "98227", "78712"] and out[1].startswith("  Tax benefit")
+
+
+def test_statement_title_after_company_name_in_its_own_column():
+    # XO FY1999: "NEXTLINK Communications, Inc.     Consolidated Statements of Cash Flows"
+    from capex.edgar_text import find_sections
+    text = "\n".join(["NEXTLINK Communications, Inc.          Consolidated Statements of Cash Flows",
+                      "(Dollars in thousands)            1999        1998       1997",
+                      "Net loss                     $ (1,183,094)  $ (278,612)  $ (163,442)",
+                      "Net cash used in operating activities   (358,916)   (45,135)   (60,224)",
+                      "Capital expenditures         (611,511)   (306,012)   (183,232)"])
+    assert len(find_sections(text, "cf")) == 1
+
+
+def test_capex_label_with_properly_typo():
+    # Genuine Parts FY2002: "Purchases of properly, plant and equipment"
+    from capex.edgar_text import parse_section
+    block = ["CONSOLIDATED STATEMENTS OF CASH FLOWS", "(In Thousands)        2002      2001",
+             "Net cash provided by operating activities   453,000   430,000",
+             "Investing activities",
+             "Purchases of properly, plant and equipment    (64,758)   (91,200)"]
+    assert parse_section(block, "cf", 2002, 2)[0][2002]["capex"].value == 64_758
+
+
+def test_pre_block_inside_html_keeps_its_lines():
+    # PepsiCo FY2000: an HTML 10-K whose statements sit in <pre> blocks
+    from capex.edgar_text import html_to_text
+    body = ("<table><tr><td>Cover</td></tr></table>\n<P><B>Consolidated Balance Sheet</B><BR>\n<PRE>\n"
+            "                          2000      1999\n"
+            "Total Current Assets...  4,604     4,173\n"
+            "Total Assets..........  18,339    17,551\n</PRE>")
+    lines = [l for l in html_to_text(body).split("\n") if "Total" in l]
+    assert len(lines) == 2 and lines[1].split()[-2:] == ["18,339", "17,551"]
+
+
+def test_units_header_in_the_singular():
+    # AMD FY2002: "(Thousand except par value and number of share amounts)"
+    from capex.edgar_text import _units
+    assert _units("(Thousand except par value and number of share amounts)") == 1e3
+    assert _units("(Million)") == 1e6
+
+
+def test_inception_period_column_is_not_a_fiscal_year():
+    # Orion Power: "March 10, 1998 (inception) to December 31, 1998" next to two full years
+    from capex.edgar_text import parse_section
+    block = ["CONSOLIDATED STATEMENTS OF CASH FLOWS", "(Dollars in Thousands)",
+             "                        March 10, 1998", "                        (inception) to   Year Ended   Year Ended",
+             "                        December 31,     December 31, December 31,",
+             "                            1998            1999         2000",
+             "Net cash provided by operating activities   (2,335)   10,456   (2,756)"]
+    v = parse_section(block, "cf", 2000, 3)[0]
+    assert set(v) == {1999, 2000}
+
+
+def test_noncurrent_notes_payable_is_long_term_debt():
+    # Zilog: its senior notes are a "Notes payable" row below total current liabilities;
+    # notes payable among current liabilities are short-term
+    from capex.edgar_text import parse_section
+    block = ["CONSOLIDATED BALANCE SHEETS", "(In thousands)          1999       1998",
+             "Notes payable ...........    1,000      2,000",
+             "Total current liabilities    78,451     58,953",
+             "Notes payable ...........  280,000    280,000",
+             "Total assets ............  284,286    300,000"]
+    assert parse_section(block, "bs", 1999, 2)[0][1999]["_nc_notes"].value == 280_000
+    head = block[:3] + ["Total assets ............  284,286    300,000"]
+    assert "_nc_notes" not in parse_section(head, "bs", 1999, 2)[0][1999]
+
+
+def test_property_bought_in_acquisitions_is_not_capex():
+    # Orion Power FY2001: plants bought in acquisitions, then its own capex on the next row
+    from capex.edgar_text import parse_section
+    block = ["CONSOLIDATED STATEMENTS OF CASH FLOWS", "(Dollars in Thousands)        2001        2000",
+             "Net cash provided by (used in) operating activities      171,227      (2,756)",
+             "CASH FLOWS FROM INVESTING ACTIVITIES:",
+             "  Purchase of property, equipment and related assets in acquisitions    (26,336)  (1,975,252)",
+             "  Purchase of property and equipment in operations        (475,863)    (137,881)"]
+    assert parse_section(block, "cf", 2001, 2)[0][2001]["capex"].value == 475_863
+
+
+def test_operating_cash_flow_as_unlabeled_subtotal():
+    # Allegheny Energy: "Cash Flows from Operations:" over its rows, then their unlabeled total.
+    # Rows with fewer figures than columns may sit under any column; all columns must add up.
+    from capex.edgar_text import find_sections, parse_section
+    block = ["Consolidated Statement of Cash Flows", "(Thousands of Dollars)       1996      1995      1994",
+             "Cash Flows from Operations:",
+             "Consolidated net income      210,047   239,692   263,197",
+             "Depreciation                 263,246   256,316   223,883",
+             "Restructuring liability       55,544    14,435",
+             "Cumulative effect                                (72,333)",
+             "Other, net                    (8,780)  (14,685)    9,957",
+             "                             520,057   495,758   424,704",
+             "Cash Flows from Investing:",
+             "Utility construction expenditures   (289,454)  (319,050)  (508,254)"]
+    assert find_sections("\n".join(block), "cf")  # "Cash Flows from Investing" proves the statement
+    v = parse_section(block, "cf", 1996, 3)[0]
+    assert v[1996]["ocf"].value == 520_057 and v[1994]["ocf"].value == 424_704
+    assert v[1995]["capex"].value == 319_050 and v[1996]["_ni"].value == 210_047
+    # a subtotal that does not add up is not operating cash flow
+    bad = block[:8] + ["                             520,157   495,758   424,704"] + block[9:]
+    assert "ocf" not in parse_section(bad, "cf", 1996, 3)[0][1996]
+
+
+def test_income_before_extraordinary_starts_the_operating_sum():
+    # Allegheny 1998: net (loss) income, the extraordinary charge, then income before it
+    from capex.edgar_text import parse_section
+    block = ["Consolidated Statement of Cash Flows", "(Thousands of Dollars)       1998      1997      1996",
+             "Cash Flows from Operations:",
+             "Consolidated net (loss) income    (12,418)   281,296   210,047",
+             "Extraordinary charge, net of taxes  275,426",
+             "Consolidated income before extraordinary charge   263,008   281,296   210,047",
+             "Depreciation                 270,379   265,750   263,246",
+             "                             533,387   547,046   473,293",
+             "Cash Flows from Investing:"]
+    assert parse_section(block, "cf", 1998, 3)[0][1998]["ocf"].value == 533_387
+
+
+def test_net_loss_income_label_is_net_income():
+    from capex.edgar_text import parse_section
+    block = ["CONSOLIDATED STATEMENTS OF INCOME", "(In thousands)      2001      2000",
+             "Total revenues         1,000     2,000",
+             "Consolidated Net (Loss) Income    (12,418)   281,296"]
+    assert parse_section(block, "is", 2001, 2)[0][2001]["net_income"].value == -12_418
+
+
+def test_ex99_with_registrant_audit_report_when_10k_has_no_statements():
+    # Clorox FY2001-02: the statements are in an EX-99 with the auditors' report on Clorox
+    from capex.edgar_text import report_text
+    stmt = ("CONSOLIDATED STATEMENTS OF CASH FLOWS\nIN MILLIONS.     2001    2000    1999\n"
+            "Net cash provided by operations    747   681   617\n")
+    audit = "We have audited the accompanying consolidated balance sheets of The Clorox Company\n"
+    sub = ("<SEC-HEADER>\nCOMPANY CONFORMED NAME:\t\t\tCLOROX CO /DE/\n</SEC-HEADER>\n"
+           "<DOCUMENT>\n<TYPE>10-K\n<TEXT>\nItem 8. See Exhibit 99.\n</TEXT>\n</DOCUMENT>\n"
+           "<DOCUMENT>\n<TYPE>EX-99\n<DESCRIPTION>FINANCIAL HIGHLIGHTS\n<TEXT>\n" + stmt + audit
+           + "</TEXT>\n</DOCUMENT>\n")
+    assert "Net cash provided by operations" in report_text(sub)
+    # another firm's audited statements in an EX-99 are not read
+    assert "Net cash provided" not in report_text(sub.replace("The Clorox Company", "Acme Inc"))
+    # nor is any EX-99 when the 10-K holds its own cash flow statement
+    own = sub.replace("Item 8. See Exhibit 99.", stmt.replace("747", "1"))
+    assert "747" not in report_text(own)
+
+
+def test_split_debt_rows_below_current_liabilities():
+    # NRG: recourse and non-recourse debt with longer labels, also listed among current
+    # liabilities; Mirant: noncurrent notes payable with a note reference plus other debt
+    from capex.edgar_text import parse_section, parse_filing
+    nrg = ["CONSOLIDATED BALANCE SHEETS", "(In thousands)        2001        2000",
+           "Revolving line of credit, non-recourse debt     40,000      --",
+           "Corporate level, recourse debt          600,000      --",
+           "Total current liabilities             1,950,604     562,990",
+           "Project-level, long-term, non-recourse debt   4,871,432   2,146,953",
+           "Corporate level long-term, recourse debt      2,972,400   1,503,896",
+           "Total assets                         12,000,000   6,000,000"]
+    v = parse_section(nrg, "bs", 2001, 2)[0][2001]
+    assert v["_nonrecourse"].value == 4_871_432 and v["_recourse"].value == 2_972_400
+    mir = ["CONSOLIDATED BALANCE SHEETS", "(In millions)        2000      1999",
+           "Total current liabilities ......   9,775     3,228",
+           "Notes payable (Notes 7 and 9) ....   5,206     4,557",
+           "Other long-term debt (Notes 7 and 9) ...   390     397",
+           "Total assets ..........   22,000    15,000"]
+    txt = "\n".join(["<DOCUMENT>", "<TYPE>10-K", "<TEXT>", "CONFORMED PERIOD OF REPORT: 20001231"] + mir
+                    + ["</TEXT>", "</DOCUMENT>"])
+    assert parse_filing(txt)["text"][2000]["lt_debt"].value == 5_596_000_000
+
+
+def test_more_debt_and_equity_labels():
+    from capex.edgar_text import parse_section
+    block = ["CONSOLIDATED BALANCE SHEETS", "(In millions)        2002      2001",
+             "Long-term financing obligations ....   16,106    12,891",
+             "Common shareholders' equity          1,607.9   2,551.6",
+             "Total assets                        30,000    40,000"]
+    v = parse_section(block, "bs", 2002, 2)[0][2002]
+    assert v["lt_debt"].value == 16_106 and v["equity"].value == 1_607.9
+
+
+def test_retained_earnings_from_equity_statement():
+    # Aquila: retained earnings only in the equity statement, tied by its net income row
+    from capex.edgar_text import _retained_from_equity_statement
+    text = "\n".join([
+        "Dollars in millions, except per share          2001         2000       1999",
+        "COMMON STOCK: authorized 400,000,000 at December 31, 2001 and",
+        "  December 31, 2000 and 93,605,700 at December 31, 1999); authorized",
+        "Retained Earnings (Deficit):",
+        "  Balance beginning of year                    334.5        239.3      190.0",
+        "  Net income                                   279.4        206.8      160.5",
+        "  Dividends on common stock                   (134.6)      (111.6)    (111.2)",
+        "BALANCE END OF YEAR                            479.3        334.5      239.3"])
+    v = _retained_from_equity_statement(text, 2001, 279.4)
+    assert v[2001].value == 479.3 and v[1999].value == 239.3
+    assert _retained_from_equity_statement(text, 2001, 300.0) == {}  # another entity's block
+
+
+def test_property_note_with_land_and_construction_below_subtotal():
+    # Global Crossing FY2000: the net subtotal excludes construction in progress
+    from capex.edgar_text import ppe_notes
+    body = "\n".join([
+        "   Transmission equipment ..........   8,389    2,645",
+        "   Accumulated depreciation ........    (723)     (81)",
+        "                                       7,666    2,564",
+        "   Construction in progress ........   2,364    2,377",
+        "     Total property and equipment, net  $10,030  $4,941"])
+    full = [n for n in ppe_notes(body) if n[2] == [10_030, 4_941]]
+    assert full and full[0][0] == [10_753, 5_022]
+
+
+def test_property_note_in_cost_accumulated_net_columns():
+    # Level 3 FY2000: one block per year, columns cost / accumulated depreciation / book value
+    from capex.edgar_text import ppe_notes
+    body = "\n".join([
+        "                                                            Accumulated   Book",
+        "                                                     Cost   Depreciation Value",
+        "2000",
+        "Network Infrastructure.............................   3,420      (62)     3,358",
+        "Construction-in-Progress...........................   3,167      --       3,167",
+        "                                                    $10,317    $(934)    $9,383"])
+    assert ([10_317], [934], [9_383]) == ppe_notes(body)[-1][:3]
+    assert not [n for n in ppe_notes(body.replace("Cost", "Gross")) if n[2] == [9_383]]

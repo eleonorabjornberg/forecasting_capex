@@ -141,3 +141,74 @@ What still differs, and why it stays:
 - McLeodUSA's FY2001 debt in default (3,918.9m) is classified as current, so long-term debt is the 27.9m left as noncurrent, the same definition as everywhere else. The debt still counts in total liabilities.
 
 **Result.** Past-era panel firm-years missing equity fell from 42 to 32, pretax income from 57 to 37, total liabilities from 42 to 29, total assets from 28 to 22 and EBIT from 9 to 5. 50 tests pass; an offline rebuild makes zero network requests. Capex and D&A did not change, and neither did the boom starts.
+
+## 2026-12-05: pretax income and revenue gaps (round 8)
+
+**Prompt.** "keep building".
+
+**What Claude changed.**
+- Pretax labels with "before income tax" in the singular (Level 3, TriQuint) and "before benefit (provision) for income taxes" (Global Crossing, Conexant, IDT, Calpine) are now recognized.
+- XO, ICG, Exodus and Winstar report losses with no income tax row, so their statements have no pretax line. When a statement has no tax row at all and the result before extraordinary items is a loss, or the year's tax is a dash, that result is pretax income (XO FY2001: -2,431m). With a tax row and a figure for the year, the rule does not apply.
+- Tax rows are now matched by one pattern, so the first tax row in a statement wins. Before, a better-ranked label further down ("Income tax benefit from exercise of stock options" in the equity statement) replaced the real one.
+- El Paso and Qwest show revenue as an unlabeled total under a "Revenues" heading. The parser now takes that total when it equals the sum of the rows above it, allowing half a unit of rounding per row, and follows nested subtotals (Qwest FY1997: 115.3m of services, then 696.7m with construction). This filled El Paso FY1996, 2000 and 2002, Qwest FY1995 and PSINet FY2000.
+- El Paso's interest line "Interest and debt expense" is now read (FY2001: 1,155m).
+- El Paso FY1997 revenue changed from 10,015m to 5,638m, and interest from 344m to 238m: El Paso Energy's first 10-K (FY1998) now gives both, and as filed it beats the Sonat-pooled FY1999 restatement used before. Its pretax income (340m) already came from that statement.
+
+**Result.** Past-era panel firm-years missing pretax income fell from 37 to 16, revenue from 17 to 12, interest expense from 35 to 31. EBIT changed in 22 firm-years that now use pretax income plus interest instead of the operating-income fallback. 53 tests pass; an offline rebuild makes zero network requests; capex, D&A and the boom starts did not change.
+
+## 2026-12-05: statement headings, property notes and split capex (round 9)
+
+**Prompt.** "keep building", then "keep building overnight, if anything needs me put it in the decision docket".
+
+**What Claude changed.**
+- J&J's FY1997-2002 statements were skipped. Their headings carry the company name on the same line ("Consolidated Statements of Earnings      Johnson & Johnson and Subsidiaries"), or open with a parenthesis ("(Consolidated Statements of Cash Flows"), and their cash flow labels wrap onto a capitalized second line ("Net cash flows from operating / Activities"). All three are now handled, and a statement is now proven by its joined lines. J&J's FY2001-02 capex, D&A and operating cash flow are filled (FY2002 capex 2,099m), and FY1997-98 now come from their own 10-Ks instead of later restatements (FY1997 capex 1,391m against 1,415m).
+- Note references such as "(Notes 1 and 3)" are now part of the label. Before, the last number read as a figure, and the row had one figure too many and was dropped.
+- Net PP&E labels "Property, plant and equipment -- net" (Qwest) and "Land, buildings and equipment at cost, net" (General Mills) are recognized, and property notes are read with wrapped labels joined ("Less accumulated depreciation and / amortization", Williams). Gross PP&E is filled for General Mills FY2000-02, Qwest FY2000-01, Williams FY2000-01, Mirant FY2002 and others; each still ties to the balance sheet's net PP&E.
+- Broadwing (Cincinnati Bell) reports capex on two rows, "Capital expenditures - telephone plant" and "- other". Only the first was read. A run of such rows in the investing section is now summed (FY1997: 232.8m against 143.9m). The same filing's consolidated statements now replace the telephone subsidiary's for FY1997 D&A, operating cash flow and operating income.
+
+**For the user (decision docket).** ICG's FY2000-01 debt sits in "liabilities subject to compromise" during its bankruptcy, so its long-term debt reads 118m and then 0. Under the current definition (noncurrent debt only) that is correct, as for McLeodUSA's FY2001 debt in default, but it understates leverage for firms in distress.
+
+**Result.** Past-era panel firm-years missing gross PP&E fell from 68 to 53, capex and D&A from 20 to 16, operating cash flow from 23 to 19. Broadwing's capex rose in every history year (1991-97), which moves the telecom group's capex / D&A series slightly; the boom starts did not change. 58 tests pass; an offline rebuild makes zero network requests.
+
+## 2026-12-05: net income, D&A parts and remaining cash flow gaps (round 10)
+
+**Prompt.** "keep building overnight, if anything needs me put it in the decision docket".
+
+**What Claude changed.**
+- Net income is the statement's bottom line. Rows such as "Net loss from continuing operations" or "Net earnings before cumulative effect" are no longer read as net income. Level 3 FY2001-02 (now -4,978m and -858m), PSINet FY2000 (-4,965.1m) and General Mills 1990 (473m, which had read 2.87 from a per-share row) changed. Level 3's FY2002 cash flow statement now anchors on the corrected net income, which fills its capex (218m) and operating cash flow (-427m).
+- Split D&A rows ("Depreciation and amortization:" over indented parts) now end at the first row back at the heading's level. Grainger's FY2000 D&A had included a tax benefit row (110.1m, now 106.9m), and FY2001-02 are filled.
+- A statement title in its own column after the company name ("NEXTLINK Communications, Inc.     Consolidated Statements of Cash Flows") is now a heading. XO's FY1999 cash flow statement is read (capex 611.5m, D&A 108.5m, operating cash flow -358.9m), and its FY2000 long-term debt now comes from the balance sheet (4,396.6m) instead of an EX-27 that reported zero.
+- Genuine Parts' FY2002 capex row has a typo in the filing ("Purchases of properly, plant and equipment"); it is now matched (64.8m).
+
+**Checked.** The remaining zero long-term debt firm-years are firms with no bonds (RF Micro Devices, Vitesse, Zilog, Metromedia Fiber before 1998) or firms in default or bankruptcy (Global Crossing FY2002, ICG FY2001, PSINet FY2000), whose debt sits in current liabilities or in liabilities subject to compromise. The second set is on the decision docket.
+
+**Result.** 62 tests pass; an offline rebuild makes zero network requests; the boom starts did not change.
+
+## 2026-12-05: HTML with preformatted tables, debt rows and inception periods (round 11)
+
+**Prompt.** Same overnight instruction as round 10.
+
+**What Claude changed.**
+- PepsiCo's FY2000-01 10-Ks are HTML, but their statements sit in `<pre>` blocks laid out by line breaks. The HTML reader joined each such table into one line, so the filings gave nothing. Line breaks inside `<pre>` are now kept. PepsiCo FY2000 now comes from its own 10-K, before the Quaker Oats pooling restated it (capex 1,067m against 1,352m restated; total assets 18,339m), as the as-filed rule wants.
+- A units header in the singular ("(Thousand except par value ...)", AMD FY2002) is recognized; AMD's FY2002 balance sheet is filled (total assets 5,619m).
+- Long-term debt: "Long-term borrowings" (Qwest FY2000-02, 15.4bn to 20.2bn) and a "Notes payable" row below total current liabilities (Zilog's senior notes after its 1998 buyout, 280m) are read. A note reference after other text in the parenthesis ("(net of unamortized debt discount of $129, $209 and $196, respectively, See Note 11)") stays in the label.
+- Orion Power's first column, "March 10, 1998 (inception) to December 31, 1998", is a partial period, not a fiscal year, so its flows are dropped, as stub columns are. Reading it had added a firm-year with capex / D&A of 175 and moved the merchant power boom start from 1997 to 1998.
+- Orion Power's capex had been read from "Purchase of property, equipment and related assets in acquisitions" (plants bought). Its own capex is the next row, "Purchase of property and equipment in operations": FY1999-2001 now 22.8m, 137.9m and 475.9m (were 1,024m, 1,975m and 26m). Rows "in acquisitions" are no longer capex. Ordinary rows such as "Acquisition of property, plant and equipment" (Calpine, Cypress) are unchanged.
+
+**Result.** Past-era firm-years missing total assets fell from 21 to 18, long-term debt from 39 to 28, equity from 31 to 28. 67 tests pass; an offline rebuild makes zero network requests; the boom starts did not change (merchant power's 90% set for the median firm is now 1997-1999).
+
+## 2026-12-06: utility cash flow subtotals, statements in EX-99, split debt rows and retained earnings (round 12)
+
+**Prompt.** "keep building".
+
+**What Claude changed.**
+- Allegheny Energy leaves operating cash flow as an unlabeled subtotal under "Cash Flows from Operations:" and calls its capex "(Utility) construction expenditures". The subtotal is read when it equals the sum of the rows above it in every column; a row with fewer figures than columns is tried under each run of columns, and when an "income before extraordinary charge" row reconciles net income, the sum starts there. "Consolidated net income" and "Net (Loss) Income" are net income. The registrant's statement is chosen by its net income tie, so the subsidiaries' statements in the same combined 10-K are passed over. Allegheny FY1993-99 capex, D&A and operating cash flow are filled (FY1995: 319.1m, 256.3m, 478.4m).
+- Clorox files its FY2001-02 statements as EX-99 ("Financial Highlights", "Appendix A to proxy"). An EX-99 is now read when the 10-K and its EX-13 hold no cash flow statement and the exhibit holds an auditor's report on the registrant. A first version read EX-99s in every filing and replaced Peter Kiewit Sons' 1993 consolidated figures with its tracking-stock group statements; the narrower rule leaves Level 3 unchanged. Clorox FY1999-2002 capex and cash flows are filled (FY2001 capex 192m).
+- Debt rows: recourse and non-recourse debt with longer labels (NRG) count only below total current liabilities; "Notes payable (Notes 7 and 9)" plus "Other long-term debt" (Mirant FY1999-2000); "Long-term financing obligations" (El Paso FY2002). NRG FY1999 from the text (1,941.4m) matches its EX-27 exactly. NRG FY2001 now comes from its own 10-K (7,843.8m); the earlier 4,309.5m came from the FY2002 10-K, written after its default moved most of the debt to current.
+- Aquila: "Common shareholders' equity" is equity (FY2000-02), and retained earnings, which Aquila shows only in its equity statement, are read from the "Balance end of year" row there when that block's net income row matches the income statement (FY1995-2002; FY2002 -1,711.5m).
+
+**Side effects checked.** LSI Logic FY2001-02 net income is now -992.0m and -292.4m (had read 67.2m and 236.6m), and Qwest FY2000-01 is -81m and -4,023m (had read -1,037m and -5,603m); both match the reported results. AES FY1995-96 operating cash flow now comes from the FY1996 10-K (197m, 182m) under the as-filed rule. AES FY1994 capex is 10m, as filed ("Property additions").
+
+**For the user (decision docket).** The added Allegheny Energy years (FY1993-99, when it was mainly a regulated utility) and AES FY1994 move the merchant power boom start under the decided rule from 1997 to 1999 (median firm, p = 0.049 against p_max 0.05; 90% set 1998-1999). The other starts did not change.
+
+**Result.** Past-era firm-years missing capex fell from 13 to 6, operating cash flow from 17 to 10, net income from 10 to 2, long-term debt from 28 to 24, equity from 28 to 24, retained earnings from 36 to 25. 74 tests pass; an offline rebuild makes zero network requests.
