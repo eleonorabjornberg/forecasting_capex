@@ -127,7 +127,11 @@ def past_values(client: SECClient, firm: dict, years: tuple[int, int], prov: lis
     # a reverse merger (Qwest's FY2000 10-K shows US West's history) its revenue and total
     # assets for y are a different firm's. Off by more than half -> not used for y. Revenue is
     # no test: netting energy trading revenue in 2002 (EITF 02-3) cut it with no change of firm.
-    own = {(y, fld): c[3].value for (y, fld), cs in cands.items() for c in cs if c[4] == y}
+    own = {}  # the value the year's own 10-K gives, preferring EX-27 as the selection below does
+    for (y, fld), cs in cands.items():
+        mine = [c for c in cs if c[4] == y]
+        if mine:
+            own[(y, fld)] = max(mine, key=lambda c: (c[3].source == "ex27", c[3].source != "ex27-multi", c[1]))[3].value
     other_entity: set[tuple[int, str]] = set()
     for (y, fld), cs in cands.items():
         if fld != "total_assets" or not own.get((y, fld)):

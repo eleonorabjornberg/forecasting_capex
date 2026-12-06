@@ -251,11 +251,14 @@ LABELS = {
         "total_assets": [r"total assets"],
         "current_assets": [r"total current assets"],
         "current_liabilities": [r"total current liabilities"],
-        "equity": [r"total (common )?(stockholders?|shareholders?|share ?owners?)['’]?s?\W*(\(deficit\)\W*)?(equity|investment|deficit)",
-                   r"total (stockholders|shareholders)['’]? (equity|deficit) \(deficit\)"],
+        "equity": [r"total (common )?(stockholders?|shareholders?|share[- ]?owners?)['’]?s?\W*(\(deficit\)\W*)?(equity|investment|deficit)",
+                   r"total (stockholders|shareholders)['’]? (equity|deficit) \(deficit\)",
+                   r"(stockholders|shareholders|share-?owners)['’]? equity\W*$"],  # Reliant: no "total"
         "total_liabilities": [r"total liabilities\s*$", r"total liabilities(?! and)"],
         "lt_debt": [r"long[- ]term debt", r"long[- ]term obligations", r"senior (notes|debt)"],
         "_convert": [r"convertible (subordinated |senior )*(debt|notes|debentures)"],
+        "_nonrecourse": [r"non-?recourse debt\W*$"],  # AES: project debt and parent debt on two rows
+        "_recourse": [r"recourse debt\W*$"],
         "_ppe_net": [r"(total )?property,? plant,? (and|&) equipment,?( -)? net", r"net property,? plant",
                      r"property and equipment,?( -)? net", r"property,? plant,? (and|&) equipment[\w\s,]*net of accumulated",
                      r"net (fixed assets|plant|property)", r"fixed assets,?( -)? net",
@@ -263,10 +266,11 @@ LABELS = {
     },
     "is": {
         "revenue": [r"total (operating )?revenues?", r"total net revenues?", r"(net )?revenues?", r"(net )?sales",
-                    r"operating revenues?"],
+                    r"(net )?operating revenues?"],  # Coca-Cola: "Net operating revenues"
         "operating_income": [r"operating income", r"income \(loss\) from operations", r"(loss|income) from operations",
                              r"operating \(loss\) income", r"operating loss", r"(total )?operating (profit|earnings)"],
-        "interest_expense": [r"interest expense", r"interest charges"],
+        "interest_expense": [r"interest expense", r"interest charges",
+                             r"interest,? net\W*$"],  # General Mills: net interest listed with costs
         "pretax_income": [r"(income|loss|earnings)[\w\s\(\),]*before (provision for )?(income )?taxes"],
         "net_income": [r"net (income|loss|earnings)"],
     },
@@ -282,14 +286,29 @@ def _units(head: str) -> float | None:
     return None
 
 
+WRAP_END = re.compile(r"\b(and|of|or|before|by|for|from|to|in|on|less|net)\s*$", re.I)
+EQUITY_HEADING = re.compile(r"^\W*(common\s+)?(stockholders|shareholders|share-?owners)['’]?\s*(equity|investment|deficit)"
+                            r"(\s*\(deficit\))?\W*$", re.I)
+
+
+def _indent(line: str) -> int:
+    return len(line) - len(line.lstrip())
+
+
 def _join_wrapped(lines: list[str]) -> list[str]:
-    """Join label lines without numbers to the lowercase continuation lines below them."""
+    """Join label lines without numbers to the continuation lines (with the figures) below them."""
     out, i = [], 0
     while i < len(lines):
         ln = lines[i]
         j = i
         while (j + 1 < len(lines) and j - i < 3 and lines[j].strip() and not NUM_TAIL.search(lines[j])
-               and re.match(r"\s*[a-z(]", lines[j + 1])):  # continuation starts lowercase
+               and lines[j + 1].strip()
+               and (re.match(r"\s*[a-z(]", lines[j + 1])  # continuation starts lowercase
+                    or WRAP_END.search(lines[j])  # "INCOME BEFORE INCOME TAXES AND" (Coca-Cola)
+                    or re.match(r"\s*(before|and|net of)\b", lines[j + 1], re.I)  # "... Operations / Before Income Taxes" (PepsiCo)
+                    # a long pretax label goes on in the indented line below (Reliant)
+                    or (re.search(r"before (provision for )?(income )?taxes", lines[j], re.I)
+                        and _indent(lines[j + 1]) > _indent(lines[j])))):
             j += 1
         if j > i and NUM_TAIL.search(lines[j]):
             out.append(" ".join(l.strip() for l in lines[i:j + 1]))
@@ -353,7 +372,7 @@ def find_sections(text: str, kind: str, span: int = 220) -> list[list[str]]:
                          or (len(st) < 70 and re.match(r"(consolidated\s+)?(statements?|balance)", st, re.I)))
         # parent-only schedules (Schedule I, "of the registrant") are not the consolidated firm
         if heading and not re.search(r"notes? to|see accompanying|\bpage\b|consolidating|guarantor|condensed"
-                                     r"|of (the )?registrant|parent company( only)?", ln, re.I):
+                                     r"|of (the )?registrant|parent company( only)?|unconsolidated", ln, re.I):
             block = lines[i: i + span]
             head_proof = re.compile(SECTION_PROOF_HEADING[kind], re.I) if kind in SECTION_PROOF_HEADING else None
             if any((proof.search(b) and NUM_TAIL.search(b)) or (head_proof and head_proof.search(b))
@@ -426,9 +445,13 @@ def parse_section(block: list[str], kind: str, fy: int, ncols: int) -> tuple[dic
     joined = _join_wrapped(block)
     if kind == "cf":
         joined = _sum_split_dna(joined)
+    in_equity = False
+    seq: list[tuple[str, list[float], bool, str, int]] = []  # rows read: label, figures, under the equity heading
     for ln in joined:
         if kind == "cf" and re.search(r"investing|investment activities", ln, re.I):
             in_investing = True
+        if kind == "bs" and EQUITY_HEADING.match(ln):
+            in_equity = True
         ys = [int(y) for y in YEAR.findall(ln)]
         r = _row(ln)
         # A caption that names the years before the column headers ("Three years ended
@@ -440,7 +463,8 @@ def parse_section(block: list[str], kind: str, fy: int, ncols: int) -> tuple[dic
         if cap is not None:
             ys, ln_h = cap
             r = _row(ln_h)
-        if len(ys) >= 2 and (r is None or _year_header(ln_h, r[1])):
+        # prose that names years ("2001 and 2000; 340,502,883 shares issued", AMD) is not a header
+        if len(ys) >= 2 and (r is None or _year_header(ln_h, r[1])) and not re.search(r"\d,\d{3}", r[0] if r else ""):
             # a header row of years: it sets the column order for the rows below it
             new_order = "asc" if ys[0] < ys[-1] else "desc"
             new_n = min(len(set(ys)), 5)  # the statement's own column count (some balance sheets show 3 years)
@@ -456,6 +480,9 @@ def parse_section(block: list[str], kind: str, fy: int, ncols: int) -> tuple[dic
         label, nums = r
         if nums and all(n == 0 for n in nums):
             continue  # dashes only: a heading over a breakdown, not a value
+        if kind == "bs" and re.fullmatch(r"total", label, re.I):
+            label = ""  # a bare "Total" (AES) is the unlabeled total of assets, or of liabilities and equity
+        seq.append((label, nums, in_equity, order, hdr_n))
         if not label:
             unlabeled.append((nums, order, hdr_n))
             continue
@@ -470,9 +497,11 @@ def parse_section(block: list[str], kind: str, fy: int, ncols: int) -> tuple[dic
                         continue
                     if field in ("dna", "_amort") and in_investing:
                         continue
+                    if field == "net_income" and re.search(r"\bbefore\b", low):
+                        continue  # "Net earnings before prior years' effect of accounting change" (P&G)
                     if field == "revenue" and re.search(r"cost|expense|deferred|unearned|marketing|administrative|of (business|subsidiar|assets|investment|stock|shares|marketable|propert)|proceeds|gain|loss", low):
                         continue
-                    if field == "lt_debt" and re.search(r"current (portion|maturities)\s*$|due within", low) and not re.search(r"less|net of|exclud", low):
+                    if field == "lt_debt" and re.search(r"current (portion|maturities)\s*$|due within|classified as current", low) and not re.search(r"less|net of|exclud", low):
                         continue
                     found[field] = (rank, nums, label, order, hdr_n)
                     break
@@ -482,6 +511,18 @@ def parse_section(block: list[str], kind: str, fy: int, ncols: int) -> tuple[dic
         for i, (a, o, n) in enumerate(unlabeled):
             if len(a) >= n and any(a == b for b, _, _ in unlabeled[i + 1:]):
                 found["total_assets"] = (0, a, "unlabeled total (= liabilities + equity)", o, n)
+                break
+    if kind == "bs" and "equity" not in found and "total_assets" in found:
+        # equity left as an unlabeled subtotal under its heading (Coca-Cola, McLeodUSA): the
+        # last unlabeled row of the equity section, directly above the total of liabilities
+        # and equity (unlabeled, or "Total liabilities and share-owners' equity")
+        ta = found["total_assets"][1]
+        for k in range(len(seq) - 1, 0, -1):
+            lab, nums, _, _, _ = seq[k]
+            plab, pnums, peq, po, pn = seq[k - 1]
+            if (not lab or re.match(r"total liabilities and", lab, re.I)) and nums == ta and not plab and peq and pnums != ta \
+                    and all(abs(e) < abs(t) for e, t in zip(pnums, ta)):
+                found["equity"] = (0, pnums, "unlabeled subtotal under the equity heading", po, pn)
                 break
     out: dict[int, dict[str, Value]] = {}
     for field, (_, nums, label, order, ncols) in found.items():
@@ -500,8 +541,8 @@ def parse_section(block: list[str], kind: str, fy: int, ncols: int) -> tuple[dic
         for y, v in zip(years, nums):
             if v is None:
                 continue
-            if field in ("capex", "interest_expense"):
-                v = abs(v)  # shown as outflows/negatives by most filers
+            if field == "capex" or (field == "interest_expense" and not re.search(r"^\W*interest,? net", label, re.I)):
+                v = abs(v)  # shown as outflows/negatives by most filers; "Interest, net" keeps its sign
             if field == "retained_earnings" and v > 0 and re.search(r"deficit|losses", label, re.I) \
                     and not re.search(r"retained earnings|earnings \(|\(deficit\)", label, re.I):
                 v = -v  # "Accumulated deficit  1,234" is a negative balance
@@ -744,6 +785,9 @@ def parse_filing(txt: str) -> dict:
                 fields["lt_debt"] = Value(c.value, c.source, c.detail)
             elif not re.search(r"total|convertible|including", d.detail, re.I):
                 fields["lt_debt"] = Value(d.value + c.value, d.source, f"{d.detail} + {c.detail}")
+        nr, rc = fields.get("_nonrecourse"), fields.get("_recourse")
+        if "lt_debt" not in fields and nr and rc:
+            fields["lt_debt"] = Value(nr.value + rc.value, nr.source, f"{nr.detail} + {rc.detail}")
     for y, fields in per_kind["cf"].items():
         d, a = fields.get("dna"), fields.get("_amort")
         # "Depreciation" alone, or "Depreciation and impairment of property and equipment" (Alphabet)

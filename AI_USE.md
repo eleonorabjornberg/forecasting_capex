@@ -125,3 +125,19 @@ What still differs, and why it stays:
 - Helper rows the parser reads but does not report no longer count toward choosing among several balance sheets in one filing; counting them switched Allegheny's 1999 balance sheet to a subsidiary's. The same fix moved Level 3's 1994 history values to the consolidated statement that its 1994 revenue already came from (capex 513m with MFS still consolidated, against 76m).
 
 **Result.** Past-era firm-years missing gross PP&E fell from 156 (round 4) to 68, operating cash flow from 40 to 23. 44 tests pass; an offline rebuild makes zero network requests. Capex and D&A changed only for Dynegy 1996 and Level 3 1994; the boom starts did not move.
+
+## 2026-12-05: balance sheet and EBIT gaps (round 7)
+
+**Prompt.** "keep building".
+
+**What Claude changed.**
+- Coca-Cola and McLeodUSA leave shareholders' equity as an unlabeled subtotal under the equity heading. The parser now takes the last unlabeled row of the equity section when the row right below it is the total of liabilities and equity (Coca-Cola FY2001: 11,366m; McLeodUSA FY2001: 27.0m). Coca-Cola's revenue line "Net operating revenues" is now recognized too, so its FY2000-02 revenue and equity are filled.
+- Labels that wrap onto a second line were joined only when the second line started in lowercase. They are now also joined after a line ending in "and", "of" and similar words (Coca-Cola's "INCOME BEFORE INCOME TAXES AND / CUMULATIVE EFFECT..."), before a line starting with "Before" (PepsiCo), and for a pretax label that goes on in an indented line (Reliant). PepsiCo's pretax income for FY1995-99 and Mirant's and Reliant's for FY1999-2002 come from this.
+- A wrapped share-count note in AMD's FY2001 balance sheet ("2001 and 2000; 340,502,883 shares issued...") read as a header of years and stopped the table. Lines with figures like 340,502,883 in their label are no longer headers.
+- AES's FY1996-2002 10-Ks carry the parent's unconsolidated balance sheet next to the consolidated one, and the parser had read the parent's for FY2000-02 (current liabilities 73m against 4,882m). Unconsolidated statements are now skipped like parent-only ones. AES's consolidated balance sheet labels its totals "Total" and splits debt into recourse and non-recourse rows; the two are added for long-term debt (FY2001: 19,586m).
+- The same-entity check compared later 10-Ks with whichever value the year's own 10-K gave last, which could be a text value the selection would not use. It now uses the value the selection uses (EX-27 first).
+- A "Net earnings before..." row is no longer read as net income (P&G FY1993 had read 269m before a 925m accounting charge; net income is the bottom line, -656m). This moved net income to the bottom line in 12 other firm-years, among them Coca-Cola FY2002 (3,050m after a 926m accounting charge) and XO FY2001-02.
+- General Mills reports "Interest, net" with its costs; it is now read as interest expense with its sign, which completes General Mills' EBIT for FY2000-02.
+- McLeodUSA's FY2001 debt in default (3,918.9m) is classified as current, so long-term debt is the 27.9m left as noncurrent, the same definition as everywhere else. The debt still counts in total liabilities.
+
+**Result.** Past-era panel firm-years missing equity fell from 42 to 32, pretax income from 57 to 37, total liabilities from 42 to 29, total assets from 28 to 22 and EBIT from 9 to 5. 50 tests pass; an offline rebuild makes zero network requests. Capex and D&A did not change, and neither did the boom starts.

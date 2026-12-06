@@ -279,3 +279,89 @@ def test_property_note_gives_gross_ppe():
                       "Net capitalized costs                     1,716,013    1,000,000"])  # does not tie: ignored
     notes = ppe_notes(body)
     assert len(notes) == 1 and notes[0][0] == [2_900_756, 2_764_845] and notes[0][2][0] == 1_534_901
+
+
+def test_equity_left_as_unlabeled_subtotal_under_its_heading():
+    # Coca-Cola FY2001: no "Total share-owners' equity" row, only the subtotal above the grand total
+    from capex.edgar_text import parse_section
+    block = ["CONSOLIDATED BALANCE SHEETS", "(In millions)",
+             "December 31,                       2001        2000",
+             "TOTAL CURRENT ASSETS              7,171       6,620",
+             "                                 22,417      20,834",
+             "TOTAL CURRENT LIABILITIES         8,429       9,321",
+             "LONG-TERM DEBT                    1,219         835",
+             "SHARE-OWNERS' EQUITY",
+             "Reinvested earnings              23,443      21,265",
+             "                                 25,048      22,609",
+             "Less treasury stock, at cost     13,682      13,293",
+             "                                 11,366       9,316",
+             "                               $ 22,417    $ 20,834"]
+    vals, _ = parse_section(block, "bs", 2001, 2)
+    assert vals[2001]["total_assets"].value == 22_417 and vals[2001]["equity"].value == 11_366
+    # both totals may carry labels (FY2002)
+    block[4] = "TOTAL ASSETS                     22,417      20,834"
+    block[-1] = "TOTAL LIABILITIES AND SHARE-OWNERS' EQUITY   $ 22,417    $ 20,834"
+    assert parse_section(block, "bs", 2001, 2)[0][2000]["equity"].value == 9_316
+
+
+def test_bare_total_and_bare_equity_labels():
+    from capex.edgar_text import parse_section
+    aes = ["CONSOLIDATED BALANCE SHEETS", "(Amounts in Millions)",
+           "                  2001        2000",
+           "Total current assets   4,653     5,784",
+           "Total                $36,736   $33,038",
+           "Total current liabilities 5,041  5,039",
+           "Non-recourse debt     14,673    12,696",
+           "Recourse debt          4,913     3,458",
+           "Total stockholders' equity 5,539 5,542",
+           "Total                $36,736   $33,038"]
+    v = parse_section(aes, "bs", 2001, 2)[0][2001]
+    assert v["total_assets"].value == 36_736 and v["_nonrecourse"].value == 14_673 and v["_recourse"].value == 4_913
+    rri = ["CONSOLIDATED BALANCE SHEETS", "(Thousands of Dollars)",
+           "                                   2001          2000",
+           "TOTAL ASSETS ................ $13,214,392   $12,253,556",
+           "STOCKHOLDERS' EQUITY:",
+           "Stockholders' equity ........   2,332,450     6,103,882"]
+    assert parse_section(rri, "bs", 2001, 2)[0][2001]["equity"].value == 2_332_450
+
+
+def test_wrapped_pretax_labels():
+    from capex.edgar_text import parse_section
+    head = ["CONSOLIDATED STATEMENTS OF INCOME", "(In millions)",
+            "Year Ended December 31,         2001        2000        1999",
+            "NET OPERATING REVENUES       $ 20,092    $ 19,889    $ 19,284"]
+    for wrapped in (["INCOME BEFORE INCOME TAXES AND", " CUMULATIVE EFFECT OF ACCOUNTING CHANGE   5,670   3,399   3,819"],
+                    ["Income from Continuing Operations", "  Before Income Taxes          5,670       3,399       3,819"],
+                    ["INCOME BEFORE INCOME TAXES, CUMULATIVE EFFECT OF ACCOUNTING",
+                     "   CHANGE AND EXTRAORDINARY ITEM ....   5,670   3,399   3,819"]):
+        v = parse_section(head + wrapped + ["NET INCOME   $ 3,969   $ 2,177   $ 2,431"], "is", 2001, 3)[0][2001]
+        assert v["revenue"].value == 20_092 and v["pretax_income"].value == 5_670 and v["net_income"].value == 3_969
+
+
+def test_net_income_before_an_accounting_change_is_not_net_income():
+    from capex.edgar_text import parse_section
+    block = ["CONSOLIDATED STATEMENT OF EARNINGS", "(Millions)",
+             "                                              1993      1992      1991",
+             "NET EARNINGS BEFORE PRIOR YEARS' EFFECT OF ACCOUNTING CHANGE   269   1,872   1,773",
+             "NET EARNINGS (LOSS)                            (656)    1,872     1,773"]
+    assert parse_section(block, "is", 1993, 3)[0][1993]["net_income"].value == -656
+
+
+def test_prose_naming_years_is_not_a_header():
+    # AMD FY2001: "2001 and 2000; 340,502,883 shares issued and outstanding in 2001" used to
+    # read as a header with a repeated year and stop the balance sheet
+    from capex.edgar_text import parse_section
+    block = ["CONSOLIDATED BALANCE SHEETS", "(Thousands)                       2001          2000",
+             "Total current assets       2,353,109     2,657,689",
+             "Common stock, par value $0.01; 750,000,000 shares authorized in",
+             "2001 and 2000; 340,502,883 shares issued and outstanding in 2001",
+             "and 314,137,160 in 2000                          3,405         3,141",
+             "Total stockholders' equity  3,555,055     3,171,667"]
+    assert parse_section(block, "bs", 2001, 2)[0][2001]["equity"].value == 3_555_055
+
+
+def test_unconsolidated_parent_statements_are_skipped():
+    from capex.edgar_text import find_sections
+    text = "\n".join(["STATEMENTS OF UNCONSOLIDATED BALANCE SHEETS", "    2001   2000",
+                      "Total assets   4,080   3,233", "Total liabilities  100  90"])
+    assert find_sections(text, "bs") == []

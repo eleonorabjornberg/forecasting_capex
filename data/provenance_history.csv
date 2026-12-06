@@ -6436,29 +6436,28 @@ Allegheny Energy,past,1994,net_income,263197000.0,ex27,NET-INCOME,0000003673-95-
 Allegheny Energy,past,1994,operating_income,388141000.0,text,is:Operating Income,0000003673-96-000019,1996-03-12
 Allegheny Energy,past,1994,ppe_gross,7586780000.0,ex27,PP&E,0000003673-95-000030,1995-03-15
 Allegheny Energy,past,1994,pretax_income,349502000.0,ex27,INCOME-PRETAX,0000003673-95-000030,1995-03-15
-Allegheny Energy,past,1994,retained_earnings,12729000.0,text,bs:Retained earnings,0000003673-96-000019,1996-03-12
 Allegheny Energy,past,1994,revenue,2451684000.0,ex27,TOTAL-REVENUES,0000003673-95-000030,1995-03-15
 Allegheny Energy,past,1994,total_assets,6362225000.0,ex27,TOTAL-ASSETS,0000003673-95-000030,1995-03-15
 Allegheny Energy,past,1994,total_liabilities,4002835000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000003673-95-000030,1995-03-15
-Allegheny Energy,past,2000,lt_debt,410010000.0,text,bs:Long-term debt and QUIDS,0000003673-01-500033,2001-03-30
+Allegheny Energy,past,2000,lt_debt,2559510000.0,text,bs:Long-term debt and QUIDS,0000003673-01-500033,2001-03-30
 Allegheny Energy,past,2000,operating_income,536223000.0,text,is:Operating income,0000003673-01-500033,2001-03-30
 Allegheny Energy,past,2000,operating_lease_liab,640963683.3733361,text-lease,PV of footnote schedule at 8.0%; not validated,0000003673-01-500033,2001-03-30
-Allegheny Energy,past,2000,ppe_gross,1410381000.0,text,bs:row above accumulated depreciation,0000003673-01-500033,2001-03-30
-Allegheny Energy,past,2000,retained_earnings,187551000.0,text,bs:Retained earnings,0000003673-01-500033,2001-03-30
+Allegheny Energy,past,2000,ppe_gross,9506969000.0,text,bs:row above accumulated depreciation,0000003673-01-500033,2001-03-30
 Allegheny Energy,past,2000,revenue,4011852000.0,text,is:Total operating revenues,0000003673-01-500033,2001-03-30
-Allegheny Energy,past,2000,total_assets,1098963000.0,text,bs:Total Assets,0000003673-02-000060,2002-04-01
-Allegheny Energy,past,2001,lt_debt,415797000.0,text,bs:Long-term debt and QUIDS,0000003673-02-000060,2002-04-01
+Allegheny Energy,past,2000,total_assets,7697017000.0,text,bs:unlabeled total (= liabilities + equity),0000003673-01-500033,2001-03-30
+Allegheny Energy,past,2001,lt_debt,3200421000.0,text,bs:Long-term debt and QUIDS,0000003673-02-000060,2002-04-01
 Allegheny Energy,past,2001,operating_income,715034000.0,text,is:Operating income,0000003673-02-000060,2002-04-01
 Allegheny Energy,past,2001,operating_lease_liab,657726705.9134383,text-lease,PV of footnote schedule at 8.0%; not validated,0000003673-02-000060,2002-04-01
-Allegheny Energy,past,2001,ppe_gross,1447027000.0,text,bs:row above accumulated depreciation,0000003673-02-000060,2002-04-01
+Allegheny Energy,past,2001,ppe_gross,11086883000.0,text,bs:row above accumulated depreciation,0000003673-02-000060,2002-04-01
 Allegheny Energy,past,2001,revenue,10378931000.0,text,is:Total operating revenues,0000003673-02-000060,2002-04-01
-Allegheny Energy,past,2001,total_assets,1111788000.0,text,bs:Total Assets,0000003673-02-000060,2002-04-01
-Allegheny Energy,past,2002,lt_debt,115944000.0,text,bs:Long-term debt and QUIDS,0001193125-03-054105,2003-09-25
+Allegheny Energy,past,2001,total_assets,11167552000.0,text,bs:unlabeled total (= liabilities + equity),0000003673-02-000060,2002-04-01
+Allegheny Energy,past,2002,equity,137269000.0,text,bs:unlabeled subtotal under the equity heading,0001193125-03-054105,2003-09-25
+Allegheny Energy,past,2002,lt_debt,0.0,text,bs:Long-term debt,0001193125-03-054105,2003-09-25
 Allegheny Energy,past,2002,operating_income,-499140000.0,text,is:Operating (loss) income,0001193125-03-054105,2003-09-25
-Allegheny Energy,past,2002,ppe_gross,11357125000.0,text,bs:row above accumulated depreciation,0001193125-03-054105,2003-09-25
-Allegheny Energy,past,2002,retained_earnings,357889000.0,text,bs:Retained earnings,0001193125-03-054105,2003-09-25
+Allegheny Energy,past,2002,ppe_gross,833498000.0,text,bs:row above accumulated depreciation,0001193125-03-054105,2003-09-25
+Allegheny Energy,past,2002,retained_earnings,4599000.0,text,bs:Retained earnings,0001193125-03-054105,2003-09-25
 Allegheny Energy,past,2002,revenue,2988487000.0,text,is:Total operating revenues,0001193125-03-054105,2003-09-25
-Allegheny Energy,past,2002,total_assets,10600279000.0,text,bs:Total assets,0001193125-03-054105,2003-09-25
+Allegheny Energy,past,2002,total_assets,597553000.0,text,bs:Total assets,0001193125-03-054105,2003-09-25
 Aquila,past,1991,capex,134000000.0,text,cf:Additions to utility plant,0000912057-94-000942,1994-03-16
 Aquila,past,1991,current_assets,342200000.0,text,bs:TOTAL CURRENT ASSETS,0000912057-94-000942,1994-03-16
 Aquila,past,1991,current_liabilities,480200000.0,text,bs:TOTAL CURRENT LIABILITIES,0000912057-94-000942,1994-03-16
@@ -6532,20 +6531,25 @@ Broadwing,past,1991,dna,131850000.0,text,cf:Depreciation and amortization,000091
 Broadwing,past,1991,interest_expense,52839000.0,text,is:Interest Expense,0000912057-94-001163,1994-03-30
 Broadwing,past,1991,ocf,179801000.0,text,cf:Net cash provided by operating activities,0000912057-94-001163,1994-03-30
 Broadwing,past,1991,operating_income,117864000.0,text,is:Operating income (loss),0000912057-94-001163,1994-03-30
+Broadwing,past,1991,pretax_income,69275000.0,text,is:Income (Loss) Before Income Taxes and Extraordinary Charges,0000912057-94-001163,1994-03-30
 Broadwing,past,1991,revenue,1064687000.0,text,is:Total revenues and sales,0000912057-94-001163,1994-03-30
 Broadwing,past,1992,capex,103896000.0,text,cf:Capital expenditures - telephone plant,0000912057-94-001163,1994-03-30
 Broadwing,past,1992,dna,137023000.0,text,cf:Depreciation and amortization,0000912057-94-001163,1994-03-30
+Broadwing,past,1992,equity,568883000.0,text,bs:unlabeled subtotal under the equity heading,0000912057-94-001163,1994-03-30
 Broadwing,past,1992,interest_expense,46158000.0,text,is:Interest Expense,0000912057-94-001163,1994-03-30
 Broadwing,past,1992,lt_debt,350069000.0,text,bs:Long-Term Debt,0000912057-94-001163,1994-03-30
 Broadwing,past,1992,net_income,35247000.0,text,is:Net Income (Loss),0000912057-95-001922,1995-03-30
 Broadwing,past,1992,ocf,268687000.0,text,cf:Net cash provided by operating activities,0000912057-94-001163,1994-03-30
 Broadwing,past,1992,operating_income,91190000.0,text,is:Operating income (loss),0000912057-94-001163,1994-03-30
 Broadwing,past,1992,ppe_gross,1408881000.0,text,bs:row above accumulated depreciation,0000912057-94-001163,1994-03-30
+Broadwing,past,1992,pretax_income,55979000.0,text,is:Income (Loss) Before Income Taxes and Extraordinary Charges,0000912057-94-001163,1994-03-30
 Broadwing,past,1992,retained_earnings,342483000.0,text,bs:Reinvested earnings,0000912057-94-001163,1994-03-30
 Broadwing,past,1992,revenue,1101448000.0,text,is:Total revenues and sales,0000912057-94-001163,1994-03-30
 Broadwing,past,1992,total_assets,1632521000.0,text,bs:Total Assets,0000912057-94-001163,1994-03-30
+Broadwing,past,1992,total_liabilities,1063638000.0,derived,total_assets - equity,,
 Broadwing,past,1993,capex,109279000.0,text,cf:Capital expenditures - telephone plant,0000912057-94-001163,1994-03-30
 Broadwing,past,1993,dna,158515000.0,text,cf:Depreciation and amortization,0000912057-94-001163,1994-03-30
+Broadwing,past,1993,equity,515615000.0,text,bs:unlabeled subtotal under the equity heading,0000912057-94-001163,1994-03-30
 Broadwing,past,1993,interest_expense,45760000.0,text,is:Interest Expense,0000912057-94-001163,1994-03-30
 Broadwing,past,1993,lt_debt,522888000.0,text,bs:Long-Term Debt,0000912057-94-001163,1994-03-30
 Broadwing,past,1993,net_income,-56795000.0,text,is:Net Income (Loss),0000912057-95-001922,1995-03-30
@@ -6553,9 +6557,11 @@ Broadwing,past,1993,ocf,198142000.0,text,cf:Net cash provided by operating activ
 Broadwing,past,1993,operating_income,-18733000.0,text,is:Operating income (loss),0000912057-94-001163,1994-03-30
 Broadwing,past,1993,operating_lease_liab,159873094.94621384,text-lease,PV of footnote schedule at 8.8%; validated against table total,0000912057-94-001163,1994-03-30
 Broadwing,past,1993,ppe_gross,1430822000.0,text,bs:row above accumulated depreciation,0000912057-94-001163,1994-03-30
+Broadwing,past,1993,pretax_income,-55088000.0,text,is:Income (Loss) Before Income Taxes and Extraordinary Charges,0000912057-94-001163,1994-03-30
 Broadwing,past,1993,retained_earnings,227392000.0,text,bs:Reinvested earnings,0000912057-94-001163,1994-03-30
 Broadwing,past,1993,revenue,1089637000.0,text,is:Total revenues and sales,0000912057-94-001163,1994-03-30
 Broadwing,past,1993,total_assets,1664090000.0,text,bs:Total Assets,0000912057-94-001163,1994-03-30
+Broadwing,past,1993,total_liabilities,1148475000.0,derived,total_assets - equity,,
 Broadwing,past,1994,accum_depr,690591000.0,ex27,DEPRECIATION,0000912057-95-001922,1995-03-30
 Broadwing,past,1994,capex,110547000.0,text,cf:Capital expenditures - telephone plant,0000912057-95-001922,1995-03-30
 Broadwing,past,1994,current_assets,398642000.0,ex27,CURRENT-ASSETS,0000912057-95-001922,1995-03-30
@@ -6608,30 +6614,40 @@ Coca-Cola,past,1991,interest_expense,192000000.0,text,is:Interest expense,000095
 Coca-Cola,past,1991,net_income,1618000000.0,text,is:NET INCOME,0000950144-94-000600,1994-03-14
 Coca-Cola,past,1991,ocf,2084000000.0,text,cf:Net cash provided by operating activities,0000950144-94-000600,1994-03-14
 Coca-Cola,past,1991,operating_income,2319000000.0,text,is:OPERATING INCOME,0000950144-94-000600,1994-03-14
+Coca-Cola,past,1991,pretax_income,2383000000.0,text,is:INCOME BEFORE INCOME TAXES AND CHANGES IN ACCOUNTING PRINCIP,0000950144-94-000600,1994-03-14
+Coca-Cola,past,1991,revenue,11572000000.0,text,is:NET OPERATING REVENUES,0000950144-94-000600,1994-03-14
 Coca-Cola,past,1992,capex,1083000000.0,text,"cf:Purchases of property, plant and equipment",0000950144-94-000600,1994-03-14
 Coca-Cola,past,1992,current_assets,4248000000.0,text,bs:TOTAL CURRENT ASSETS,0000950144-94-000600,1994-03-14
 Coca-Cola,past,1992,current_liabilities,5303000000.0,text,bs:TOTAL CURRENT LIABILITIES,0000950144-94-000600,1994-03-14
 Coca-Cola,past,1992,dna,322000000.0,text,cf:Depreciation and amortization,0000950144-94-000600,1994-03-14
+Coca-Cola,past,1992,equity,3888000000.0,text,bs:unlabeled subtotal under the equity heading,0000950144-94-000600,1994-03-14
 Coca-Cola,past,1992,interest_expense,171000000.0,text,is:Interest expense,0000950144-94-000600,1994-03-14
 Coca-Cola,past,1992,lt_debt,1120000000.0,text,bs:LONG-TERM DEBT,0000950144-94-000600,1994-03-14
 Coca-Cola,past,1992,net_income,1664000000.0,text,is:NET INCOME,0000950144-94-000600,1994-03-14
 Coca-Cola,past,1992,ocf,2232000000.0,text,cf:Net cash provided by operating activities,0000950144-94-000600,1994-03-14
 Coca-Cola,past,1992,operating_income,2770000000.0,text,is:OPERATING INCOME,0000950144-94-000600,1994-03-14
 Coca-Cola,past,1992,ppe_gross,5243000000.0,text,bs:row above accumulated depreciation,0000950144-94-000600,1994-03-14
+Coca-Cola,past,1992,pretax_income,2746000000.0,text,is:INCOME BEFORE INCOME TAXES AND CHANGES IN ACCOUNTING PRINCIP,0000950144-94-000600,1994-03-14
 Coca-Cola,past,1992,retained_earnings,8165000000.0,text,bs:Reinvested earnings,0000950144-94-000600,1994-03-14
+Coca-Cola,past,1992,revenue,13074000000.0,text,is:NET OPERATING REVENUES,0000950144-94-000600,1994-03-14
 Coca-Cola,past,1992,total_assets,11052000000.0,text,bs:unlabeled total (= liabilities + equity),0000950144-94-000600,1994-03-14
+Coca-Cola,past,1992,total_liabilities,7164000000.0,derived,total_assets - equity,,
 Coca-Cola,past,1993,capex,800000000.0,text,"cf:Purchases of property, plant and equipment",0000950144-94-000600,1994-03-14
 Coca-Cola,past,1993,current_assets,4434000000.0,text,bs:TOTAL CURRENT ASSETS,0000950144-94-000600,1994-03-14
 Coca-Cola,past,1993,current_liabilities,5171000000.0,text,bs:TOTAL CURRENT LIABILITIES,0000950144-94-000600,1994-03-14
 Coca-Cola,past,1993,dna,360000000.0,text,cf:Depreciation and amortization,0000950144-94-000600,1994-03-14
+Coca-Cola,past,1993,equity,4584000000.0,text,bs:unlabeled subtotal under the equity heading,0000950144-94-000600,1994-03-14
 Coca-Cola,past,1993,interest_expense,168000000.0,text,is:Interest expense,0000950144-94-000600,1994-03-14
 Coca-Cola,past,1993,lt_debt,1428000000.0,text,bs:LONG-TERM DEBT,0000950144-94-000600,1994-03-14
 Coca-Cola,past,1993,net_income,2176000000.0,text,is:NET INCOME,0000950144-94-000600,1994-03-14
 Coca-Cola,past,1993,ocf,2508000000.0,text,cf:Net cash provided by operating activities,0000950144-94-000600,1994-03-14
 Coca-Cola,past,1993,operating_income,3102000000.0,text,is:OPERATING INCOME,0000950144-94-000600,1994-03-14
 Coca-Cola,past,1993,ppe_gross,5596000000.0,text,bs:row above accumulated depreciation,0000950144-94-000600,1994-03-14
+Coca-Cola,past,1993,pretax_income,3185000000.0,text,is:INCOME BEFORE INCOME TAXES AND CHANGES IN ACCOUNTING PRINCIP,0000950144-94-000600,1994-03-14
 Coca-Cola,past,1993,retained_earnings,9458000000.0,text,bs:Reinvested earnings,0000950144-94-000600,1994-03-14
+Coca-Cola,past,1993,revenue,13957000000.0,text,is:NET OPERATING REVENUES,0000950144-94-000600,1994-03-14
 Coca-Cola,past,1993,total_assets,12021000000.0,text,bs:unlabeled total (= liabilities + equity),0000950144-94-000600,1994-03-14
+Coca-Cola,past,1993,total_liabilities,7437000000.0,derived,total_assets - equity,,
 Coca-Cola,past,1994,accum_depr,2077000000.0,ex27,DEPRECIATION,0000021344-95-000007,1995-03-13
 Coca-Cola,past,1994,capex,878000000.0,text,"cf:Purchases of property, plant and equipment",0000021344-95-000007,1995-03-13
 Coca-Cola,past,1994,current_assets,5205000000.0,ex27,CURRENT-ASSETS,0000021344-95-000007,1995-03-13
@@ -6782,11 +6798,13 @@ Dynegy,past,1994,pretax_income,44105000.0,text,is:Income before income taxes,000
 Dynegy,past,1994,retained_earnings,0.0,text,bs:Retained earnings,0000890566-96-000948,1996-07-26
 Dynegy,past,1994,revenue,3237843000.0,text,is:Revenues,0000890566-96-000948,1996-07-26
 Dynegy,past,1994,total_assets,645471000.0,text,bs:unlabeled total (= liabilities + equity),0000890566-96-000948,1996-07-26
+General Mills,past,1990,interest_expense,51000000.0,text,"is:Interest, net",0000040704-95-000016,1995-08-16
 General Mills,past,1990,net_income,2870000.0,text,is:Net earnings (loss) per share,0000040704-95-000016,1995-08-16
 General Mills,past,1990,pretax_income,611000000.0,text,is:Earnings before income taxes,0000040704-95-000016,1995-08-16
 General Mills,past,1990,revenue,4657000000.0,text,is:Sales,0000040704-95-000016,1995-08-16
 General Mills,past,1991,capex,695300000.0,text,"cf:Purchases of land, buildings and equipment",0000040704-94-000020,1994-08-23
 General Mills,past,1991,dna,247400000.0,text,cf:Depreciation and amortization,0000040704-94-000020,1994-08-23
+General Mills,past,1991,interest_expense,58200000.0,text,"is:Interest, net",0000040704-94-000020,1994-08-23
 General Mills,past,1991,net_income,495600000.0,text,is:Net Earnings,0000040704-94-000020,1994-08-23
 General Mills,past,1991,ocf,771600000.0,text,cf:Net Cash Provided by Operating Activities,0000040704-94-000020,1994-08-23
 General Mills,past,1991,pretax_income,844500000.0,text,is:Earnings from Continuing Operations before Taxes,0000040704-94-000020,1994-08-23
@@ -6796,6 +6814,7 @@ General Mills,past,1992,current_assets,1076900000.0,text,bs:Total Current Assets
 General Mills,past,1992,current_liabilities,1558800000.0,text,bs:Total Current Liabilities,0000040704-94-000020,1994-08-23
 General Mills,past,1992,dna,274200000.0,text,cf:Depreciation and amortization,0000040704-94-000020,1994-08-23
 General Mills,past,1992,equity,1218500000.0,text,bs:Total Stockholders' Equity,0000040704-94-000020,1994-08-23
+General Mills,past,1992,interest_expense,73600000.0,text,"is:Interest, net",0000040704-94-000020,1994-08-23
 General Mills,past,1992,lt_debt,1268300000.0,text,bs:Long-term Debt,0000040704-94-000020,1994-08-23
 General Mills,past,1992,net_income,506100000.0,text,is:Net Earnings,0000040704-94-000020,1994-08-23
 General Mills,past,1992,ocf,859900000.0,text,cf:Net Cash Provided by Operating Activities,0000040704-94-000020,1994-08-23
@@ -6809,6 +6828,7 @@ General Mills,past,1993,current_assets,1129200000.0,text,bs:Total Current Assets
 General Mills,past,1993,current_liabilities,1832100000.0,text,bs:Total Current Liabilities,0000040704-94-000020,1994-08-23
 General Mills,past,1993,dna,303800000.0,text,cf:Depreciation and amortization,0000040704-94-000020,1994-08-23
 General Mills,past,1993,equity,1151200000.0,text,bs:Total Stockholders' Equity,0000040704-94-000020,1994-08-23
+General Mills,past,1993,interest_expense,99200000.0,text,"is:Interest, net",0000040704-94-000020,1994-08-23
 General Mills,past,1993,lt_debt,1417200000.0,text,bs:Long-term Debt,0000040704-94-000020,1994-08-23
 General Mills,past,1993,net_income,469900000.0,text,is:Net Earnings,0000040704-94-000020,1994-08-23
 General Mills,past,1993,ocf,830700000.0,text,cf:Net Cash Provided by Operating Activities,0000040704-94-000020,1994-08-23
@@ -7233,6 +7253,7 @@ Level 3,past,1993,net_income,261000000.0,text,is:Net Earnings,0000794323-95-0000
 Level 3,past,1993,ocf,286000000.0,text,cf:Net cash provided by continuing operations,0000794323-94-000007,1994-03-25
 Level 3,past,1993,operating_income,122000000.0,text,is:Operating Earnings,0000794323-95-000007,1995-03-31
 Level 3,past,1993,ppe_gross,1480000000.0,text,bs:row above accumulated depreciation,0000794323-94-000007,1994-03-25
+Level 3,past,1993,pretax_income,379000000.0,text,is:Earnings Before Income Taxes and Minority Interest,0000794323-96-000005,1996-03-29
 Level 3,past,1993,retained_earnings,1499000000.0,text,bs:Retained earnings,0000794323-94-000007,1994-03-25
 Level 3,past,1993,revenue,2179000000.0,text,is:Revenue,0000794323-94-000007,1994-03-25
 Level 3,past,1993,total_assets,3684000000.0,text,bs:unlabeled total (= liabilities + equity),0000794323-94-000007,1994-03-25
@@ -7247,7 +7268,7 @@ Level 3,past,1994,net_income,110000000.0,text,is:Net Earnings,0000794323-95-0000
 Level 3,past,1994,ocf,165000000.0,text,cf:Net cash provided by continuing operations,0000794323-95-000007,1995-03-31
 Level 3,past,1994,operating_income,30000000.0,text,is:Operating Earnings,0000794323-95-000007,1995-03-31
 Level 3,past,1994,ppe_gross,1975000000.0,text,bs:row above accumulated depreciation,0000794323-95-000007,1995-03-31
-Level 3,past,1994,pretax_income,138000000.0,text,is:Earnings Before Income Taxes and Minority Interest,0000794323-97-000002,1997-03-28
+Level 3,past,1994,pretax_income,138000000.0,text,is:Earnings Before Income Taxes and Minority Interest,0000794323-96-000005,1996-03-29
 Level 3,past,1994,retained_earnings,1567000000.0,text,bs:Retained earnings,0000794323-95-000007,1995-03-31
 Level 3,past,1994,revenue,2991000000.0,text,is:Revenue,0000794323-95-000007,1995-03-31
 Level 3,past,1994,total_assets,4504000000.0,text,bs:unlabeled total (= liabilities + equity),0000794323-95-000007,1995-03-31
@@ -7361,6 +7382,7 @@ PSINet,past,1994,revenue,15214000.0,text,is:Revenue,0000912057-97-011333,1997-03
 PepsiCo,past,1992,interest_expense,586100000.0,text,is:Interest expense,0000077476-95-000017,1995-03-28
 PepsiCo,past,1992,net_income,374300000.0,text,is:Net Income,0000077476-95-000017,1995-03-28
 PepsiCo,past,1992,operating_income,2371200000.0,text,is:Operating Profit,0000077476-95-000017,1995-03-28
+PepsiCo,past,1992,pretax_income,1898800000.0,text,is:Income Before Income Taxes and Cumulative Effect of Accounti,0000077476-95-000017,1995-03-28
 PepsiCo,past,1992,revenue,21970000000.0,text,is:Net Sales,0000077476-95-000017,1995-03-28
 PepsiCo,past,1993,current_assets,5108600000.0,text,bs:Total Current Assets,0000077476-95-000017,1995-03-28
 PepsiCo,past,1993,current_liabilities,6574900000.0,text,bs:Total Current Liabilities,0000077476-95-000017,1995-03-28
@@ -7370,6 +7392,7 @@ PepsiCo,past,1993,lt_debt,7442600000.0,text,bs:Long-term Debt,0000077476-95-0000
 PepsiCo,past,1993,net_income,1587900000.0,text,is:Net Income,0000077476-95-000017,1995-03-28
 PepsiCo,past,1993,operating_income,2906500000.0,text,is:Operating Profit,0000077476-95-000017,1995-03-28
 PepsiCo,past,1993,ppe_gross,14250000000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000077476-95-000017,1995-03-28
+PepsiCo,past,1993,pretax_income,2422500000.0,text,is:Income Before Income Taxes and Cumulative Effect of Accounti,0000077476-95-000017,1995-03-28
 PepsiCo,past,1993,retained_earnings,6541900000.0,text,bs:Retained earnings,0000077476-95-000017,1995-03-28
 PepsiCo,past,1993,revenue,25020700000.0,text,is:Net Sales,0000077476-95-000017,1995-03-28
 PepsiCo,past,1993,total_assets,23705800000.0,text,bs:Total Assets,0000077476-95-000017,1995-03-28
@@ -7385,26 +7408,31 @@ PepsiCo,past,1994,net_income,1752000000.0,text,is:Net Income,0000077476-95-00001
 PepsiCo,past,1994,operating_income,3201200000.0,text,is:Operating Profit,0000077476-95-000017,1995-03-28
 PepsiCo,past,1994,operating_lease_liab,2030631990.6615417,text-lease,PV of footnote schedule at 7.3%; not validated,0000077476-95-000017,1995-03-28
 PepsiCo,past,1994,ppe_gross,16130100000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000077476-95-000017,1995-03-28
+PepsiCo,past,1994,pretax_income,2664400000.0,text,is:Income Before Income Taxes and Cumulative Effect of Accounti,0000077476-95-000017,1995-03-28
 PepsiCo,past,1994,retained_earnings,7739100000.0,text,bs:Retained earnings,0000077476-95-000017,1995-03-28
 PepsiCo,past,1994,revenue,28472400000.0,text,is:Net Sales,0000077476-95-000017,1995-03-28
 PepsiCo,past,1994,total_assets,24792000000.0,text,bs:Total Assets,0000077476-95-000017,1995-03-28
 PepsiCo,past,1994,total_liabilities,17935900000.0,derived,total_assets - equity,,
 Procter & Gamble,past,1993,capex,1911000000.0,text,cf:Capital expenditures,0000080424-95-000027,1995-09-13
 Procter & Gamble,past,1993,dna,1140000000.0,text,cf:Depreciation and amortization,0000080424-95-000027,1995-09-13
+Procter & Gamble,past,1993,equity,7441000000.0,text,bs:unlabeled subtotal under the equity heading,0000080424-94-000021,1994-09-14
 Procter & Gamble,past,1993,interest_expense,552000000.0,text,is:Interest expense,0000080424-95-000027,1995-09-13
 Procter & Gamble,past,1993,lt_debt,5174000000.0,text,bs:LONG-TERM DEBT,0000080424-94-000021,1994-09-14
 Procter & Gamble,past,1993,net_income,-656000000.0,text,is:NET EARNINGS/(LOSS),0000080424-95-000027,1995-09-13
 Procter & Gamble,past,1993,ocf,3338000000.0,text,cf:TOTAL OPERATING ACTIVITIES,0000080424-95-000027,1995-09-13
 Procter & Gamble,past,1993,operating_income,456000000.0,text,is:OPERATING INCOME,0000080424-95-000027,1995-09-13
 Procter & Gamble,past,1993,ppe_gross,14877000000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000080424-94-000021,1994-09-14
+Procter & Gamble,past,1993,pretax_income,349000000.0,text,is:EARNINGS BEFORE INCOME TAXES & PRIOR YEARS' EFFECT OF ACCOUN,0000080424-95-000027,1995-09-13
 Procter & Gamble,past,1993,retained_earnings,6248000000.0,text,bs:Retained earnings,0000080424-94-000021,1994-09-14
 Procter & Gamble,past,1993,revenue,30433000000.0,text,is:NET SALES,0000080424-95-000027,1995-09-13
+Procter & Gamble,past,1993,total_assets,24935000000.0,text,bs:unlabeled total (= liabilities + equity),0000080424-94-000021,1994-09-14
+Procter & Gamble,past,1993,total_liabilities,17494000000.0,derived,total_assets - equity,,
 Procter & Gamble,past,1994,accum_depr,5872000000.0,ex27,DEPRECIATION,0000080424-94-000021,1994-09-14
 Procter & Gamble,past,1994,capex,1841000000.0,text,cf:Capital expenditures,0000080424-95-000027,1995-09-13
 Procter & Gamble,past,1994,current_assets,9988000000.0,ex27,CURRENT-ASSETS,0000080424-94-000021,1994-09-14
 Procter & Gamble,past,1994,current_liabilities,8040000000.0,ex27,CURRENT-LIABILITIES,0000080424-94-000021,1994-09-14
 Procter & Gamble,past,1994,dna,1134000000.0,text,cf:Depreciation and amortization,0000080424-95-000027,1995-09-13
-Procter & Gamble,past,1994,equity,6890000000.0,ex27,PREFERRED+COMMON+OTHER-SE,0000080424-94-000021,1994-09-14
+Procter & Gamble,past,1994,equity,8832000000.0,ex27,equity from balance sheet text (EX-27 sum 6.89e+09),0000080424-94-000021,1994-09-14
 Procter & Gamble,past,1994,interest_expense,482000000.0,ex27,INTEREST-EXPENSE,0000080424-94-000021,1994-09-14
 Procter & Gamble,past,1994,lt_debt,4980000000.0,ex27,BONDS,0000080424-94-000021,1994-09-14
 Procter & Gamble,past,1994,net_income,2211000000.0,ex27,NET-INCOME,0000080424-94-000021,1994-09-14
@@ -7415,7 +7443,7 @@ Procter & Gamble,past,1994,pretax_income,3346000000.0,ex27,INCOME-PRETAX,0000080
 Procter & Gamble,past,1994,retained_earnings,7496000000.0,text,bs:Retained earnings,0000080424-94-000021,1994-09-14
 Procter & Gamble,past,1994,revenue,30296000000.0,ex27,TOTAL-REVENUES,0000080424-94-000021,1994-09-14
 Procter & Gamble,past,1994,total_assets,25535000000.0,ex27,TOTAL-ASSETS,0000080424-94-000021,1994-09-14
-Procter & Gamble,past,1994,total_liabilities,18645000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000080424-94-000021,1994-09-14
+Procter & Gamble,past,1994,total_liabilities,16703000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - balance sheet equity,0000080424-94-000021,1994-09-14
 Sherwin-Williams,past,1991,capex,50956000.0,text,cf:Capital expenditures,0000950152-94-000268,1994-03-15
 Sherwin-Williams,past,1991,current_assets,887137000.0,text,bs:Total current assets,0000950152-94-000268,1994-03-15
 Sherwin-Williams,past,1991,current_liabilities,488422000.0,text,bs:Total current liabilities,0000950152-94-000268,1994-03-15
@@ -7499,7 +7527,7 @@ W.W. Grainger,past,1991,current_liabilities,280244000.0,text,bs:Total current li
 W.W. Grainger,past,1991,dna,35568000.0,text,cf:Depreciation and amortization (sum of parts),0000277135-94-000001,1994-03-28
 W.W. Grainger,past,1991,interest_expense,1817000.0,text,is:Interest expense,0000277135-94-000001,1994-03-28
 W.W. Grainger,past,1991,lt_debt,11327000.0,text,bs:LONG-TERM DEBT (less current maturities),0000277135-94-000001,1994-03-28
-W.W. Grainger,past,1991,net_income,127737000.0,text,is:Net earnings before cumulative effect of accounting changes,0000277135-94-000001,1994-03-28
+W.W. Grainger,past,1991,net_income,127737000.0,text,is:Net earnings,0000277135-94-000001,1994-03-28
 W.W. Grainger,past,1991,ocf,150577000.0,text,cf:Net cash provided by operating activities,0000277135-94-000001,1994-03-28
 W.W. Grainger,past,1991,operating_income,204243000.0,text,is:Operating earnings,0000277135-94-000001,1994-03-28
 W.W. Grainger,past,1991,pretax_income,209394000.0,text,is:Earnings before income taxes,0000277135-94-000001,1994-03-28
@@ -7509,7 +7537,7 @@ W.W. Grainger,past,1992,current_liabilities,315482000.0,text,bs:Total current li
 W.W. Grainger,past,1992,dna,49120000.0,text,cf:Depreciation and amortization (sum of parts),0000277135-94-000001,1994-03-28
 W.W. Grainger,past,1992,interest_expense,2266000.0,text,is:Interest expense,0000277135-94-000001,1994-03-28
 W.W. Grainger,past,1992,lt_debt,6936000.0,text,bs:LONG-TERM DEBT (less current maturities),0000277135-94-000001,1994-03-28
-W.W. Grainger,past,1992,net_income,137242000.0,text,is:Net earnings before cumulative effect of accounting changes,0000277135-94-000001,1994-03-28
+W.W. Grainger,past,1992,net_income,137242000.0,text,is:Net earnings,0000277135-94-000001,1994-03-28
 W.W. Grainger,past,1992,ocf,196368000.0,text,cf:Net cash provided by operating activities,0000277135-94-000001,1994-03-28
 W.W. Grainger,past,1992,operating_income,228431000.0,text,is:Operating earnings,0000277135-94-000001,1994-03-28
 W.W. Grainger,past,1992,ppe_gross,552989000.0,text,bs:row above accumulated depreciation,0000277135-94-000001,1994-03-28
@@ -7522,7 +7550,7 @@ W.W. Grainger,past,1993,current_liabilities,381357000.0,text,bs:Total current li
 W.W. Grainger,past,1993,dna,59164000.0,text,cf:Depreciation and amortization (sum of parts),0000277135-94-000001,1994-03-28
 W.W. Grainger,past,1993,interest_expense,1727000.0,text,is:Interest expense,0000277135-94-000001,1994-03-28
 W.W. Grainger,past,1993,lt_debt,6214000.0,text,bs:LONG-TERM DEBT (less current maturities),0000277135-94-000001,1994-03-28
-W.W. Grainger,past,1993,net_income,149267000.0,text,is:Net earnings before cumulative effect of accounting changes,0000277135-94-000001,1994-03-28
+W.W. Grainger,past,1993,net_income,148447000.0,text,is:Net earnings,0000277135-94-000001,1994-03-28
 W.W. Grainger,past,1993,ocf,162498000.0,text,cf:Net cash provided by operating activities,0000277135-94-000001,1994-03-28
 W.W. Grainger,past,1993,operating_income,252160000.0,text,is:Operating earnings,0000277135-94-000001,1994-03-28
 W.W. Grainger,past,1993,ppe_gross,626731000.0,text,bs:row above accumulated depreciation,0000277135-94-000001,1994-03-28
@@ -7549,7 +7577,7 @@ W.W. Grainger,past,1994,total_liabilities,501946000.0,ex27,TOTAL-LIABILITY-AND-E
 WorldCom,past,1992,capex,84650000.0,text,cf:Capital expenditures,0000950134-95-000582,1995-03-30
 WorldCom,past,1992,dna,66990000.0,text,cf:Depreciation + Amortization,0000950134-95-000582,1995-03-30
 WorldCom,past,1992,interest_expense,30311000.0,text,is:Interest expense,0000950134-95-000582,1995-03-30
-WorldCom,past,1992,net_income,8344000.0,text,is:Net income (loss) before extraordinary item,0000950134-95-000582,1995-03-30
+WorldCom,past,1992,net_income,2544000.0,text,is:Net income (loss),0000950134-95-000582,1995-03-30
 WorldCom,past,1992,ocf,102923000.0,text,cf:Net cash provided by operating activities,0000950134-95-000582,1995-03-30
 WorldCom,past,1992,operating_income,51983000.0,text,is:Operating income,0000950134-95-000582,1995-03-30
 WorldCom,past,1992,pretax_income,22513000.0,text,is:Income (loss) before income taxes and extraordinary item,0000950134-95-000582,1995-03-30
@@ -7561,7 +7589,7 @@ WorldCom,past,1993,dna,101859000.0,text,cf:Depreciation + Amortization,000095013
 WorldCom,past,1993,equity,1911800000.0,text,bs:Total shareholders' investment,0000950134-95-000582,1995-03-30
 WorldCom,past,1993,interest_expense,35557000.0,text,is:Interest expense,0000950134-95-000582,1995-03-30
 WorldCom,past,1993,lt_debt,721480000.0,text,bs:Long-term debt,0000950134-95-000582,1995-03-30
-WorldCom,past,1993,net_income,124321000.0,text,is:Net income (loss) before extraordinary item,0000950134-95-000582,1995-03-30
+WorldCom,past,1993,net_income,116372000.0,text,is:Net income (loss),0000950134-95-000582,1995-03-30
 WorldCom,past,1993,ocf,159008000.0,text,cf:Net cash provided by operating activities,0000950134-95-000582,1995-03-30
 WorldCom,past,1993,operating_income,238833000.0,text,is:Operating income,0000950134-95-000582,1995-03-30
 WorldCom,past,1993,ppe_gross,845103000.0,text,bs:row above accumulated depreciation,0000950134-95-000582,1995-03-30
