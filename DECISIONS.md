@@ -82,3 +82,9 @@ Needed for `TeamName_Capstone_Final_Package.pdf` and the per-member contribution
 ### L4. Presentation date [r16-pres-date]
 
 14 Dec (guide) or 17 Dec (Blackboard, Notion).
+
+## Framing
+
+### F1. Stakeholder [r16-stakeholder]
+
+The rubric needs a named user. Options: (a) a credit analyst at a fixed-income investor lending to AI infrastructure builders (rec; lenders carry the bust risk when capex outruns internal cash); (b) an equity analyst sizing exposure to the AI build-out; (c) a financial-stability analyst at a regulator watching the build-out's debt. Draft framing in `docs/framing.md` uses (a).
