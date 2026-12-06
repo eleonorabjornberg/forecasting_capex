@@ -1,5 +1,5 @@
 layer,era_auc_latest,era_auc_as_filed
 energy,0.8318,0.8318
 chips,0.7643,0.7643
-infrastructure,0.7500,0.7512
-applications (negative control),0.9697,0.9699
+infrastructure,0.7655,0.7631
+applications (negative control),0.9755,0.9755

@@ -363,3 +363,34 @@ No model clears the threshold (0.70 and 0.05 above the baseline), so the selecte
 H1 (the AI layers look like their past booms) is rejected for all three layers at these sample sizes. H2 (asset life is the main difference) holds only for energy, where the AI firms' median implied asset life is 10 years against 27; for chips and data centers the AI firms earn higher returns on capital, and dropping ROIC moves the era AUC most. The applications control separates almost perfectly, as it should. The era and the data source change together (filed 10-Ks against XBRL), so part of each difference can be the source; `reports/h1_h2.md` lists this with the other limits.
 
 **Verification.** 97 tests pass, including that no fold trains on its held-out boom, that preparation is fitted on the training rows only, and that the C choice never sees the held-out boom.
+
+## Round 19: scorer, failure analysis and a capex fix (2026-12-06)
+
+**Prompt (summary).** "keep building, start the ML": the rubric items after the experiments, the repeatable workflow (5) and the failure analysis (6).
+
+**What Claude built.**
+- `capex/score.py`: `python -m capex.score --ticker X` or `--cik N`, with `--layer` for the boom stage. It runs the firm's XBRL facts through the panel's own extraction, cleaning and feature code. The cleaning steps moved out of `build()` into `build.clean()` so the build and the scorer share one copy. Offline, the scorer reproduces all 1,790 feature values of the 36 AI-era panel firms; a live run on Broadcom, outside the panel, takes 2 requests.
+- `capex/failure.py` and `docs/failure_analysis.md`: the error slice by bust firm and stage, features whose sign flips between booms, the era break, D&A definitions, and the boom start moved by a year. `xbrl.annual_series` gained an `as_filed` option for the era-break test; the panel still uses the latest filing.
+
+**What failed: a capex parsing error.** The error slice listed Global Crossing as a missed bust with capex of exactly 0 in FY1997 and FY1998. Its FY1998 10-K reports "Cash paid for construction in progress and capacity available for sale" of $414.0m and $428.7m; with no label for that line, the parser took the "--" in the FY1999 10-K's comparative column. The label is now in the parser. Offline rebuild: 0 network requests; only Global Crossing's two capex values and the features built on them changed (3 panel rows, 2 history rows, 2 provenance rows); `bust_events.csv` is identical; telecom's boom start stays 1995 (median firm), its boom ratio moves from 3.07 to 3.17, and the permutation p-values move within their known noise. The data quality report now counts 20 capex / D&A values outside [0, 10] instead of 18.
+
+**Results before and after the fix.** The experiments were rerun with the plan unchanged.
+
+| | Before | After |
+|---|---|---|
+| B0 pooled AUC (90% CI) | 0.682 (0.556-0.800) | 0.722 (0.612-0.818) |
+| B0 within telecom | 0.563 | 0.617 |
+| M1 pooled AUC | 0.700 | 0.649 |
+| M1 minus baseline | +0.018 | -0.074 |
+| M4 pooled AUC | 0.654 | 0.671 |
+| Data centers era AUC (p) | 0.750 (0.010) | 0.765 (0.005) |
+| Applications era AUC | 0.970 | 0.975 |
+| Selected system | B0 | B0 |
+
+No model is accepted before or after. Two firm-years moving the AUC by 0.04 to 0.05 shows how little 50 positives can settle. In data centers, the funding gap (-1.26) now edges out ROIC (1.24) as the largest standardized difference. The applications control's difference in capex / D&A shrinks from -0.91 to -0.34 because Global Crossing's FY1997 ratio (10,993, a firm with almost no D&A before its cable opened) widens the past spread: standardized differences are not robust to one extreme value. The era AUCs, which clip at the 1st and 99th percentiles, barely move.
+
+**Failure analysis, main findings.** Three of 15 bust firms are missed (Zilog, WorldCom, PSINet). Two of the three firms with the highest-ranked survivor years, Calpine and Metromedia Fiber, did file, but outside the 3-year horizon. Debt growth, working capital and the capex-revenue growth gap point in opposite directions in telecom and merchant power, which explains why the credit models fall below 0.5. Taking the first filing instead of the latest changes 4 of 178 AI-era D&A values and the H1 era AUCs by at most 0.002. Moving the boom start a year keeps the scorer's ranking for chips, data centers and applications (Spearman 0.87 to 0.97) but not for energy (0.44 to 0.56).
+
+**Checked by Claude against the sources.** Global Crossing's cash flow statement in the FY1998 10-K (accession 0000950130-99-001869) shows the two capex values and D&A of $541k and $39k. Metromedia Fiber's FY1998 label of 0 is right: the 10-K was filed on 17 March 1999 and the petition on 20 May 2002. Two numbers in Claude's first draft of `docs/failure_analysis.md` were wrong and were corrected before commit: Global Crossing's rank (2nd percentile, not 6th) and the time from Zilog's FY1999 10-K to its petition (1.9 years, not 2.7).
+
+**Verification.** 104 tests pass.

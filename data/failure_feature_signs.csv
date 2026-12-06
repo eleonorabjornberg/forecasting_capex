@@ -1,10 +1,10 @@
 feature,telecom_fiber,merchant_power,semi_fab,flips
-capex_to_revenue,0.6701,0.7156,,False
-capex_to_dna,0.5629,0.7394,,False
-capex_growth_minus_revenue_growth,0.5725,0.4628,,True
+capex_to_revenue,0.6909,0.7156,,False
+capex_to_dna,0.6169,0.7394,,False
+capex_growth_minus_revenue_growth,0.5540,0.4628,,True
 asset_turnover,0.3730,0.3963,,False
 implied_asset_life,0.3492,0.4600,,False
-funding_gap,0.6312,0.5761,,False
+funding_gap,0.6216,0.5761,,False
 debt_growth,0.5632,0.3683,,True
 roic,0.3849,0.3946,,False
 wc_to_ta,0.5206,0.2644,,True

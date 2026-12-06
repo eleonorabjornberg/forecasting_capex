@@ -1,7 +1,7 @@
 model,description,pooled_auc,auc_ci90,minus_baseline,minus_baseline_ci90,auc_telecom_fiber,auc_merchant_power,auc_semi_fab,c_by_fold,neg_control_apps_median,neg_control_l13_median,neg_control_holds,accepted,selected
-B0,"capex / D&A, higher is riskier, no fitting",0.6824,0.556-0.800,0.0000,+0.000 to +0.000,0.5629,0.7394,pos. percentile 0.02-0.16,,0.4610,1.6770,True,False,True
-M1,"logistic, build features",0.7001,0.608-0.789,0.0176,-0.089 to +0.137,0.5652,0.7030,pos. percentile 0.10-0.94,"telecom:0.01, merchant:0.01, semi:0.01",0.2511,0.3968,True,False,False
-M2,"logistic, build + credit",0.4728,0.385-0.571,-0.2097,-0.375 to -0.023,0.4712,0.7152,pos. percentile 0.35-0.95,"telecom:10.0, merchant:0.01, semi:0.01",0.2577,0.3320,True,False,False
-M3,"logistic, build + credit + stage",0.4736,0.390-0.567,-0.2089,-0.366 to -0.037,0.4700,0.7131,pos. percentile 0.23-0.93,"telecom:10.0, merchant:0.01, semi:0.1",0.2540,0.3307,True,False,False
-M4,"gradient-boosted trees, build + credit + stage",0.6542,0.578-0.729,-0.0282,-0.160 to +0.111,0.5984,0.6525,pos. percentile 0.16-0.96,,0.0821,0.0205,False,False,False
-M5,M3 without implied asset life,0.4953,0.408-0.593,-0.1871,-0.358 to +0.002,0.4877,0.6606,pos. percentile 0.38-0.95,"telecom:10.0, merchant:0.01, semi:0.01",0.2446,0.3279,True,False,False
+B0,"capex / D&A, higher is riskier, no fitting",0.7222,0.612-0.818,0.0000,+0.000 to +0.000,0.6169,0.7394,pos. percentile 0.02-0.16,,0.4610,1.6770,True,False,True
+M1,"logistic, build features",0.6485,0.537-0.755,-0.0737,-0.179 to +0.030,0.5705,0.6808,pos. percentile 0.06-0.52,"telecom:0.01, merchant:1.0, semi:0.1",0.2506,0.3856,True,False,False
+M2,"logistic, build + credit",0.4523,0.355-0.559,-0.2699,-0.425 to -0.094,0.4512,0.7394,pos. percentile 0.03-0.80,"telecom:10.0, merchant:0.01, semi:0.01",0.2564,0.3378,True,False,False
+M3,"logistic, build + credit + stage",0.4439,0.351-0.547,-0.2783,-0.423 to -0.116,0.4506,0.7394,pos. percentile 0.03-0.72,"telecom:10.0, merchant:0.01, semi:0.1",0.2542,0.3361,True,False,False
+M4,"gradient-boosted trees, build + credit + stage",0.6713,0.600-0.744,-0.0509,-0.156 to +0.067,0.5996,0.6919,pos. percentile 0.15-0.82,,0.0586,0.0200,False,False,False
+M5,M3 without implied asset life,0.4565,0.362-0.564,-0.2657,-0.418 to -0.095,0.4636,0.6869,pos. percentile 0.05-0.84,"telecom:10.0, merchant:0.01, semi:0.01",0.2429,0.3329,True,False,False

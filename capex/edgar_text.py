@@ -246,7 +246,8 @@ LABELS = {
                   r"purchases? of land, buildings", r"purchases? of properly,? plant",  # Genuine Parts FY2002 typo
                   r"expenditures for (property|plant|fixed)", r"acquisitions? of property", r"purchases? of (plant|equipment|fixed)",
                   r"investments? in property", r"capital additions", r"(utility )?construction expenditures",
-                  r"payments? for (property|plant|capital)", r"property,? plant and equipment (additions|expenditures|purchases)"],
+                  r"payments? for (property|plant|capital)", r"property,? plant and equipment (additions|expenditures|purchases)",
+                  r"cash paid for construction in progress"],  # Global Crossing FY1998
         "dna": [r"depreciation,? (depletion )?(and|&) amortization", r"depreciation and amortization", r"depreciation"],
         "_amort": [r"amortization(\W*$|(\s+and\s+impairment)?\s+of\s+(goodwill|(other\s+)?intangible|acquisition|acquired|purchased|cost in excess))"],
         "_ni": [r"(consolidated )?net (income|loss|earnings|\(loss\))"],  # Allegheny: "Consolidated net income"

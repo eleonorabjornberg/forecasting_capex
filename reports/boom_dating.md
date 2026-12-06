@@ -30,7 +30,7 @@ drives.
 | past  | control_past    | 1991-2002    |    1993 | 1994    | 1993-1993     |    0.981  |    0.128  |          1.44  |        1.61  |                1993 | 1995              | 1993-1996                 |          0.925  |                0.0285 |        |
 | past  | merchant_power  | 1993-2002    |    1999 | ongoing | 1999-2000     |    0.024  |    0.0215 |          1.63  |        3.36  |                1999 | ongoing           | 1998-1999                 |          0.0495 |                0.0215 |        |
 | past  | semi_fab        | 1991-2002    |    1993 | 1997    | 1993-1993     |    0.011  |    0.01   |          1.13  |        2.2   |                1994 | 1997              | 1993-1994                 |          0.009  |                0.017  |        |
-| past  | telecom_fiber   | 1992-2002    |    1997 | 2000    | 1996-1997     |    0.0085 |    0.018  |          1.24  |        3.07  |                1995 | 2000              | 1994-1996                 |          0.006  |                0.0105 |        |
+| past  | telecom_fiber   | 1992-2002    |    1997 | 2000    | 1996-1997     |    0.014  |    0.018  |          1.24  |        3.17  |                1995 | 2000              | 1994-1996                 |          0.0055 |                0.0105 |        |
 
 ## Start year used for years_since_boom_start
 
@@ -58,8 +58,8 @@ The estimate on the median firm's capex / D&A is used (decision 2026-12-05): unl
 |          1994 |            nan    |     nan    |          nan    |      nan    |       nan    |           1.46 |             1.57 |       2.32 |            1.65 |
 |          1995 |            nan    |     nan    |          nan    |      nan    |       nan    |           1.44 |             1.39 |       2.71 |            1.14 |
 |          1996 |            nan    |     nan    |          nan    |      nan    |       nan    |           1.45 |             1.77 |       2.1  |            1.78 |
-|          1997 |            nan    |     nan    |          nan    |      nan    |       nan    |           1.43 |             1.33 |       1.88 |            3.1  |
-|          1998 |            nan    |     nan    |          nan    |      nan    |       nan    |           1.29 |             1.8  |       1.24 |            3.26 |
+|          1997 |            nan    |     nan    |          nan    |      nan    |       nan    |           1.43 |             1.33 |       1.88 |            3.4  |
+|          1998 |            nan    |     nan    |          nan    |      nan    |       nan    |           1.29 |             1.8  |       1.24 |            3.39 |
 |          1999 |            nan    |     nan    |          nan    |      nan    |       nan    |           1.21 |             2.5  |       1    |            3.09 |
 |          2000 |            nan    |     nan    |          nan    |      nan    |       nan    |           1.21 |             3.49 |       1.37 |            2.84 |
 |          2001 |            nan    |     nan    |          nan    |      nan    |       nan    |           1.13 |             4.64 |       1.04 |            1.53 |
@@ -92,8 +92,8 @@ The estimate on the median firm's capex / D&A is used (decision 2026-12-05): unl
 |          1994 |               nan |        nan |             nan |         nan |          nan |             12 |                5 |         10 |               6 |
 |          1995 |               nan |        nan |             nan |         nan |          nan |             12 |                6 |         10 |               9 |
 |          1996 |               nan |        nan |             nan |         nan |          nan |             12 |                7 |         13 |              12 |
-|          1997 |               nan |        nan |             nan |         nan |          nan |             12 |                7 |         15 |              13 |
-|          1998 |               nan |        nan |             nan |         nan |          nan |             12 |                8 |         15 |              13 |
+|          1997 |               nan |        nan |             nan |         nan |          nan |             12 |                7 |         15 |              14 |
+|          1998 |               nan |        nan |             nan |         nan |          nan |             12 |                8 |         15 |              14 |
 |          1999 |               nan |        nan |             nan |         nan |          nan |             12 |               10 |         16 |              14 |
 |          2000 |               nan |        nan |             nan |         nan |          nan |             12 |                9 |         17 |              12 |
 |          2001 |               nan |        nan |             nan |         nan |          nan |             12 |                9 |         17 |               9 |

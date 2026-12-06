@@ -112,8 +112,8 @@ fiscal_year,capex,dna,firms,agg_ratio,median_ratio,era,group
 1994,901,547.2,6,1.647,1.769,past,telecom_fiber
 1995,761.5,670.6,9,1.136,2.137,past,telecom_fiber
 1996,1371,770.1,12,1.78,3.736,past,telecom_fiber
-1997,4348,1404,13,3.097,4.546,past,telecom_fiber
-1998,1.001e+04,3073,13,3.256,4.605,past,telecom_fiber
+1997,4777,1404,14,3.403,4.888,past,telecom_fiber
+1998,1.042e+04,3074,14,3.39,4.788,past,telecom_fiber
 1999,2.008e+04,6489,14,3.094,3.963,past,telecom_fiber
 2000,3.7e+04,1.305e+04,12,2.835,2.283,past,telecom_fiber
 2001,2.557e+04,1.676e+04,9,1.526,1.341,past,telecom_fiber

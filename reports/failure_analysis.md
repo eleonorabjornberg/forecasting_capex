@@ -9,20 +9,20 @@ Each bust firm's held-out firm-years, ranked within their own boom (1.0 is the h
 | group          | firm                    |   firm_years |   first_year |   best_pct |   median_pct | missed   |
 |:---------------|:------------------------|-------------:|-------------:|-----------:|-------------:|:---------|
 | semi_fab       | Zilog                   |            4 |         1997 |       0.16 |         0.09 | True     |
-| telecom_fiber  | WorldCom                |            3 |         1999 |       0.34 |         0.33 | True     |
-| telecom_fiber  | Global Crossing         |            4 |         1997 |       0.49 |         0.06 | True     |
-| telecom_fiber  | PSINet                  |            3 |         1998 |       0.52 |         0.40 | False    |
-| telecom_fiber  | McLeodUSA               |            3 |         1998 |       0.53 |         0.51 | False    |
-| telecom_fiber  | Winstar                 |            2 |         1998 |       0.69 |         0.64 | False    |
-| telecom_fiber  | ICG Communications      |            3 |         1997 |       0.72 |         0.59 | False    |
-| telecom_fiber  | XO / Nextlink           |            3 |         1999 |       0.76 |         0.42 | False    |
-| telecom_fiber  | Exodus                  |            5 |         1996 |       0.84 |         0.77 | False    |
+| telecom_fiber  | WorldCom                |            3 |         1999 |       0.31 |         0.30 | True     |
+| telecom_fiber  | PSINet                  |            3 |         1998 |       0.49 |         0.37 | True     |
+| telecom_fiber  | McLeodUSA               |            3 |         1998 |       0.51 |         0.48 | False    |
+| telecom_fiber  | Winstar                 |            2 |         1998 |       0.66 |         0.62 | False    |
+| telecom_fiber  | ICG Communications      |            3 |         1997 |       0.70 |         0.57 | False    |
+| telecom_fiber  | XO / Nextlink           |            3 |         1999 |       0.73 |         0.40 | False    |
+| telecom_fiber  | Exodus                  |            5 |         1996 |       0.82 |         0.75 | False    |
 | merchant_power | Mirant                  |            5 |         1998 |       0.84 |         0.62 | False    |
-| telecom_fiber  | Metromedia Fiber        |            1 |         1999 |       0.88 |         0.88 | False    |
+| telecom_fiber  | Metromedia Fiber        |            1 |         1999 |       0.86 |         0.86 | False    |
 | merchant_power | NRG                     |            3 |         2000 |       0.91 |         0.89 | False    |
 | merchant_power | Calpine                 |            1 |         2002 |       0.92 |         0.92 | False    |
-| telecom_fiber  | Williams Communications |            5 |         1997 |       0.96 |         0.65 | False    |
-| telecom_fiber  | Teligent                |            5 |         1996 |       0.98 |         0.63 | False    |
+| telecom_fiber  | Williams Communications |            5 |         1997 |       0.94 |         0.63 | False    |
+| telecom_fiber  | Teligent                |            5 |         1996 |       0.95 |         0.60 | False    |
+| telecom_fiber  | Global Crossing         |            4 |         1997 |       1.00 |         0.73 | False    |
 
 3 of 15 bust firms are missed.
 
@@ -30,22 +30,22 @@ Survivors the baseline ranks highest, by boom:
 
 | group          | firm             |   fiscal_year |   years_since_boom_start |   score |   pct_in_boom |
 |:---------------|:-----------------|--------------:|-------------------------:|--------:|--------------:|
-| telecom_fiber  | Metromedia Fiber |          1998 |                        3 |   74.97 |          1.00 |
 | merchant_power | Calpine          |          2000 |                        1 |   20.96 |          1.00 |
 | semi_fab       | RF Micro Devices |          1997 |                        3 |   21.41 |          1.00 |
 | semi_fab       | RF Micro Devices |          1996 |                        2 |    9.55 |          0.99 |
-| telecom_fiber  | Metromedia Fiber |          1995 |                        0 |   22.96 |          0.99 |
 | merchant_power | Calpine          |          2001 |                        2 |   16.69 |          0.98 |
 | semi_fab       | RF Micro Devices |          1999 |                        5 |    7.10 |          0.98 |
+| telecom_fiber  | Metromedia Fiber |          1998 |                        3 |   74.97 |          0.98 |
 | merchant_power | Calpine          |          1999 |                        0 |   10.66 |          0.97 |
-| telecom_fiber  | Qwest            |          1997 |                        2 |   17.07 |          0.95 |
+| telecom_fiber  | Metromedia Fiber |          1995 |                        0 |   22.96 |          0.96 |
+| telecom_fiber  | Qwest            |          1997 |                        2 |   17.07 |          0.93 |
 
 Pooled AUC by boom stage:
 
 | stage_bin   |   firm_years |   positives |   auc |
 |:------------|-------------:|------------:|------:|
 | 0 or before |       47.000 |       2.000 | 0.667 |
-| 1 to 3      |      108.000 |      23.000 | 0.621 |
+| 1 to 3      |      108.000 |      23.000 | 0.707 |
 | 4 on        |      116.000 |      25.000 | 0.768 |
 
 ## 2. Features that change sign between booms
@@ -54,12 +54,12 @@ AUC of each feature alone within each boom (above 0.5: higher values go with mor
 
 | feature                           |   telecom_fiber |   merchant_power |   semi_fab | flips   |
 |:----------------------------------|----------------:|-----------------:|-----------:|:--------|
-| capex_to_revenue                  |           0.670 |            0.716 |        nan | False   |
-| capex_to_dna                      |           0.563 |            0.739 |        nan | False   |
-| capex_growth_minus_revenue_growth |           0.573 |            0.463 |        nan | True    |
+| capex_to_revenue                  |           0.691 |            0.716 |        nan | False   |
+| capex_to_dna                      |           0.617 |            0.739 |        nan | False   |
+| capex_growth_minus_revenue_growth |           0.554 |            0.463 |        nan | True    |
 | asset_turnover                    |           0.373 |            0.396 |        nan | False   |
 | implied_asset_life                |           0.349 |            0.460 |        nan | False   |
-| funding_gap                       |           0.631 |            0.576 |        nan | False   |
+| funding_gap                       |           0.622 |            0.576 |        nan | False   |
 | debt_growth                       |           0.563 |            0.368 |        nan | True    |
 | roic                              |           0.385 |            0.395 |        nan | False   |
 | wc_to_ta                          |           0.521 |            0.264 |        nan | True    |
@@ -102,8 +102,8 @@ H1 era AUC (no permutation test) with the AI side as first filed:
 |:--------------------------------|-----------------:|-------------------:|
 | energy                          |            0.832 |              0.832 |
 | chips                           |            0.764 |              0.764 |
-| infrastructure                  |            0.750 |              0.751 |
-| applications (negative control) |            0.970 |              0.970 |
+| infrastructure                  |            0.765 |              0.763 |
+| applications (negative control) |            0.975 |              0.975 |
 
 ## 4. What D&A measures
 
@@ -125,12 +125,12 @@ The scorer places a firm among past builders at the same stage. With each AI lay
 
 | group           |   start |   shift |   firm_years |   spearman |   mean_abs_change |   max_abs_change |
 |:----------------|--------:|--------:|-------------:|-----------:|------------------:|-----------------:|
-| ai_applications |    2022 |      -1 |           45 |      0.851 |             0.043 |            0.225 |
-| ai_applications |    2022 |       1 |           45 |      0.878 |             0.029 |            0.143 |
+| ai_applications |    2022 |      -1 |           45 |      0.902 |             0.043 |            0.252 |
+| ai_applications |    2022 |       1 |           45 |      0.935 |             0.027 |            0.143 |
 | ai_chips        |    2017 |      -1 |           20 |      0.972 |             0.106 |            0.458 |
-| ai_chips        |    2017 |       1 |           20 |      0.929 |             0.106 |            0.414 |
-| ai_datacenter   |    2023 |      -1 |           38 |      0.867 |             0.078 |            0.153 |
-| ai_datacenter   |    2023 |       1 |           38 |      0.949 |             0.079 |            0.156 |
-| ai_energy       |    2022 |      -1 |           15 |      0.483 |             0.062 |            0.175 |
-| ai_energy       |    2022 |       1 |           15 |      0.659 |             0.034 |            0.106 |
+| ai_chips        |    2017 |       1 |           20 |      0.921 |             0.112 |            0.414 |
+| ai_datacenter   |    2023 |      -1 |           38 |      0.872 |             0.084 |            0.178 |
+| ai_datacenter   |    2023 |       1 |           38 |      0.946 |             0.085 |            0.156 |
+| ai_energy       |    2022 |      -1 |           15 |      0.440 |             0.073 |            0.202 |
+| ai_energy       |    2022 |       1 |           15 |      0.555 |             0.036 |            0.134 |
 

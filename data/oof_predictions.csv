@@ -12,8 +12,8 @@ Exodus,telecom_fiber,1997,2,1,B0,6.55847,
 Exodus,telecom_fiber,1998,3,1,B0,3.42879,
 Exodus,telecom_fiber,1999,4,1,B0,5.5712,
 Exodus,telecom_fiber,2000,5,1,B0,7.26344,
-Global Crossing,telecom_fiber,1997,2,1,B0,0,
-Global Crossing,telecom_fiber,1998,3,1,B0,0,
+Global Crossing,telecom_fiber,1997,2,1,B0,10993.4,
+Global Crossing,telecom_fiber,1998,3,1,B0,765.242,
 Global Crossing,telecom_fiber,1999,4,1,B0,0.769589,
 Global Crossing,telecom_fiber,2000,5,1,B0,3.10572,
 ICG Communications,telecom_fiber,1995,0,0,B0,2.99717,
@@ -187,11 +187,11 @@ Cypress Semiconductor,semi_fab,1999,5,0,B0,1.06234,
 Cypress Semiconductor,semi_fab,2000,6,0,B0,2.24772,
 Cypress Semiconductor,semi_fab,2001,7,0,B0,0.710003,
 Cypress Semiconductor,semi_fab,2002,8,0,B0,0.752217,
-Fairchild Semiconductor,semi_fab,1995,1,0,B0,1.51523,
-Fairchild Semiconductor,semi_fab,1996,2,0,B0,1.51523,
+Fairchild Semiconductor,semi_fab,1995,1,0,B0,1.54323,
+Fairchild Semiconductor,semi_fab,1996,2,0,B0,1.54323,
 Fairchild Semiconductor,semi_fab,1997,3,0,B0,0.921986,
 Fairchild Semiconductor,semi_fab,1998,4,0,B0,0.445516,
-Fairchild Semiconductor,semi_fab,1999,5,0,B0,1.51523,
+Fairchild Semiconductor,semi_fab,1999,5,0,B0,1.54323,
 Fairchild Semiconductor,semi_fab,2000,6,0,B0,2.04539,
 Fairchild Semiconductor,semi_fab,2001,7,0,B0,0.672374,
 Fairchild Semiconductor,semi_fab,2002,8,0,B0,0.771513,
@@ -235,12 +235,12 @@ National Semiconductor,semi_fab,1999,5,0,B0,0.644049,
 National Semiconductor,semi_fab,2000,6,0,B0,0.935471,
 National Semiconductor,semi_fab,2001,7,0,B0,0.598958,
 National Semiconductor,semi_fab,2002,8,0,B0,0.749672,
-ON Semiconductor,semi_fab,1998,4,0,B0,1.51523,
+ON Semiconductor,semi_fab,1998,4,0,B0,1.54323,
 ON Semiconductor,semi_fab,1999,5,0,B0,1.03393,
 ON Semiconductor,semi_fab,2000,6,0,B0,1.2511,
 ON Semiconductor,semi_fab,2001,7,0,B0,0.711098,
 ON Semiconductor,semi_fab,2002,8,0,B0,0.198651,
-RF Micro Devices,semi_fab,1995,1,0,B0,1.51523,
+RF Micro Devices,semi_fab,1995,1,0,B0,1.54323,
 RF Micro Devices,semi_fab,1996,2,0,B0,9.54781,
 RF Micro Devices,semi_fab,1997,3,0,B0,21.4118,
 RF Micro Devices,semi_fab,1998,4,0,B0,5.22845,
@@ -264,7 +264,7 @@ Vitesse,semi_fab,1999,5,0,B0,1.83365,
 Vitesse,semi_fab,2000,6,0,B0,1.26031,
 Vitesse,semi_fab,2001,7,0,B0,1.11414,
 Vitesse,semi_fab,2002,8,0,B0,1.09683,
-Zilog,semi_fab,1995,1,0,B0,1.51523,
+Zilog,semi_fab,1995,1,0,B0,1.54323,
 Zilog,semi_fab,1996,2,0,B0,2.42295,
 Zilog,semi_fab,1997,3,1,B0,0.602933,
 Zilog,semi_fab,1998,4,1,B0,0.344963,
@@ -283,9 +283,9 @@ Exodus,telecom_fiber,1997,2,1,M1,0.867355,0.01
 Exodus,telecom_fiber,1998,3,1,M1,0.749509,0.01
 Exodus,telecom_fiber,1999,4,1,M1,0.584206,0.01
 Exodus,telecom_fiber,2000,5,1,M1,0.676272,0.01
-Global Crossing,telecom_fiber,1997,2,1,M1,0.541151,0.01
-Global Crossing,telecom_fiber,1998,3,1,M1,0.591443,0.01
-Global Crossing,telecom_fiber,1999,4,1,M1,0.24957,0.01
+Global Crossing,telecom_fiber,1997,2,1,M1,0.523926,0.01
+Global Crossing,telecom_fiber,1998,3,1,M1,0.685901,0.01
+Global Crossing,telecom_fiber,1999,4,1,M1,0.338331,0.01
 Global Crossing,telecom_fiber,2000,5,1,M1,0.486665,0.01
 ICG Communications,telecom_fiber,1995,0,0,M1,0.930151,0.01
 ICG Communications,telecom_fiber,1996,1,0,M1,0.847152,0.01
@@ -353,194 +353,194 @@ XO / Nextlink,telecom_fiber,1998,3,0,M1,0.681596,0.01
 XO / Nextlink,telecom_fiber,1999,4,1,M1,0.696722,0.01
 XO / Nextlink,telecom_fiber,2000,5,1,M1,0.607649,0.01
 XO / Nextlink,telecom_fiber,2001,6,1,M1,0.730114,0.01
-AES,merchant_power,1995,-4,0,M1,0.558834,0.01
-AES,merchant_power,1996,-3,0,M1,0.469376,0.01
-AES,merchant_power,1997,-2,0,M1,0.419696,0.01
-AES,merchant_power,1998,-1,0,M1,0.35163,0.01
-AES,merchant_power,1999,0,0,M1,0.417058,0.01
-AES,merchant_power,2000,1,0,M1,0.414156,0.01
-AES,merchant_power,2001,2,0,M1,0.396131,0.01
-AES,merchant_power,2002,3,0,M1,0.402911,0.01
-Allegheny Energy,merchant_power,1995,-4,0,M1,0.296881,0.01
-Allegheny Energy,merchant_power,1996,-3,0,M1,0.294911,0.01
-Allegheny Energy,merchant_power,1997,-2,0,M1,0.299094,0.01
-Allegheny Energy,merchant_power,1998,-1,0,M1,0.263938,0.01
-Allegheny Energy,merchant_power,1999,0,0,M1,0.269702,0.01
-Aquila,merchant_power,1995,-4,0,M1,0.307399,0.01
-Aquila,merchant_power,1996,-3,0,M1,0.217138,0.01
-Aquila,merchant_power,1997,-2,0,M1,0.138586,0.01
-Aquila,merchant_power,1998,-1,0,M1,0.114608,0.01
-Aquila,merchant_power,1999,0,0,M1,0.0883139,0.01
-Aquila,merchant_power,2000,1,0,M1,0.0969753,0.01
-Aquila,merchant_power,2001,2,0,M1,0.340847,0.01
-Aquila,merchant_power,2002,3,0,M1,0.570749,0.01
-Calpine,merchant_power,1995,-4,0,M1,0.345931,0.01
-Calpine,merchant_power,1996,-3,0,M1,0.342429,0.01
-Calpine,merchant_power,1997,-2,0,M1,0.463541,0.01
-Calpine,merchant_power,1998,-1,0,M1,0.352501,0.01
-Calpine,merchant_power,1999,0,0,M1,0.606049,0.01
-Calpine,merchant_power,2000,1,0,M1,0.615604,0.01
-Calpine,merchant_power,2001,2,0,M1,0.516453,0.01
-Calpine,merchant_power,2002,3,1,M1,0.440771,0.01
-Dynegy,merchant_power,1995,-4,0,M1,0.193452,0.01
-Dynegy,merchant_power,1996,-3,0,M1,0.187095,0.01
-Dynegy,merchant_power,1997,-2,0,M1,0.192698,0.01
-Dynegy,merchant_power,1998,-1,0,M1,0.148082,0.01
-Dynegy,merchant_power,1999,0,0,M1,0.164536,0.01
-Dynegy,merchant_power,2000,1,0,M1,0.230683,0.01
-Dynegy,merchant_power,2001,2,0,M1,0.215348,0.01
-Dynegy,merchant_power,2002,3,0,M1,0.519783,0.01
-El Paso,merchant_power,1996,-3,0,M1,0.428436,0.01
-El Paso,merchant_power,1997,-2,0,M1,0.261206,0.01
-El Paso,merchant_power,1998,-1,0,M1,0.296653,0.01
-El Paso,merchant_power,1999,0,0,M1,0.384959,0.01
-El Paso,merchant_power,2000,1,0,M1,0.306958,0.01
-El Paso,merchant_power,2001,2,0,M1,0.234915,0.01
-El Paso,merchant_power,2002,3,0,M1,0.435052,0.01
-Mirant,merchant_power,1998,-1,1,M1,0.529377,0.01
-Mirant,merchant_power,1999,0,1,M1,0.457332,0.01
-Mirant,merchant_power,2000,1,1,M1,0.340852,0.01
-Mirant,merchant_power,2001,2,1,M1,0.297091,0.01
-Mirant,merchant_power,2002,3,1,M1,0.433603,0.01
-NRG,merchant_power,1995,-4,0,M1,0.54115,0.01
-NRG,merchant_power,1996,-3,0,M1,0.458661,0.01
-NRG,merchant_power,1997,-2,0,M1,0.409631,0.01
-NRG,merchant_power,1998,-1,0,M1,0.440693,0.01
-NRG,merchant_power,1999,0,0,M1,0.430441,0.01
-NRG,merchant_power,2000,1,1,M1,0.292186,0.01
-NRG,merchant_power,2001,2,1,M1,0.492179,0.01
-NRG,merchant_power,2002,3,1,M1,0.687198,0.01
-Orion Power,merchant_power,1999,0,0,M1,0.302774,0.01
-Orion Power,merchant_power,2000,1,0,M1,0.326827,0.01
-Orion Power,merchant_power,2001,2,0,M1,0.332193,0.01
-Reliant Resources,merchant_power,1999,0,0,M1,0.588628,0.01
-Reliant Resources,merchant_power,2000,1,0,M1,0.243421,0.01
-Reliant Resources,merchant_power,2001,2,0,M1,0.170866,0.01
-Reliant Resources,merchant_power,2002,3,0,M1,0.344097,0.01
-AMD,semi_fab,1995,1,0,M1,0.42003,0.01
-AMD,semi_fab,1996,2,0,M1,0.513815,0.01
-AMD,semi_fab,1997,3,0,M1,0.486193,0.01
-AMD,semi_fab,1998,4,0,M1,0.521984,0.01
-AMD,semi_fab,1999,5,0,M1,0.467054,0.01
-AMD,semi_fab,2000,6,0,M1,0.357556,0.01
-AMD,semi_fab,2001,7,0,M1,0.476978,0.01
-AMD,semi_fab,2002,8,0,M1,0.58672,0.01
-Agere Systems,semi_fab,1999,5,0,M1,0.466804,0.01
-Agere Systems,semi_fab,2000,6,0,M1,0.529909,0.01
-Agere Systems,semi_fab,2001,7,0,M1,0.7551,0.01
-Agere Systems,semi_fab,2002,8,0,M1,0.837562,0.01
-Amkor,semi_fab,1996,2,0,M1,0.558653,0.01
-Amkor,semi_fab,1997,3,0,M1,0.289628,0.01
-Amkor,semi_fab,1998,4,0,M1,0.289465,0.01
-Amkor,semi_fab,1999,5,0,M1,0.39394,0.01
-Amkor,semi_fab,2000,6,0,M1,0.453791,0.01
-Amkor,semi_fab,2001,7,0,M1,0.502051,0.01
-Amkor,semi_fab,2002,8,0,M1,0.467997,0.01
-Atmel,semi_fab,1995,1,0,M1,0.439277,0.01
-Atmel,semi_fab,1996,2,0,M1,0.43714,0.01
-Atmel,semi_fab,1997,3,0,M1,0.515393,0.01
-Atmel,semi_fab,1998,4,0,M1,0.481676,0.01
-Atmel,semi_fab,1999,5,0,M1,0.408995,0.01
-Atmel,semi_fab,2000,6,0,M1,0.480286,0.01
-Atmel,semi_fab,2001,7,0,M1,0.575023,0.01
-Atmel,semi_fab,2002,8,0,M1,0.512341,0.01
-Conexant,semi_fab,1997,3,0,M1,0.520851,0.01
-Conexant,semi_fab,1998,4,0,M1,0.580828,0.01
-Conexant,semi_fab,1999,5,0,M1,0.443891,0.01
-Conexant,semi_fab,2000,6,0,M1,0.517223,0.01
-Conexant,semi_fab,2001,7,0,M1,0.712875,0.01
-Conexant,semi_fab,2002,8,0,M1,0.738066,0.01
-Cypress Semiconductor,semi_fab,1995,1,0,M1,0.398259,0.01
-Cypress Semiconductor,semi_fab,1996,2,0,M1,0.456767,0.01
-Cypress Semiconductor,semi_fab,1997,3,0,M1,0.474459,0.01
-Cypress Semiconductor,semi_fab,1998,4,0,M1,0.49115,0.01
-Cypress Semiconductor,semi_fab,1999,5,0,M1,0.419249,0.01
-Cypress Semiconductor,semi_fab,2000,6,0,M1,0.433119,0.01
-Cypress Semiconductor,semi_fab,2001,7,0,M1,0.57499,0.01
-Cypress Semiconductor,semi_fab,2002,8,0,M1,0.558389,0.01
-Fairchild Semiconductor,semi_fab,1995,1,0,M1,0.466948,0.01
-Fairchild Semiconductor,semi_fab,1996,2,0,M1,0.52148,0.01
-Fairchild Semiconductor,semi_fab,1997,3,0,M1,0.376846,0.01
-Fairchild Semiconductor,semi_fab,1998,4,0,M1,0.464486,0.01
-Fairchild Semiconductor,semi_fab,1999,5,0,M1,0.5179,0.01
-Fairchild Semiconductor,semi_fab,2000,6,0,M1,0.432748,0.01
-Fairchild Semiconductor,semi_fab,2001,7,0,M1,0.438955,0.01
-Fairchild Semiconductor,semi_fab,2002,8,0,M1,0.444684,0.01
-Integrated Device Technology,semi_fab,1995,1,0,M1,0.449841,0.01
-Integrated Device Technology,semi_fab,1996,2,0,M1,0.523925,0.01
-Integrated Device Technology,semi_fab,1997,3,0,M1,0.45568,0.01
-Integrated Device Technology,semi_fab,1998,4,0,M1,0.573891,0.01
-Integrated Device Technology,semi_fab,1999,5,0,M1,0.351097,0.01
-Integrated Device Technology,semi_fab,2000,6,0,M1,0.266328,0.01
-Integrated Device Technology,semi_fab,2001,7,0,M1,0.546245,0.01
-Integrated Device Technology,semi_fab,2002,8,0,M1,0.55175,0.01
-Intel,semi_fab,1995,1,0,M1,0.339691,0.01
-Intel,semi_fab,1996,2,0,M1,0.286525,0.01
-Intel,semi_fab,1997,3,0,M1,0.288062,0.01
-Intel,semi_fab,1998,4,0,M1,0.326443,0.01
-Intel,semi_fab,1999,5,0,M1,0.312713,0.01
-Intel,semi_fab,2000,6,0,M1,0.375926,0.01
-Intel,semi_fab,2001,7,0,M1,0.462594,0.01
-Intel,semi_fab,2002,8,0,M1,0.404692,0.01
-LSI Logic,semi_fab,1995,1,0,M1,0.394268,0.01
-LSI Logic,semi_fab,1996,2,0,M1,0.441938,0.01
-LSI Logic,semi_fab,1997,3,0,M1,0.457698,0.01
-LSI Logic,semi_fab,1998,4,0,M1,0.509824,0.01
-LSI Logic,semi_fab,1999,5,0,M1,0.382481,0.01
-LSI Logic,semi_fab,2000,6,0,M1,0.431016,0.01
-LSI Logic,semi_fab,2001,7,0,M1,0.587445,0.01
-LSI Logic,semi_fab,2002,8,0,M1,0.389024,0.01
-Micron,semi_fab,1995,1,0,M1,0.287365,0.01
-Micron,semi_fab,1996,2,0,M1,0.388646,0.01
-Micron,semi_fab,1997,3,0,M1,0.422427,0.01
-Micron,semi_fab,1998,4,0,M1,0.511441,0.01
-Micron,semi_fab,1999,5,0,M1,0.47647,0.01
-Micron,semi_fab,2000,6,0,M1,0.353085,0.01
-Micron,semi_fab,2001,7,0,M1,0.537633,0.01
-Micron,semi_fab,2002,8,0,M1,0.538946,0.01
-National Semiconductor,semi_fab,1995,1,0,M1,0.428852,0.01
-National Semiconductor,semi_fab,1996,2,0,M1,0.441972,0.01
-National Semiconductor,semi_fab,1997,3,0,M1,0.478304,0.01
-National Semiconductor,semi_fab,1998,4,0,M1,0.616516,0.01
-National Semiconductor,semi_fab,1999,5,0,M1,0.331875,0.01
-National Semiconductor,semi_fab,2000,6,0,M1,0.357946,0.01
-National Semiconductor,semi_fab,2001,7,0,M1,0.472907,0.01
-National Semiconductor,semi_fab,2002,8,0,M1,0.427576,0.01
-ON Semiconductor,semi_fab,1998,4,0,M1,0.51671,0.01
-ON Semiconductor,semi_fab,1999,5,0,M1,0.500743,0.01
-ON Semiconductor,semi_fab,2000,6,0,M1,0.285384,0.01
-ON Semiconductor,semi_fab,2001,7,0,M1,0.610858,0.01
-ON Semiconductor,semi_fab,2002,8,0,M1,0.403761,0.01
-RF Micro Devices,semi_fab,1995,1,0,M1,0.535833,0.01
-RF Micro Devices,semi_fab,1996,2,0,M1,0.610498,0.01
-RF Micro Devices,semi_fab,1997,3,0,M1,0.557617,0.01
-RF Micro Devices,semi_fab,1998,4,0,M1,0.466546,0.01
-RF Micro Devices,semi_fab,1999,5,0,M1,0.467775,0.01
-RF Micro Devices,semi_fab,2000,6,0,M1,0.506954,0.01
-RF Micro Devices,semi_fab,2001,7,0,M1,0.469677,0.01
-RF Micro Devices,semi_fab,2002,8,0,M1,0.508746,0.01
-TriQuint,semi_fab,1995,1,0,M1,0.459747,0.01
-TriQuint,semi_fab,1996,2,0,M1,0.415654,0.01
-TriQuint,semi_fab,1997,3,0,M1,0.345844,0.01
-TriQuint,semi_fab,1998,4,0,M1,0.409961,0.01
-TriQuint,semi_fab,1999,5,0,M1,0.414045,0.01
-TriQuint,semi_fab,2000,6,0,M1,0.566838,0.01
-TriQuint,semi_fab,2001,7,0,M1,0.53306,0.01
-TriQuint,semi_fab,2002,8,0,M1,0.513009,0.01
-Vitesse,semi_fab,1995,1,0,M1,0.406918,0.01
-Vitesse,semi_fab,1996,2,0,M1,0.433673,0.01
-Vitesse,semi_fab,1997,3,0,M1,0.455823,0.01
-Vitesse,semi_fab,1998,4,0,M1,0.417881,0.01
-Vitesse,semi_fab,1999,5,0,M1,0.415818,0.01
-Vitesse,semi_fab,2000,6,0,M1,0.576884,0.01
-Vitesse,semi_fab,2001,7,0,M1,0.586701,0.01
-Vitesse,semi_fab,2002,8,0,M1,0.816563,0.01
-Zilog,semi_fab,1995,1,0,M1,0.586138,0.01
-Zilog,semi_fab,1996,2,0,M1,0.523726,0.01
-Zilog,semi_fab,1997,3,1,M1,0.536804,0.01
-Zilog,semi_fab,1998,4,1,M1,0.60807,0.01
-Zilog,semi_fab,1999,5,1,M1,0.347694,0.01
-Zilog,semi_fab,2000,6,1,M1,0.433692,0.01
+AES,merchant_power,1995,-4,0,M1,0.471753,1.0
+AES,merchant_power,1996,-3,0,M1,0.153219,1.0
+AES,merchant_power,1997,-2,0,M1,0.373355,1.0
+AES,merchant_power,1998,-1,0,M1,0.225445,1.0
+AES,merchant_power,1999,0,0,M1,0.34548,1.0
+AES,merchant_power,2000,1,0,M1,0.306276,1.0
+AES,merchant_power,2001,2,0,M1,0.260663,1.0
+AES,merchant_power,2002,3,0,M1,0.286613,1.0
+Allegheny Energy,merchant_power,1995,-4,0,M1,0.0944963,1.0
+Allegheny Energy,merchant_power,1996,-3,0,M1,0.0981921,1.0
+Allegheny Energy,merchant_power,1997,-2,0,M1,0.104137,1.0
+Allegheny Energy,merchant_power,1998,-1,0,M1,0.0715512,1.0
+Allegheny Energy,merchant_power,1999,0,0,M1,0.0698582,1.0
+Aquila,merchant_power,1995,-4,0,M1,0.0256911,1.0
+Aquila,merchant_power,1996,-3,0,M1,0.013457,1.0
+Aquila,merchant_power,1997,-2,0,M1,0.000990352,1.0
+Aquila,merchant_power,1998,-1,0,M1,0.000228336,1.0
+Aquila,merchant_power,1999,0,0,M1,9.64091e-05,1.0
+Aquila,merchant_power,2000,1,0,M1,5.03054e-05,1.0
+Aquila,merchant_power,2001,2,0,M1,0.11459,1.0
+Aquila,merchant_power,2002,3,0,M1,0.814985,1.0
+Calpine,merchant_power,1995,-4,0,M1,0.101738,1.0
+Calpine,merchant_power,1996,-3,0,M1,0.265402,1.0
+Calpine,merchant_power,1997,-2,0,M1,0.442833,1.0
+Calpine,merchant_power,1998,-1,0,M1,0.28601,1.0
+Calpine,merchant_power,1999,0,0,M1,0.467318,1.0
+Calpine,merchant_power,2000,1,0,M1,0.72331,1.0
+Calpine,merchant_power,2001,2,0,M1,0.518385,1.0
+Calpine,merchant_power,2002,3,1,M1,0.316522,1.0
+Dynegy,merchant_power,1995,-4,0,M1,0.000773074,1.0
+Dynegy,merchant_power,1996,-3,0,M1,0.00177362,1.0
+Dynegy,merchant_power,1997,-2,0,M1,0.00141532,1.0
+Dynegy,merchant_power,1998,-1,0,M1,0.000385588,1.0
+Dynegy,merchant_power,1999,0,0,M1,0.000527425,1.0
+Dynegy,merchant_power,2000,1,0,M1,0.00769181,1.0
+Dynegy,merchant_power,2001,2,0,M1,0.0028967,1.0
+Dynegy,merchant_power,2002,3,0,M1,0.576592,1.0
+El Paso,merchant_power,1996,-3,0,M1,0.207843,1.0
+El Paso,merchant_power,1997,-2,0,M1,0.0126848,1.0
+El Paso,merchant_power,1998,-1,0,M1,0.0701069,1.0
+El Paso,merchant_power,1999,0,0,M1,0.171702,1.0
+El Paso,merchant_power,2000,1,0,M1,0.0500253,1.0
+El Paso,merchant_power,2001,2,0,M1,0.008079,1.0
+El Paso,merchant_power,2002,3,0,M1,0.320738,1.0
+Mirant,merchant_power,1998,-1,1,M1,0.370497,1.0
+Mirant,merchant_power,1999,0,1,M1,0.310935,1.0
+Mirant,merchant_power,2000,1,1,M1,0.246889,1.0
+Mirant,merchant_power,2001,2,1,M1,0.0236558,1.0
+Mirant,merchant_power,2002,3,1,M1,0.289481,1.0
+NRG,merchant_power,1995,-4,0,M1,0.409943,1.0
+NRG,merchant_power,1996,-3,0,M1,0.213315,1.0
+NRG,merchant_power,1997,-2,0,M1,0.401725,1.0
+NRG,merchant_power,1998,-1,0,M1,0.542778,1.0
+NRG,merchant_power,1999,0,0,M1,0.375959,1.0
+NRG,merchant_power,2000,1,1,M1,0.117935,1.0
+NRG,merchant_power,2001,2,1,M1,0.342407,1.0
+NRG,merchant_power,2002,3,1,M1,0.692757,1.0
+Orion Power,merchant_power,1999,0,0,M1,0.0145566,1.0
+Orion Power,merchant_power,2000,1,0,M1,0.064598,1.0
+Orion Power,merchant_power,2001,2,0,M1,0.090878,1.0
+Reliant Resources,merchant_power,1999,0,0,M1,0.57715,1.0
+Reliant Resources,merchant_power,2000,1,0,M1,0.00189889,1.0
+Reliant Resources,merchant_power,2001,2,0,M1,0.000789733,1.0
+Reliant Resources,merchant_power,2002,3,0,M1,0.103197,1.0
+AMD,semi_fab,1995,1,0,M1,0.392777,0.1
+AMD,semi_fab,1996,2,0,M1,0.600334,0.1
+AMD,semi_fab,1997,3,0,M1,0.531502,0.1
+AMD,semi_fab,1998,4,0,M1,0.606142,0.1
+AMD,semi_fab,1999,5,0,M1,0.517834,0.1
+AMD,semi_fab,2000,6,0,M1,0.287211,0.1
+AMD,semi_fab,2001,7,0,M1,0.529421,0.1
+AMD,semi_fab,2002,8,0,M1,0.733192,0.1
+Agere Systems,semi_fab,1999,5,0,M1,0.217619,0.1
+Agere Systems,semi_fab,2000,6,0,M1,0.558835,0.1
+Agere Systems,semi_fab,2001,7,0,M1,0.911026,0.1
+Agere Systems,semi_fab,2002,8,0,M1,0.971998,0.1
+Amkor,semi_fab,1996,2,0,M1,0.539854,0.1
+Amkor,semi_fab,1997,3,0,M1,0.0933026,0.1
+Amkor,semi_fab,1998,4,0,M1,0.141438,0.1
+Amkor,semi_fab,1999,5,0,M1,0.316189,0.1
+Amkor,semi_fab,2000,6,0,M1,0.472538,0.1
+Amkor,semi_fab,2001,7,0,M1,0.60103,0.1
+Amkor,semi_fab,2002,8,0,M1,0.501622,0.1
+Atmel,semi_fab,1995,1,0,M1,0.337374,0.1
+Atmel,semi_fab,1996,2,0,M1,0.419743,0.1
+Atmel,semi_fab,1997,3,0,M1,0.620997,0.1
+Atmel,semi_fab,1998,4,0,M1,0.5569,0.1
+Atmel,semi_fab,1999,5,0,M1,0.392631,0.1
+Atmel,semi_fab,2000,6,0,M1,0.465271,0.1
+Atmel,semi_fab,2001,7,0,M1,0.696734,0.1
+Atmel,semi_fab,2002,8,0,M1,0.588128,0.1
+Conexant,semi_fab,1997,3,0,M1,0.451448,0.1
+Conexant,semi_fab,1998,4,0,M1,0.589986,0.1
+Conexant,semi_fab,1999,5,0,M1,0.34063,0.1
+Conexant,semi_fab,2000,6,0,M1,0.63167,0.1
+Conexant,semi_fab,2001,7,0,M1,0.908068,0.1
+Conexant,semi_fab,2002,8,0,M1,0.903691,0.1
+Cypress Semiconductor,semi_fab,1995,1,0,M1,0.352364,0.1
+Cypress Semiconductor,semi_fab,1996,2,0,M1,0.483992,0.1
+Cypress Semiconductor,semi_fab,1997,3,0,M1,0.53165,0.1
+Cypress Semiconductor,semi_fab,1998,4,0,M1,0.548926,0.1
+Cypress Semiconductor,semi_fab,1999,5,0,M1,0.411159,0.1
+Cypress Semiconductor,semi_fab,2000,6,0,M1,0.422612,0.1
+Cypress Semiconductor,semi_fab,2001,7,0,M1,0.72333,0.1
+Cypress Semiconductor,semi_fab,2002,8,0,M1,0.699267,0.1
+Fairchild Semiconductor,semi_fab,1995,1,0,M1,0.0152267,0.1
+Fairchild Semiconductor,semi_fab,1996,2,0,M1,0.0224265,0.1
+Fairchild Semiconductor,semi_fab,1997,3,0,M1,0.316691,0.1
+Fairchild Semiconductor,semi_fab,1998,4,0,M1,0.507245,0.1
+Fairchild Semiconductor,semi_fab,1999,5,0,M1,0.0448985,0.1
+Fairchild Semiconductor,semi_fab,2000,6,0,M1,0.45092,0.1
+Fairchild Semiconductor,semi_fab,2001,7,0,M1,0.455695,0.1
+Fairchild Semiconductor,semi_fab,2002,8,0,M1,0.46557,0.1
+Integrated Device Technology,semi_fab,1995,1,0,M1,0.422774,0.1
+Integrated Device Technology,semi_fab,1996,2,0,M1,0.621403,0.1
+Integrated Device Technology,semi_fab,1997,3,0,M1,0.481367,0.1
+Integrated Device Technology,semi_fab,1998,4,0,M1,0.680156,0.1
+Integrated Device Technology,semi_fab,1999,5,0,M1,0.269802,0.1
+Integrated Device Technology,semi_fab,2000,6,0,M1,0.130112,0.1
+Integrated Device Technology,semi_fab,2001,7,0,M1,0.701232,0.1
+Integrated Device Technology,semi_fab,2002,8,0,M1,0.68107,0.1
+Intel,semi_fab,1995,1,0,M1,0.250885,0.1
+Intel,semi_fab,1996,2,0,M1,0.164808,0.1
+Intel,semi_fab,1997,3,0,M1,0.167881,0.1
+Intel,semi_fab,1998,4,0,M1,0.226181,0.1
+Intel,semi_fab,1999,5,0,M1,0.206461,0.1
+Intel,semi_fab,2000,6,0,M1,0.31231,0.1
+Intel,semi_fab,2001,7,0,M1,0.496943,0.1
+Intel,semi_fab,2002,8,0,M1,0.380588,0.1
+LSI Logic,semi_fab,1995,1,0,M1,0.362199,0.1
+LSI Logic,semi_fab,1996,2,0,M1,0.441926,0.1
+LSI Logic,semi_fab,1997,3,0,M1,0.47046,0.1
+LSI Logic,semi_fab,1998,4,0,M1,0.600466,0.1
+LSI Logic,semi_fab,1999,5,0,M1,0.34544,0.1
+LSI Logic,semi_fab,2000,6,0,M1,0.374771,0.1
+LSI Logic,semi_fab,2001,7,0,M1,0.656579,0.1
+LSI Logic,semi_fab,2002,8,0,M1,0.345129,0.1
+Micron,semi_fab,1995,1,0,M1,0.153643,0.1
+Micron,semi_fab,1996,2,0,M1,0.311889,0.1
+Micron,semi_fab,1997,3,0,M1,0.420517,0.1
+Micron,semi_fab,1998,4,0,M1,0.591122,0.1
+Micron,semi_fab,1999,5,0,M1,0.534767,0.1
+Micron,semi_fab,2000,6,0,M1,0.287241,0.1
+Micron,semi_fab,2001,7,0,M1,0.638971,0.1
+Micron,semi_fab,2002,8,0,M1,0.664257,0.1
+National Semiconductor,semi_fab,1995,1,0,M1,0.394006,0.1
+National Semiconductor,semi_fab,1996,2,0,M1,0.426315,0.1
+National Semiconductor,semi_fab,1997,3,0,M1,0.505764,0.1
+National Semiconductor,semi_fab,1998,4,0,M1,0.7338,0.1
+National Semiconductor,semi_fab,1999,5,0,M1,0.231785,0.1
+National Semiconductor,semi_fab,2000,6,0,M1,0.260716,0.1
+National Semiconductor,semi_fab,2001,7,0,M1,0.517762,0.1
+National Semiconductor,semi_fab,2002,8,0,M1,0.408059,0.1
+ON Semiconductor,semi_fab,1998,4,0,M1,0.0170946,0.1
+ON Semiconductor,semi_fab,1999,5,0,M1,0.545575,0.1
+ON Semiconductor,semi_fab,2000,6,0,M1,0.111835,0.1
+ON Semiconductor,semi_fab,2001,7,0,M1,0.76824,0.1
+ON Semiconductor,semi_fab,2002,8,0,M1,0.37423,0.1
+RF Micro Devices,semi_fab,1995,1,0,M1,0.0332656,0.1
+RF Micro Devices,semi_fab,1996,2,0,M1,0.738162,0.1
+RF Micro Devices,semi_fab,1997,3,0,M1,0.510012,0.1
+RF Micro Devices,semi_fab,1998,4,0,M1,0.407555,0.1
+RF Micro Devices,semi_fab,1999,5,0,M1,0.334704,0.1
+RF Micro Devices,semi_fab,2000,6,0,M1,0.491444,0.1
+RF Micro Devices,semi_fab,2001,7,0,M1,0.52659,0.1
+RF Micro Devices,semi_fab,2002,8,0,M1,0.578842,0.1
+TriQuint,semi_fab,1995,1,0,M1,0.226198,0.1
+TriQuint,semi_fab,1996,2,0,M1,0.365539,0.1
+TriQuint,semi_fab,1997,3,0,M1,0.259232,0.1
+TriQuint,semi_fab,1998,4,0,M1,0.329952,0.1
+TriQuint,semi_fab,1999,5,0,M1,0.371938,0.1
+TriQuint,semi_fab,2000,6,0,M1,0.633807,0.1
+TriQuint,semi_fab,2001,7,0,M1,0.616469,0.1
+TriQuint,semi_fab,2002,8,0,M1,0.627222,0.1
+Vitesse,semi_fab,1995,1,0,M1,0.300962,0.1
+Vitesse,semi_fab,1996,2,0,M1,0.303926,0.1
+Vitesse,semi_fab,1997,3,0,M1,0.459996,0.1
+Vitesse,semi_fab,1998,4,0,M1,0.429644,0.1
+Vitesse,semi_fab,1999,5,0,M1,0.306276,0.1
+Vitesse,semi_fab,2000,6,0,M1,0.73165,0.1
+Vitesse,semi_fab,2001,7,0,M1,0.756562,0.1
+Vitesse,semi_fab,2002,8,0,M1,0.963942,0.1
+Zilog,semi_fab,1995,1,0,M1,0.0547554,0.1
+Zilog,semi_fab,1996,2,0,M1,0.530896,0.1
+Zilog,semi_fab,1997,3,1,M1,0.0793591,0.1
+Zilog,semi_fab,1998,4,1,M1,0.12179,0.1
+Zilog,semi_fab,1999,5,1,M1,0.30246,0.1
+Zilog,semi_fab,2000,6,1,M1,0.463344,0.1
 Broadwing,telecom_fiber,1995,0,0,M2,0.624904,10.0
 Broadwing,telecom_fiber,1996,1,0,M2,0.756369,10.0
 Broadwing,telecom_fiber,1997,2,0,M2,0.66396,10.0
@@ -554,9 +554,9 @@ Exodus,telecom_fiber,1997,2,1,M2,0.0431615,10.0
 Exodus,telecom_fiber,1998,3,1,M2,1.551e-05,10.0
 Exodus,telecom_fiber,1999,4,1,M2,2.78834e-08,10.0
 Exodus,telecom_fiber,2000,5,1,M2,0.24015,10.0
-Global Crossing,telecom_fiber,1997,2,1,M2,0.188983,10.0
-Global Crossing,telecom_fiber,1998,3,1,M2,0.915286,10.0
-Global Crossing,telecom_fiber,1999,4,1,M2,6.71944e-08,10.0
+Global Crossing,telecom_fiber,1997,2,1,M2,6.23975e-07,10.0
+Global Crossing,telecom_fiber,1998,3,1,M2,7.27469e-06,10.0
+Global Crossing,telecom_fiber,1999,4,1,M2,8.4047e-06,10.0
 Global Crossing,telecom_fiber,2000,5,1,M2,0.288015,10.0
 ICG Communications,telecom_fiber,1995,0,0,M2,1,10.0
 ICG Communications,telecom_fiber,1996,1,0,M2,0.999492,10.0
@@ -624,194 +624,194 @@ XO / Nextlink,telecom_fiber,1998,3,0,M2,1.9975e-06,10.0
 XO / Nextlink,telecom_fiber,1999,4,1,M2,0.000529491,10.0
 XO / Nextlink,telecom_fiber,2000,5,1,M2,0.125683,10.0
 XO / Nextlink,telecom_fiber,2001,6,1,M2,0.999997,10.0
-AES,merchant_power,1995,-4,0,M2,0.534922,0.01
-AES,merchant_power,1996,-3,0,M2,0.494781,0.01
-AES,merchant_power,1997,-2,0,M2,0.440515,0.01
-AES,merchant_power,1998,-1,0,M2,0.379991,0.01
-AES,merchant_power,1999,0,0,M2,0.439989,0.01
-AES,merchant_power,2000,1,0,M2,0.432892,0.01
-AES,merchant_power,2001,2,0,M2,0.419253,0.01
-AES,merchant_power,2002,3,0,M2,0.450094,0.01
-Allegheny Energy,merchant_power,1995,-4,0,M2,0.351538,0.01
-Allegheny Energy,merchant_power,1996,-3,0,M2,0.352477,0.01
-Allegheny Energy,merchant_power,1997,-2,0,M2,0.355976,0.01
-Allegheny Energy,merchant_power,1998,-1,0,M2,0.325722,0.01
-Allegheny Energy,merchant_power,1999,0,0,M2,0.342275,0.01
-Aquila,merchant_power,1995,-4,0,M2,0.330256,0.01
-Aquila,merchant_power,1996,-3,0,M2,0.251645,0.01
-Aquila,merchant_power,1997,-2,0,M2,0.169987,0.01
-Aquila,merchant_power,1998,-1,0,M2,0.143981,0.01
-Aquila,merchant_power,1999,0,0,M2,0.115221,0.01
-Aquila,merchant_power,2000,1,0,M2,0.126747,0.01
-Aquila,merchant_power,2001,2,0,M2,0.357845,0.01
-Aquila,merchant_power,2002,3,0,M2,0.619441,0.01
-Calpine,merchant_power,1995,-4,0,M2,0.411179,0.01
-Calpine,merchant_power,1996,-3,0,M2,0.362687,0.01
-Calpine,merchant_power,1997,-2,0,M2,0.486263,0.01
-Calpine,merchant_power,1998,-1,0,M2,0.369963,0.01
-Calpine,merchant_power,1999,0,0,M2,0.634674,0.01
-Calpine,merchant_power,2000,1,0,M2,0.637082,0.01
-Calpine,merchant_power,2001,2,0,M2,0.542501,0.01
-Calpine,merchant_power,2002,3,1,M2,0.473662,0.01
-Dynegy,merchant_power,1995,-4,0,M2,0.222108,0.01
-Dynegy,merchant_power,1996,-3,0,M2,0.202582,0.01
-Dynegy,merchant_power,1997,-2,0,M2,0.221063,0.01
-Dynegy,merchant_power,1998,-1,0,M2,0.176579,0.01
-Dynegy,merchant_power,1999,0,0,M2,0.189453,0.01
-Dynegy,merchant_power,2000,1,0,M2,0.260836,0.01
-Dynegy,merchant_power,2001,2,0,M2,0.244251,0.01
-Dynegy,merchant_power,2002,3,0,M2,0.548643,0.01
-El Paso,merchant_power,1996,-3,0,M2,0.406468,0.01
-El Paso,merchant_power,1997,-2,0,M2,0.317793,0.01
-El Paso,merchant_power,1998,-1,0,M2,0.335844,0.01
-El Paso,merchant_power,1999,0,0,M2,0.414181,0.01
-El Paso,merchant_power,2000,1,0,M2,0.332969,0.01
-El Paso,merchant_power,2001,2,0,M2,0.264957,0.01
-El Paso,merchant_power,2002,3,0,M2,0.452762,0.01
-Mirant,merchant_power,1998,-1,1,M2,0.493018,0.01
-Mirant,merchant_power,1999,0,1,M2,0.506081,0.01
-Mirant,merchant_power,2000,1,1,M2,0.375903,0.01
-Mirant,merchant_power,2001,2,1,M2,0.330709,0.01
-Mirant,merchant_power,2002,3,1,M2,0.478272,0.01
-NRG,merchant_power,1995,-4,0,M2,0.497518,0.01
-NRG,merchant_power,1996,-3,0,M2,0.439438,0.01
-NRG,merchant_power,1997,-2,0,M2,0.427744,0.01
-NRG,merchant_power,1998,-1,0,M2,0.43292,0.01
-NRG,merchant_power,1999,0,0,M2,0.451483,0.01
-NRG,merchant_power,2000,1,1,M2,0.311486,0.01
-NRG,merchant_power,2001,2,1,M2,0.523989,0.01
-NRG,merchant_power,2002,3,1,M2,0.73787,0.01
-Orion Power,merchant_power,1999,0,0,M2,0.310186,0.01
-Orion Power,merchant_power,2000,1,0,M2,0.316323,0.01
-Orion Power,merchant_power,2001,2,0,M2,0.356068,0.01
-Reliant Resources,merchant_power,1999,0,0,M2,0.555937,0.01
-Reliant Resources,merchant_power,2000,1,0,M2,0.303614,0.01
-Reliant Resources,merchant_power,2001,2,0,M2,0.17602,0.01
-Reliant Resources,merchant_power,2002,3,0,M2,0.364535,0.01
-AMD,semi_fab,1995,1,0,M2,0.295937,0.01
-AMD,semi_fab,1996,2,0,M2,0.423415,0.01
-AMD,semi_fab,1997,3,0,M2,0.418539,0.01
-AMD,semi_fab,1998,4,0,M2,0.478558,0.01
-AMD,semi_fab,1999,5,0,M2,0.426271,0.01
-AMD,semi_fab,2000,6,0,M2,0.284335,0.01
-AMD,semi_fab,2001,7,0,M2,0.389376,0.01
-AMD,semi_fab,2002,8,0,M2,0.579336,0.01
-Agere Systems,semi_fab,1999,5,0,M2,0.435643,0.01
-Agere Systems,semi_fab,2000,6,0,M2,0.386861,0.01
-Agere Systems,semi_fab,2001,7,0,M2,0.82596,0.01
-Agere Systems,semi_fab,2002,8,0,M2,0.919006,0.01
-Amkor,semi_fab,1996,2,0,M2,0.536361,0.01
-Amkor,semi_fab,1997,3,0,M2,0.310954,0.01
-Amkor,semi_fab,1998,4,0,M2,0.270329,0.01
-Amkor,semi_fab,1999,5,0,M2,0.373076,0.01
-Amkor,semi_fab,2000,6,0,M2,0.427949,0.01
-Amkor,semi_fab,2001,7,0,M2,0.515748,0.01
-Amkor,semi_fab,2002,8,0,M2,0.545305,0.01
-Atmel,semi_fab,1995,1,0,M2,0.336602,0.01
-Atmel,semi_fab,1996,2,0,M2,0.351884,0.01
-Atmel,semi_fab,1997,3,0,M2,0.46945,0.01
-Atmel,semi_fab,1998,4,0,M2,0.453684,0.01
-Atmel,semi_fab,1999,5,0,M2,0.375121,0.01
-Atmel,semi_fab,2000,6,0,M2,0.424572,0.01
-Atmel,semi_fab,2001,7,0,M2,0.552288,0.01
-Atmel,semi_fab,2002,8,0,M2,0.540243,0.01
-Conexant,semi_fab,1997,3,0,M2,0.504281,0.01
-Conexant,semi_fab,1998,4,0,M2,0.520582,0.01
-Conexant,semi_fab,1999,5,0,M2,0.406301,0.01
-Conexant,semi_fab,2000,6,0,M2,0.449698,0.01
-Conexant,semi_fab,2001,7,0,M2,0.746098,0.01
-Conexant,semi_fab,2002,8,0,M2,0.813832,0.01
-Cypress Semiconductor,semi_fab,1995,1,0,M2,0.296366,0.01
-Cypress Semiconductor,semi_fab,1996,2,0,M2,0.347455,0.01
-Cypress Semiconductor,semi_fab,1997,3,0,M2,0.36479,0.01
-Cypress Semiconductor,semi_fab,1998,4,0,M2,0.421623,0.01
-Cypress Semiconductor,semi_fab,1999,5,0,M2,0.376568,0.01
-Cypress Semiconductor,semi_fab,2000,6,0,M2,0.360067,0.01
-Cypress Semiconductor,semi_fab,2001,7,0,M2,0.570318,0.01
-Cypress Semiconductor,semi_fab,2002,8,0,M2,0.562547,0.01
-Fairchild Semiconductor,semi_fab,1995,1,0,M2,0.398181,0.01
-Fairchild Semiconductor,semi_fab,1996,2,0,M2,0.557239,0.01
-Fairchild Semiconductor,semi_fab,1997,3,0,M2,0.426496,0.01
-Fairchild Semiconductor,semi_fab,1998,4,0,M2,0.522053,0.01
-Fairchild Semiconductor,semi_fab,1999,5,0,M2,0.505527,0.01
-Fairchild Semiconductor,semi_fab,2000,6,0,M2,0.39971,0.01
-Fairchild Semiconductor,semi_fab,2001,7,0,M2,0.432808,0.01
-Fairchild Semiconductor,semi_fab,2002,8,0,M2,0.410157,0.01
-Integrated Device Technology,semi_fab,1995,1,0,M2,0.359989,0.01
-Integrated Device Technology,semi_fab,1996,2,0,M2,0.457564,0.01
-Integrated Device Technology,semi_fab,1997,3,0,M2,0.393965,0.01
-Integrated Device Technology,semi_fab,1998,4,0,M2,0.605427,0.01
-Integrated Device Technology,semi_fab,1999,5,0,M2,0.305536,0.01
-Integrated Device Technology,semi_fab,2000,6,0,M2,0.150579,0.01
-Integrated Device Technology,semi_fab,2001,7,0,M2,0.357586,0.01
-Integrated Device Technology,semi_fab,2002,8,0,M2,0.407457,0.01
-Intel,semi_fab,1995,1,0,M2,0.213802,0.01
-Intel,semi_fab,1996,2,0,M2,0.173627,0.01
-Intel,semi_fab,1997,3,0,M2,0.189315,0.01
-Intel,semi_fab,1998,4,0,M2,0.188897,0.01
-Intel,semi_fab,1999,5,0,M2,0.188237,0.01
-Intel,semi_fab,2000,6,0,M2,0.203637,0.01
-Intel,semi_fab,2001,7,0,M2,0.270239,0.01
-Intel,semi_fab,2002,8,0,M2,0.225154,0.01
-LSI Logic,semi_fab,1995,1,0,M2,0.301901,0.01
-LSI Logic,semi_fab,1996,2,0,M2,0.338116,0.01
-LSI Logic,semi_fab,1997,3,0,M2,0.318092,0.01
-LSI Logic,semi_fab,1998,4,0,M2,0.464886,0.01
-LSI Logic,semi_fab,1999,5,0,M2,0.33321,0.01
-LSI Logic,semi_fab,2000,6,0,M2,0.343091,0.01
-LSI Logic,semi_fab,2001,7,0,M2,0.579741,0.01
-LSI Logic,semi_fab,2002,8,0,M2,0.391527,0.01
-Micron,semi_fab,1995,1,0,M2,0.187466,0.01
-Micron,semi_fab,1996,2,0,M2,0.258699,0.01
-Micron,semi_fab,1997,3,0,M2,0.325662,0.01
-Micron,semi_fab,1998,4,0,M2,0.42558,0.01
-Micron,semi_fab,1999,5,0,M2,0.405008,0.01
-Micron,semi_fab,2000,6,0,M2,0.241862,0.01
-Micron,semi_fab,2001,7,0,M2,0.36748,0.01
-Micron,semi_fab,2002,8,0,M2,0.379265,0.01
-National Semiconductor,semi_fab,1995,1,0,M2,0.359745,0.01
-National Semiconductor,semi_fab,1996,2,0,M2,0.377812,0.01
-National Semiconductor,semi_fab,1997,3,0,M2,0.418743,0.01
-National Semiconductor,semi_fab,1998,4,0,M2,0.672006,0.01
-National Semiconductor,semi_fab,1999,5,0,M2,0.256436,0.01
-National Semiconductor,semi_fab,2000,6,0,M2,0.247629,0.01
-National Semiconductor,semi_fab,2001,7,0,M2,0.333501,0.01
-National Semiconductor,semi_fab,2002,8,0,M2,0.305909,0.01
-ON Semiconductor,semi_fab,1998,4,0,M2,0.401982,0.01
-ON Semiconductor,semi_fab,1999,5,0,M2,0.525612,0.01
-ON Semiconductor,semi_fab,2000,6,0,M2,0.327124,0.01
-ON Semiconductor,semi_fab,2001,7,0,M2,0.7239,0.01
-ON Semiconductor,semi_fab,2002,8,0,M2,0.553662,0.01
-RF Micro Devices,semi_fab,1995,1,0,M2,0.506721,0.01
-RF Micro Devices,semi_fab,1996,2,0,M2,0.636443,0.01
-RF Micro Devices,semi_fab,1997,3,0,M2,0.465991,0.01
-RF Micro Devices,semi_fab,1998,4,0,M2,0.308987,0.01
-RF Micro Devices,semi_fab,1999,5,0,M2,0.286596,0.01
-RF Micro Devices,semi_fab,2000,6,0,M2,0.445116,0.01
-RF Micro Devices,semi_fab,2001,7,0,M2,0.427955,0.01
-RF Micro Devices,semi_fab,2002,8,0,M2,0.447211,0.01
-TriQuint,semi_fab,1995,1,0,M2,0.366319,0.01
-TriQuint,semi_fab,1996,2,0,M2,0.328741,0.01
-TriQuint,semi_fab,1997,3,0,M2,0.271313,0.01
-TriQuint,semi_fab,1998,4,0,M2,0.320587,0.01
-TriQuint,semi_fab,1999,5,0,M2,0.278144,0.01
-TriQuint,semi_fab,2000,6,0,M2,0.509283,0.01
-TriQuint,semi_fab,2001,7,0,M2,0.436235,0.01
-TriQuint,semi_fab,2002,8,0,M2,0.461738,0.01
-Vitesse,semi_fab,1995,1,0,M2,0.49496,0.01
-Vitesse,semi_fab,1996,2,0,M2,0.319045,0.01
-Vitesse,semi_fab,1997,3,0,M2,0.305412,0.01
-Vitesse,semi_fab,1998,4,0,M2,0.257989,0.01
-Vitesse,semi_fab,1999,5,0,M2,0.250724,0.01
-Vitesse,semi_fab,2000,6,0,M2,0.521508,0.01
-Vitesse,semi_fab,2001,7,0,M2,0.502706,0.01
-Vitesse,semi_fab,2002,8,0,M2,0.874275,0.01
-Zilog,semi_fab,1995,1,0,M2,0.337137,0.01
-Zilog,semi_fab,1996,2,0,M2,0.332056,0.01
-Zilog,semi_fab,1997,3,1,M2,0.351284,0.01
-Zilog,semi_fab,1998,4,1,M2,0.685433,0.01
-Zilog,semi_fab,1999,5,1,M2,0.371492,0.01
-Zilog,semi_fab,2000,6,1,M2,0.486238,0.01
+AES,merchant_power,1995,-4,0,M2,0.508278,0.01
+AES,merchant_power,1996,-3,0,M2,0.509944,0.01
+AES,merchant_power,1997,-2,0,M2,0.449061,0.01
+AES,merchant_power,1998,-1,0,M2,0.38324,0.01
+AES,merchant_power,1999,0,0,M2,0.441213,0.01
+AES,merchant_power,2000,1,0,M2,0.434976,0.01
+AES,merchant_power,2001,2,0,M2,0.422973,0.01
+AES,merchant_power,2002,3,0,M2,0.452335,0.01
+Allegheny Energy,merchant_power,1995,-4,0,M2,0.359799,0.01
+Allegheny Energy,merchant_power,1996,-3,0,M2,0.358455,0.01
+Allegheny Energy,merchant_power,1997,-2,0,M2,0.362228,0.01
+Allegheny Energy,merchant_power,1998,-1,0,M2,0.331714,0.01
+Allegheny Energy,merchant_power,1999,0,0,M2,0.348055,0.01
+Aquila,merchant_power,1995,-4,0,M2,0.324956,0.01
+Aquila,merchant_power,1996,-3,0,M2,0.252172,0.01
+Aquila,merchant_power,1997,-2,0,M2,0.174171,0.01
+Aquila,merchant_power,1998,-1,0,M2,0.147021,0.01
+Aquila,merchant_power,1999,0,0,M2,0.117094,0.01
+Aquila,merchant_power,2000,1,0,M2,0.125381,0.01
+Aquila,merchant_power,2001,2,0,M2,0.32751,0.01
+Aquila,merchant_power,2002,3,0,M2,0.518575,0.01
+Calpine,merchant_power,1995,-4,0,M2,0.409816,0.01
+Calpine,merchant_power,1996,-3,0,M2,0.360629,0.01
+Calpine,merchant_power,1997,-2,0,M2,0.476052,0.01
+Calpine,merchant_power,1998,-1,0,M2,0.372136,0.01
+Calpine,merchant_power,1999,0,0,M2,0.630324,0.01
+Calpine,merchant_power,2000,1,0,M2,0.681826,0.01
+Calpine,merchant_power,2001,2,0,M2,0.586913,0.01
+Calpine,merchant_power,2002,3,1,M2,0.489814,0.01
+Dynegy,merchant_power,1995,-4,0,M2,0.226291,0.01
+Dynegy,merchant_power,1996,-3,0,M2,0.208451,0.01
+Dynegy,merchant_power,1997,-2,0,M2,0.223975,0.01
+Dynegy,merchant_power,1998,-1,0,M2,0.181992,0.01
+Dynegy,merchant_power,1999,0,0,M2,0.196446,0.01
+Dynegy,merchant_power,2000,1,0,M2,0.264736,0.01
+Dynegy,merchant_power,2001,2,0,M2,0.250966,0.01
+Dynegy,merchant_power,2002,3,0,M2,0.547944,0.01
+El Paso,merchant_power,1996,-3,0,M2,0.380439,0.01
+El Paso,merchant_power,1997,-2,0,M2,0.320171,0.01
+El Paso,merchant_power,1998,-1,0,M2,0.334628,0.01
+El Paso,merchant_power,1999,0,0,M2,0.413767,0.01
+El Paso,merchant_power,2000,1,0,M2,0.33821,0.01
+El Paso,merchant_power,2001,2,0,M2,0.269099,0.01
+El Paso,merchant_power,2002,3,0,M2,0.452131,0.01
+Mirant,merchant_power,1998,-1,1,M2,0.470663,0.01
+Mirant,merchant_power,1999,0,1,M2,0.515209,0.01
+Mirant,merchant_power,2000,1,1,M2,0.384015,0.01
+Mirant,merchant_power,2001,2,1,M2,0.340296,0.01
+Mirant,merchant_power,2002,3,1,M2,0.483299,0.01
+NRG,merchant_power,1995,-4,0,M2,0.471545,0.01
+NRG,merchant_power,1996,-3,0,M2,0.445405,0.01
+NRG,merchant_power,1997,-2,0,M2,0.429637,0.01
+NRG,merchant_power,1998,-1,0,M2,0.434684,0.01
+NRG,merchant_power,1999,0,0,M2,0.452459,0.01
+NRG,merchant_power,2000,1,1,M2,0.316806,0.01
+NRG,merchant_power,2001,2,1,M2,0.51975,0.01
+NRG,merchant_power,2002,3,1,M2,0.752712,0.01
+Orion Power,merchant_power,1999,0,0,M2,0.284104,0.01
+Orion Power,merchant_power,2000,1,0,M2,0.285943,0.01
+Orion Power,merchant_power,2001,2,0,M2,0.328832,0.01
+Reliant Resources,merchant_power,1999,0,0,M2,0.55482,0.01
+Reliant Resources,merchant_power,2000,1,0,M2,0.318781,0.01
+Reliant Resources,merchant_power,2001,2,0,M2,0.185423,0.01
+Reliant Resources,merchant_power,2002,3,0,M2,0.365293,0.01
+AMD,semi_fab,1995,1,0,M2,0.299044,0.01
+AMD,semi_fab,1996,2,0,M2,0.428672,0.01
+AMD,semi_fab,1997,3,0,M2,0.421923,0.01
+AMD,semi_fab,1998,4,0,M2,0.481645,0.01
+AMD,semi_fab,1999,5,0,M2,0.430896,0.01
+AMD,semi_fab,2000,6,0,M2,0.286227,0.01
+AMD,semi_fab,2001,7,0,M2,0.393553,0.01
+AMD,semi_fab,2002,8,0,M2,0.584964,0.01
+Agere Systems,semi_fab,1999,5,0,M2,0.429806,0.01
+Agere Systems,semi_fab,2000,6,0,M2,0.352902,0.01
+Agere Systems,semi_fab,2001,7,0,M2,0.83006,0.01
+Agere Systems,semi_fab,2002,8,0,M2,0.924792,0.01
+Amkor,semi_fab,1996,2,0,M2,0.531918,0.01
+Amkor,semi_fab,1997,3,0,M2,0.310172,0.01
+Amkor,semi_fab,1998,4,0,M2,0.273378,0.01
+Amkor,semi_fab,1999,5,0,M2,0.374826,0.01
+Amkor,semi_fab,2000,6,0,M2,0.429721,0.01
+Amkor,semi_fab,2001,7,0,M2,0.520736,0.01
+Amkor,semi_fab,2002,8,0,M2,0.550694,0.01
+Atmel,semi_fab,1995,1,0,M2,0.334574,0.01
+Atmel,semi_fab,1996,2,0,M2,0.35123,0.01
+Atmel,semi_fab,1997,3,0,M2,0.473084,0.01
+Atmel,semi_fab,1998,4,0,M2,0.458138,0.01
+Atmel,semi_fab,1999,5,0,M2,0.377652,0.01
+Atmel,semi_fab,2000,6,0,M2,0.416592,0.01
+Atmel,semi_fab,2001,7,0,M2,0.555075,0.01
+Atmel,semi_fab,2002,8,0,M2,0.545784,0.01
+Conexant,semi_fab,1997,3,0,M2,0.501035,0.01
+Conexant,semi_fab,1998,4,0,M2,0.523847,0.01
+Conexant,semi_fab,1999,5,0,M2,0.407078,0.01
+Conexant,semi_fab,2000,6,0,M2,0.454969,0.01
+Conexant,semi_fab,2001,7,0,M2,0.753462,0.01
+Conexant,semi_fab,2002,8,0,M2,0.808492,0.01
+Cypress Semiconductor,semi_fab,1995,1,0,M2,0.29647,0.01
+Cypress Semiconductor,semi_fab,1996,2,0,M2,0.349769,0.01
+Cypress Semiconductor,semi_fab,1997,3,0,M2,0.369084,0.01
+Cypress Semiconductor,semi_fab,1998,4,0,M2,0.426749,0.01
+Cypress Semiconductor,semi_fab,1999,5,0,M2,0.388703,0.01
+Cypress Semiconductor,semi_fab,2000,6,0,M2,0.359784,0.01
+Cypress Semiconductor,semi_fab,2001,7,0,M2,0.575,0.01
+Cypress Semiconductor,semi_fab,2002,8,0,M2,0.567291,0.01
+Fairchild Semiconductor,semi_fab,1995,1,0,M2,0.182236,0.01
+Fairchild Semiconductor,semi_fab,1996,2,0,M2,0.282981,0.01
+Fairchild Semiconductor,semi_fab,1997,3,0,M2,0.391852,0.01
+Fairchild Semiconductor,semi_fab,1998,4,0,M2,0.526994,0.01
+Fairchild Semiconductor,semi_fab,1999,5,0,M2,0.262399,0.01
+Fairchild Semiconductor,semi_fab,2000,6,0,M2,0.364668,0.01
+Fairchild Semiconductor,semi_fab,2001,7,0,M2,0.436921,0.01
+Fairchild Semiconductor,semi_fab,2002,8,0,M2,0.413154,0.01
+Integrated Device Technology,semi_fab,1995,1,0,M2,0.357891,0.01
+Integrated Device Technology,semi_fab,1996,2,0,M2,0.461498,0.01
+Integrated Device Technology,semi_fab,1997,3,0,M2,0.396968,0.01
+Integrated Device Technology,semi_fab,1998,4,0,M2,0.611272,0.01
+Integrated Device Technology,semi_fab,1999,5,0,M2,0.307609,0.01
+Integrated Device Technology,semi_fab,2000,6,0,M2,0.150771,0.01
+Integrated Device Technology,semi_fab,2001,7,0,M2,0.363737,0.01
+Integrated Device Technology,semi_fab,2002,8,0,M2,0.413999,0.01
+Intel,semi_fab,1995,1,0,M2,0.21438,0.01
+Intel,semi_fab,1996,2,0,M2,0.174642,0.01
+Intel,semi_fab,1997,3,0,M2,0.18874,0.01
+Intel,semi_fab,1998,4,0,M2,0.192156,0.01
+Intel,semi_fab,1999,5,0,M2,0.189286,0.01
+Intel,semi_fab,2000,6,0,M2,0.204106,0.01
+Intel,semi_fab,2001,7,0,M2,0.273408,0.01
+Intel,semi_fab,2002,8,0,M2,0.228196,0.01
+LSI Logic,semi_fab,1995,1,0,M2,0.303553,0.01
+LSI Logic,semi_fab,1996,2,0,M2,0.338783,0.01
+LSI Logic,semi_fab,1997,3,0,M2,0.319292,0.01
+LSI Logic,semi_fab,1998,4,0,M2,0.472459,0.01
+LSI Logic,semi_fab,1999,5,0,M2,0.336419,0.01
+LSI Logic,semi_fab,2000,6,0,M2,0.347843,0.01
+LSI Logic,semi_fab,2001,7,0,M2,0.581139,0.01
+LSI Logic,semi_fab,2002,8,0,M2,0.395167,0.01
+Micron,semi_fab,1995,1,0,M2,0.185806,0.01
+Micron,semi_fab,1996,2,0,M2,0.258516,0.01
+Micron,semi_fab,1997,3,0,M2,0.330122,0.01
+Micron,semi_fab,1998,4,0,M2,0.428844,0.01
+Micron,semi_fab,1999,5,0,M2,0.409072,0.01
+Micron,semi_fab,2000,6,0,M2,0.243837,0.01
+Micron,semi_fab,2001,7,0,M2,0.371166,0.01
+Micron,semi_fab,2002,8,0,M2,0.385448,0.01
+National Semiconductor,semi_fab,1995,1,0,M2,0.363306,0.01
+National Semiconductor,semi_fab,1996,2,0,M2,0.379952,0.01
+National Semiconductor,semi_fab,1997,3,0,M2,0.422309,0.01
+National Semiconductor,semi_fab,1998,4,0,M2,0.678566,0.01
+National Semiconductor,semi_fab,1999,5,0,M2,0.259233,0.01
+National Semiconductor,semi_fab,2000,6,0,M2,0.24971,0.01
+National Semiconductor,semi_fab,2001,7,0,M2,0.339279,0.01
+National Semiconductor,semi_fab,2002,8,0,M2,0.310183,0.01
+ON Semiconductor,semi_fab,1998,4,0,M2,0.181821,0.01
+ON Semiconductor,semi_fab,1999,5,0,M2,0.494345,0.01
+ON Semiconductor,semi_fab,2000,6,0,M2,0.32492,0.01
+ON Semiconductor,semi_fab,2001,7,0,M2,0.735436,0.01
+ON Semiconductor,semi_fab,2002,8,0,M2,0.559806,0.01
+RF Micro Devices,semi_fab,1995,1,0,M2,0.286734,0.01
+RF Micro Devices,semi_fab,1996,2,0,M2,0.596406,0.01
+RF Micro Devices,semi_fab,1997,3,0,M2,0.444166,0.01
+RF Micro Devices,semi_fab,1998,4,0,M2,0.309682,0.01
+RF Micro Devices,semi_fab,1999,5,0,M2,0.278614,0.01
+RF Micro Devices,semi_fab,2000,6,0,M2,0.442822,0.01
+RF Micro Devices,semi_fab,2001,7,0,M2,0.431137,0.01
+RF Micro Devices,semi_fab,2002,8,0,M2,0.44676,0.01
+TriQuint,semi_fab,1995,1,0,M2,0.345363,0.01
+TriQuint,semi_fab,1996,2,0,M2,0.329575,0.01
+TriQuint,semi_fab,1997,3,0,M2,0.276511,0.01
+TriQuint,semi_fab,1998,4,0,M2,0.320357,0.01
+TriQuint,semi_fab,1999,5,0,M2,0.277658,0.01
+TriQuint,semi_fab,2000,6,0,M2,0.511095,0.01
+TriQuint,semi_fab,2001,7,0,M2,0.433949,0.01
+TriQuint,semi_fab,2002,8,0,M2,0.466842,0.01
+Vitesse,semi_fab,1995,1,0,M2,0.510863,0.01
+Vitesse,semi_fab,1996,2,0,M2,0.315468,0.01
+Vitesse,semi_fab,1997,3,0,M2,0.30255,0.01
+Vitesse,semi_fab,1998,4,0,M2,0.260194,0.01
+Vitesse,semi_fab,1999,5,0,M2,0.249752,0.01
+Vitesse,semi_fab,2000,6,0,M2,0.536186,0.01
+Vitesse,semi_fab,2001,7,0,M2,0.505754,0.01
+Vitesse,semi_fab,2002,8,0,M2,0.87818,0.01
+Zilog,semi_fab,1995,1,0,M2,0.141133,0.01
+Zilog,semi_fab,1996,2,0,M2,0.299131,0.01
+Zilog,semi_fab,1997,3,1,M2,0.1799,0.01
+Zilog,semi_fab,1998,4,1,M2,0.46823,0.01
+Zilog,semi_fab,1999,5,1,M2,0.392329,0.01
+Zilog,semi_fab,2000,6,1,M2,0.505265,0.01
 Broadwing,telecom_fiber,1995,0,0,M3,0.597551,10.0
 Broadwing,telecom_fiber,1996,1,0,M3,0.753093,10.0
 Broadwing,telecom_fiber,1997,2,0,M3,0.668663,10.0
@@ -825,9 +825,9 @@ Exodus,telecom_fiber,1997,2,1,M3,0.0316784,10.0
 Exodus,telecom_fiber,1998,3,1,M3,1.50011e-05,10.0
 Exodus,telecom_fiber,1999,4,1,M3,2.49231e-08,10.0
 Exodus,telecom_fiber,2000,5,1,M3,0.242256,10.0
-Global Crossing,telecom_fiber,1997,2,1,M3,0.222471,10.0
-Global Crossing,telecom_fiber,1998,3,1,M3,0.919013,10.0
-Global Crossing,telecom_fiber,1999,4,1,M3,5.56781e-08,10.0
+Global Crossing,telecom_fiber,1997,2,1,M3,9.4896e-07,10.0
+Global Crossing,telecom_fiber,1998,3,1,M3,8.17597e-06,10.0
+Global Crossing,telecom_fiber,1999,4,1,M3,7.81723e-06,10.0
 Global Crossing,telecom_fiber,2000,5,1,M3,0.280745,10.0
 ICG Communications,telecom_fiber,1995,0,0,M3,1,10.0
 ICG Communications,telecom_fiber,1996,1,0,M3,0.999283,10.0
@@ -895,194 +895,194 @@ XO / Nextlink,telecom_fiber,1998,3,0,M3,1.83064e-06,10.0
 XO / Nextlink,telecom_fiber,1999,4,1,M3,0.00051262,10.0
 XO / Nextlink,telecom_fiber,2000,5,1,M3,0.124515,10.0
 XO / Nextlink,telecom_fiber,2001,6,1,M3,0.999998,10.0
-AES,merchant_power,1995,-4,0,M3,0.538186,0.01
-AES,merchant_power,1996,-3,0,M3,0.49803,0.01
-AES,merchant_power,1997,-2,0,M3,0.444422,0.01
-AES,merchant_power,1998,-1,0,M3,0.383779,0.01
-AES,merchant_power,1999,0,0,M3,0.443936,0.01
-AES,merchant_power,2000,1,0,M3,0.435734,0.01
-AES,merchant_power,2001,2,0,M3,0.421088,0.01
-AES,merchant_power,2002,3,0,M3,0.451129,0.01
-Allegheny Energy,merchant_power,1995,-4,0,M3,0.354777,0.01
-Allegheny Energy,merchant_power,1996,-3,0,M3,0.355761,0.01
-Allegheny Energy,merchant_power,1997,-2,0,M3,0.359248,0.01
-Allegheny Energy,merchant_power,1998,-1,0,M3,0.3289,0.01
-Allegheny Energy,merchant_power,1999,0,0,M3,0.345506,0.01
-Aquila,merchant_power,1995,-4,0,M3,0.333972,0.01
-Aquila,merchant_power,1996,-3,0,M3,0.254711,0.01
-Aquila,merchant_power,1997,-2,0,M3,0.172304,0.01
-Aquila,merchant_power,1998,-1,0,M3,0.145959,0.01
-Aquila,merchant_power,1999,0,0,M3,0.116858,0.01
-Aquila,merchant_power,2000,1,0,M3,0.128122,0.01
-Aquila,merchant_power,2001,2,0,M3,0.359364,0.01
-Aquila,merchant_power,2002,3,0,M3,0.619886,0.01
-Calpine,merchant_power,1995,-4,0,M3,0.414723,0.01
-Calpine,merchant_power,1996,-3,0,M3,0.366655,0.01
-Calpine,merchant_power,1997,-2,0,M3,0.490398,0.01
-Calpine,merchant_power,1998,-1,0,M3,0.373924,0.01
-Calpine,merchant_power,1999,0,0,M3,0.63801,0.01
-Calpine,merchant_power,2000,1,0,M3,0.639182,0.01
-Calpine,merchant_power,2001,2,0,M3,0.543883,0.01
-Calpine,merchant_power,2002,3,1,M3,0.474405,0.01
-Dynegy,merchant_power,1995,-4,0,M3,0.224747,0.01
-Dynegy,merchant_power,1996,-3,0,M3,0.205091,0.01
-Dynegy,merchant_power,1997,-2,0,M3,0.224009,0.01
-Dynegy,merchant_power,1998,-1,0,M3,0.178811,0.01
-Dynegy,merchant_power,1999,0,0,M3,0.191771,0.01
-Dynegy,merchant_power,2000,1,0,M3,0.263093,0.01
-Dynegy,merchant_power,2001,2,0,M3,0.245551,0.01
-Dynegy,merchant_power,2002,3,0,M3,0.549986,0.01
-El Paso,merchant_power,1996,-3,0,M3,0.408694,0.01
-El Paso,merchant_power,1997,-2,0,M3,0.320893,0.01
-El Paso,merchant_power,1998,-1,0,M3,0.339484,0.01
-El Paso,merchant_power,1999,0,0,M3,0.418271,0.01
-El Paso,merchant_power,2000,1,0,M3,0.335494,0.01
-El Paso,merchant_power,2001,2,0,M3,0.266388,0.01
-El Paso,merchant_power,2002,3,0,M3,0.453719,0.01
-Mirant,merchant_power,1998,-1,1,M3,0.495168,0.01
-Mirant,merchant_power,1999,0,1,M3,0.509813,0.01
-Mirant,merchant_power,2000,1,1,M3,0.378997,0.01
-Mirant,merchant_power,2001,2,1,M3,0.332433,0.01
-Mirant,merchant_power,2002,3,1,M3,0.479252,0.01
-NRG,merchant_power,1995,-4,0,M3,0.499679,0.01
-NRG,merchant_power,1996,-3,0,M3,0.443009,0.01
-NRG,merchant_power,1997,-2,0,M3,0.431849,0.01
-NRG,merchant_power,1998,-1,0,M3,0.437097,0.01
-NRG,merchant_power,1999,0,0,M3,0.455488,0.01
-NRG,merchant_power,2000,1,1,M3,0.314091,0.01
-NRG,merchant_power,2001,2,1,M3,0.525732,0.01
-NRG,merchant_power,2002,3,1,M3,0.738725,0.01
-Orion Power,merchant_power,1999,0,0,M3,0.312886,0.01
-Orion Power,merchant_power,2000,1,0,M3,0.318558,0.01
-Orion Power,merchant_power,2001,2,0,M3,0.357512,0.01
-Reliant Resources,merchant_power,1999,0,0,M3,0.557806,0.01
-Reliant Resources,merchant_power,2000,1,0,M3,0.305599,0.01
-Reliant Resources,merchant_power,2001,2,0,M3,0.177024,0.01
-Reliant Resources,merchant_power,2002,3,0,M3,0.365502,0.01
-AMD,semi_fab,1995,1,0,M3,0.121357,0.1
-AMD,semi_fab,1996,2,0,M3,0.282246,0.1
-AMD,semi_fab,1997,3,0,M3,0.331706,0.1
-AMD,semi_fab,1998,4,0,M3,0.507359,0.1
-AMD,semi_fab,1999,5,0,M3,0.504327,0.1
-AMD,semi_fab,2000,6,0,M3,0.304613,0.1
-AMD,semi_fab,2001,7,0,M3,0.455784,0.1
-AMD,semi_fab,2002,8,0,M3,0.74056,0.1
-Agere Systems,semi_fab,1999,5,0,M3,0.379451,0.1
-Agere Systems,semi_fab,2000,6,0,M3,0.506115,0.1
-Agere Systems,semi_fab,2001,7,0,M3,0.894586,0.1
-Agere Systems,semi_fab,2002,8,0,M3,0.983347,0.1
-Amkor,semi_fab,1996,2,0,M3,0.640092,0.1
-Amkor,semi_fab,1997,3,0,M3,0.21364,0.1
-Amkor,semi_fab,1998,4,0,M3,0.134391,0.1
-Amkor,semi_fab,1999,5,0,M3,0.36589,0.1
-Amkor,semi_fab,2000,6,0,M3,0.585189,0.1
-Amkor,semi_fab,2001,7,0,M3,0.714459,0.1
-Amkor,semi_fab,2002,8,0,M3,0.693862,0.1
-Atmel,semi_fab,1995,1,0,M3,0.222863,0.1
-Atmel,semi_fab,1996,2,0,M3,0.293428,0.1
-Atmel,semi_fab,1997,3,0,M3,0.498682,0.1
-Atmel,semi_fab,1998,4,0,M3,0.490058,0.1
-Atmel,semi_fab,1999,5,0,M3,0.399372,0.1
-Atmel,semi_fab,2000,6,0,M3,0.552669,0.1
-Atmel,semi_fab,2001,7,0,M3,0.694296,0.1
-Atmel,semi_fab,2002,8,0,M3,0.627743,0.1
-Conexant,semi_fab,1997,3,0,M3,0.600893,0.1
-Conexant,semi_fab,1998,4,0,M3,0.349797,0.1
-Conexant,semi_fab,1999,5,0,M3,0.381107,0.1
-Conexant,semi_fab,2000,6,0,M3,0.502322,0.1
-Conexant,semi_fab,2001,7,0,M3,0.850623,0.1
-Conexant,semi_fab,2002,8,0,M3,0.951469,0.1
-Cypress Semiconductor,semi_fab,1995,1,0,M3,0.155004,0.1
-Cypress Semiconductor,semi_fab,1996,2,0,M3,0.232443,0.1
-Cypress Semiconductor,semi_fab,1997,3,0,M3,0.23712,0.1
-Cypress Semiconductor,semi_fab,1998,4,0,M3,0.28171,0.1
-Cypress Semiconductor,semi_fab,1999,5,0,M3,0.316954,0.1
-Cypress Semiconductor,semi_fab,2000,6,0,M3,0.402975,0.1
-Cypress Semiconductor,semi_fab,2001,7,0,M3,0.711164,0.1
-Cypress Semiconductor,semi_fab,2002,8,0,M3,0.740717,0.1
-Fairchild Semiconductor,semi_fab,1995,1,0,M3,0.129115,0.1
-Fairchild Semiconductor,semi_fab,1996,2,0,M3,0.512908,0.1
-Fairchild Semiconductor,semi_fab,1997,3,0,M3,0.583651,0.1
-Fairchild Semiconductor,semi_fab,1998,4,0,M3,0.609911,0.1
-Fairchild Semiconductor,semi_fab,1999,5,0,M3,0.459527,0.1
-Fairchild Semiconductor,semi_fab,2000,6,0,M3,0.660454,0.1
-Fairchild Semiconductor,semi_fab,2001,7,0,M3,0.559424,0.1
-Fairchild Semiconductor,semi_fab,2002,8,0,M3,0.506404,0.1
-Integrated Device Technology,semi_fab,1995,1,0,M3,0.220744,0.1
-Integrated Device Technology,semi_fab,1996,2,0,M3,0.338353,0.1
-Integrated Device Technology,semi_fab,1997,3,0,M3,0.299298,0.1
-Integrated Device Technology,semi_fab,1998,4,0,M3,0.526156,0.1
-Integrated Device Technology,semi_fab,1999,5,0,M3,0.207098,0.1
-Integrated Device Technology,semi_fab,2000,6,0,M3,0.0492718,0.1
-Integrated Device Technology,semi_fab,2001,7,0,M3,0.302243,0.1
-Integrated Device Technology,semi_fab,2002,8,0,M3,0.262124,0.1
-Intel,semi_fab,1995,1,0,M3,0.0789517,0.1
-Intel,semi_fab,1996,2,0,M3,0.0468992,0.1
-Intel,semi_fab,1997,3,0,M3,0.0801104,0.1
-Intel,semi_fab,1998,4,0,M3,0.0765409,0.1
-Intel,semi_fab,1999,5,0,M3,0.085561,0.1
-Intel,semi_fab,2000,6,0,M3,0.109995,0.1
-Intel,semi_fab,2001,7,0,M3,0.181249,0.1
-Intel,semi_fab,2002,8,0,M3,0.126161,0.1
-LSI Logic,semi_fab,1995,1,0,M3,0.141582,0.1
-LSI Logic,semi_fab,1996,2,0,M3,0.184807,0.1
-LSI Logic,semi_fab,1997,3,0,M3,0.178013,0.1
-LSI Logic,semi_fab,1998,4,0,M3,0.46813,0.1
-LSI Logic,semi_fab,1999,5,0,M3,0.284881,0.1
-LSI Logic,semi_fab,2000,6,0,M3,0.318688,0.1
-LSI Logic,semi_fab,2001,7,0,M3,0.731775,0.1
-LSI Logic,semi_fab,2002,8,0,M3,0.363223,0.1
-Micron,semi_fab,1995,1,0,M3,0.0561464,0.1
-Micron,semi_fab,1996,2,0,M3,0.134666,0.1
-Micron,semi_fab,1997,3,0,M3,0.210214,0.1
-Micron,semi_fab,1998,4,0,M3,0.378062,0.1
-Micron,semi_fab,1999,5,0,M3,0.397044,0.1
-Micron,semi_fab,2000,6,0,M3,0.201254,0.1
-Micron,semi_fab,2001,7,0,M3,0.270768,0.1
-Micron,semi_fab,2002,8,0,M3,0.303947,0.1
-National Semiconductor,semi_fab,1995,1,0,M3,0.182403,0.1
-National Semiconductor,semi_fab,1996,2,0,M3,0.211528,0.1
-National Semiconductor,semi_fab,1997,3,0,M3,0.30148,0.1
-National Semiconductor,semi_fab,1998,4,0,M3,0.546465,0.1
-National Semiconductor,semi_fab,1999,5,0,M3,0.138932,0.1
-National Semiconductor,semi_fab,2000,6,0,M3,0.1209,0.1
-National Semiconductor,semi_fab,2001,7,0,M3,0.230099,0.1
-National Semiconductor,semi_fab,2002,8,0,M3,0.194102,0.1
-ON Semiconductor,semi_fab,1998,4,0,M3,0.136673,0.1
-ON Semiconductor,semi_fab,1999,5,0,M3,0.816686,0.1
-ON Semiconductor,semi_fab,2000,6,0,M3,0.400948,0.1
-ON Semiconductor,semi_fab,2001,7,0,M3,0.91006,0.1
-ON Semiconductor,semi_fab,2002,8,0,M3,0.776924,0.1
-RF Micro Devices,semi_fab,1995,1,0,M3,0.286662,0.1
-RF Micro Devices,semi_fab,1996,2,0,M3,0.860591,0.1
-RF Micro Devices,semi_fab,1997,3,0,M3,0.291479,0.1
-RF Micro Devices,semi_fab,1998,4,0,M3,0.151381,0.1
-RF Micro Devices,semi_fab,1999,5,0,M3,0.185951,0.1
-RF Micro Devices,semi_fab,2000,6,0,M3,0.561624,0.1
-RF Micro Devices,semi_fab,2001,7,0,M3,0.489084,0.1
-RF Micro Devices,semi_fab,2002,8,0,M3,0.564411,0.1
-TriQuint,semi_fab,1995,1,0,M3,0.0973558,0.1
-TriQuint,semi_fab,1996,2,0,M3,0.130302,0.1
-TriQuint,semi_fab,1997,3,0,M3,0.0915699,0.1
-TriQuint,semi_fab,1998,4,0,M3,0.124374,0.1
-TriQuint,semi_fab,1999,5,0,M3,0.109079,0.1
-TriQuint,semi_fab,2000,6,0,M3,0.601621,0.1
-TriQuint,semi_fab,2001,7,0,M3,0.45597,0.1
-TriQuint,semi_fab,2002,8,0,M3,0.502374,0.1
-Vitesse,semi_fab,1995,1,0,M3,0.261812,0.1
-Vitesse,semi_fab,1996,2,0,M3,0.114228,0.1
-Vitesse,semi_fab,1997,3,0,M3,0.11787,0.1
-Vitesse,semi_fab,1998,4,0,M3,0.113008,0.1
-Vitesse,semi_fab,1999,5,0,M3,0.131338,0.1
-Vitesse,semi_fab,2000,6,0,M3,0.62269,0.1
-Vitesse,semi_fab,2001,7,0,M3,0.66338,0.1
-Vitesse,semi_fab,2002,8,0,M3,0.93209,0.1
-Zilog,semi_fab,1995,1,0,M3,0.098192,0.1
-Zilog,semi_fab,1996,2,0,M3,0.261366,0.1
-Zilog,semi_fab,1997,3,1,M3,0.151119,0.1
-Zilog,semi_fab,1998,4,1,M3,0.741875,0.1
-Zilog,semi_fab,1999,5,1,M3,0.197208,0.1
-Zilog,semi_fab,2000,6,1,M3,0.442972,0.1
+AES,merchant_power,1995,-4,0,M3,0.510649,0.01
+AES,merchant_power,1996,-3,0,M3,0.512334,0.01
+AES,merchant_power,1997,-2,0,M3,0.452082,0.01
+AES,merchant_power,1998,-1,0,M3,0.386177,0.01
+AES,merchant_power,1999,0,0,M3,0.444249,0.01
+AES,merchant_power,2000,1,0,M3,0.437094,0.01
+AES,merchant_power,2001,2,0,M3,0.424251,0.01
+AES,merchant_power,2002,3,0,M3,0.452947,0.01
+Allegheny Energy,merchant_power,1995,-4,0,M3,0.362362,0.01
+Allegheny Energy,merchant_power,1996,-3,0,M3,0.361051,0.01
+Allegheny Energy,merchant_power,1997,-2,0,M3,0.36481,0.01
+Allegheny Energy,merchant_power,1998,-1,0,M3,0.334238,0.01
+Allegheny Energy,merchant_power,1999,0,0,M3,0.350603,0.01
+Aquila,merchant_power,1995,-4,0,M3,0.327928,0.01
+Aquila,merchant_power,1996,-3,0,M3,0.25455,0.01
+Aquila,merchant_power,1997,-2,0,M3,0.176059,0.01
+Aquila,merchant_power,1998,-1,0,M3,0.148601,0.01
+Aquila,merchant_power,1999,0,0,M3,0.118384,0.01
+Aquila,merchant_power,2000,1,0,M3,0.126465,0.01
+Aquila,merchant_power,2001,2,0,M3,0.328883,0.01
+Aquila,merchant_power,2002,3,0,M3,0.519284,0.01
+Calpine,merchant_power,1995,-4,0,M3,0.412565,0.01
+Calpine,merchant_power,1996,-3,0,M3,0.363815,0.01
+Calpine,merchant_power,1997,-2,0,M3,0.479361,0.01
+Calpine,merchant_power,1998,-1,0,M3,0.37537,0.01
+Calpine,merchant_power,1999,0,0,M3,0.632834,0.01
+Calpine,merchant_power,2000,1,0,M3,0.683255,0.01
+Calpine,merchant_power,2001,2,0,M3,0.587796,0.01
+Calpine,merchant_power,2002,3,1,M3,0.490157,0.01
+Dynegy,merchant_power,1995,-4,0,M3,0.228326,0.01
+Dynegy,merchant_power,1996,-3,0,M3,0.210437,0.01
+Dynegy,merchant_power,1997,-2,0,M3,0.22644,0.01
+Dynegy,merchant_power,1998,-1,0,M3,0.183762,0.01
+Dynegy,merchant_power,1999,0,0,M3,0.198287,0.01
+Dynegy,merchant_power,2000,1,0,M3,0.266494,0.01
+Dynegy,merchant_power,2001,2,0,M3,0.251928,0.01
+Dynegy,merchant_power,2002,3,0,M3,0.548924,0.01
+El Paso,merchant_power,1996,-3,0,M3,0.38212,0.01
+El Paso,merchant_power,1997,-2,0,M3,0.322478,0.01
+El Paso,merchant_power,1998,-1,0,M3,0.337446,0.01
+El Paso,merchant_power,1999,0,0,M3,0.41704,0.01
+El Paso,merchant_power,2000,1,0,M3,0.340077,0.01
+El Paso,merchant_power,2001,2,0,M3,0.270086,0.01
+El Paso,merchant_power,2002,3,0,M3,0.452679,0.01
+Mirant,merchant_power,1998,-1,1,M3,0.472289,0.01
+Mirant,merchant_power,1999,0,1,M3,0.518161,0.01
+Mirant,merchant_power,2000,1,1,M3,0.386586,0.01
+Mirant,merchant_power,2001,2,1,M3,0.341679,0.01
+Mirant,merchant_power,2002,3,1,M3,0.483855,0.01
+NRG,merchant_power,1995,-4,0,M3,0.473167,0.01
+NRG,merchant_power,1996,-3,0,M3,0.448133,0.01
+NRG,merchant_power,1997,-2,0,M3,0.432858,0.01
+NRG,merchant_power,1998,-1,0,M3,0.438059,0.01
+NRG,merchant_power,1999,0,0,M3,0.455524,0.01
+NRG,merchant_power,2000,1,1,M3,0.318799,0.01
+NRG,merchant_power,2001,2,1,M3,0.520902,0.01
+NRG,merchant_power,2002,3,1,M3,0.753213,0.01
+Orion Power,merchant_power,1999,0,0,M3,0.286253,0.01
+Orion Power,merchant_power,2000,1,0,M3,0.287777,0.01
+Orion Power,merchant_power,2001,2,0,M3,0.33009,0.01
+Reliant Resources,merchant_power,1999,0,0,M3,0.556223,0.01
+Reliant Resources,merchant_power,2000,1,0,M3,0.320232,0.01
+Reliant Resources,merchant_power,2001,2,0,M3,0.186187,0.01
+Reliant Resources,merchant_power,2002,3,0,M3,0.365909,0.01
+AMD,semi_fab,1995,1,0,M3,0.133601,0.1
+AMD,semi_fab,1996,2,0,M3,0.30468,0.1
+AMD,semi_fab,1997,3,0,M3,0.347061,0.1
+AMD,semi_fab,1998,4,0,M3,0.520448,0.1
+AMD,semi_fab,1999,5,0,M3,0.515276,0.1
+AMD,semi_fab,2000,6,0,M3,0.308718,0.1
+AMD,semi_fab,2001,7,0,M3,0.471702,0.1
+AMD,semi_fab,2002,8,0,M3,0.75977,0.1
+Agere Systems,semi_fab,1999,5,0,M3,0.390915,0.1
+Agere Systems,semi_fab,2000,6,0,M3,0.379057,0.1
+Agere Systems,semi_fab,2001,7,0,M3,0.911873,0.1
+Agere Systems,semi_fab,2002,8,0,M3,0.989849,0.1
+Amkor,semi_fab,1996,2,0,M3,0.643357,0.1
+Amkor,semi_fab,1997,3,0,M3,0.206801,0.1
+Amkor,semi_fab,1998,4,0,M3,0.142368,0.1
+Amkor,semi_fab,1999,5,0,M3,0.377517,0.1
+Amkor,semi_fab,2000,6,0,M3,0.591188,0.1
+Amkor,semi_fab,2001,7,0,M3,0.726484,0.1
+Amkor,semi_fab,2002,8,0,M3,0.711988,0.1
+Atmel,semi_fab,1995,1,0,M3,0.221054,0.1
+Atmel,semi_fab,1996,2,0,M3,0.299738,0.1
+Atmel,semi_fab,1997,3,0,M3,0.510491,0.1
+Atmel,semi_fab,1998,4,0,M3,0.501687,0.1
+Atmel,semi_fab,1999,5,0,M3,0.40489,0.1
+Atmel,semi_fab,2000,6,0,M3,0.530238,0.1
+Atmel,semi_fab,2001,7,0,M3,0.708616,0.1
+Atmel,semi_fab,2002,8,0,M3,0.654173,0.1
+Conexant,semi_fab,1997,3,0,M3,0.607612,0.1
+Conexant,semi_fab,1998,4,0,M3,0.379932,0.1
+Conexant,semi_fab,1999,5,0,M3,0.38786,0.1
+Conexant,semi_fab,2000,6,0,M3,0.535003,0.1
+Conexant,semi_fab,2001,7,0,M3,0.872585,0.1
+Conexant,semi_fab,2002,8,0,M3,0.937768,0.1
+Cypress Semiconductor,semi_fab,1995,1,0,M3,0.157329,0.1
+Cypress Semiconductor,semi_fab,1996,2,0,M3,0.240522,0.1
+Cypress Semiconductor,semi_fab,1997,3,0,M3,0.256336,0.1
+Cypress Semiconductor,semi_fab,1998,4,0,M3,0.306872,0.1
+Cypress Semiconductor,semi_fab,1999,5,0,M3,0.354508,0.1
+Cypress Semiconductor,semi_fab,2000,6,0,M3,0.415234,0.1
+Cypress Semiconductor,semi_fab,2001,7,0,M3,0.728126,0.1
+Cypress Semiconductor,semi_fab,2002,8,0,M3,0.752997,0.1
+Fairchild Semiconductor,semi_fab,1995,1,0,M3,0.00726009,0.1
+Fairchild Semiconductor,semi_fab,1996,2,0,M3,0.0379362,0.1
+Fairchild Semiconductor,semi_fab,1997,3,0,M3,0.426333,0.1
+Fairchild Semiconductor,semi_fab,1998,4,0,M3,0.621924,0.1
+Fairchild Semiconductor,semi_fab,1999,5,0,M3,0.0488454,0.1
+Fairchild Semiconductor,semi_fab,2000,6,0,M3,0.5103,0.1
+Fairchild Semiconductor,semi_fab,2001,7,0,M3,0.574313,0.1
+Fairchild Semiconductor,semi_fab,2002,8,0,M3,0.518139,0.1
+Integrated Device Technology,semi_fab,1995,1,0,M3,0.231463,0.1
+Integrated Device Technology,semi_fab,1996,2,0,M3,0.354585,0.1
+Integrated Device Technology,semi_fab,1997,3,0,M3,0.311006,0.1
+Integrated Device Technology,semi_fab,1998,4,0,M3,0.556897,0.1
+Integrated Device Technology,semi_fab,1999,5,0,M3,0.219767,0.1
+Integrated Device Technology,semi_fab,2000,6,0,M3,0.0548565,0.1
+Integrated Device Technology,semi_fab,2001,7,0,M3,0.333753,0.1
+Integrated Device Technology,semi_fab,2002,8,0,M3,0.301292,0.1
+Intel,semi_fab,1995,1,0,M3,0.0811331,0.1
+Intel,semi_fab,1996,2,0,M3,0.0507764,0.1
+Intel,semi_fab,1997,3,0,M3,0.0801266,0.1
+Intel,semi_fab,1998,4,0,M3,0.091902,0.1
+Intel,semi_fab,1999,5,0,M3,0.0939717,0.1
+Intel,semi_fab,2000,6,0,M3,0.118517,0.1
+Intel,semi_fab,2001,7,0,M3,0.203862,0.1
+Intel,semi_fab,2002,8,0,M3,0.143528,0.1
+LSI Logic,semi_fab,1995,1,0,M3,0.147798,0.1
+LSI Logic,semi_fab,1996,2,0,M3,0.192735,0.1
+LSI Logic,semi_fab,1997,3,0,M3,0.19061,0.1
+LSI Logic,semi_fab,1998,4,0,M3,0.51305,0.1
+LSI Logic,semi_fab,1999,5,0,M3,0.297548,0.1
+LSI Logic,semi_fab,2000,6,0,M3,0.342478,0.1
+LSI Logic,semi_fab,2001,7,0,M3,0.739743,0.1
+LSI Logic,semi_fab,2002,8,0,M3,0.394087,0.1
+Micron,semi_fab,1995,1,0,M3,0.0558991,0.1
+Micron,semi_fab,1996,2,0,M3,0.139788,0.1
+Micron,semi_fab,1997,3,0,M3,0.226508,0.1
+Micron,semi_fab,1998,4,0,M3,0.390596,0.1
+Micron,semi_fab,1999,5,0,M3,0.417403,0.1
+Micron,semi_fab,2000,6,0,M3,0.209859,0.1
+Micron,semi_fab,2001,7,0,M3,0.300894,0.1
+Micron,semi_fab,2002,8,0,M3,0.344594,0.1
+National Semiconductor,semi_fab,1995,1,0,M3,0.200181,0.1
+National Semiconductor,semi_fab,1996,2,0,M3,0.222747,0.1
+National Semiconductor,semi_fab,1997,3,0,M3,0.318879,0.1
+National Semiconductor,semi_fab,1998,4,0,M3,0.590417,0.1
+National Semiconductor,semi_fab,1999,5,0,M3,0.15022,0.1
+National Semiconductor,semi_fab,2000,6,0,M3,0.133875,0.1
+National Semiconductor,semi_fab,2001,7,0,M3,0.262879,0.1
+National Semiconductor,semi_fab,2002,8,0,M3,0.219475,0.1
+ON Semiconductor,semi_fab,1998,4,0,M3,0.0092026,0.1
+ON Semiconductor,semi_fab,1999,5,0,M3,0.714013,0.1
+ON Semiconductor,semi_fab,2000,6,0,M3,0.383658,0.1
+ON Semiconductor,semi_fab,2001,7,0,M3,0.934382,0.1
+ON Semiconductor,semi_fab,2002,8,0,M3,0.787146,0.1
+RF Micro Devices,semi_fab,1995,1,0,M3,0.0444531,0.1
+RF Micro Devices,semi_fab,1996,2,0,M3,0.767096,0.1
+RF Micro Devices,semi_fab,1997,3,0,M3,0.290506,0.1
+RF Micro Devices,semi_fab,1998,4,0,M3,0.170269,0.1
+RF Micro Devices,semi_fab,1999,5,0,M3,0.185105,0.1
+RF Micro Devices,semi_fab,2000,6,0,M3,0.555925,0.1
+RF Micro Devices,semi_fab,2001,7,0,M3,0.506716,0.1
+RF Micro Devices,semi_fab,2002,8,0,M3,0.570898,0.1
+TriQuint,semi_fab,1995,1,0,M3,0.0831502,0.1
+TriQuint,semi_fab,1996,2,0,M3,0.142622,0.1
+TriQuint,semi_fab,1997,3,0,M3,0.108355,0.1
+TriQuint,semi_fab,1998,4,0,M3,0.136781,0.1
+TriQuint,semi_fab,1999,5,0,M3,0.121827,0.1
+TriQuint,semi_fab,2000,6,0,M3,0.699969,0.1
+TriQuint,semi_fab,2001,7,0,M3,0.471392,0.1
+TriQuint,semi_fab,2002,8,0,M3,0.531764,0.1
+Vitesse,semi_fab,1995,1,0,M3,0.315308,0.1
+Vitesse,semi_fab,1996,2,0,M3,0.12066,0.1
+Vitesse,semi_fab,1997,3,0,M3,0.128324,0.1
+Vitesse,semi_fab,1998,4,0,M3,0.126847,0.1
+Vitesse,semi_fab,1999,5,0,M3,0.140916,0.1
+Vitesse,semi_fab,2000,6,0,M3,0.742091,0.1
+Vitesse,semi_fab,2001,7,0,M3,0.679467,0.1
+Vitesse,semi_fab,2002,8,0,M3,0.945334,0.1
+Zilog,semi_fab,1995,1,0,M3,0.00507059,0.1
+Zilog,semi_fab,1996,2,0,M3,0.168585,0.1
+Zilog,semi_fab,1997,3,1,M3,0.0215195,0.1
+Zilog,semi_fab,1998,4,1,M3,0.245322,0.1
+Zilog,semi_fab,1999,5,1,M3,0.259578,0.1
+Zilog,semi_fab,2000,6,1,M3,0.514193,0.1
 Broadwing,telecom_fiber,1995,0,0,M4,0.0352866,
 Broadwing,telecom_fiber,1996,1,0,M4,0.00792123,
 Broadwing,telecom_fiber,1997,2,0,M4,0.00583188,
@@ -1096,9 +1096,9 @@ Exodus,telecom_fiber,1997,2,1,M4,0.642626,
 Exodus,telecom_fiber,1998,3,1,M4,0.383498,
 Exodus,telecom_fiber,1999,4,1,M4,0.196096,
 Exodus,telecom_fiber,2000,5,1,M4,0.216253,
-Global Crossing,telecom_fiber,1997,2,1,M4,0.389399,
-Global Crossing,telecom_fiber,1998,3,1,M4,0.0987949,
-Global Crossing,telecom_fiber,1999,4,1,M4,0.00793628,
+Global Crossing,telecom_fiber,1997,2,1,M4,0.280717,
+Global Crossing,telecom_fiber,1998,3,1,M4,0.115946,
+Global Crossing,telecom_fiber,1999,4,1,M4,0.0197856,
 Global Crossing,telecom_fiber,2000,5,1,M4,0.126391,
 ICG Communications,telecom_fiber,1995,0,0,M4,0.337249,
 ICG Communications,telecom_fiber,1996,1,0,M4,0.323132,
@@ -1166,194 +1166,194 @@ XO / Nextlink,telecom_fiber,1998,3,0,M4,0.196096,
 XO / Nextlink,telecom_fiber,1999,4,1,M4,0.196096,
 XO / Nextlink,telecom_fiber,2000,5,1,M4,0.12016,
 XO / Nextlink,telecom_fiber,2001,6,1,M4,0.339491,
-AES,merchant_power,1995,-4,0,M4,0.0352007,
-AES,merchant_power,1996,-3,0,M4,0.138457,
-AES,merchant_power,1997,-2,0,M4,0.0595788,
-AES,merchant_power,1998,-1,0,M4,0.0133459,
-AES,merchant_power,1999,0,0,M4,0.0859547,
-AES,merchant_power,2000,1,0,M4,0.0859547,
-AES,merchant_power,2001,2,0,M4,0.123526,
-AES,merchant_power,2002,3,0,M4,0.247909,
-Allegheny Energy,merchant_power,1995,-4,0,M4,0.0236167,
-Allegheny Energy,merchant_power,1996,-3,0,M4,0.083044,
-Allegheny Energy,merchant_power,1997,-2,0,M4,0.0187193,
-Allegheny Energy,merchant_power,1998,-1,0,M4,0.0606402,
-Allegheny Energy,merchant_power,1999,0,0,M4,0.0255105,
-Aquila,merchant_power,1995,-4,0,M4,0.0934438,
-Aquila,merchant_power,1996,-3,0,M4,0.0643669,
-Aquila,merchant_power,1997,-2,0,M4,0.0442847,
-Aquila,merchant_power,1998,-1,0,M4,0.0597995,
-Aquila,merchant_power,1999,0,0,M4,0.056621,
-Aquila,merchant_power,2000,1,0,M4,0.0755402,
-Aquila,merchant_power,2001,2,0,M4,0.154767,
-Aquila,merchant_power,2002,3,0,M4,0.147965,
-Calpine,merchant_power,1995,-4,0,M4,0.172458,
-Calpine,merchant_power,1996,-3,0,M4,0.162171,
-Calpine,merchant_power,1997,-2,0,M4,0.0859547,
-Calpine,merchant_power,1998,-1,0,M4,0.0608649,
-Calpine,merchant_power,1999,0,0,M4,0.246855,
-Calpine,merchant_power,2000,1,0,M4,0.246855,
-Calpine,merchant_power,2001,2,0,M4,0.248651,
-Calpine,merchant_power,2002,3,1,M4,0.103328,
-Dynegy,merchant_power,1995,-4,0,M4,0.0722022,
-Dynegy,merchant_power,1996,-3,0,M4,0.0789543,
-Dynegy,merchant_power,1997,-2,0,M4,0.325197,
-Dynegy,merchant_power,1998,-1,0,M4,0.0722022,
-Dynegy,merchant_power,1999,0,0,M4,0.0464242,
-Dynegy,merchant_power,2000,1,0,M4,0.0565667,
-Dynegy,merchant_power,2001,2,0,M4,0.0425422,
-Dynegy,merchant_power,2002,3,0,M4,0.491585,
-El Paso,merchant_power,1996,-3,0,M4,0.0761443,
-El Paso,merchant_power,1997,-2,0,M4,0.0689602,
-El Paso,merchant_power,1998,-1,0,M4,0.0265678,
-El Paso,merchant_power,1999,0,0,M4,0.0453776,
-El Paso,merchant_power,2000,1,0,M4,0.0345113,
-El Paso,merchant_power,2001,2,0,M4,0.0409621,
-El Paso,merchant_power,2002,3,0,M4,0.132086,
-Mirant,merchant_power,1998,-1,1,M4,0.078834,
-Mirant,merchant_power,1999,0,1,M4,0.164315,
-Mirant,merchant_power,2000,1,1,M4,0.0643669,
-Mirant,merchant_power,2001,2,1,M4,0.141603,
-Mirant,merchant_power,2002,3,1,M4,0.303294,
-NRG,merchant_power,1995,-4,0,M4,0.11213,
-NRG,merchant_power,1996,-3,0,M4,0.0571878,
-NRG,merchant_power,1997,-2,0,M4,0.0859547,
-NRG,merchant_power,1998,-1,0,M4,0.0575051,
-NRG,merchant_power,1999,0,0,M4,0.106326,
-NRG,merchant_power,2000,1,1,M4,0.0160251,
-NRG,merchant_power,2001,2,1,M4,0.123526,
-NRG,merchant_power,2002,3,1,M4,0.352029,
-Orion Power,merchant_power,1999,0,0,M4,0.11426,
-Orion Power,merchant_power,2000,1,0,M4,0.140311,
-Orion Power,merchant_power,2001,2,0,M4,0.184752,
-Reliant Resources,merchant_power,1999,0,0,M4,0.103009,
-Reliant Resources,merchant_power,2000,1,0,M4,0.0945524,
-Reliant Resources,merchant_power,2001,2,0,M4,0.0365859,
-Reliant Resources,merchant_power,2002,3,0,M4,0.140884,
-AMD,semi_fab,1995,1,0,M4,0.0055132,
-AMD,semi_fab,1996,2,0,M4,0.0113811,
-AMD,semi_fab,1997,3,0,M4,0.011968,
-AMD,semi_fab,1998,4,0,M4,0.0871862,
-AMD,semi_fab,1999,5,0,M4,0.0313048,
-AMD,semi_fab,2000,6,0,M4,0.00669205,
-AMD,semi_fab,2001,7,0,M4,0.00499784,
-AMD,semi_fab,2002,8,0,M4,0.0301844,
-Agere Systems,semi_fab,1999,5,0,M4,0.212598,
-Agere Systems,semi_fab,2000,6,0,M4,0.115734,
-Agere Systems,semi_fab,2001,7,0,M4,0.302618,
-Agere Systems,semi_fab,2002,8,0,M4,0.274287,
-Amkor,semi_fab,1996,2,0,M4,0.335211,
-Amkor,semi_fab,1997,3,0,M4,0.0139692,
-Amkor,semi_fab,1998,4,0,M4,0.00697801,
-Amkor,semi_fab,1999,5,0,M4,0.0173582,
-Amkor,semi_fab,2000,6,0,M4,0.0447489,
-Amkor,semi_fab,2001,7,0,M4,0.331716,
-Amkor,semi_fab,2002,8,0,M4,0.263998,
-Atmel,semi_fab,1995,1,0,M4,0.00892529,
-Atmel,semi_fab,1996,2,0,M4,0.0326056,
-Atmel,semi_fab,1997,3,0,M4,0.128733,
-Atmel,semi_fab,1998,4,0,M4,0.0184396,
-Atmel,semi_fab,1999,5,0,M4,0.0278872,
-Atmel,semi_fab,2000,6,0,M4,0.0499126,
-Atmel,semi_fab,2001,7,0,M4,0.179188,
-Atmel,semi_fab,2002,8,0,M4,0.282541,
-Conexant,semi_fab,1997,3,0,M4,0.338407,
-Conexant,semi_fab,1998,4,0,M4,0.241147,
-Conexant,semi_fab,1999,5,0,M4,0.216888,
-Conexant,semi_fab,2000,6,0,M4,0.114752,
-Conexant,semi_fab,2001,7,0,M4,0.176292,
-Conexant,semi_fab,2002,8,0,M4,0.259785,
-Cypress Semiconductor,semi_fab,1995,1,0,M4,0.0101111,
-Cypress Semiconductor,semi_fab,1996,2,0,M4,0.0123392,
-Cypress Semiconductor,semi_fab,1997,3,0,M4,0.0182184,
-Cypress Semiconductor,semi_fab,1998,4,0,M4,0.00636212,
-Cypress Semiconductor,semi_fab,1999,5,0,M4,0.0263633,
-Cypress Semiconductor,semi_fab,2000,6,0,M4,0.0418927,
-Cypress Semiconductor,semi_fab,2001,7,0,M4,0.498631,
-Cypress Semiconductor,semi_fab,2002,8,0,M4,0.498631,
-Fairchild Semiconductor,semi_fab,1995,1,0,M4,0.142671,
-Fairchild Semiconductor,semi_fab,1996,2,0,M4,0.303922,
-Fairchild Semiconductor,semi_fab,1997,3,0,M4,0.145442,
-Fairchild Semiconductor,semi_fab,1998,4,0,M4,0.293147,
-Fairchild Semiconductor,semi_fab,1999,5,0,M4,0.345969,
-Fairchild Semiconductor,semi_fab,2000,6,0,M4,0.247924,
-Fairchild Semiconductor,semi_fab,2001,7,0,M4,0.261391,
-Fairchild Semiconductor,semi_fab,2002,8,0,M4,0.223387,
-Integrated Device Technology,semi_fab,1995,1,0,M4,0.00413806,
-Integrated Device Technology,semi_fab,1996,2,0,M4,0.029073,
-Integrated Device Technology,semi_fab,1997,3,0,M4,0.0612004,
-Integrated Device Technology,semi_fab,1998,4,0,M4,0.527494,
-Integrated Device Technology,semi_fab,1999,5,0,M4,0.0258087,
-Integrated Device Technology,semi_fab,2000,6,0,M4,0.00200242,
-Integrated Device Technology,semi_fab,2001,7,0,M4,0.00644047,
-Integrated Device Technology,semi_fab,2002,8,0,M4,0.00601914,
-Intel,semi_fab,1995,1,0,M4,0.0107107,
-Intel,semi_fab,1996,2,0,M4,0.00256741,
-Intel,semi_fab,1997,3,0,M4,0.00492749,
-Intel,semi_fab,1998,4,0,M4,0.00265671,
-Intel,semi_fab,1999,5,0,M4,0.00304121,
-Intel,semi_fab,2000,6,0,M4,0.00813618,
-Intel,semi_fab,2001,7,0,M4,0.0169262,
-Intel,semi_fab,2002,8,0,M4,0.00616409,
-LSI Logic,semi_fab,1995,1,0,M4,0.00229,
-LSI Logic,semi_fab,1996,2,0,M4,0.00857977,
-LSI Logic,semi_fab,1997,3,0,M4,0.0215865,
-LSI Logic,semi_fab,1998,4,0,M4,0.0265345,
-LSI Logic,semi_fab,1999,5,0,M4,0.00648644,
-LSI Logic,semi_fab,2000,6,0,M4,0.00672594,
-LSI Logic,semi_fab,2001,7,0,M4,0.412589,
-LSI Logic,semi_fab,2002,8,0,M4,0.300155,
-Micron,semi_fab,1995,1,0,M4,0.0102434,
-Micron,semi_fab,1996,2,0,M4,0.00826657,
-Micron,semi_fab,1997,3,0,M4,0.00393257,
-Micron,semi_fab,1998,4,0,M4,0.0189605,
-Micron,semi_fab,1999,5,0,M4,0.0189605,
-Micron,semi_fab,2000,6,0,M4,0.00229038,
-Micron,semi_fab,2001,7,0,M4,0.0169262,
-Micron,semi_fab,2002,8,0,M4,0.0218814,
-National Semiconductor,semi_fab,1995,1,0,M4,0.0141246,
-National Semiconductor,semi_fab,1996,2,0,M4,0.0213455,
-National Semiconductor,semi_fab,1997,3,0,M4,0.0244502,
-National Semiconductor,semi_fab,1998,4,0,M4,0.346613,
-National Semiconductor,semi_fab,1999,5,0,M4,0.0022786,
-National Semiconductor,semi_fab,2000,6,0,M4,0.00535025,
-National Semiconductor,semi_fab,2001,7,0,M4,0.00499784,
-National Semiconductor,semi_fab,2002,8,0,M4,0.00488071,
-ON Semiconductor,semi_fab,1998,4,0,M4,0.068569,
-ON Semiconductor,semi_fab,1999,5,0,M4,0.247597,
-ON Semiconductor,semi_fab,2000,6,0,M4,0.139645,
-ON Semiconductor,semi_fab,2001,7,0,M4,0.243455,
-ON Semiconductor,semi_fab,2002,8,0,M4,0.186883,
-RF Micro Devices,semi_fab,1995,1,0,M4,0.146113,
-RF Micro Devices,semi_fab,1996,2,0,M4,0.46879,
-RF Micro Devices,semi_fab,1997,3,0,M4,0.180798,
-RF Micro Devices,semi_fab,1998,4,0,M4,0.071023,
-RF Micro Devices,semi_fab,1999,5,0,M4,0.0051659,
-RF Micro Devices,semi_fab,2000,6,0,M4,0.113613,
-RF Micro Devices,semi_fab,2001,7,0,M4,0.0205799,
-RF Micro Devices,semi_fab,2002,8,0,M4,0.315237,
-TriQuint,semi_fab,1995,1,0,M4,0.0721191,
-TriQuint,semi_fab,1996,2,0,M4,0.0854623,
-TriQuint,semi_fab,1997,3,0,M4,0.0702577,
-TriQuint,semi_fab,1998,4,0,M4,0.13109,
-TriQuint,semi_fab,1999,5,0,M4,0.193218,
-TriQuint,semi_fab,2000,6,0,M4,0.016651,
-TriQuint,semi_fab,2001,7,0,M4,0.0267633,
-TriQuint,semi_fab,2002,8,0,M4,0.00771146,
-Vitesse,semi_fab,1995,1,0,M4,0.233545,
-Vitesse,semi_fab,1996,2,0,M4,0.0871532,
-Vitesse,semi_fab,1997,3,0,M4,0.277725,
-Vitesse,semi_fab,1998,4,0,M4,0.00543592,
-Vitesse,semi_fab,1999,5,0,M4,0.00561225,
-Vitesse,semi_fab,2000,6,0,M4,0.26488,
-Vitesse,semi_fab,2001,7,0,M4,0.252471,
-Vitesse,semi_fab,2002,8,0,M4,0.369472,
-Zilog,semi_fab,1995,1,0,M4,0.00652051,
-Zilog,semi_fab,1996,2,0,M4,0.0288933,
-Zilog,semi_fab,1997,3,1,M4,0.00614255,
-Zilog,semi_fab,1998,4,1,M4,0.399518,
-Zilog,semi_fab,1999,5,1,M4,0.296208,
-Zilog,semi_fab,2000,6,1,M4,0.302618,
+AES,merchant_power,1995,-4,0,M4,0.0205379,
+AES,merchant_power,1996,-3,0,M4,0.104325,
+AES,merchant_power,1997,-2,0,M4,0.0730533,
+AES,merchant_power,1998,-1,0,M4,0.0117542,
+AES,merchant_power,1999,0,0,M4,0.0806258,
+AES,merchant_power,2000,1,0,M4,0.0806258,
+AES,merchant_power,2001,2,0,M4,0.121765,
+AES,merchant_power,2002,3,0,M4,0.273078,
+Allegheny Energy,merchant_power,1995,-4,0,M4,0.0267853,
+Allegheny Energy,merchant_power,1996,-3,0,M4,0.0559713,
+Allegheny Energy,merchant_power,1997,-2,0,M4,0.0121706,
+Allegheny Energy,merchant_power,1998,-1,0,M4,0.058247,
+Allegheny Energy,merchant_power,1999,0,0,M4,0.0264288,
+Aquila,merchant_power,1995,-4,0,M4,0.0972241,
+Aquila,merchant_power,1996,-3,0,M4,0.0599919,
+Aquila,merchant_power,1997,-2,0,M4,0.056522,
+Aquila,merchant_power,1998,-1,0,M4,0.0673231,
+Aquila,merchant_power,1999,0,0,M4,0.056017,
+Aquila,merchant_power,2000,1,0,M4,0.0762756,
+Aquila,merchant_power,2001,2,0,M4,0.143239,
+Aquila,merchant_power,2002,3,0,M4,0.133598,
+Calpine,merchant_power,1995,-4,0,M4,0.113003,
+Calpine,merchant_power,1996,-3,0,M4,0.114473,
+Calpine,merchant_power,1997,-2,0,M4,0.0746488,
+Calpine,merchant_power,1998,-1,0,M4,0.0581645,
+Calpine,merchant_power,1999,0,0,M4,0.242679,
+Calpine,merchant_power,2000,1,0,M4,0.242679,
+Calpine,merchant_power,2001,2,0,M4,0.31285,
+Calpine,merchant_power,2002,3,1,M4,0.140903,
+Dynegy,merchant_power,1995,-4,0,M4,0.0790797,
+Dynegy,merchant_power,1996,-3,0,M4,0.116271,
+Dynegy,merchant_power,1997,-2,0,M4,0.242529,
+Dynegy,merchant_power,1998,-1,0,M4,0.0853788,
+Dynegy,merchant_power,1999,0,0,M4,0.0818912,
+Dynegy,merchant_power,2000,1,0,M4,0.0706773,
+Dynegy,merchant_power,2001,2,0,M4,0.0593846,
+Dynegy,merchant_power,2002,3,0,M4,0.399796,
+El Paso,merchant_power,1996,-3,0,M4,0.0567038,
+El Paso,merchant_power,1997,-2,0,M4,0.0591749,
+El Paso,merchant_power,1998,-1,0,M4,0.0264078,
+El Paso,merchant_power,1999,0,0,M4,0.0331638,
+El Paso,merchant_power,2000,1,0,M4,0.0702992,
+El Paso,merchant_power,2001,2,0,M4,0.0592106,
+El Paso,merchant_power,2002,3,0,M4,0.116539,
+Mirant,merchant_power,1998,-1,1,M4,0.0800926,
+Mirant,merchant_power,1999,0,1,M4,0.142129,
+Mirant,merchant_power,2000,1,1,M4,0.0665584,
+Mirant,merchant_power,2001,2,1,M4,0.156659,
+Mirant,merchant_power,2002,3,1,M4,0.263112,
+NRG,merchant_power,1995,-4,0,M4,0.0698687,
+NRG,merchant_power,1996,-3,0,M4,0.0542408,
+NRG,merchant_power,1997,-2,0,M4,0.0746488,
+NRG,merchant_power,1998,-1,0,M4,0.0594636,
+NRG,merchant_power,1999,0,0,M4,0.137624,
+NRG,merchant_power,2000,1,1,M4,0.0109955,
+NRG,merchant_power,2001,2,1,M4,0.121765,
+NRG,merchant_power,2002,3,1,M4,0.447169,
+Orion Power,merchant_power,1999,0,0,M4,0.0736792,
+Orion Power,merchant_power,2000,1,0,M4,0.124447,
+Orion Power,merchant_power,2001,2,0,M4,0.228851,
+Reliant Resources,merchant_power,1999,0,0,M4,0.0958476,
+Reliant Resources,merchant_power,2000,1,0,M4,0.094656,
+Reliant Resources,merchant_power,2001,2,0,M4,0.0516598,
+Reliant Resources,merchant_power,2002,3,0,M4,0.115676,
+AMD,semi_fab,1995,1,0,M4,0.00744482,
+AMD,semi_fab,1996,2,0,M4,0.0119106,
+AMD,semi_fab,1997,3,0,M4,0.0122032,
+AMD,semi_fab,1998,4,0,M4,0.0798087,
+AMD,semi_fab,1999,5,0,M4,0.0300649,
+AMD,semi_fab,2000,6,0,M4,0.00812844,
+AMD,semi_fab,2001,7,0,M4,0.00507815,
+AMD,semi_fab,2002,8,0,M4,0.0275386,
+Agere Systems,semi_fab,1999,5,0,M4,0.13507,
+Agere Systems,semi_fab,2000,6,0,M4,0.0991271,
+Agere Systems,semi_fab,2001,7,0,M4,0.259498,
+Agere Systems,semi_fab,2002,8,0,M4,0.1635,
+Amkor,semi_fab,1996,2,0,M4,0.320869,
+Amkor,semi_fab,1997,3,0,M4,0.0249835,
+Amkor,semi_fab,1998,4,0,M4,0.0158509,
+Amkor,semi_fab,1999,5,0,M4,0.0154268,
+Amkor,semi_fab,2000,6,0,M4,0.0523042,
+Amkor,semi_fab,2001,7,0,M4,0.21986,
+Amkor,semi_fab,2002,8,0,M4,0.284694,
+Atmel,semi_fab,1995,1,0,M4,0.00974155,
+Atmel,semi_fab,1996,2,0,M4,0.0428758,
+Atmel,semi_fab,1997,3,0,M4,0.141668,
+Atmel,semi_fab,1998,4,0,M4,0.0176841,
+Atmel,semi_fab,1999,5,0,M4,0.0235008,
+Atmel,semi_fab,2000,6,0,M4,0.0840083,
+Atmel,semi_fab,2001,7,0,M4,0.2466,
+Atmel,semi_fab,2002,8,0,M4,0.288009,
+Conexant,semi_fab,1997,3,0,M4,0.268982,
+Conexant,semi_fab,1998,4,0,M4,0.241111,
+Conexant,semi_fab,1999,5,0,M4,0.299241,
+Conexant,semi_fab,2000,6,0,M4,0.102107,
+Conexant,semi_fab,2001,7,0,M4,0.0868645,
+Conexant,semi_fab,2002,8,0,M4,0.0724564,
+Cypress Semiconductor,semi_fab,1995,1,0,M4,0.0135458,
+Cypress Semiconductor,semi_fab,1996,2,0,M4,0.0186113,
+Cypress Semiconductor,semi_fab,1997,3,0,M4,0.0213267,
+Cypress Semiconductor,semi_fab,1998,4,0,M4,0.00430142,
+Cypress Semiconductor,semi_fab,1999,5,0,M4,0.0235008,
+Cypress Semiconductor,semi_fab,2000,6,0,M4,0.0497464,
+Cypress Semiconductor,semi_fab,2001,7,0,M4,0.415352,
+Cypress Semiconductor,semi_fab,2002,8,0,M4,0.391333,
+Fairchild Semiconductor,semi_fab,1995,1,0,M4,0.0889547,
+Fairchild Semiconductor,semi_fab,1996,2,0,M4,0.136107,
+Fairchild Semiconductor,semi_fab,1997,3,0,M4,0.112845,
+Fairchild Semiconductor,semi_fab,1998,4,0,M4,0.153589,
+Fairchild Semiconductor,semi_fab,1999,5,0,M4,0.156675,
+Fairchild Semiconductor,semi_fab,2000,6,0,M4,0.32843,
+Fairchild Semiconductor,semi_fab,2001,7,0,M4,0.207892,
+Fairchild Semiconductor,semi_fab,2002,8,0,M4,0.189129,
+Integrated Device Technology,semi_fab,1995,1,0,M4,0.00725701,
+Integrated Device Technology,semi_fab,1996,2,0,M4,0.0340845,
+Integrated Device Technology,semi_fab,1997,3,0,M4,0.0690418,
+Integrated Device Technology,semi_fab,1998,4,0,M4,0.484869,
+Integrated Device Technology,semi_fab,1999,5,0,M4,0.0501929,
+Integrated Device Technology,semi_fab,2000,6,0,M4,0.00252048,
+Integrated Device Technology,semi_fab,2001,7,0,M4,0.00425286,
+Integrated Device Technology,semi_fab,2002,8,0,M4,0.00425286,
+Intel,semi_fab,1995,1,0,M4,0.0129372,
+Intel,semi_fab,1996,2,0,M4,0.00412715,
+Intel,semi_fab,1997,3,0,M4,0.00638313,
+Intel,semi_fab,1998,4,0,M4,0.00280383,
+Intel,semi_fab,1999,5,0,M4,0.00368403,
+Intel,semi_fab,2000,6,0,M4,0.0117128,
+Intel,semi_fab,2001,7,0,M4,0.0203023,
+Intel,semi_fab,2002,8,0,M4,0.0101934,
+LSI Logic,semi_fab,1995,1,0,M4,0.00261,
+LSI Logic,semi_fab,1996,2,0,M4,0.0130753,
+LSI Logic,semi_fab,1997,3,0,M4,0.0209912,
+LSI Logic,semi_fab,1998,4,0,M4,0.028284,
+LSI Logic,semi_fab,1999,5,0,M4,0.00614851,
+LSI Logic,semi_fab,2000,6,0,M4,0.0048998,
+LSI Logic,semi_fab,2001,7,0,M4,0.258176,
+LSI Logic,semi_fab,2002,8,0,M4,0.200859,
+Micron,semi_fab,1995,1,0,M4,0.0106778,
+Micron,semi_fab,1996,2,0,M4,0.00978468,
+Micron,semi_fab,1997,3,0,M4,0.00485396,
+Micron,semi_fab,1998,4,0,M4,0.0217919,
+Micron,semi_fab,1999,5,0,M4,0.0217919,
+Micron,semi_fab,2000,6,0,M4,0.0040225,
+Micron,semi_fab,2001,7,0,M4,0.023513,
+Micron,semi_fab,2002,8,0,M4,0.0165363,
+National Semiconductor,semi_fab,1995,1,0,M4,0.0133365,
+National Semiconductor,semi_fab,1996,2,0,M4,0.021349,
+National Semiconductor,semi_fab,1997,3,0,M4,0.0237997,
+National Semiconductor,semi_fab,1998,4,0,M4,0.193137,
+National Semiconductor,semi_fab,1999,5,0,M4,0.0027051,
+National Semiconductor,semi_fab,2000,6,0,M4,0.00538257,
+National Semiconductor,semi_fab,2001,7,0,M4,0.00410239,
+National Semiconductor,semi_fab,2002,8,0,M4,0.00336319,
+ON Semiconductor,semi_fab,1998,4,0,M4,0.0498404,
+ON Semiconductor,semi_fab,1999,5,0,M4,0.134236,
+ON Semiconductor,semi_fab,2000,6,0,M4,0.126112,
+ON Semiconductor,semi_fab,2001,7,0,M4,0.129049,
+ON Semiconductor,semi_fab,2002,8,0,M4,0.0860909,
+RF Micro Devices,semi_fab,1995,1,0,M4,0.0741071,
+RF Micro Devices,semi_fab,1996,2,0,M4,0.447639,
+RF Micro Devices,semi_fab,1997,3,0,M4,0.159511,
+RF Micro Devices,semi_fab,1998,4,0,M4,0.0916582,
+RF Micro Devices,semi_fab,1999,5,0,M4,0.0100378,
+RF Micro Devices,semi_fab,2000,6,0,M4,0.15501,
+RF Micro Devices,semi_fab,2001,7,0,M4,0.026024,
+RF Micro Devices,semi_fab,2002,8,0,M4,0.362906,
+TriQuint,semi_fab,1995,1,0,M4,0.0185415,
+TriQuint,semi_fab,1996,2,0,M4,0.0426751,
+TriQuint,semi_fab,1997,3,0,M4,0.0363364,
+TriQuint,semi_fab,1998,4,0,M4,0.0823375,
+TriQuint,semi_fab,1999,5,0,M4,0.15391,
+TriQuint,semi_fab,2000,6,0,M4,0.0284416,
+TriQuint,semi_fab,2001,7,0,M4,0.0326351,
+TriQuint,semi_fab,2002,8,0,M4,0.00560367,
+Vitesse,semi_fab,1995,1,0,M4,0.135161,
+Vitesse,semi_fab,1996,2,0,M4,0.104764,
+Vitesse,semi_fab,1997,3,0,M4,0.28555,
+Vitesse,semi_fab,1998,4,0,M4,0.00792726,
+Vitesse,semi_fab,1999,5,0,M4,0.0062397,
+Vitesse,semi_fab,2000,6,0,M4,0.250163,
+Vitesse,semi_fab,2001,7,0,M4,0.259846,
+Vitesse,semi_fab,2002,8,0,M4,0.372391,
+Zilog,semi_fab,1995,1,0,M4,0.00462292,
+Zilog,semi_fab,1996,2,0,M4,0.0300999,
+Zilog,semi_fab,1997,3,1,M4,0.00540567,
+Zilog,semi_fab,1998,4,1,M4,0.189255,
+Zilog,semi_fab,1999,5,1,M4,0.147391,
+Zilog,semi_fab,2000,6,1,M4,0.193137,
 Broadwing,telecom_fiber,1995,0,0,M5,0.541409,10.0
 Broadwing,telecom_fiber,1996,1,0,M5,0.72467,10.0
 Broadwing,telecom_fiber,1997,2,0,M5,0.643193,10.0
@@ -1367,9 +1367,9 @@ Exodus,telecom_fiber,1997,2,1,M5,0.0199247,10.0
 Exodus,telecom_fiber,1998,3,1,M5,2.3876e-05,10.0
 Exodus,telecom_fiber,1999,4,1,M5,9.24168e-08,10.0
 Exodus,telecom_fiber,2000,5,1,M5,0.34127,10.0
-Global Crossing,telecom_fiber,1997,2,1,M5,0.90313,10.0
-Global Crossing,telecom_fiber,1998,3,1,M5,0.996609,10.0
-Global Crossing,telecom_fiber,1999,4,1,M5,7.37827e-08,10.0
+Global Crossing,telecom_fiber,1997,2,1,M5,4.38005e-05,10.0
+Global Crossing,telecom_fiber,1998,3,1,M5,0.000236438,10.0
+Global Crossing,telecom_fiber,1999,4,1,M5,2.34901e-05,10.0
 Global Crossing,telecom_fiber,2000,5,1,M5,0.28633,10.0
 ICG Communications,telecom_fiber,1995,0,0,M5,1,10.0
 ICG Communications,telecom_fiber,1996,1,0,M5,0.999624,10.0
@@ -1437,191 +1437,191 @@ XO / Nextlink,telecom_fiber,1998,3,0,M5,4.39804e-06,10.0
 XO / Nextlink,telecom_fiber,1999,4,1,M5,0.000940037,10.0
 XO / Nextlink,telecom_fiber,2000,5,1,M5,0.141976,10.0
 XO / Nextlink,telecom_fiber,2001,6,1,M5,0.999998,10.0
-AES,merchant_power,1995,-4,0,M5,0.622119,0.01
-AES,merchant_power,1996,-3,0,M5,0.578909,0.01
-AES,merchant_power,1997,-2,0,M5,0.527297,0.01
-AES,merchant_power,1998,-1,0,M5,0.466078,0.01
-AES,merchant_power,1999,0,0,M5,0.528505,0.01
-AES,merchant_power,2000,1,0,M5,0.519609,0.01
-AES,merchant_power,2001,2,0,M5,0.504893,0.01
-AES,merchant_power,2002,3,0,M5,0.526569,0.01
-Allegheny Energy,merchant_power,1995,-4,0,M5,0.438785,0.01
-Allegheny Energy,merchant_power,1996,-3,0,M5,0.439544,0.01
-Allegheny Energy,merchant_power,1997,-2,0,M5,0.443421,0.01
-Allegheny Energy,merchant_power,1998,-1,0,M5,0.410142,0.01
-Allegheny Energy,merchant_power,1999,0,0,M5,0.427893,0.01
-Aquila,merchant_power,1995,-4,0,M5,0.332603,0.01
-Aquila,merchant_power,1996,-3,0,M5,0.3196,0.01
-Aquila,merchant_power,1997,-2,0,M5,0.1949,0.01
-Aquila,merchant_power,1998,-1,0,M5,0.173405,0.01
-Aquila,merchant_power,1999,0,0,M5,0.149717,0.01
-Aquila,merchant_power,2000,1,0,M5,0.126639,0.01
-Aquila,merchant_power,2001,2,0,M5,0.392574,0.01
-Aquila,merchant_power,2002,3,0,M5,0.673082,0.01
-Calpine,merchant_power,1995,-4,0,M5,0.455802,0.01
-Calpine,merchant_power,1996,-3,0,M5,0.407726,0.01
-Calpine,merchant_power,1997,-2,0,M5,0.52351,0.01
-Calpine,merchant_power,1998,-1,0,M5,0.402706,0.01
-Calpine,merchant_power,1999,0,0,M5,0.702773,0.01
-Calpine,merchant_power,2000,1,0,M5,0.696364,0.01
-Calpine,merchant_power,2001,2,0,M5,0.612633,0.01
-Calpine,merchant_power,2002,3,1,M5,0.555326,0.01
-Dynegy,merchant_power,1995,-4,0,M5,0.261215,0.01
-Dynegy,merchant_power,1996,-3,0,M5,0.251002,0.01
-Dynegy,merchant_power,1997,-2,0,M5,0.209736,0.01
-Dynegy,merchant_power,1998,-1,0,M5,0.215443,0.01
-Dynegy,merchant_power,1999,0,0,M5,0.230188,0.01
-Dynegy,merchant_power,2000,1,0,M5,0.299084,0.01
-Dynegy,merchant_power,2001,2,0,M5,0.277315,0.01
-Dynegy,merchant_power,2002,3,0,M5,0.576677,0.01
-El Paso,merchant_power,1996,-3,0,M5,0.414447,0.01
-El Paso,merchant_power,1997,-2,0,M5,0.40204,0.01
-El Paso,merchant_power,1998,-1,0,M5,0.407886,0.01
-El Paso,merchant_power,1999,0,0,M5,0.445944,0.01
-El Paso,merchant_power,2000,1,0,M5,0.417273,0.01
-El Paso,merchant_power,2001,2,0,M5,0.332591,0.01
-El Paso,merchant_power,2002,3,0,M5,0.528181,0.01
-Mirant,merchant_power,1998,-1,1,M5,0.500338,0.01
-Mirant,merchant_power,1999,0,1,M5,0.528375,0.01
-Mirant,merchant_power,2000,1,1,M5,0.381141,0.01
-Mirant,merchant_power,2001,2,1,M5,0.331596,0.01
-Mirant,merchant_power,2002,3,1,M5,0.552995,0.01
-NRG,merchant_power,1995,-4,0,M5,0.507646,0.01
-NRG,merchant_power,1996,-3,0,M5,0.504019,0.01
-NRG,merchant_power,1997,-2,0,M5,0.496812,0.01
-NRG,merchant_power,1998,-1,0,M5,0.470678,0.01
-NRG,merchant_power,1999,0,0,M5,0.540861,0.01
-NRG,merchant_power,2000,1,1,M5,0.392349,0.01
-NRG,merchant_power,2001,2,1,M5,0.604879,0.01
-NRG,merchant_power,2002,3,1,M5,0.790633,0.01
-Orion Power,merchant_power,1999,0,0,M5,0.395256,0.01
-Orion Power,merchant_power,2000,1,0,M5,0.389788,0.01
-Orion Power,merchant_power,2001,2,0,M5,0.409275,0.01
-Reliant Resources,merchant_power,1999,0,0,M5,0.556097,0.01
-Reliant Resources,merchant_power,2000,1,0,M5,0.349168,0.01
-Reliant Resources,merchant_power,2001,2,0,M5,0.202451,0.01
-Reliant Resources,merchant_power,2002,3,0,M5,0.414211,0.01
-AMD,semi_fab,1995,1,0,M5,0.265846,0.01
-AMD,semi_fab,1996,2,0,M5,0.398543,0.01
-AMD,semi_fab,1997,3,0,M5,0.406483,0.01
-AMD,semi_fab,1998,4,0,M5,0.479738,0.01
-AMD,semi_fab,1999,5,0,M5,0.444351,0.01
-AMD,semi_fab,2000,6,0,M5,0.313209,0.01
-AMD,semi_fab,2001,7,0,M5,0.438597,0.01
-AMD,semi_fab,2002,8,0,M5,0.624225,0.01
-Agere Systems,semi_fab,1999,5,0,M5,0.493276,0.01
-Agere Systems,semi_fab,2000,6,0,M5,0.431306,0.01
-Agere Systems,semi_fab,2001,7,0,M5,0.843289,0.01
-Agere Systems,semi_fab,2002,8,0,M5,0.929286,0.01
-Amkor,semi_fab,1996,2,0,M5,0.550584,0.01
-Amkor,semi_fab,1997,3,0,M5,0.30882,0.01
-Amkor,semi_fab,1998,4,0,M5,0.267005,0.01
-Amkor,semi_fab,1999,5,0,M5,0.384939,0.01
-Amkor,semi_fab,2000,6,0,M5,0.451279,0.01
-Amkor,semi_fab,2001,7,0,M5,0.550883,0.01
-Amkor,semi_fab,2002,8,0,M5,0.585061,0.01
-Atmel,semi_fab,1995,1,0,M5,0.311983,0.01
-Atmel,semi_fab,1996,2,0,M5,0.325235,0.01
-Atmel,semi_fab,1997,3,0,M5,0.445835,0.01
-Atmel,semi_fab,1998,4,0,M5,0.449228,0.01
-Atmel,semi_fab,1999,5,0,M5,0.38748,0.01
-Atmel,semi_fab,2000,6,0,M5,0.457237,0.01
-Atmel,semi_fab,2001,7,0,M5,0.592067,0.01
-Atmel,semi_fab,2002,8,0,M5,0.583558,0.01
-Conexant,semi_fab,1997,3,0,M5,0.534565,0.01
-Conexant,semi_fab,1998,4,0,M5,0.529382,0.01
-Conexant,semi_fab,1999,5,0,M5,0.43363,0.01
-Conexant,semi_fab,2000,6,0,M5,0.471767,0.01
-Conexant,semi_fab,2001,7,0,M5,0.770966,0.01
-Conexant,semi_fab,2002,8,0,M5,0.822294,0.01
-Cypress Semiconductor,semi_fab,1995,1,0,M5,0.259954,0.01
-Cypress Semiconductor,semi_fab,1996,2,0,M5,0.317531,0.01
-Cypress Semiconductor,semi_fab,1997,3,0,M5,0.348478,0.01
-Cypress Semiconductor,semi_fab,1998,4,0,M5,0.418034,0.01
-Cypress Semiconductor,semi_fab,1999,5,0,M5,0.403558,0.01
-Cypress Semiconductor,semi_fab,2000,6,0,M5,0.38597,0.01
-Cypress Semiconductor,semi_fab,2001,7,0,M5,0.601863,0.01
-Cypress Semiconductor,semi_fab,2002,8,0,M5,0.598925,0.01
-Fairchild Semiconductor,semi_fab,1995,1,0,M5,0.375427,0.01
-Fairchild Semiconductor,semi_fab,1996,2,0,M5,0.523365,0.01
-Fairchild Semiconductor,semi_fab,1997,3,0,M5,0.42058,0.01
-Fairchild Semiconductor,semi_fab,1998,4,0,M5,0.523007,0.01
-Fairchild Semiconductor,semi_fab,1999,5,0,M5,0.526968,0.01
-Fairchild Semiconductor,semi_fab,2000,6,0,M5,0.434513,0.01
-Fairchild Semiconductor,semi_fab,2001,7,0,M5,0.47741,0.01
-Fairchild Semiconductor,semi_fab,2002,8,0,M5,0.45836,0.01
-Integrated Device Technology,semi_fab,1995,1,0,M5,0.326957,0.01
-Integrated Device Technology,semi_fab,1996,2,0,M5,0.424237,0.01
-Integrated Device Technology,semi_fab,1997,3,0,M5,0.378133,0.01
-Integrated Device Technology,semi_fab,1998,4,0,M5,0.603915,0.01
-Integrated Device Technology,semi_fab,1999,5,0,M5,0.326506,0.01
-Integrated Device Technology,semi_fab,2000,6,0,M5,0.173744,0.01
-Integrated Device Technology,semi_fab,2001,7,0,M5,0.416592,0.01
-Integrated Device Technology,semi_fab,2002,8,0,M5,0.468687,0.01
-Intel,semi_fab,1995,1,0,M5,0.185906,0.01
-Intel,semi_fab,1996,2,0,M5,0.15651,0.01
-Intel,semi_fab,1997,3,0,M5,0.180858,0.01
-Intel,semi_fab,1998,4,0,M5,0.18812,0.01
-Intel,semi_fab,1999,5,0,M5,0.194856,0.01
-Intel,semi_fab,2000,6,0,M5,0.219762,0.01
-Intel,semi_fab,2001,7,0,M5,0.300688,0.01
-Intel,semi_fab,2002,8,0,M5,0.258721,0.01
-LSI Logic,semi_fab,1995,1,0,M5,0.266772,0.01
-LSI Logic,semi_fab,1996,2,0,M5,0.313967,0.01
-LSI Logic,semi_fab,1997,3,0,M5,0.31019,0.01
-LSI Logic,semi_fab,1998,4,0,M5,0.468331,0.01
-LSI Logic,semi_fab,1999,5,0,M5,0.342358,0.01
-LSI Logic,semi_fab,2000,6,0,M5,0.387265,0.01
-LSI Logic,semi_fab,2001,7,0,M5,0.62451,0.01
-LSI Logic,semi_fab,2002,8,0,M5,0.42634,0.01
-Micron,semi_fab,1995,1,0,M5,0.164727,0.01
-Micron,semi_fab,1996,2,0,M5,0.237908,0.01
-Micron,semi_fab,1997,3,0,M5,0.31332,0.01
-Micron,semi_fab,1998,4,0,M5,0.422809,0.01
-Micron,semi_fab,1999,5,0,M5,0.415886,0.01
-Micron,semi_fab,2000,6,0,M5,0.263464,0.01
-Micron,semi_fab,2001,7,0,M5,0.408977,0.01
-Micron,semi_fab,2002,8,0,M5,0.421603,0.01
-National Semiconductor,semi_fab,1995,1,0,M5,0.325629,0.01
-National Semiconductor,semi_fab,1996,2,0,M5,0.353716,0.01
-National Semiconductor,semi_fab,1997,3,0,M5,0.408742,0.01
-National Semiconductor,semi_fab,1998,4,0,M5,0.663909,0.01
-National Semiconductor,semi_fab,1999,5,0,M5,0.27181,0.01
-National Semiconductor,semi_fab,2000,6,0,M5,0.277521,0.01
-National Semiconductor,semi_fab,2001,7,0,M5,0.385302,0.01
-National Semiconductor,semi_fab,2002,8,0,M5,0.357554,0.01
-ON Semiconductor,semi_fab,1998,4,0,M5,0.411311,0.01
-ON Semiconductor,semi_fab,1999,5,0,M5,0.619138,0.01
-ON Semiconductor,semi_fab,2000,6,0,M5,0.374778,0.01
-ON Semiconductor,semi_fab,2001,7,0,M5,0.760938,0.01
-ON Semiconductor,semi_fab,2002,8,0,M5,0.604158,0.01
-RF Micro Devices,semi_fab,1995,1,0,M5,0.51903,0.01
-RF Micro Devices,semi_fab,1996,2,0,M5,0.629338,0.01
-RF Micro Devices,semi_fab,1997,3,0,M5,0.552615,0.01
-RF Micro Devices,semi_fab,1998,4,0,M5,0.340119,0.01
-RF Micro Devices,semi_fab,1999,5,0,M5,0.320074,0.01
-RF Micro Devices,semi_fab,2000,6,0,M5,0.487003,0.01
-RF Micro Devices,semi_fab,2001,7,0,M5,0.470255,0.01
-RF Micro Devices,semi_fab,2002,8,0,M5,0.490892,0.01
-TriQuint,semi_fab,1995,1,0,M5,0.358856,0.01
-TriQuint,semi_fab,1996,2,0,M5,0.331105,0.01
-TriQuint,semi_fab,1997,3,0,M5,0.278175,0.01
-TriQuint,semi_fab,1998,4,0,M5,0.334056,0.01
-TriQuint,semi_fab,1999,5,0,M5,0.300809,0.01
-TriQuint,semi_fab,2000,6,0,M5,0.551343,0.01
-TriQuint,semi_fab,2001,7,0,M5,0.485293,0.01
-TriQuint,semi_fab,2002,8,0,M5,0.505429,0.01
-Vitesse,semi_fab,1995,1,0,M5,0.486737,0.01
-Vitesse,semi_fab,1996,2,0,M5,0.309391,0.01
-Vitesse,semi_fab,1997,3,0,M5,0.297631,0.01
-Vitesse,semi_fab,1998,4,0,M5,0.256023,0.01
-Vitesse,semi_fab,1999,5,0,M5,0.268943,0.01
-Vitesse,semi_fab,2000,6,0,M5,0.536787,0.01
-Vitesse,semi_fab,2001,7,0,M5,0.534468,0.01
-Vitesse,semi_fab,2002,8,0,M5,0.887611,0.01
-Zilog,semi_fab,1995,1,0,M5,0.303995,0.01
-Zilog,semi_fab,1996,2,0,M5,0.321448,0.01
-Zilog,semi_fab,1997,3,1,M5,0.361627,0.01
-Zilog,semi_fab,1998,4,1,M5,0.705395,0.01
-Zilog,semi_fab,1999,5,1,M5,0.408914,0.01
-Zilog,semi_fab,2000,6,1,M5,0.540904,0.01
+AES,merchant_power,1995,-4,0,M5,0.598919,0.01
+AES,merchant_power,1996,-3,0,M5,0.595941,0.01
+AES,merchant_power,1997,-2,0,M5,0.537169,0.01
+AES,merchant_power,1998,-1,0,M5,0.470306,0.01
+AES,merchant_power,1999,0,0,M5,0.530784,0.01
+AES,merchant_power,2000,1,0,M5,0.523254,0.01
+AES,merchant_power,2001,2,0,M5,0.510382,0.01
+AES,merchant_power,2002,3,0,M5,0.530043,0.01
+Allegheny Energy,merchant_power,1995,-4,0,M5,0.445645,0.01
+Allegheny Energy,merchant_power,1996,-3,0,M5,0.444061,0.01
+Allegheny Energy,merchant_power,1997,-2,0,M5,0.448152,0.01
+Allegheny Energy,merchant_power,1998,-1,0,M5,0.414746,0.01
+Allegheny Energy,merchant_power,1999,0,0,M5,0.432242,0.01
+Aquila,merchant_power,1995,-4,0,M5,0.33392,0.01
+Aquila,merchant_power,1996,-3,0,M5,0.320439,0.01
+Aquila,merchant_power,1997,-2,0,M5,0.198959,0.01
+Aquila,merchant_power,1998,-1,0,M5,0.176557,0.01
+Aquila,merchant_power,1999,0,0,M5,0.152019,0.01
+Aquila,merchant_power,2000,1,0,M5,0.128785,0.01
+Aquila,merchant_power,2001,2,0,M5,0.362999,0.01
+Aquila,merchant_power,2002,3,0,M5,0.579582,0.01
+Calpine,merchant_power,1995,-4,0,M5,0.453662,0.01
+Calpine,merchant_power,1996,-3,0,M5,0.405062,0.01
+Calpine,merchant_power,1997,-2,0,M5,0.513648,0.01
+Calpine,merchant_power,1998,-1,0,M5,0.404121,0.01
+Calpine,merchant_power,1999,0,0,M5,0.70285,0.01
+Calpine,merchant_power,2000,1,0,M5,0.741712,0.01
+Calpine,merchant_power,2001,2,0,M5,0.659085,0.01
+Calpine,merchant_power,2002,3,1,M5,0.57399,0.01
+Dynegy,merchant_power,1995,-4,0,M5,0.266108,0.01
+Dynegy,merchant_power,1996,-3,0,M5,0.25743,0.01
+Dynegy,merchant_power,1997,-2,0,M5,0.211006,0.01
+Dynegy,merchant_power,1998,-1,0,M5,0.221868,0.01
+Dynegy,merchant_power,1999,0,0,M5,0.238412,0.01
+Dynegy,merchant_power,2000,1,0,M5,0.303265,0.01
+Dynegy,merchant_power,2001,2,0,M5,0.285255,0.01
+Dynegy,merchant_power,2002,3,0,M5,0.575828,0.01
+El Paso,merchant_power,1996,-3,0,M5,0.389479,0.01
+El Paso,merchant_power,1997,-2,0,M5,0.405033,0.01
+El Paso,merchant_power,1998,-1,0,M5,0.406937,0.01
+El Paso,merchant_power,1999,0,0,M5,0.444958,0.01
+El Paso,merchant_power,2000,1,0,M5,0.423663,0.01
+El Paso,merchant_power,2001,2,0,M5,0.33849,0.01
+El Paso,merchant_power,2002,3,0,M5,0.528956,0.01
+Mirant,merchant_power,1998,-1,1,M5,0.479533,0.01
+Mirant,merchant_power,1999,0,1,M5,0.536414,0.01
+Mirant,merchant_power,2000,1,1,M5,0.387936,0.01
+Mirant,merchant_power,2001,2,1,M5,0.340962,0.01
+Mirant,merchant_power,2002,3,1,M5,0.559876,0.01
+NRG,merchant_power,1995,-4,0,M5,0.482738,0.01
+NRG,merchant_power,1996,-3,0,M5,0.510306,0.01
+NRG,merchant_power,1997,-2,0,M5,0.499232,0.01
+NRG,merchant_power,1998,-1,0,M5,0.471938,0.01
+NRG,merchant_power,1999,0,0,M5,0.542689,0.01
+NRG,merchant_power,2000,1,1,M5,0.398805,0.01
+NRG,merchant_power,2001,2,1,M5,0.603968,0.01
+NRG,merchant_power,2002,3,1,M5,0.802813,0.01
+Orion Power,merchant_power,1999,0,0,M5,0.368053,0.01
+Orion Power,merchant_power,2000,1,0,M5,0.358521,0.01
+Orion Power,merchant_power,2001,2,0,M5,0.383193,0.01
+Reliant Resources,merchant_power,1999,0,0,M5,0.558675,0.01
+Reliant Resources,merchant_power,2000,1,0,M5,0.365899,0.01
+Reliant Resources,merchant_power,2001,2,0,M5,0.212938,0.01
+Reliant Resources,merchant_power,2002,3,0,M5,0.415447,0.01
+AMD,semi_fab,1995,1,0,M5,0.268737,0.01
+AMD,semi_fab,1996,2,0,M5,0.402611,0.01
+AMD,semi_fab,1997,3,0,M5,0.408927,0.01
+AMD,semi_fab,1998,4,0,M5,0.482034,0.01
+AMD,semi_fab,1999,5,0,M5,0.447377,0.01
+AMD,semi_fab,2000,6,0,M5,0.314175,0.01
+AMD,semi_fab,2001,7,0,M5,0.441041,0.01
+AMD,semi_fab,2002,8,0,M5,0.627489,0.01
+Agere Systems,semi_fab,1999,5,0,M5,0.488812,0.01
+Agere Systems,semi_fab,2000,6,0,M5,0.39455,0.01
+Agere Systems,semi_fab,2001,7,0,M5,0.845729,0.01
+Agere Systems,semi_fab,2002,8,0,M5,0.933555,0.01
+Amkor,semi_fab,1996,2,0,M5,0.548967,0.01
+Amkor,semi_fab,1997,3,0,M5,0.306693,0.01
+Amkor,semi_fab,1998,4,0,M5,0.26918,0.01
+Amkor,semi_fab,1999,5,0,M5,0.385696,0.01
+Amkor,semi_fab,2000,6,0,M5,0.451912,0.01
+Amkor,semi_fab,2001,7,0,M5,0.553527,0.01
+Amkor,semi_fab,2002,8,0,M5,0.587812,0.01
+Atmel,semi_fab,1995,1,0,M5,0.309908,0.01
+Atmel,semi_fab,1996,2,0,M5,0.326201,0.01
+Atmel,semi_fab,1997,3,0,M5,0.448977,0.01
+Atmel,semi_fab,1998,4,0,M5,0.452197,0.01
+Atmel,semi_fab,1999,5,0,M5,0.388578,0.01
+Atmel,semi_fab,2000,6,0,M5,0.449536,0.01
+Atmel,semi_fab,2001,7,0,M5,0.594179,0.01
+Atmel,semi_fab,2002,8,0,M5,0.586518,0.01
+Conexant,semi_fab,1997,3,0,M5,0.532859,0.01
+Conexant,semi_fab,1998,4,0,M5,0.529854,0.01
+Conexant,semi_fab,1999,5,0,M5,0.431595,0.01
+Conexant,semi_fab,2000,6,0,M5,0.475465,0.01
+Conexant,semi_fab,2001,7,0,M5,0.775676,0.01
+Conexant,semi_fab,2002,8,0,M5,0.826301,0.01
+Cypress Semiconductor,semi_fab,1995,1,0,M5,0.260597,0.01
+Cypress Semiconductor,semi_fab,1996,2,0,M5,0.319475,0.01
+Cypress Semiconductor,semi_fab,1997,3,0,M5,0.351808,0.01
+Cypress Semiconductor,semi_fab,1998,4,0,M5,0.421568,0.01
+Cypress Semiconductor,semi_fab,1999,5,0,M5,0.411298,0.01
+Cypress Semiconductor,semi_fab,2000,6,0,M5,0.385418,0.01
+Cypress Semiconductor,semi_fab,2001,7,0,M5,0.604528,0.01
+Cypress Semiconductor,semi_fab,2002,8,0,M5,0.601467,0.01
+Fairchild Semiconductor,semi_fab,1995,1,0,M5,0.166812,0.01
+Fairchild Semiconductor,semi_fab,1996,2,0,M5,0.257812,0.01
+Fairchild Semiconductor,semi_fab,1997,3,0,M5,0.385915,0.01
+Fairchild Semiconductor,semi_fab,1998,4,0,M5,0.525675,0.01
+Fairchild Semiconductor,semi_fab,1999,5,0,M5,0.275629,0.01
+Fairchild Semiconductor,semi_fab,2000,6,0,M5,0.399166,0.01
+Fairchild Semiconductor,semi_fab,2001,7,0,M5,0.479535,0.01
+Fairchild Semiconductor,semi_fab,2002,8,0,M5,0.459336,0.01
+Integrated Device Technology,semi_fab,1995,1,0,M5,0.327103,0.01
+Integrated Device Technology,semi_fab,1996,2,0,M5,0.427516,0.01
+Integrated Device Technology,semi_fab,1997,3,0,M5,0.380168,0.01
+Integrated Device Technology,semi_fab,1998,4,0,M5,0.607976,0.01
+Integrated Device Technology,semi_fab,1999,5,0,M5,0.32727,0.01
+Integrated Device Technology,semi_fab,2000,6,0,M5,0.17338,0.01
+Integrated Device Technology,semi_fab,2001,7,0,M5,0.420533,0.01
+Integrated Device Technology,semi_fab,2002,8,0,M5,0.472738,0.01
+Intel,semi_fab,1995,1,0,M5,0.186772,0.01
+Intel,semi_fab,1996,2,0,M5,0.157456,0.01
+Intel,semi_fab,1997,3,0,M5,0.180334,0.01
+Intel,semi_fab,1998,4,0,M5,0.191154,0.01
+Intel,semi_fab,1999,5,0,M5,0.19543,0.01
+Intel,semi_fab,2000,6,0,M5,0.219844,0.01
+Intel,semi_fab,2001,7,0,M5,0.303175,0.01
+Intel,semi_fab,2002,8,0,M5,0.261089,0.01
+LSI Logic,semi_fab,1995,1,0,M5,0.267962,0.01
+LSI Logic,semi_fab,1996,2,0,M5,0.314581,0.01
+LSI Logic,semi_fab,1997,3,0,M5,0.311593,0.01
+LSI Logic,semi_fab,1998,4,0,M5,0.474684,0.01
+LSI Logic,semi_fab,1999,5,0,M5,0.344113,0.01
+LSI Logic,semi_fab,2000,6,0,M5,0.387657,0.01
+LSI Logic,semi_fab,2001,7,0,M5,0.622471,0.01
+LSI Logic,semi_fab,2002,8,0,M5,0.42818,0.01
+Micron,semi_fab,1995,1,0,M5,0.163988,0.01
+Micron,semi_fab,1996,2,0,M5,0.238776,0.01
+Micron,semi_fab,1997,3,0,M5,0.3168,0.01
+Micron,semi_fab,1998,4,0,M5,0.424776,0.01
+Micron,semi_fab,1999,5,0,M5,0.41857,0.01
+Micron,semi_fab,2000,6,0,M5,0.264743,0.01
+Micron,semi_fab,2001,7,0,M5,0.411389,0.01
+Micron,semi_fab,2002,8,0,M5,0.425932,0.01
+National Semiconductor,semi_fab,1995,1,0,M5,0.329181,0.01
+National Semiconductor,semi_fab,1996,2,0,M5,0.355738,0.01
+National Semiconductor,semi_fab,1997,3,0,M5,0.411615,0.01
+National Semiconductor,semi_fab,1998,4,0,M5,0.668797,0.01
+National Semiconductor,semi_fab,1999,5,0,M5,0.273365,0.01
+National Semiconductor,semi_fab,2000,6,0,M5,0.278459,0.01
+National Semiconductor,semi_fab,2001,7,0,M5,0.389188,0.01
+National Semiconductor,semi_fab,2002,8,0,M5,0.360165,0.01
+ON Semiconductor,semi_fab,1998,4,0,M5,0.18793,0.01
+ON Semiconductor,semi_fab,1999,5,0,M5,0.583968,0.01
+ON Semiconductor,semi_fab,2000,6,0,M5,0.369529,0.01
+ON Semiconductor,semi_fab,2001,7,0,M5,0.769587,0.01
+ON Semiconductor,semi_fab,2002,8,0,M5,0.60703,0.01
+RF Micro Devices,semi_fab,1995,1,0,M5,0.284704,0.01
+RF Micro Devices,semi_fab,1996,2,0,M5,0.59278,0.01
+RF Micro Devices,semi_fab,1997,3,0,M5,0.543292,0.01
+RF Micro Devices,semi_fab,1998,4,0,M5,0.341157,0.01
+RF Micro Devices,semi_fab,1999,5,0,M5,0.313434,0.01
+RF Micro Devices,semi_fab,2000,6,0,M5,0.483439,0.01
+RF Micro Devices,semi_fab,2001,7,0,M5,0.472163,0.01
+RF Micro Devices,semi_fab,2002,8,0,M5,0.489943,0.01
+TriQuint,semi_fab,1995,1,0,M5,0.334794,0.01
+TriQuint,semi_fab,1996,2,0,M5,0.330141,0.01
+TriQuint,semi_fab,1997,3,0,M5,0.281454,0.01
+TriQuint,semi_fab,1998,4,0,M5,0.332127,0.01
+TriQuint,semi_fab,1999,5,0,M5,0.299702,0.01
+TriQuint,semi_fab,2000,6,0,M5,0.557171,0.01
+TriQuint,semi_fab,2001,7,0,M5,0.484417,0.01
+TriQuint,semi_fab,2002,8,0,M5,0.508464,0.01
+Vitesse,semi_fab,1995,1,0,M5,0.493886,0.01
+Vitesse,semi_fab,1996,2,0,M5,0.304465,0.01
+Vitesse,semi_fab,1997,3,0,M5,0.296111,0.01
+Vitesse,semi_fab,1998,4,0,M5,0.258065,0.01
+Vitesse,semi_fab,1999,5,0,M5,0.266692,0.01
+Vitesse,semi_fab,2000,6,0,M5,0.551241,0.01
+Vitesse,semi_fab,2001,7,0,M5,0.535804,0.01
+Vitesse,semi_fab,2002,8,0,M5,0.890058,0.01
+Zilog,semi_fab,1995,1,0,M5,0.124042,0.01
+Zilog,semi_fab,1996,2,0,M5,0.289294,0.01
+Zilog,semi_fab,1997,3,1,M5,0.175239,0.01
+Zilog,semi_fab,1998,4,1,M5,0.47151,0.01
+Zilog,semi_fab,1999,5,1,M5,0.422954,0.01
+Zilog,semi_fab,2000,6,1,M5,0.551792,0.01

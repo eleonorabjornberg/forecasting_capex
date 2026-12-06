@@ -6283,7 +6283,7 @@ Genuine Parts,past,2002,revenue,8258927000.0,text,is:Net sales,0000950144-03-003
 Genuine Parts,past,2002,total_assets,4019843000.0,text,bs:unlabeled total (= liabilities + equity),0000950144-03-003508,2003-03-21
 Genuine Parts,past,2002,total_liabilities,1889834000.0,derived,total_assets - equity,,
 Global Crossing,past,1997,accum_depr,0.0,ex27-multi,DEPRECIATION,0000950130-99-001869,1999-03-31
-Global Crossing,past,1997,capex,0.0,text,cf:Purchases of property and equipment,0000950130-00-001357,2000-03-17
+Global Crossing,past,1997,capex,428743000.0,text,cf:Cash paid for construction in progress and capacity availabl,0000950130-99-001869,1999-03-31
 Global Crossing,past,1997,cip,497319000.0,text,bs:Construction in progress,0000950130-99-001869,1999-03-31
 Global Crossing,past,1997,current_assets,27744000.0,text,bs:Total current assets,0000950130-99-001869,1999-03-31
 Global Crossing,past,1997,current_liabilities,90817000.0,text,bs:Total current liabilities,0000950130-99-001869,1999-03-31
@@ -6302,7 +6302,7 @@ Global Crossing,past,1997,revenue,0.0,text,is:REVENUES,0000950130-99-001869,1999
 Global Crossing,past,1997,total_assets,572197000.0,text,bs:Total assets,0000950130-99-001869,1999-03-31
 Global Crossing,past,1997,total_liabilities,406151000.0,text,bs:Total liabilities,0000950130-99-001869,1999-03-31
 Global Crossing,past,1998,accum_depr,0.0,ex27-multi,DEPRECIATION,0000950130-99-001869,1999-03-31
-Global Crossing,past,1998,capex,0.0,text,cf:Purchases of property and equipment,0000950130-00-001357,2000-03-17
+Global Crossing,past,1998,capex,413996000.0,text,cf:Cash paid for construction in progress and capacity availabl,0000950130-99-001869,1999-03-31
 Global Crossing,past,1998,cip,428207000.0,text,bs:Construction in progress,0000950130-99-001869,1999-03-31
 Global Crossing,past,1998,current_assets,1002115000.0,text,bs:Total current assets,0000950130-99-001869,1999-03-31
 Global Crossing,past,1998,current_liabilities,251890000.0,text,bs:Total current liabilities,0000950130-99-001869,1999-03-31

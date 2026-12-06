@@ -268,7 +268,7 @@ Coverage share of firm-years for each definition, and how often they differ by m
 
 ## Sanity checks
 
-- capex <= 0: 2 firm-years; capex missing: 7
+- capex <= 0: 0 firm-years; capex missing: 7
 - D&A <= 0: 0 firm-years; D&A missing: 7
 - assets vs liabilities + equity off by more than 5%: 25 firm-years (minority interest and mezzanine preferred explain small gaps)
 
@@ -278,7 +278,7 @@ Coverage share of firm-years for each definition, and how often they differ by m
 | feature | range | outside | examples |
 |---|---|---|---|
 | capex_to_revenue | [0, 3] | 12 | CoreWeave 2023: 12.9; CoreWeave 2024: 4.54; Level 3 1999: 6.67; Level 3 2000: 5.02 |
-| capex_to_dna | [0, 10] | 18 | C3.ai 2022: 11.6; CoreWeave 2023: 28.6; CoreWeave 2024: 10.1; Calpine 1999: 10.7 |
+| capex_to_dna | [0, 10] | 20 | C3.ai 2022: 11.6; CoreWeave 2023: 28.6; CoreWeave 2024: 10.1; Calpine 1999: 10.7 |
 | asset_turnover | [0.01, 5] | 3 | Global Crossing 1997: 0; Teligent 1997: 0.00545; Teligent 1998: 0.00126 |
 | implied_asset_life | [2, 60] | 8 | Salesforce 2021: 1.58; Salesforce 2022: 1.69; Salesforce 2023: 1.73; Salesforce 2024: 1.99 |
 | funding_gap | [-20, 5] | 24 | Adobe 2024: -43; Adobe 2025: -55; C3.ai 2021: 23.8; C3.ai 2024: 14.6 |

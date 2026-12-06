@@ -138,8 +138,9 @@ def main(argv: list[str] | None = None) -> None:
     print(analogues(last, past, prep, start).to_string(index=False, float_format=lambda v: f"{v:.2f}"))
     for c in (c for c in checks if c["fiscal_year"] >= df.fiscal_year.min()):
         print(f"note: FY{c['fiscal_year']}: {c['issue']}")
-    print("\nRead with reports/experiments.md: the baseline's held-out AUC is 0.68 pooled and 0.56 within telecom. "
-          "It ranks; it does not give a probability of bankruptcy.")
+    b0 = pd.read_csv(ROOT / "data" / "experiments.csv").set_index("model").loc["B0"]
+    print(f"\nRead with reports/experiments.md: the baseline's held-out AUC is {b0.pooled_auc:.2f} pooled and "
+          f"{float(b0.auc_telecom_fiber):.2f} within telecom. It ranks; it does not give a probability of bankruptcy.")
     print(f"network requests {client.network_requests}, cache hits {client.cache_hits}", file=sys.stderr)
     if a.out:
         df.merge(placed, on=["fiscal_year", "capex_to_dna"]).to_csv(a.out, index=False, float_format="%.6g")
