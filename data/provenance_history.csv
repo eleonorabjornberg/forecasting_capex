@@ -6466,6 +6466,7 @@ Aquila,past,1991,dna,111000000.0,text,cf:Depreciation and amortization,000091205
 Aquila,past,1991,equity,660700000.0,text,bs:TOTAL COMMON SHAREHOLDERS' EQUITY,0000912057-94-000942,1994-03-16
 Aquila,past,1991,lt_debt,928100000.0,text,bs:Long-term debt,0000912057-94-000942,1994-03-16
 Aquila,past,1991,net_income,77600000.0,text,is:Net income,0000912057-94-000942,1994-03-16
+Aquila,past,1991,ocf,215800000.0,text,cf:CASH PROVIDED FROM OPERATING ACTIVITIES,0000912057-94-000942,1994-03-16
 Aquila,past,1991,operating_income,196000000.0,text,is:INCOME FROM OPERATIONS,0000912057-94-000942,1994-03-16
 Aquila,past,1991,pretax_income,121200000.0,text,is:Income before income taxes,0000912057-94-000942,1994-03-16
 Aquila,past,1991,retained_earnings,91800000.0,text,bs:Retained earnings,0000912057-94-000942,1994-03-16
@@ -6477,6 +6478,7 @@ Aquila,past,1992,dna,131100000.0,text,cf:Depreciation and amortization,000091205
 Aquila,past,1992,equity,661100000.0,text,bs:TOTAL COMMON SHAREHOLDERS' EQUITY,0000912057-94-000942,1994-03-16
 Aquila,past,1992,lt_debt,890800000.0,text,bs:Long-term debt,0000912057-94-000942,1994-03-16
 Aquila,past,1992,net_income,52900000.0,text,is:Net income,0000912057-94-000942,1994-03-16
+Aquila,past,1992,ocf,175800000.0,text,cf:CASH PROVIDED FROM OPERATING ACTIVITIES,0000912057-94-000942,1994-03-16
 Aquila,past,1992,operating_income,169000000.0,text,is:INCOME FROM OPERATIONS,0000912057-94-000942,1994-03-16
 Aquila,past,1992,ppe_gross,2055900000.0,text,bs:row above accumulated depreciation,0000912057-94-000942,1994-03-16
 Aquila,past,1992,pretax_income,84500000.0,text,is:Income before income taxes,0000912057-94-000942,1994-03-16
@@ -6492,6 +6494,7 @@ Aquila,past,1993,equity,851700000.0,text,bs:TOTAL COMMON SHAREHOLDERS' EQUITY,00
 Aquila,past,1993,interest_expense,89000000.0,text,is:Interest expense -- long-term debt,0000912057-96-002824,1996-02-21
 Aquila,past,1993,lt_debt,1009700000.0,text,bs:Long-term debt,0000912057-94-000942,1994-03-16
 Aquila,past,1993,net_income,86400000.0,text,is:Net income,0000912057-94-000942,1994-03-16
+Aquila,past,1993,ocf,289300000.0,text,cf:CASH PROVIDED FROM OPERATING ACTIVITIES,0000912057-94-000942,1994-03-16
 Aquila,past,1993,operating_income,152200000.0,text,is:INCOME FROM OPERATIONS,0000912057-94-000942,1994-03-16
 Aquila,past,1993,ppe_gross,2174000000.0,text,bs:row above accumulated depreciation,0000912057-94-000942,1994-03-16
 Aquila,past,1993,pretax_income,115900000.0,text,is:Income before income taxes,0000912057-94-000942,1994-03-16
@@ -6507,6 +6510,7 @@ Aquila,past,1994,equity,906800000.0,ex27,equity from balance sheet text (EX-27 s
 Aquila,past,1994,interest_expense,102000000.0,ex27,TOTAL-INTEREST-EXPENSE,0000912057-95-001378,1995-03-14
 Aquila,past,1994,lt_debt,977000000.0,ex27,LONG-TERM-DEBT-NET,0000912057-95-001378,1995-03-14
 Aquila,past,1994,net_income,94000000.0,ex27,NET-INCOME,0000912057-95-001378,1995-03-14
+Aquila,past,1994,ocf,203500000.0,text,cf:Cash provided from operating activities,0000912057-95-001378,1995-03-14
 Aquila,past,1994,operating_income,230500000.0,text,is:Income from operations,0000912057-95-001378,1995-03-14
 Aquila,past,1994,operating_lease_liab,169730992.80412248,text-lease,PV of footnote schedule at 10.4%; not validated,0000912057-95-001378,1995-03-14
 Aquila,past,1994,ppe_gross,2422900000.0,text,bs:row above accumulated depreciation,0000912057-95-001378,1995-03-14
@@ -6661,6 +6665,7 @@ Colgate-Palmolive,past,1992,interest_expense,50000000.0,text,"is:Interest expens
 Colgate-Palmolive,past,1992,lt_debt,946500000.0,text,bs:Long-term debt,0000021665-94-000001,1994-03-25
 Colgate-Palmolive,past,1992,net_income,477000000.0,text,is:Net income,0000021665-94-000001,1994-03-25
 Colgate-Palmolive,past,1992,ocf,542700000.0,text,cf:Net cash provided by operations,0000021665-94-000001,1994-03-25
+Colgate-Palmolive,past,1992,ppe_gross,2582400000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000021665-94-000001,1994-03-25
 Colgate-Palmolive,past,1992,pretax_income,727900000.0,text,is:Income before income taxes,0000021665-94-000001,1994-03-25
 Colgate-Palmolive,past,1992,retained_earnings,2204900000.0,text,bs:Retained earnings,0000021665-94-000001,1994-03-25
 Colgate-Palmolive,past,1992,revenue,7007200000.0,text,is:Net sales,0000021665-94-000001,1994-03-25
@@ -6676,6 +6681,7 @@ Colgate-Palmolive,past,1993,lt_debt,1532400000.0,text,bs:Long-term debt,00000216
 Colgate-Palmolive,past,1993,net_income,189900000.0,text,is:Net income,0000021665-94-000001,1994-03-25
 Colgate-Palmolive,past,1993,ocf,710400000.0,text,cf:Net cash provided by operations,0000021665-94-000001,1994-03-25
 Colgate-Palmolive,past,1993,operating_lease_liab,252869704.64046717,text-lease,PV of footnote schedule at 5.0%; validated against table total,0000021665-94-000001,1994-03-25
+Colgate-Palmolive,past,1993,ppe_gross,2820200000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000021665-94-000001,1994-03-25
 Colgate-Palmolive,past,1993,pretax_income,836200000.0,text,is:Income before income taxes,0000021665-94-000001,1994-03-25
 Colgate-Palmolive,past,1993,retained_earnings,2163400000.0,text,bs:Retained earnings,0000021665-94-000001,1994-03-25
 Colgate-Palmolive,past,1993,revenue,7141300000.0,text,is:Net sales,0000021665-94-000001,1994-03-25
@@ -6715,6 +6721,7 @@ Cypress Semiconductor,past,1992,interest_expense,440000.0,text,is:Interest expen
 Cypress Semiconductor,past,1992,net_income,-21010000.0,text,is:Net income (loss),0000891618-94-000076,1994-03-16
 Cypress Semiconductor,past,1992,ocf,33685000.0,text,cf:Cash generated by operations,0000891618-94-000076,1994-03-16
 Cypress Semiconductor,past,1992,operating_income,-35636000.0,text,is:Operating income (loss),0000891618-94-000076,1994-03-16
+Cypress Semiconductor,past,1992,ppe_gross,277135000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000891618-94-000076,1994-03-16
 Cypress Semiconductor,past,1992,pretax_income,-32928000.0,text,is:Income (loss) before income taxes,0000891618-94-000076,1994-03-16
 Cypress Semiconductor,past,1992,retained_earnings,101470000.0,text,bs:Retained earnings,0000891618-94-000076,1994-03-16
 Cypress Semiconductor,past,1992,revenue,272242000.0,text,is:Revenues,0000891618-94-000076,1994-03-16
@@ -6731,6 +6738,7 @@ Cypress Semiconductor,past,1993,net_income,8043000.0,text,is:Net income (loss),0
 Cypress Semiconductor,past,1993,ocf,68930000.0,text,cf:Cash generated by operations,0000891618-94-000076,1994-03-16
 Cypress Semiconductor,past,1993,operating_income,10686000.0,text,is:Operating income (loss),0000891618-94-000076,1994-03-16
 Cypress Semiconductor,past,1993,operating_lease_liab,9674755.155566901,text-lease,PV of footnote schedule at 8.0%; not validated,0000891618-94-000076,1994-03-16
+Cypress Semiconductor,past,1993,ppe_gross,309456000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000891618-94-000076,1994-03-16
 Cypress Semiconductor,past,1993,pretax_income,12567000.0,text,is:Income (loss) before income taxes,0000891618-94-000076,1994-03-16
 Cypress Semiconductor,past,1993,retained_earnings,109513000.0,text,bs:Retained earnings,0000891618-94-000076,1994-03-16
 Cypress Semiconductor,past,1993,revenue,304512000.0,text,is:Revenues,0000891618-94-000076,1994-03-16
@@ -6888,6 +6896,7 @@ Hershey,past,1992,interest_expense,27240000.0,text,"is:Interest expense, net",00
 Hershey,past,1992,lt_debt,174273000.0,text,bs:Long-term Debt,0000047111-94-000018,1994-03-11
 Hershey,past,1992,net_income,242598000.0,text,is:Net Income,0000047111-94-000018,1994-03-11
 Hershey,past,1992,ocf,296213000.0,text,cf:Net Cash Provided from Operating Activities,0000047111-95-000004,1995-03-10
+Hershey,past,1992,ppe_gross,1797437000.0,text,"note:Property, plant and equipment, gross (net ties to balance sheet)",0000047111-94-000018,1994-03-11
 Hershey,past,1992,pretax_income,400988000.0,text,is:Income before Income Taxes and Accounting Changes,0000047111-94-000018,1994-03-11
 Hershey,past,1992,retained_earnings,1365188000.0,text,bs:Retained earnings,0000047111-94-000018,1994-03-11
 Hershey,past,1992,revenue,3219805000.0,text,is:Net Sales,0000047111-94-000018,1994-03-11
@@ -6902,6 +6911,7 @@ Hershey,past,1993,interest_expense,26995000.0,text,"is:Interest expense, net",00
 Hershey,past,1993,lt_debt,165757000.0,text,bs:Long-term Debt,0000047111-94-000018,1994-03-11
 Hershey,past,1993,net_income,193325000.0,text,is:Net Income,0000047111-94-000018,1994-03-11
 Hershey,past,1993,ocf,378941000.0,text,cf:Net Cash Provided from Operating Activities,0000047111-95-000004,1995-03-10
+Hershey,past,1993,ppe_gross,2041764000.0,text,"note:Property, plant and equipment, gross (net ties to balance sheet)",0000047111-94-000018,1994-03-11
 Hershey,past,1993,pretax_income,510875000.0,text,is:Income before Income Taxes and Accounting Changes,0000047111-94-000018,1994-03-11
 Hershey,past,1993,retained_earnings,1445609000.0,text,bs:Retained earnings,0000047111-94-000018,1994-03-11
 Hershey,past,1993,revenue,3488249000.0,text,is:Net Sales,0000047111-94-000018,1994-03-11
@@ -6980,6 +6990,7 @@ Integrated Device Technology,past,1994,lt_debt,36595000.0,text,bs:Long term obli
 Integrated Device Technology,past,1994,net_income,78302000.0,text,is:Net income,0000950005-96-000325,1996-05-20
 Integrated Device Technology,past,1994,ocf,115803000.0,text,cf:Net cash provided by operating activities,0000950005-96-000325,1996-05-20
 Integrated Device Technology,past,1994,operating_income,99515000.0,text,is:Operating income,0000950005-96-000325,1996-05-20
+Integrated Device Technology,past,1994,ppe_gross,384885000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000950005-96-000325,1996-05-20
 Integrated Device Technology,past,1994,pretax_income,104403000.0,text,is:Income before provision for income taxes,0000950005-96-000325,1996-05-20
 Integrated Device Technology,past,1994,retained_earnings,142819000.0,text,bs:Retained earnings,0000950005-96-000325,1996-05-20
 Integrated Device Technology,past,1994,revenue,422190000.0,text,is:Revenues,0000950005-96-000325,1996-05-20
@@ -7065,6 +7076,7 @@ Johnson & Johnson,past,1993,lt_debt,1493000000.0,text,bs:Long-term debt (Note 5)
 Johnson & Johnson,past,1993,net_income,1787000000.0,text,is:Net earnings,0000950123-94-000687,1994-04-01
 Johnson & Johnson,past,1993,ocf,2168000000.0,text,cf:Net cash flows from operating activities,0000950123-94-000687,1994-04-01
 Johnson & Johnson,past,1993,operating_lease_liab,265523252.01417506,text-lease,PV of footnote schedule at 8.4%; not validated,0000950123-94-000687,1994-04-01
+Johnson & Johnson,past,1993,ppe_gross,6783000000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000950123-95-000901,1995-04-03
 Johnson & Johnson,past,1993,pretax_income,2332000000.0,text,is:Earnings before provision for taxes on income and cumulative,0000950123-94-000687,1994-04-01
 Johnson & Johnson,past,1993,retained_earnings,7727000000.0,text,bs:Retained earnings,0000950123-94-000687,1994-04-01
 Johnson & Johnson,past,1993,revenue,14138000000.0,text,is:Sales to customers,0000950123-94-000687,1994-04-01
@@ -7170,6 +7182,7 @@ LSI Logic,past,1993,lt_debt,246314000.0,text,"bs:Long-term debt, capital lease o
 LSI Logic,past,1993,net_income,53750000.0,text,is:NET INCOME (LOSS),0000912057-94-000798,1994-03-07
 LSI Logic,past,1993,ocf,73590000.0,text,cf:Net cash provided by operating activities,0000912057-94-000798,1994-03-07
 LSI Logic,past,1993,operating_income,83842000.0,text,is:INCOME (LOSS) FROM OPERATIONS,0000912057-94-000798,1994-03-07
+LSI Logic,past,1993,ppe_gross,750186000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000891618-95-000035,1995-02-08
 LSI Logic,past,1993,pretax_income,80721000.0,text,is:Income (loss) before income taxes and minority interest,0000912057-94-000798,1994-03-07
 LSI Logic,past,1993,retained_earnings,-41673000.0,text,bs:Accumulated deficit,0000912057-94-000798,1994-03-07
 LSI Logic,past,1993,revenue,718812000.0,text,is:REVENUES,0000912057-94-000798,1994-03-07
@@ -7224,14 +7237,14 @@ Level 3,past,1993,retained_earnings,1499000000.0,text,bs:Retained earnings,00007
 Level 3,past,1993,revenue,2179000000.0,text,is:Revenue,0000794323-94-000007,1994-03-25
 Level 3,past,1993,total_assets,3684000000.0,text,bs:unlabeled total (= liabilities + equity),0000794323-94-000007,1994-03-25
 Level 3,past,1993,total_liabilities,2013000000.0,derived,total_assets - equity,,
-Level 3,past,1994,capex,76000000.0,text,cf:Capital expenditures,0000794323-95-000007,1995-03-31
+Level 3,past,1994,capex,513000000.0,text,cf:Capital expenditures,0000794323-95-000007,1995-03-31
 Level 3,past,1994,current_assets,2115000000.0,text,bs:Total Current Assets,0000794323-95-000007,1995-03-31
 Level 3,past,1994,current_liabilities,813000000.0,text,bs:Total Current Liabilities,0000794323-95-000007,1995-03-31
-Level 3,past,1994,dna,52000000.0,text,cf:Depreciation and amortization,0000794323-95-000007,1995-03-31
+Level 3,past,1994,dna,217000000.0,text,"cf:Depreciation, depletion and amortization",0000794323-95-000007,1995-03-31
 Level 3,past,1994,equity,1736000000.0,text,bs:Total Stockholders' Equity,0000794323-95-000007,1995-03-31
 Level 3,past,1994,interest_expense,79000000.0,text,"is:Interest Expense, net",0000794323-95-000007,1995-03-31
 Level 3,past,1994,net_income,110000000.0,text,is:Net Earnings,0000794323-95-000007,1995-03-31
-Level 3,past,1994,ocf,96000000.0,text,cf:Net cash provided by operations,0000794323-95-000007,1995-03-31
+Level 3,past,1994,ocf,165000000.0,text,cf:Net cash provided by continuing operations,0000794323-95-000007,1995-03-31
 Level 3,past,1994,operating_income,30000000.0,text,is:Operating Earnings,0000794323-95-000007,1995-03-31
 Level 3,past,1994,ppe_gross,1975000000.0,text,bs:row above accumulated depreciation,0000794323-95-000007,1995-03-31
 Level 3,past,1994,pretax_income,138000000.0,text,is:Earnings Before Income Taxes and Minority Interest,0000794323-97-000002,1997-03-28
@@ -7262,6 +7275,7 @@ Micron,past,1993,lt_debt,54400000.0,text,bs:Long-term debt,0000723125-94-000020,
 Micron,past,1993,net_income,104100000.0,text,is:Net income,0000723125-94-000020,1994-09-23
 Micron,past,1993,ocf,257300000.0,text,cf:Net cash provided by operating activities,0000723125-94-000020,1994-09-23
 Micron,past,1993,operating_income,165900000.0,text,is:Operating income,0000723125-94-000020,1994-09-23
+Micron,past,1993,ppe_gross,828600000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000723125-94-000020,1994-09-23
 Micron,past,1993,pretax_income,162600000.0,text,is:Income before income taxes,0000723125-94-000020,1994-09-23
 Micron,past,1993,retained_earnings,282500000.0,text,bs:Retained earnings,0000723125-94-000020,1994-09-23
 Micron,past,1993,revenue,828300000.0,text,is:Net sales,0000723125-94-000020,1994-09-23
@@ -7355,6 +7369,7 @@ PepsiCo,past,1993,interest_expense,572700000.0,text,is:Interest expense,00000774
 PepsiCo,past,1993,lt_debt,7442600000.0,text,bs:Long-term Debt,0000077476-95-000017,1995-03-28
 PepsiCo,past,1993,net_income,1587900000.0,text,is:Net Income,0000077476-95-000017,1995-03-28
 PepsiCo,past,1993,operating_income,2906500000.0,text,is:Operating Profit,0000077476-95-000017,1995-03-28
+PepsiCo,past,1993,ppe_gross,14250000000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000077476-95-000017,1995-03-28
 PepsiCo,past,1993,retained_earnings,6541900000.0,text,bs:Retained earnings,0000077476-95-000017,1995-03-28
 PepsiCo,past,1993,revenue,25020700000.0,text,is:Net Sales,0000077476-95-000017,1995-03-28
 PepsiCo,past,1993,total_assets,23705800000.0,text,bs:Total Assets,0000077476-95-000017,1995-03-28
@@ -7369,6 +7384,7 @@ PepsiCo,past,1994,lt_debt,8840500000.0,text,bs:Long-term Debt,0000077476-95-0000
 PepsiCo,past,1994,net_income,1752000000.0,text,is:Net Income,0000077476-95-000017,1995-03-28
 PepsiCo,past,1994,operating_income,3201200000.0,text,is:Operating Profit,0000077476-95-000017,1995-03-28
 PepsiCo,past,1994,operating_lease_liab,2030631990.6615417,text-lease,PV of footnote schedule at 7.3%; not validated,0000077476-95-000017,1995-03-28
+PepsiCo,past,1994,ppe_gross,16130100000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000077476-95-000017,1995-03-28
 PepsiCo,past,1994,retained_earnings,7739100000.0,text,bs:Retained earnings,0000077476-95-000017,1995-03-28
 PepsiCo,past,1994,revenue,28472400000.0,text,is:Net Sales,0000077476-95-000017,1995-03-28
 PepsiCo,past,1994,total_assets,24792000000.0,text,bs:Total Assets,0000077476-95-000017,1995-03-28
@@ -7378,7 +7394,9 @@ Procter & Gamble,past,1993,dna,1140000000.0,text,cf:Depreciation and amortizatio
 Procter & Gamble,past,1993,interest_expense,552000000.0,text,is:Interest expense,0000080424-95-000027,1995-09-13
 Procter & Gamble,past,1993,lt_debt,5174000000.0,text,bs:LONG-TERM DEBT,0000080424-94-000021,1994-09-14
 Procter & Gamble,past,1993,net_income,-656000000.0,text,is:NET EARNINGS/(LOSS),0000080424-95-000027,1995-09-13
+Procter & Gamble,past,1993,ocf,3338000000.0,text,cf:TOTAL OPERATING ACTIVITIES,0000080424-95-000027,1995-09-13
 Procter & Gamble,past,1993,operating_income,456000000.0,text,is:OPERATING INCOME,0000080424-95-000027,1995-09-13
+Procter & Gamble,past,1993,ppe_gross,14877000000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000080424-94-000021,1994-09-14
 Procter & Gamble,past,1993,retained_earnings,6248000000.0,text,bs:Retained earnings,0000080424-94-000021,1994-09-14
 Procter & Gamble,past,1993,revenue,30433000000.0,text,is:NET SALES,0000080424-95-000027,1995-09-13
 Procter & Gamble,past,1994,accum_depr,5872000000.0,ex27,DEPRECIATION,0000080424-94-000021,1994-09-14
@@ -7390,6 +7408,7 @@ Procter & Gamble,past,1994,equity,6890000000.0,ex27,PREFERRED+COMMON+OTHER-SE,00
 Procter & Gamble,past,1994,interest_expense,482000000.0,ex27,INTEREST-EXPENSE,0000080424-94-000021,1994-09-14
 Procter & Gamble,past,1994,lt_debt,4980000000.0,ex27,BONDS,0000080424-94-000021,1994-09-14
 Procter & Gamble,past,1994,net_income,2211000000.0,ex27,NET-INCOME,0000080424-94-000021,1994-09-14
+Procter & Gamble,past,1994,ocf,3649000000.0,text,cf:TOTAL OPERATING ACTIVITIES,0000080424-95-000027,1995-09-13
 Procter & Gamble,past,1994,operating_income,3580000000.0,text,is:OPERATING INCOME,0000080424-95-000027,1995-09-13
 Procter & Gamble,past,1994,ppe_gross,15896000000.0,ex27,PP&E,0000080424-94-000021,1994-09-14
 Procter & Gamble,past,1994,pretax_income,3346000000.0,ex27,INCOME-PRETAX,0000080424-94-000021,1994-09-14

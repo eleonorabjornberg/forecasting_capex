@@ -241,7 +241,9 @@ LABELS = {
         "_ni": [r"net (income|loss|earnings|\(loss\))"],
         "ocf": [r"net cash (flows? )?(provided|used|generated|from|\(used)[\w\s\(\)]*operating activities",
                 r"cash (flows? )?(provided|generated) by operat", r"net cash (provided|used)[\w\s\(\)]*operations",
-                r"net operating cash", r"cash (provided|generated) (by|from) operations"],
+                r"net operating cash", r"cash (provided|generated) (by|from) operations",
+                r"total operating activities",  # P&G
+                r"cash (flows? )?(provided|generated|used)[\w\s\(\)]* (by|from|in) operating activities"],  # Aquila
     },
     "bs": {
         "retained_earnings": [r"retained earnings", r"accumulated (deficit|earnings|losses)", r"(earnings|income) retained",
@@ -254,6 +256,10 @@ LABELS = {
         "total_liabilities": [r"total liabilities\s*$", r"total liabilities(?! and)"],
         "lt_debt": [r"long[- ]term debt", r"long[- ]term obligations", r"senior (notes|debt)"],
         "_convert": [r"convertible (subordinated |senior )*(debt|notes|debentures)"],
+        "_ppe_net": [r"(total )?property,? plant,? (and|&) equipment,?( -)? net", r"net property,? plant",
+                     r"property and equipment,?( -)? net", r"property,? plant,? (and|&) equipment[\w\s,]*net of accumulated",
+                     r"net (fixed assets|plant|property)", r"fixed assets,?( -)? net",
+                     r"(total )?property,? plant,? (and|&) equipment\W*$"],
     },
     "is": {
         "revenue": [r"total (operating )?revenues?", r"total net revenues?", r"(net )?revenues?", r"(net )?sales",
@@ -345,7 +351,9 @@ def find_sections(text: str, kind: str, span: int = 220) -> list[list[str]]:
         m = pat.search(ln)
         heading = m and (letters.isupper() or m.group().isupper()
                          or (len(st) < 70 and re.match(r"(consolidated\s+)?(statements?|balance)", st, re.I)))
-        if heading and not re.search(r"notes? to|see accompanying|\bpage\b|consolidating|guarantor|condensed", ln, re.I):
+        # parent-only schedules (Schedule I, "of the registrant") are not the consolidated firm
+        if heading and not re.search(r"notes? to|see accompanying|\bpage\b|consolidating|guarantor|condensed"
+                                     r"|of (the )?registrant|parent company( only)?", ln, re.I):
             block = lines[i: i + span]
             head_proof = re.compile(SECTION_PROOF_HEADING[kind], re.I) if kind in SECTION_PROOF_HEADING else None
             if any((proof.search(b) and NUM_TAIL.search(b)) or (head_proof and head_proof.search(b))
@@ -579,7 +587,8 @@ def parse_statements(txt: str, fy: int, ex27: dict | None = None) -> tuple[dict[
             size = 0.0
             if kind in ("bs", "is") and ANCHORS[kind] in cur:
                 size = abs(cur[ANCHORS[kind]].value) * (u or 1.0)
-            score = (anchor, sum(f in cur for f in KEY_FIELDS[kind]), bool(u), size, len(cur), -pos)
+            score = (anchor, sum(f in cur for f in KEY_FIELDS[kind]), bool(u), size,
+                     sum(not f.startswith("_") for f in cur), -pos)  # helper rows do not count
             if best_score is None or score > best_score:
                 best, best_units, best_score, best_anchor = vals, u, score, anchor
         per_kind[kind], units[kind] = best, best_units
@@ -597,6 +606,25 @@ def _match_scale(ref: float, raw: float) -> float | None:
         if abs(ref / (raw * s) - 1) < 0.02:
             return s
     return None
+
+
+def ppe_notes(body: str) -> list[tuple[list[float], list[float], list[float], str]]:
+    """(gross, accumulated depreciation, net, gross label) for every table that runs
+    gross row / "accumulated depreciation" row / net row with gross - accumulated = net."""
+    lines = [ln for ln in body.splitlines() if ln.strip() and not re.fullmatch(r"[\s\-=_$|]+", ln)]
+    out = []
+    for i, ln in enumerate(lines):
+        r = _row(ln)
+        if not r or not re.search(r"accumulated depreciation", r[0], re.I) or not r[1]:
+            continue
+        acc = [abs(x) for x in r[1]]
+        up = next((_row(lines[j]) for j in range(i - 1, max(i - 3, -1), -1) if _row(lines[j])), None)
+        dn = next((_row(lines[j]) for j in range(i + 1, min(i + 3, len(lines))) if _row(lines[j])), None)
+        if not up or not dn or not len(up[1]) == len(acc) == len(dn[1]):
+            continue
+        if all(abs(g - a - n) <= max(1.0, 0.002 * abs(n)) for g, a, n in zip(up[1], acc, dn[1])):
+            out.append((up[1], acc, dn[1], up[0] or "row above accumulated depreciation"))
+    return out
 
 
 def parse_filing(txt: str) -> dict:
@@ -749,6 +777,21 @@ def parse_filing(txt: str) -> dict:
     # operating lease schedule (footnote), in dollars; notes share the statements' units
     body = "\n".join(html_to_text(b) for t, b in split_documents(txt)
                      if _annual_report_doc(t, b))
+    # gross PP&E from the property note when the balance sheet shows only the net amount
+    # (most FY2000-2002 filings, which have no EX-27). A note table is used only when its
+    # net row ties to the balance sheet's net PP&E for that year.
+    if scale.get("bs"):
+        notes = ppe_notes(body)
+        for y, fields in per_kind["bs"].items():
+            net = fields.get("_ppe_net")
+            if not net or not net.value or "ppe_gross" in text.get(y, {}) or "ppe_gross" in ex27.get(y, {}):
+                continue
+            for gross, acc, nets, label in notes:
+                k = next((k for k, n in enumerate(nets) if abs(n / net.value - 1) < 0.005), None)
+                if k is not None:
+                    text.setdefault(y, {})["ppe_gross"] = Value(gross[k] * scale["bs"], "text",
+                                                                f"note:{label} (net ties to balance sheet)")
+                    break
     lease = parse_operating_leases(body, fy)
     if lease:
         u = lease["units"] or scale.get("bs") or scale.get("is")

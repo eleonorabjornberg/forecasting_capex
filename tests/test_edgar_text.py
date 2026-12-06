@@ -264,3 +264,18 @@ def test_balance_sheet_without_total_labels_is_found():
                       "LONG-TERM DEBT       1,002,054     988,597"])
     assert len(find_sections(text, "bs")) == 1
     assert find_sections(text.replace("BALANCE SHEETS", "STATEMENTS OF CASH FLOWS"), "cf") == []
+
+
+def test_property_note_gives_gross_ppe():
+    # Hershey FY2001: the balance sheet shows net PP&E only; the note has gross / accumulated / net
+    from capex.edgar_text import ppe_notes
+    body = "\n".join(["Land                                        $54,432      $53,725",
+                      "Machinery and equipment                   2,312,662    2,208,701",
+                      "Property, plant and equipment, gross      2,900,756    2,764,845",
+                      "Accumulated depreciation                 (1,365,855)  (1,179,457)",
+                      "Property, plant and equipment, net       $1,534,901   $1,585,388",
+                      "Total                                     2,235,760    1,407,647",
+                      "Less accumulated depreciation               (519,747)    (338,475)",
+                      "Net capitalized costs                     1,716,013    1,000,000"])  # does not tie: ignored
+    notes = ppe_notes(body)
+    assert len(notes) == 1 and notes[0][0] == [2_900_756, 2_764_845] and notes[0][2][0] == 1_534_901

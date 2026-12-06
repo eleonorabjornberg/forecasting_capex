@@ -87,7 +87,7 @@ fiscal_year,capex,dna,firms,agg_ratio,median_ratio,era,group
 2002,6152,5273,8,1.167,1.127,past,control_past
 1994,175.5,175.8,3,0.998,0.8973,past,merchant_power
 1995,437.7,289.7,5,1.511,1.332,past,merchant_power
-1996,810,340.8,6,2.377,1.115,past,merchant_power
+1996,905.6,412,6,2.198,1.256,past,merchant_power
 1997,1291,915.6,6,1.41,1.764,past,merchant_power
 1998,2120,1037,7,2.044,1.944,past,merchant_power
 1999,5503,1649,9,3.337,3,past,merchant_power
@@ -108,7 +108,7 @@ fiscal_year,capex,dna,firms,agg_ratio,median_ratio,era,group
 2002,7391,9442,17,0.7827,0.6313,past,semi_fab
 1992,317.5,290,3,1.095,1.264,past,telecom_fiber
 1993,385.2,359.4,3,1.072,0.8242,past,telecom_fiber
-1994,384.6,374,5,1.028,1.173,past,telecom_fiber
+1994,821.6,539,5,1.524,1.173,past,telecom_fiber
 1995,640.4,644,7,0.9944,1.143,past,telecom_fiber
 1996,1136,723.5,10,1.571,3.594,past,telecom_fiber
 1997,3936,1343,13,2.931,3.844,past,telecom_fiber

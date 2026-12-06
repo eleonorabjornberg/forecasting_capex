@@ -113,3 +113,15 @@ What still differs, and why it stays:
 **Result.** Past-era firm-years missing each field, before and after: long-term debt 60 to 42, operating income 93 to 64, gross PP&E 156 to 141, total assets 33 to 28, equity 48 to 42, retained earnings 48 to 41, EBIT 14 to 9. The panel gained three firm-years (Vitesse 1997-1998, ON Semiconductor 1998). Capex and D&A are unchanged, so the boom starts did not move.
 
 **Still open.** Most remaining operating-income gaps are consumer controls that show no such subtotal (J&J, Hershey, General Mills); their EBIT comes from pretax income plus interest. PepsiCo shows only net PP&E on its balance sheet, so its gross PP&E is missing in all years. Nine firm-years keep a long-term debt of 0 from EX-27 with no debt row in the text to check against. 43 tests pass; an offline rebuild makes zero network requests.
+
+## 2026-12-05: gross PP&E and cash flow gaps (round 6)
+
+**Prompt.** "keep building".
+
+**What Claude changed.**
+- Gross PP&E was missing for 141 past-era firm-years, mostly FY2000-2002: without an EX-27, many balance sheets show only net PP&E, and the gross figure sits in the property note. The parser now reads note tables that run gross / accumulated depreciation / net and add up, and uses one only when its net row matches the balance sheet's net PP&E for that year within 0.5% (Hershey FY2001: 2,900.8m gross, 1,534.9m net). Calpine's notes hold several such tables and none ties to the balance sheet, so Calpine stays missing rather than taking a partial table. 77 values in 26 firms now come from notes.
+- Operating cash flow labels "Total operating activities" (P&G) and "Cash provided from operating activities" (Aquila) were not recognized; P&G had none for any year (1999: 5,544m).
+- Dynegy's FY1996 10-K was read from the parent-only cash flow statement ("Statements of cash flows of the registrant"): D&A 2.0m instead of 73.2m. Parent-only schedules are now excluded like condensed and consolidating statements. Claude found this through the implied-asset-life range check (911 years).
+- Helper rows the parser reads but does not report no longer count toward choosing among several balance sheets in one filing; counting them switched Allegheny's 1999 balance sheet to a subsidiary's. The same fix moved Level 3's 1994 history values to the consolidated statement that its 1994 revenue already came from (capex 513m with MFS still consolidated, against 76m).
+
+**Result.** Past-era firm-years missing gross PP&E fell from 156 (round 4) to 68, operating cash flow from 40 to 23. 44 tests pass; an offline rebuild makes zero network requests. Capex and D&A changed only for Dynegy 1996 and Level 3 1994; the boom starts did not move.

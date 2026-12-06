@@ -47,19 +47,19 @@ Cell = core fields present out of 14 (revenue, capex, dna, ocf, ppe_gross, total
 |---|---|---|---|---|---|---|---|---|---|
 | control_past | Clorox | 13 | 13 | 13 | 13 | 9 | 9 |  |  |
 | control_past | Coca-Cola | 14 | 14 | 14 | 14 | 14 | 11 | 11 | 11 |
-| control_past | Colgate-Palmolive | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 |
+| control_past | Colgate-Palmolive | 13 | 13 | 13 | 13 | 13 | 14 | 14 | 14 |
 | control_past | General Mills | 13 | 13 | 13 | 13 | 13 | 11 | 11 | 11 |
 | control_past | Genuine Parts | 13 | 13 | 13 | 13 | 13 | 11 | 11 | 10 |
-| control_past | Hershey | 13 | 13 | 13 | 13 | 13 | 12 | 12 | 11 |
+| control_past | Hershey | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 12 |
 | control_past | Johnson & Johnson | 13 | 13 | 5 | 13 | 13 | 12 | 9 | 9 |
 | control_past | Kimberly-Clark | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
-| control_past | PepsiCo | 12 | 12 | 13 | 13 | 12 | 6 | 13 | 13 |
-| control_past | Procter & Gamble | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 |
+| control_past | PepsiCo | 13 | 13 | 14 | 14 | 13 | 6 | 14 | 14 |
+| control_past | Procter & Gamble | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
 | control_past | Sherwin-Williams | 13 | 13 | 14 | 14 | 14 | 14 | 14 | 12 |
 | control_past | W.W. Grainger | 14 | 14 | 14 | 14 | 14 | 14 | 13 | 13 |
 | merchant_power | AES | 10 | 14 | 14 | 13 | 14 | 11 | 11 | 10 |
 | merchant_power | Allegheny Energy | 11 | 11 | 10 | 10 | 11 |  |  |  |
-| merchant_power | Aquila | 11 | 12 | 12 | 12 | 11 | 8 | 7 | 7 |
+| merchant_power | Aquila | 12 | 13 | 13 | 13 | 12 | 9 | 9 | 8 |
 | merchant_power | Calpine | 13 | 14 | 14 | 14 | 14 | 13 | 13 | 13 |
 | merchant_power | Dynegy | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
 | merchant_power | El Paso |  | 5 | 14 | 14 | 14 | 12 | 14 | 12 |
@@ -68,36 +68,36 @@ Cell = core fields present out of 14 (revenue, capex, dna, ocf, ppe_gross, total
 | merchant_power | Orion Power |  |  |  |  | 5 | 12 | 12 |  |
 | merchant_power | Reliant Resources |  |  |  |  | 6 | 11 | 11 | 11 |
 | semi_fab | AMD | 14 | 14 | 14 | 14 | 14 | 14 | 10 | 6 |
-| semi_fab | Agere Systems |  |  |  |  | 5 | 13 | 13 | 13 |
-| semi_fab | Amkor |  | 6 | 13 | 14 | 14 | 13 | 13 | 13 |
-| semi_fab | Atmel | 13 | 13 | 14 | 14 | 14 | 13 | 13 | 13 |
-| semi_fab | Conexant |  |  | 6 | 13 | 14 | 14 | 13 | 13 |
-| semi_fab | Cypress Semiconductor | 14 | 14 | 14 | 14 | 14 | 13 | 13 | 13 |
-| semi_fab | Fairchild Semiconductor | 9 | 11 | 14 | 14 | 7 | 13 | 13 | 13 |
-| semi_fab | Integrated Device Technology | 14 | 14 | 14 | 14 | 14 | 13 | 13 | 13 |
+| semi_fab | Agere Systems |  |  |  |  | 5 | 13 | 14 | 14 |
+| semi_fab | Amkor |  | 6 | 14 | 14 | 14 | 14 | 14 | 14 |
+| semi_fab | Atmel | 13 | 13 | 14 | 14 | 14 | 14 | 14 | 14 |
+| semi_fab | Conexant |  |  | 6 | 14 | 14 | 14 | 14 | 13 |
+| semi_fab | Cypress Semiconductor | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
+| semi_fab | Fairchild Semiconductor | 10 | 11 | 14 | 14 | 8 | 14 | 14 | 14 |
+| semi_fab | Integrated Device Technology | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
 | semi_fab | Intel | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
-| semi_fab | LSI Logic | 14 | 14 | 14 | 13 | 13 | 11 | 12 | 12 |
-| semi_fab | Micron | 14 | 14 | 14 | 13 | 14 | 14 | 13 | 13 |
-| semi_fab | National Semiconductor | 14 | 14 | 14 | 14 | 13 | 13 | 13 | 13 |
-| semi_fab | ON Semiconductor |  |  |  | 9 | 12 | 13 | 13 | 13 |
+| semi_fab | LSI Logic | 14 | 14 | 14 | 13 | 13 | 12 | 13 | 13 |
+| semi_fab | Micron | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
+| semi_fab | National Semiconductor | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
+| semi_fab | ON Semiconductor |  |  |  | 9 | 13 | 14 | 14 | 14 |
 | semi_fab | RF Micro Devices | 3 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
-| semi_fab | TriQuint | 14 | 14 | 14 | 14 | 14 | 13 | 13 | 13 |
-| semi_fab | Vitesse | 10 | 14 | 14 | 14 | 14 | 14 | 13 | 13 |
-| semi_fab | Zilog | 11 | 14 | 12 | 12 | 10 | 11 | 13 | 11 |
-| telecom_fiber | Broadwing | 14 | 14 | 14 | 14 | 14 | 13 | 13 | 12 |
-| telecom_fiber | Exodus |  | 6 | 10 | 13 | 13 | 13 |  |  |
+| semi_fab | TriQuint | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
+| semi_fab | Vitesse | 11 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
+| semi_fab | Zilog | 11 | 14 | 12 | 12 | 11 | 11 | 13 | 12 |
+| telecom_fiber | Broadwing | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 13 |
+| telecom_fiber | Exodus |  | 6 | 11 | 13 | 14 | 14 |  |  |
 | telecom_fiber | Global Crossing |  |  | 13 | 13 | 14 | 6 | 12 | 12 |
-| telecom_fiber | ICG Communications | 6 | 11 | 14 | 14 | 14 | 14 | 12 | 12 |
+| telecom_fiber | ICG Communications | 6 | 11 | 14 | 14 | 14 | 14 | 13 | 13 |
 | telecom_fiber | Level 3 | 14 | 14 | 14 | 13 | 14 | 13 | 13 | 11 |
 | telecom_fiber | McLeodUSA | 12 | 14 | 14 | 14 | 14 | 12 | 12 | 6 |
 | telecom_fiber | Metromedia Fiber | 3 | 14 | 14 | 14 | 14 |  |  |  |
 | telecom_fiber | PSINet | 13 | 14 | 14 | 14 | 14 | 12 |  |  |
-| telecom_fiber | Qwest | 4 | 12 | 13 | 13 | 13 | 12 | 12 | 12 |
-| telecom_fiber | Teligent |  | 6 | 12 | 13 | 14 | 12 |  |  |
+| telecom_fiber | Qwest | 4 | 13 | 13 | 13 | 13 | 12 | 12 | 12 |
+| telecom_fiber | Teligent |  | 6 | 13 | 14 | 14 | 13 |  |  |
 | telecom_fiber | Williams Communications |  |  | 13 | 14 | 14 | 13 | 13 |  |
-| telecom_fiber | Winstar | 6 | 13 | 14 | 14 | 14 |  |  |  |
-| telecom_fiber | WorldCom | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 13 |
-| telecom_fiber | XO / Nextlink |  | 6 | 13 | 14 | 11 | 13 | 13 | 6 |
+| telecom_fiber | Winstar | 6 | 14 | 14 | 14 | 14 |  |  |  |
+| telecom_fiber | WorldCom | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
+| telecom_fiber | XO / Nextlink |  | 6 | 13 | 14 | 11 | 14 | 13 | 6 |
 
 
 ### Era: ai
@@ -148,8 +148,8 @@ Cell = core fields present out of 14 (revenue, capex, dna, ocf, ppe_gross, total
 | revenue | 0.006 | 0.053 |
 | capex | 0.006 | 0.053 |
 | dna | 0.006 | 0.053 |
-| ocf | 0.006 | 0.104 |
-| ppe_gross | 0.039 | 0.375 |
+| ocf | 0.006 | 0.061 |
+| ppe_gross | 0.039 | 0.181 |
 | total_assets | 0.011 | 0.074 |
 | lt_debt | 0.045 | 0.112 |
 | current_assets | 0.039 | 0.059 |
@@ -175,10 +175,10 @@ Retained earnings coverage, past era (read from balance sheet text): control_pas
 | interest_expense | 0 | 167 | 7 | 172 | 0 |
 | lt_debt | 0 | 147 | 5 | 182 | 0 |
 | net_income | 0 | 166 | 2 | 198 | 0 |
-| ocf | 0 | 0 | 0 | 337 | 0 |
+| ocf | 0 | 0 | 0 | 353 | 0 |
 | operating_income | 0 | 0 | 0 | 312 | 0 |
 | operating_lease_liab | 0 | 0 | 0 | 0 | 148 |
-| ppe_gross | 0 | 166 | 16 | 59 | 0 |
+| ppe_gross | 0 | 166 | 13 | 136 | 0 |
 | pretax_income | 0 | 165 | 4 | 150 | 0 |
 | retained_earnings | 0 | 0 | 0 | 335 | 0 |
 | revenue | 0 | 167 | 2 | 187 | 0 |
@@ -277,7 +277,7 @@ Coverage share of firm-years for each definition, and how often they differ by m
 | capex_to_dna | [0, 10] | 19 | C3.ai 2022: 11.6; CoreWeave 2023: 28.6; CoreWeave 2024: 10.1; Calpine 1999: 10.7 |
 | asset_turnover | [0.01, 5] | 3 | Global Crossing 1997: 0; Teligent 1997: 0.00545; Teligent 1998: 0.00126 |
 | implied_asset_life | [2, 60] | 8 | Salesforce 2021: 1.58; Salesforce 2022: 1.69; Salesforce 2023: 1.73; Salesforce 2024: 1.99 |
-| funding_gap | [-20, 5] | 25 | Adobe 2024: -43; Adobe 2025: -55; C3.ai 2021: 23.8; C3.ai 2024: 14.6 |
+| funding_gap | [-20, 5] | 24 | Adobe 2024: -43; Adobe 2025: -55; C3.ai 2021: 23.8; C3.ai 2024: 14.6 |
 | roic | [-1, 1] | 4 | NRG 2002: -4.1; Agere Systems 2001: -1.38; Agere Systems 2002: -1.05; Teligent 2000: -1.05 |
 | wc_to_ta | [-1, 1] | 4 | Zilog 2001: -2.65; Global Crossing 2001: -1.75; Metromedia Fiber 1996: -1.62; PSINet 2000: -1.38 |
 | re_to_ta | [-5, 1] | 29 | Adobe 2022: 1.04; Adobe 2023: 1.12; Adobe 2024: 1.27; Adobe 2025: 1.54 |
@@ -294,7 +294,7 @@ Coverage share of firm-years for each definition, and how often they differ by m
 | Cypress Semiconductor | 0000891618-96-000181 | 1995 | ex27_vs_text_revenue | 1.42 |
 
 
-### Parse, units and cross-field problems (69)
+### Parse, units and cross-field problems (70)
 
 | firm | fiscal_year | accession | issue |
 |---|---|---|---|
@@ -343,6 +343,7 @@ Coverage share of firm-years for each definition, and how often they differ by m
 | AES | 2001 |  | ppe_gross 9m < D&A 859m: ppe_gross dropped |
 | AES | 2000 |  | ppe_gross 6m < D&A 582m: ppe_gross dropped |
 | AES | 1995 |  | ppe_gross 4m < D&A 55m: ppe_gross dropped |
+| Conexant | 2002 |  | ppe_gross 290.7m < D&A 382.9m: ppe_gross dropped |
 | Metromedia Fiber | 1998 |  | interest_expense negative (-1.927m): dropped |
 | AMD | 1997 |  | interest_expense negative (-45.28m): dropped |
 | Micron | 1997 |  | interest_expense negative (-1m): dropped |
