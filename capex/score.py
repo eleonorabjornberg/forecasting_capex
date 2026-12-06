@@ -54,7 +54,8 @@ def boom_start(panel: pd.DataFrame, layer: str | None) -> int | None:
     return int((g.fiscal_year - g.years_since_boom_start).iloc[0])
 
 
-def firm_features(client: SECClient, cik: int, name: str, layer: str | None) -> tuple[pd.DataFrame, list]:
+def firm_features(client: SECClient, cik: int, name: str, layer: str | None,
+                  as_filed: bool = False) -> tuple[pd.DataFrame, list]:
     """AI-era firm-years with the panel's raw fields and features, in $ millions."""
     firms, cfg = build.load_universe(ROOT / "firms.yaml")
     tags = yaml.safe_load((ROOT / "config" / "tags.yaml").read_text())
@@ -63,7 +64,7 @@ def firm_features(client: SECClient, cik: int, name: str, layer: str | None) -> 
             "layer": layer or "unknown"}
     prov, dropped, checks = [], [], []
     vals = build.ai_values(client, firm, (era["history_from"], era["years"][1]), tags["xbrl"], prov, dropped,
-                           checks)
+                           checks, as_filed)
     if not vals:
         raise SystemExit(f"{name}: no annual XBRL facts for FY{era['history_from']}-{era['years'][1]}")
     df = pd.DataFrame([{"firm": name, "cik": cik, "group": firm["group"], "layer": firm["layer"], "era": "ai",

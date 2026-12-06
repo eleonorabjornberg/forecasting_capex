@@ -185,7 +185,7 @@ def past_values(client: SECClient, firm: dict, years: tuple[int, int], prov: lis
 # ---------------------------------------------------------------- AI era
 
 def ai_values(client: SECClient, firm: dict, years: tuple[int, int], spec: dict, prov: list,
-              dropped: list, checks: list) -> dict[int, dict[str, float]]:
+              dropped: list, checks: list, as_filed: bool = False) -> dict[int, dict[str, float]]:
     lo, hi = years
     out: dict[int, dict[str, float]] = {}
     for cik in firm["ciks"]:
@@ -196,7 +196,7 @@ def ai_values(client: SECClient, firm: dict, years: tuple[int, int], spec: dict,
         gaap = facts.get("facts", {}).get("us-gaap", {})
         # a firm that never tags any debt in any 10-K (Palantir, C3.ai) has no borrowings
         no_debt_ever = not any(t in gaap for t in spec["lt_debt"]["tags"])
-        for y, vals in extract(facts, spec).items():
+        for y, vals in extract(facts, spec, as_filed).items():
             if not lo <= y <= hi:
                 continue
             if "distressed_debt" not in vals and "total_assets" in vals:
