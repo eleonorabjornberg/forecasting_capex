@@ -27,9 +27,9 @@ Pending decision F1 (`DECISIONS.md`). Recommended: a credit analyst at a fixed-i
 
 **Prediction moment.** When the 10-K for fiscal year t is filed. Features use that 10-K and earlier ones, as filed; later restatements are never used (decision of 2026-12-05).
 
-**Target.** Whether the firm goes bust within the horizon set by decisions T1-T3 (`DECISIONS.md`).
+**Target.** `bust_label`: whether the firm files a bankruptcy petition within 3 years after the 10-K. The event and the horizon are derived from the filings (`capex/labels.py`, `reports/bust_label.md`).
 
-**Success criterion.** The evaluation contract, decisions E1-E3: a metric, an acceptance threshold and the result that would change the approach, all fixed before any model is fit.
+**Success criterion.** The evaluation contract, fixed on 2026-12-06 before any model was fit (`AI_USE.md`, round 17): pooled held-out AUC under leave-one-boom-out at least 0.70 and at least 0.05 above the capex / D&A baseline, with AI applications scoring below the AI layer 1-3 firms. If no model clears it, the system ships the baseline score with the H1/H2 comparison, and the failure is reported.
 
 ## Features
 
