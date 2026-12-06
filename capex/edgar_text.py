@@ -683,6 +683,21 @@ def parse_ppe_gross(block: list[str], fy: int, ncols: int) -> dict[int, Value]:
             ok = all(abs(abs(g) - abs(a) - abs(n)) <= 0.01 * max(abs(g), 1) for g, a, n in zip(gross, acc, net))
             if ok:
                 return {y: Value(abs(g), "text", "row above accumulated depreciation") for y, g in zip(years, gross)}
+            # components listed around the accumulated depreciation row with no subtotal (AES
+            # FY2000-02: land, generation assets, (accumulated), construction in progress, net):
+            # rows k..i-1, accumulated and rows down to the net row must sum to the net row
+            acc = [abs(a) for a in nums[-ncols:]]
+            for j in range(i + 1, min(i + 6, len(rows))):
+                if not re.search(r"\bnet\b", rows[j][0][0] or "", re.I):
+                    continue
+                net = rows[j][0][1][-ncols:]
+                below = [sum(rows[m][0][1][-ncols:][c] for m in range(i + 1, j)) for c in range(ncols)]
+                for k in range(i - 1, max(i - 9, -1), -1):
+                    above = [sum(rows[m][0][1][-ncols:][c] for m in range(k, i)) for c in range(ncols)]
+                    if all(abs(ab - a + b - n) <= max(1.0, 0.002 * abs(n)) for ab, a, b, n in zip(above, acc, below, net)):
+                        return {y: Value(abs(n) + a, "text", "net + accumulated depreciation (components sum to net)")
+                                for y, n, a in zip(years, net, acc)}
+                break
             return {}
     return {}
 
@@ -884,6 +899,32 @@ def ppe_notes(body: str) -> list[tuple[list[float], list[float], list[float], st
     return out
 
 
+def ppe_allowances(body: str) -> dict[int, float]:
+    """Accumulated depreciation stated inside row labels of the balance sheet's property block,
+    "Buildings, less allowance for depreciation (2001--$101,914; 2000--$96,714)" (Genuine Parts
+    FY2000-02), summed by year over the rows above the net property line."""
+    lines = body.splitlines()
+    for i, ln in enumerate(lines):
+        if not re.match(r"^\W*net property,? plant,? and equipment", ln.strip(), re.I):
+            continue
+        block = []
+        for k in range(i - 1, max(i - 12, -1), -1):
+            if re.match(r"^\W*property,? plant,? and equipment:?\s*$", lines[k].strip(), re.I):
+                break
+            block.insert(0, lines[k])
+        else:
+            continue
+        joined = " ".join(block)
+        if not re.search(r"less (allowance|accumulated depreciation)", joined, re.I):
+            continue
+        out: dict[int, float] = {}
+        for m in re.finditer(r"\(([^()]*?(?:19|20)\d\d\s*-+\s*\$?[\d,]+[^()]*)\)", joined):
+            for y, v in re.findall(r"((?:19|20)\d\d)\s*-+\s*\$?([\d,]+)", m.group(1)):
+                out[int(y)] = out.get(int(y), 0.0) + float(v.replace(",", ""))
+        return out
+    return {}
+
+
 def parse_filing(txt: str) -> dict:
     """Parse one 10-K full-submission text. Returns fiscal year, EX-27 and text values (dollars)."""
     por = period_of_report(txt)
@@ -1047,14 +1088,21 @@ def parse_filing(txt: str) -> dict:
         if "lt_debt" in e and e["lt_debt"].value == 0 and td and td.value > 0:
             del e["lt_debt"]
     # some filers enter net PP&E under the EX-27 PP&E tag (Genuine Parts FY1995-99, Cypress
-    # FY1997-99, XO FY1999): when PP&E equals the balance sheet's net PP&E, gross cost is
-    # PP&E + DEPRECIATION
+    # FY1997-99, XO FY1999). When PP&E equals the balance sheet's net PP&E, gross cost comes
+    # from the statements (balance sheet, else property note); failing both, PP&E + DEPRECIATION.
+    net_tagged = {}
     for y, e in ex27.items():
         net = per_kind["bs"].get(y, {}).get("_ppe_net")
+        bg = per_kind["bs"].get(y, {}).get("ppe_gross")
+        if bg and net and math.isclose(bg.value, net.value, rel_tol=1e-6):
+            continue  # the "net" row is the gross row above accumulated depreciation (Dynegy)
         if "ppe_gross" in e and e.get("accum_depr") and e["accum_depr"].value > 0 and net and scale.get("bs") \
                 and math.isclose(e["ppe_gross"].value, net.value * scale["bs"], rel_tol=0.005):
-            e["ppe_gross"] = Value(e["ppe_gross"].value + e["accum_depr"].value, "ex27",
-                                   "PP&E + DEPRECIATION (PP&E tag equals balance sheet net PP&E)")
+            net_tagged[y] = (e.pop("ppe_gross"), e.pop("accum_depr"))
+            if bg:
+                text.setdefault(y, {})["ppe_gross"] = Value(bg.value * scale["bs"], "text",
+                                                            "bs:row above accumulated depreciation (EX-27 PP&E held net)")
+                text[y]["accum_depr"] = Value((bg.value - net.value) * scale["bs"], "text", "bs:gross - net")
     # operating lease schedule (footnote), in dollars; notes share the statements' units
     body = report_text(txt)
     # gross PP&E from the property note when the balance sheet shows only the net amount
@@ -1075,7 +1123,20 @@ def parse_filing(txt: str) -> dict:
                     k, f = hit
                     text.setdefault(y, {})["ppe_gross"] = Value(gross[k] * f * scale["bs"], "text",
                                                                 f"note:{label} (net ties to balance sheet)")
+                    if y in net_tagged:
+                        text[y]["accum_depr"] = Value(acc[k] * f * scale["bs"], "text", f"note:{label}")
                     break
+        allow = ppe_allowances(body)
+        for y, a in allow.items():
+            net = per_kind["bs"].get(y, {}).get("_ppe_net")
+            if net and net.value and "ppe_gross" not in text.get(y, {}) and "ppe_gross" not in ex27.get(y, {}):
+                text.setdefault(y, {})["ppe_gross"] = Value((net.value + a) * scale["bs"], "text",
+                                                            "bs:net + allowances for depreciation stated in row labels")
+    for y, (ppe, acc) in net_tagged.items():
+        if "ppe_gross" not in text.get(y, {}):
+            ex27[y]["ppe_gross"] = Value(ppe.value + acc.value, "ex27",
+                                         "PP&E + DEPRECIATION (PP&E tag equals balance sheet net PP&E)")
+            ex27[y]["accum_depr"] = acc
     lease = parse_operating_leases(body, fy)
     if lease:
         u = lease["units"] or scale.get("bs") or scale.get("is")

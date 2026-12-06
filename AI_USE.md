@@ -212,3 +212,23 @@ What still differs, and why it stays:
 **For the user (decision docket).** The added Allegheny Energy years (FY1993-99, when it was mainly a regulated utility) and AES FY1994 move the merchant power boom start under the decided rule from 1997 to 1999 (median firm, p = 0.049 against p_max 0.05; 90% set 1998-1999). The other starts did not change.
 
 **Result.** Past-era firm-years missing capex fell from 13 to 6, operating cash flow from 17 to 10, net income from 10 to 2, long-term debt from 28 to 24, equity from 28 to 24, retained earnings from 36 to 25. 74 tests pass; an offline rebuild makes zero network requests.
+
+## 2026-12-06: gross PP&E in property notes and EX-27s that hold net PP&E (round 13)
+
+**Prompt.** "keep building".
+
+**What Claude changed.**
+- Gross PP&E was missing for 51 past-era firm-years, most of them FY2000-02 for the builders, which have no EX-27. Four more property note layouts are now read, each only when its net figure ties to the balance sheet's net PP&E:
+  - land and construction in progress added below the depreciated subtotal (Calpine, Global Crossing, Orion Power, XO): gross is the full net plus accumulated depreciation, so it includes construction in progress, as EX-27 PP&E does;
+  - cost, accumulated depreciation and net in columns, one block per year (Level 3 FY1999-2002);
+  - a note in millions under a balance sheet in thousands (Reliant Resources FY2000-02);
+  - components around the accumulated depreciation row with no subtotal (AES FY1995, FY2000-02), used when the rows sum exactly to the net row; and accumulated depreciation stated inside row labels (Genuine Parts FY2000-02).
+- Eleven EX-27s put net PP&E under the PP&E tag (Genuine Parts FY1994-99, Cypress FY1997-99, TriQuint FY1999, XO FY1999, Calpine FY1998). Where PP&E equals the balance sheet's net PP&E, gross comes from the balance sheet or property note, or failing them PP&E plus DEPRECIATION. Implied asset life for Genuine Parts FY1995-99 moves from 4.6-7.0 to 9.1-11.9 years, and for Cypress FY1997-99 from 3.1-4.0 to 7.1-8.0. A first version also caught Dynegy, whose balance sheet labels its gross row "Property, plant and equipment" with no "net"; the gross row is now recognized and Dynegy is unchanged.
+- As-filed side effects: El Paso FY1997 gross PP&E now comes from its FY1998 10-K (8,511m) instead of the FY1999 EX-27 restated for the Sonat pooling (10,799m); XO FY2000 from its own 10-K (3,191m, checked by hand: 2,326.7m depreciable plus 864.4m construction) instead of the FY2001 10-K (3,591m).
+
+**Checked and left.** Cypress's FY1998 note does not foot (740.9m less 388.7m is not its 347.7m net), so it is rejected and FY1998 gross is PP&E plus DEPRECIATION (797.6m). Global Crossing FY2001 splits cost into carrying value, accumulated depreciation and an 8.6bn impairment, so no single gross figure is taken. Conexant FY2002 gross (290.7m) is below its D&A (382.9m) and is dropped by the existing check.
+
+**For the user (decision docket).** Gross PP&E includes construction in progress, so implied asset life runs high while plants are being built (Calpine FY2000: 55 years, with 4.4bn of 7.8bn unfinished).
+
+**Result.** Past-era firm-years missing gross PP&E fell from 51 to 26; 16 of the 26 have no balance sheet in any filing. 79 tests pass; an offline rebuild makes zero network requests; the boom starts did not change.
+

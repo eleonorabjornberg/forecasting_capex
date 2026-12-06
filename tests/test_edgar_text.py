@@ -704,3 +704,46 @@ def test_property_note_in_cost_accumulated_net_columns():
         "                                                    $10,317    $(934)    $9,383"])
     assert ([10_317], [934], [9_383]) == ppe_notes(body)[-1][:3]
     assert not [n for n in ppe_notes(body.replace("Cost", "Gross")) if n[2] == [9_383]]
+
+
+def test_balance_sheet_ppe_components_without_subtotal():
+    # AES FY2001: land, assets, (accumulated), construction in progress, net; no gross subtotal
+    from capex.edgar_text import parse_ppe_gross
+    block = ["(in millions)                              2001        2000",
+             "     Property, Plant and Equipment:",
+             "           Land                             599         656",
+             "           Electric generation assets    21,406      18,357",
+             "           Accumulated depreciation      (3,314)     (2,632)",
+             "           Construction in progress       4,743       2,861",
+             "           Property, plant, and equipment - net  23,434   19,242"]
+    v = parse_ppe_gross(block, 2001, 2)
+    assert v[2001].value == 26_748 and v[2000].value == 21_874
+    assert parse_ppe_gross(block[:-1] + ["   Property, plant and equipment - net  23,000  19,242"], 2001, 2) == {}
+
+
+def test_allowances_for_depreciation_in_row_labels():
+    # Genuine Parts FY2001
+    from capex.edgar_text import ppe_allowances
+    body = "\n".join([
+        "Property, Plant and Equipment:",
+        "   Land                                                     37,465            40,790",
+        "   Buildings, less allowance for depreciation (2001--$101,914; 2000--$96,714)   127,639   136,416",
+        "   Machinery and equipment, less allowance for depreciation",
+        "      (2001--$341,933; 2000--$340,228)                     180,028           218,054",
+        "        Net Property, Plant and Equipment                  345,132           395,260"])
+    assert ppe_allowances(body) == {2001: 443_847, 2000: 436_942}
+
+
+def test_ex27_ppe_tag_holding_net_ppe():
+    # XO FY1999: the PP&E tag equals balance sheet net PP&E, so gross = PP&E + DEPRECIATION
+    from capex.edgar_text import parse_filing
+    ex = ["<DOCUMENT>", "<TYPE>EX-27", "<TEXT>", "<MULTIPLIER> 1,000", "<PERIOD-END> DEC-31-1999",
+          "<PP&E> 1,180,021", "<DEPRECIATION> 174,134", "<TOTAL-ASSETS> 4,597,108", "</TEXT>", "</DOCUMENT>"]
+    bs = ["CONSOLIDATED BALANCE SHEETS", "(in thousands)                    1999         1998",
+          "Total current assets            2,000,000    1,000,000",
+          "Property and equipment, net     1,180,021      600,000",
+          "Total assets                    4,597,108    2,000,000"]
+    txt = "\n".join(["CONFORMED PERIOD OF REPORT: 19991231", "<DOCUMENT>", "<TYPE>10-K", "<TEXT>"] + bs
+                    + ["</TEXT>", "</DOCUMENT>"] + ex)
+    r = parse_filing(txt)
+    assert r["ex27"][1999]["ppe_gross"].value == 1_354_155_000

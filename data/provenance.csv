@@ -3510,6 +3510,7 @@ AES,past,1995,interest_expense,127000000.0,text,is:Interest expense,0001005150-9
 AES,past,1995,net_income,107000000.0,text,is:NET INCOME,0001005150-97-000210,1997-03-31
 AES,past,1995,ocf,197000000.0,text,cf:Net cash provided by operating activities,0001005150-97-000210,1997-03-31
 AES,past,1995,operating_income,253000000.0,text,is:OPERATING INCOME,0001005150-97-000210,1997-03-31
+AES,past,1995,ppe_gross,1772000000.0,text,bs:net + accumulated depreciation (components sum to net),0001005150-97-000210,1997-03-31
 AES,past,1995,pretax_income,167000000.0,text,"is:INCOME BEFORE INCOME TAXES, MINORITY INTEREST, AND EXTRAORDI",0001005150-97-000210,1997-03-31
 AES,past,1995,retained_earnings,271000000.0,text,bs:Retained earnings,0001005150-97-000210,1997-03-31
 AES,past,1995,revenue,679000000.0,text,is:Total revenues,0001005150-97-000210,1997-03-31
@@ -3594,6 +3595,7 @@ AES,past,2000,lt_debt,15699000000.0,text,bs:Non-recourse debt + Recourse debt,00
 AES,past,2000,net_income,641000000.0,text,is:Net Income,0000912057-01-008514,2001-03-27
 AES,past,2000,ocf,459000000.0,text,cf:Net cash provided by operating activities,0000912057-01-008514,2001-03-27
 AES,past,2000,operating_income,-21000000.0,text,is:Loss from operations of discontinued businesses (net of inco,0000912057-02-011424,2002-03-25
+AES,past,2000,ppe_gross,19150000000.0,text,bs:net + accumulated depreciation (components sum to net),0000912057-01-008514,2001-03-27
 AES,past,2000,pretax_income,1019000000.0,text,"is:Income Before Income Taxes, Minority Interest, and Extraordi",0000912057-01-008514,2001-03-27
 AES,past,2000,retained_earnings,1761000000.0,text,bs:Retained earnings,0000912057-01-008514,2001-03-27
 AES,past,2000,revenue,6691000000.0,text,is:Revenues,0000912057-01-008514,2001-03-27
@@ -3609,6 +3611,7 @@ AES,past,2001,lt_debt,19586000000.0,text,bs:Non-recourse debt + Recourse debt,00
 AES,past,2001,net_income,273000000.0,text,is:NET INCOME,0000912057-02-011424,2002-03-25
 AES,past,2001,ocf,1691000000.0,text,cf:Net cash provided by operating activities,0000912057-02-011424,2002-03-25
 AES,past,2001,operating_income,-194000000.0,text,is:Loss from operations of discontinued businesses (net of inco,0000912057-02-011424,2002-03-25
+AES,past,2001,ppe_gross,26748000000.0,text,bs:net + accumulated depreciation (components sum to net),0000912057-02-011424,2002-03-25
 AES,past,2001,pretax_income,802000000.0,text,is:INCOME BEFORE INCOME TAXES AND MINORITY INTEREST,0000912057-02-011424,2002-03-25
 AES,past,2001,retained_earnings,2809000000.0,text,bs:Retained earnings,0000912057-02-011424,2002-03-25
 AES,past,2001,revenue,9327000000.0,text,is:Revenues,0000912057-02-011424,2002-03-25
@@ -3625,6 +3628,7 @@ AES,past,2002,net_income,-3509000000.0,text,is:Net (loss) income,0001047469-03-0
 AES,past,2002,ocf,1444000000.0,text,cf:Net cash provided by operating activities,0001047469-03-010240,2003-03-26
 AES,past,2002,operating_income,-573000000.0,text,is:Loss from operations of discontinued businesses (net of inco,0001047469-03-010240,2003-03-26
 AES,past,2002,operating_lease_liab,480395709.76958233,text-lease,PV of footnote schedule at 12.2%; validated against table total,0001047469-03-010240,2003-03-26
+AES,past,2002,ppe_gross,23050000000.0,text,bs:net + accumulated depreciation (components sum to net),0001047469-03-010240,2003-03-26
 AES,past,2002,pretax_income,-2651000000.0,text,is:(LOSS) INCOME BEFORE INCOME TAXES AND MINORITY INTEREST,0001047469-03-010240,2003-03-26
 AES,past,2002,retained_earnings,-700000000.0,text,bs:Retained earnings (accumulated deficit),0001047469-03-010240,2003-03-26
 AES,past,2002,revenue,8632000000.0,text,is:Total Revenues,0001047469-03-010240,2003-03-26
@@ -4471,7 +4475,7 @@ Calpine,past,1997,retained_earnings,72394000.0,text,bs:Retained earnings,0000891
 Calpine,past,1997,revenue,276321000.0,ex27,TOTAL-REVENUES,0000891618-98-001078,1998-03-11
 Calpine,past,1997,total_assets,1380956000.0,ex27,TOTAL-ASSETS,0000891618-98-001078,1998-03-11
 Calpine,past,1997,total_liabilities,1141000000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000891618-98-001078,1998-03-11
-Calpine,past,1998,accum_depr,203984000.0,ex27,DEPRECIATION,0000891618-99-000688,1999-02-18
+Calpine,past,1998,accum_depr,203984000.0,text,note:net + accumulated depreciation (land and construction below subtotal),0000891618-99-000688,1999-02-18
 Calpine,past,1998,capex,98220000.0,text,"cf:Acquisition of property, plant and equipment",0000891618-99-000688,1999-02-18
 Calpine,past,1998,current_assets,209503000.0,ex27,CURRENT-ASSETS,0000891618-99-000688,1999-02-18
 Calpine,past,1998,current_liabilities,122579000.0,ex27,CURRENT-LIABILITIES,0000891618-99-000688,1999-02-18
@@ -4483,7 +4487,7 @@ Calpine,past,1998,net_income,45678000.0,ex27,NET-INCOME,0000891618-99-000688,199
 Calpine,past,1998,ocf,171233000.0,text,cf:Net cash provided by operating activities,0000891618-99-000688,1999-02-18
 Calpine,past,1998,operating_income,146676000.0,text,is:Income from operations,0000891618-99-000688,1999-02-18
 Calpine,past,1998,operating_lease_liab,6181144.776191048,text-lease,PV of footnote schedule at 9.1%; validated against table total,0000891618-99-000688,1999-02-18
-Calpine,past,1998,ppe_gross,1094303000.0,ex27,PP&E,0000891618-99-000688,1999-02-18
+Calpine,past,1998,ppe_gross,1298287000.0,text,note:net + accumulated depreciation (land and construction below subtotal) (net ties to balance sheet),0000891618-99-000688,1999-02-18
 Calpine,past,1998,pretax_income,73373000.0,ex27,INCOME-PRETAX,0000891618-99-000688,1999-02-18
 Calpine,past,1998,retained_earnings,118072000.0,text,bs:Retained earnings,0000891618-99-000688,1999-02-18
 Calpine,past,1998,revenue,555948000.0,ex27,TOTAL-REVENUES,0000891618-99-000688,1999-02-18
@@ -5076,7 +5080,7 @@ Cypress Semiconductor,past,1996,retained_earnings,315491000.0,text,bs:Retained e
 Cypress Semiconductor,past,1996,revenue,528385000.0,ex27-multi,TOTAL-REVENUES,0000891618-98-001366,1998-03-27
 Cypress Semiconductor,past,1996,total_assets,794047000.0,text,bs:unlabeled total (= liabilities + equity),0000891618-98-001366,1998-03-27
 Cypress Semiconductor,past,1996,total_liabilities,283301000.0,text,bs:Total liabilities,0000891618-98-001366,1998-03-27
-Cypress Semiconductor,past,1997,accum_depr,372507000.0,ex27,DEPRECIATION,0000891618-98-001366,1998-03-27
+Cypress Semiconductor,past,1997,accum_depr,372507000.0,text,note:row above accumulated depreciation,0000891618-98-001366,1998-03-27
 Cypress Semiconductor,past,1997,capex,142305000.0,text,"cf:Acquisition of property, plant and equipment",0000891618-99-001084,1999-03-24
 Cypress Semiconductor,past,1997,current_assets,398080000.0,ex27,CURRENT-ASSETS,0000891618-98-001366,1998-03-27
 Cypress Semiconductor,past,1997,current_liabilities,93053000.0,ex27,CURRENT-LIABILITIES,0000891618-98-001366,1998-03-27
@@ -5088,7 +5092,7 @@ Cypress Semiconductor,past,1997,net_income,18419000.0,ex27,NET-INCOME,0000891618
 Cypress Semiconductor,past,1997,ocf,124176000.0,text,cf:Net cash flow generated from operating activities,0000891618-99-001084,1999-03-24
 Cypress Semiconductor,past,1997,operating_income,18313000.0,text,is:Operating income (loss),0000891618-99-001084,1999-03-24
 Cypress Semiconductor,past,1997,operating_lease_liab,41947619.86052744,text-lease,PV of footnote schedule at 5.0%; not validated,0000891618-98-001366,1998-03-27
-Cypress Semiconductor,past,1997,ppe_gross,442661000.0,ex27,PP&E,0000891618-98-001366,1998-03-27
+Cypress Semiconductor,past,1997,ppe_gross,815168000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000891618-98-001366,1998-03-27
 Cypress Semiconductor,past,1997,pretax_income,24032000.0,ex27,INCOME-PRETAX,0000891618-98-001366,1998-03-27
 Cypress Semiconductor,past,1997,retained_earnings,333910000.0,text,bs:Retained earnings,0000891618-98-001366,1998-03-27
 Cypress Semiconductor,past,1997,revenue,544356000.0,ex27,TOTAL-REVENUES,0000891618-98-001366,1998-03-27
@@ -5106,13 +5110,13 @@ Cypress Semiconductor,past,1998,net_income,-110850000.0,ex27,NET-INCOME,00008916
 Cypress Semiconductor,past,1998,ocf,99907000.0,text,cf:Net cash flow generated from operating activities,0000891618-99-001084,1999-03-24
 Cypress Semiconductor,past,1998,operating_income,-127308000.0,text,is:Operating income (loss),0000891618-99-001084,1999-03-24
 Cypress Semiconductor,past,1998,operating_lease_liab,32643879.18660981,text-lease,PV of footnote schedule at 6.8%; not validated,0000891618-99-001084,1999-03-24
-Cypress Semiconductor,past,1998,ppe_gross,347746000.0,ex27,PP&E,0000891618-99-001084,1999-03-24
+Cypress Semiconductor,past,1998,ppe_gross,797556000.0,ex27,PP&E + DEPRECIATION (PP&E tag equals balance sheet net PP&E),0000891618-99-001084,1999-03-24
 Cypress Semiconductor,past,1998,pretax_income,-124856000.0,ex27,INCOME-PRETAX,0000891618-99-001084,1999-03-24
 Cypress Semiconductor,past,1998,retained_earnings,215422000.0,text,bs:Retained earnings,0000891618-99-001084,1999-03-24
 Cypress Semiconductor,past,1998,revenue,486841000.0,ex27,TOTAL-REVENUES,0000891618-99-001084,1999-03-24
 Cypress Semiconductor,past,1998,total_assets,756299000.0,ex27,TOTAL-ASSETS,0000891618-99-001084,1999-03-24
 Cypress Semiconductor,past,1998,total_liabilities,267198000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000891618-99-001084,1999-03-24
-Cypress Semiconductor,past,1999,accum_depr,500652000.0,ex27,DEPRECIATION,0000891554-00-000657,2000-03-09
+Cypress Semiconductor,past,1999,accum_depr,500652000.0,text,"note:Total property, plant and equipment",0000891554-00-000657,2000-03-09
 Cypress Semiconductor,past,1999,capex,114120000.0,text,"cf:Acquisition of property, plant and equipment",0000891554-00-000657,2000-03-09
 Cypress Semiconductor,past,1999,current_assets,537395000.0,ex27,CURRENT-ASSETS,0000891554-00-000657,2000-03-09
 Cypress Semiconductor,past,1999,current_liabilities,192765000.0,ex27,CURRENT-LIABILITIES,0000891554-00-000657,2000-03-09
@@ -5124,7 +5128,7 @@ Cypress Semiconductor,past,1999,net_income,91054000.0,ex27,NET-INCOME,0000891554
 Cypress Semiconductor,past,1999,ocf,165701000.0,text,cf:Net cash flow generated from operating activities,0000891554-00-000657,2000-03-09
 Cypress Semiconductor,past,1999,operating_income,52823000.0,text,is:Operating income (loss),0000891554-00-000657,2000-03-09
 Cypress Semiconductor,past,1999,operating_lease_liab,49409900.243378915,text-lease,PV of footnote schedule at 6.0%; validated against table total,0000891554-00-000657,2000-03-09
-Cypress Semiconductor,past,1999,ppe_gross,357183000.0,ex27,PP&E,0000891554-00-000657,2000-03-09
+Cypress Semiconductor,past,1999,ppe_gross,857835000.0,text,"note:Total property, plant and equipment (net ties to balance sheet)",0000891554-00-000657,2000-03-09
 Cypress Semiconductor,past,1999,pretax_income,95871000.0,ex27,INCOME-PRETAX,0000891554-00-000657,2000-03-09
 Cypress Semiconductor,past,1999,retained_earnings,243989000.0,text,bs:Retained earnings,0000891554-00-000657,2000-03-09
 Cypress Semiconductor,past,1999,revenue,705487000.0,ex27,TOTAL-REVENUES,0000891554-00-000657,2000-03-09
@@ -5745,7 +5749,6 @@ General Mills,past,2002,retained_earnings,3079000000.0,text,bs:Retained earnings
 General Mills,past,2002,revenue,10506000000.0,text,is:Net Sales,0000897101-03-000909,2003-08-05
 General Mills,past,2002,total_assets,18227000000.0,text,bs:Total Assets,0000897101-03-000909,2003-08-05
 General Mills,past,2002,total_liabilities,13752000000.0,text,bs:Total Liabilities,0000897101-03-000909,2003-08-05
-Genuine Parts,past,1995,accum_depr,209797000.0,ex27,DEPRECIATION,0000950144-96-001008,1996-03-19
 Genuine Parts,past,1995,capex,90769000.0,text,"cf:Purchase of property, plant and equipment",0000950144-96-001008,1996-03-19
 Genuine Parts,past,1995,current_assets,1763961000.0,ex27,CURRENT-ASSETS,0000950144-96-001008,1996-03-19
 Genuine Parts,past,1995,current_liabilities,475524000.0,ex27,CURRENT-LIABILITIES,0000950144-96-001008,1996-03-19
@@ -5755,13 +5758,12 @@ Genuine Parts,past,1995,interest_expense,3419000.0,ex27,INTEREST-EXPENSE,0000950
 Genuine Parts,past,1995,lt_debt,60607000.0,ex27,BONDS,0000950144-96-001008,1996-03-19
 Genuine Parts,past,1995,net_income,309168000.0,ex27,NET-INCOME,0000950144-96-001008,1996-03-19
 Genuine Parts,past,1995,ocf,158687000.0,text,cf:NET CASH PROVIDED BY OPERATING ACTIVITIES,0000950144-96-001008,1996-03-19
-Genuine Parts,past,1995,ppe_gross,303239000.0,ex27,PP&E,0000950144-96-001008,1996-03-19
+Genuine Parts,past,1995,ppe_gross,513036000.0,text,bs:net + allowances for depreciation stated in row labels,0000950144-96-001008,1996-03-19
 Genuine Parts,past,1995,pretax_income,510794000.0,ex27,INCOME-PRETAX,0000950144-96-001008,1996-03-19
 Genuine Parts,past,1995,retained_earnings,1528969000.0,text,bs:Retained earnings,0000950144-96-001008,1996-03-19
 Genuine Parts,past,1995,revenue,5261904000.0,ex27,TOTAL-REVENUES,0000950144-96-001008,1996-03-19
 Genuine Parts,past,1995,total_assets,2274132000.0,ex27,TOTAL-ASSETS,0000950144-96-001008,1996-03-19
 Genuine Parts,past,1995,total_liabilities,623250000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000950144-96-001008,1996-03-19
-Genuine Parts,past,1996,accum_depr,234791000.0,ex27,DEPRECIATION,0000950144-97-002226,1997-03-10
 Genuine Parts,past,1996,capex,95158000.0,text,"cf:Purchase of property, plant and equipment",0000950144-97-002226,1997-03-10
 Genuine Parts,past,1996,current_assets,1937642000.0,ex27,CURRENT-ASSETS,0000950144-97-002226,1997-03-10
 Genuine Parts,past,1996,current_liabilities,568379000.0,ex27,CURRENT-LIABILITIES,0000950144-97-002226,1997-03-10
@@ -5771,13 +5773,12 @@ Genuine Parts,past,1996,interest_expense,8498000.0,ex27,INTEREST-EXPENSE,0000950
 Genuine Parts,past,1996,lt_debt,110241000.0,ex27,BONDS,0000950144-97-002226,1997-03-10
 Genuine Parts,past,1996,net_income,330076000.0,ex27,NET-INCOME,0000950144-97-002226,1997-03-10
 Genuine Parts,past,1996,ocf,328015000.0,text,cf:NET CASH PROVIDED BY OPERATING ACTIVITIES,0000950144-97-002226,1997-03-10
-Genuine Parts,past,1996,ppe_gross,345995000.0,ex27,PP&E,0000950144-97-002226,1997-03-10
+Genuine Parts,past,1996,ppe_gross,580786000.0,text,bs:net + allowances for depreciation stated in row labels,0000950144-97-002226,1997-03-10
 Genuine Parts,past,1996,pretax_income,545233000.0,ex27,INCOME-PRETAX,0000950144-97-002226,1997-03-10
 Genuine Parts,past,1996,retained_earnings,1552006000.0,text,bs:Retained earnings,0000950144-97-002226,1997-03-10
 Genuine Parts,past,1996,revenue,5720474000.0,ex27,TOTAL-REVENUES,0000950144-97-002226,1997-03-10
 Genuine Parts,past,1996,total_assets,2521631000.0,ex27,TOTAL-ASSETS,0000950144-97-002226,1997-03-10
 Genuine Parts,past,1996,total_liabilities,789577000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000950144-97-002226,1997-03-10
-Genuine Parts,past,1997,accum_depr,258634000.0,ex27,DEPRECIATION,0000950144-98-002466,1998-03-10
 Genuine Parts,past,1997,capex,90425000.0,text,"cf:Purchase of property, plant and equipment",0000950144-98-002466,1998-03-10
 Genuine Parts,past,1997,current_assets,2093551000.0,ex27,CURRENT-ASSETS,0000950144-98-002466,1998-03-10
 Genuine Parts,past,1997,current_liabilities,556938000.0,ex27,CURRENT-LIABILITIES,0000950144-98-002466,1998-03-10
@@ -5787,13 +5788,12 @@ Genuine Parts,past,1997,interest_expense,13365000.0,ex27,INTEREST-EXPENSE,000095
 Genuine Parts,past,1997,lt_debt,209490000.0,ex27,BONDS,0000950144-98-002466,1998-03-10
 Genuine Parts,past,1997,net_income,342397000.0,ex27,NET-INCOME,0000950144-98-002466,1998-03-10
 Genuine Parts,past,1997,ocf,250609000.0,text,cf:Net Cash Provided by Operating Activities,0000950144-98-002466,1998-03-10
-Genuine Parts,past,1997,ppe_gross,372514000.0,ex27,PP&E,0000950144-98-002466,1998-03-10
+Genuine Parts,past,1997,ppe_gross,631148000.0,text,bs:net + allowances for depreciation stated in row labels,0000950144-98-002466,1998-03-10
 Genuine Parts,past,1997,pretax_income,565600000.0,ex27,INCOME-PRETAX,0000950144-98-002466,1998-03-10
 Genuine Parts,past,1997,retained_earnings,1680520000.0,text,bs:Retained earnings,0000950144-98-002466,1998-03-10
 Genuine Parts,past,1997,revenue,6005245000.0,ex27,TOTAL-REVENUES,0000950144-98-002466,1998-03-10
 Genuine Parts,past,1997,total_assets,2754363000.0,ex27,TOTAL-ASSETS,0000950144-98-002466,1998-03-10
 Genuine Parts,past,1997,total_liabilities,894895000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000950144-98-002466,1998-03-10
-Genuine Parts,past,1998,accum_depr,355574000.0,ex27,DEPRECIATION,0000950144-99-002489,1999-03-10
 Genuine Parts,past,1998,capex,88261000.0,text,"cf:Purchase of property, plant and equipment",0000950144-99-002489,1999-03-10
 Genuine Parts,past,1998,current_assets,2683357000.0,ex27,CURRENT-ASSETS,0000950144-99-002489,1999-03-10
 Genuine Parts,past,1998,current_liabilities,818409000.0,ex27,CURRENT-LIABILITIES,0000950144-99-002489,1999-03-10
@@ -5803,13 +5803,12 @@ Genuine Parts,past,1998,interest_expense,20096000.0,ex27,INTEREST-EXPENSE,000095
 Genuine Parts,past,1998,lt_debt,588640000.0,ex27,BONDS,0000950144-99-002489,1999-03-10
 Genuine Parts,past,1998,net_income,355794000.0,ex27,NET-INCOME,0000950144-99-002489,1999-03-10
 Genuine Parts,past,1998,ocf,284285000.0,text,cf:NET CASH PROVIDED BY OPERATING ACTIVITIES,0000950144-99-002489,1999-03-10
-Genuine Parts,past,1998,ppe_gross,404008000.0,ex27,PP&E,0000950144-99-002489,1999-03-10
+Genuine Parts,past,1998,ppe_gross,759582000.0,text,bs:net + allowances for depreciation stated in row labels,0000950144-99-002489,1999-03-10
 Genuine Parts,past,1998,pretax_income,589117000.0,ex27,INCOME-PRETAX,0000950144-99-002489,1999-03-10
 Genuine Parts,past,1998,retained_earnings,1856948000.0,text,bs:Retained earnings,0000950144-99-002489,1999-03-10
 Genuine Parts,past,1998,revenue,6614032000.0,ex27,TOTAL-REVENUES,0000950144-99-002489,1999-03-10
 Genuine Parts,past,1998,total_assets,3600380000.0,ex27,TOTAL-ASSETS,0000950144-99-002489,1999-03-10
 Genuine Parts,past,1998,total_liabilities,1547048000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0000950144-99-002489,1999-03-10
-Genuine Parts,past,1999,accum_depr,403021000.0,ex27,DEPRECIATION,0000950144-00-003057,2000-03-10
 Genuine Parts,past,1999,capex,88283000.0,text,"cf:Purchase of property, plant and equipment",0000950144-00-003057,2000-03-10
 Genuine Parts,past,1999,current_assets,2895203000.0,ex27,CURRENT-ASSETS,0000950144-00-003057,2000-03-10
 Genuine Parts,past,1999,current_liabilities,916012000.0,ex27,CURRENT-LIABILITIES,0000950144-00-003057,2000-03-10
@@ -5819,7 +5818,7 @@ Genuine Parts,past,1999,interest_expense,41487000.0,ex27,INTEREST-EXPENSE,000095
 Genuine Parts,past,1999,lt_debt,702417000.0,ex27,BONDS,0000950144-00-003057,2000-03-10
 Genuine Parts,past,1999,net_income,377622000.0,ex27,NET-INCOME,0000950144-00-003057,2000-03-10
 Genuine Parts,past,1999,ocf,366247000.0,text,cf:NET CASH PROVIDED BY OPERATING ACTIVITIES,0000950144-00-003057,2000-03-10
-Genuine Parts,past,1999,ppe_gross,413543000.0,ex27,PP&E,0000950144-00-003057,2000-03-10
+Genuine Parts,past,1999,ppe_gross,816564000.0,text,bs:net + allowances for depreciation stated in row labels,0000950144-00-003057,2000-03-10
 Genuine Parts,past,1999,pretax_income,628067000.0,ex27,INCOME-PRETAX,0000950144-00-003057,2000-03-10
 Genuine Parts,past,1999,retained_earnings,2007098000.0,text,bs:Retained earnings,0000950144-00-003057,2000-03-10
 Genuine Parts,past,1999,revenue,7981687000.0,ex27,TOTAL-REVENUES,0000950144-00-003057,2000-03-10
@@ -5833,6 +5832,7 @@ Genuine Parts,past,2000,equity,2260806000.0,text,bs:TOTAL SHAREHOLDERS' EQUITY,0
 Genuine Parts,past,2000,lt_debt,770581000.0,text,bs:LONG-TERM DEBT,0000950144-01-003447,2001-03-12
 Genuine Parts,past,2000,net_income,385323000.0,text,is:NET INCOME,0000950144-01-003447,2001-03-12
 Genuine Parts,past,2000,ocf,314425000.0,text,cf:NET CASH PROVIDED BY OPERATING ACTIVITIES,0000950144-01-003447,2001-03-12
+Genuine Parts,past,2000,ppe_gross,832202000.0,text,bs:net + allowances for depreciation stated in row labels,0000950144-01-003447,2001-03-12
 Genuine Parts,past,2000,pretax_income,646750000.0,text,is:Income before income taxes,0000950144-01-003447,2001-03-12
 Genuine Parts,past,2000,retained_earnings,2101457000.0,text,bs:Retained earnings,0000950144-01-003447,2001-03-12
 Genuine Parts,past,2000,revenue,8369857000.0,text,is:Net sales,0000950144-01-003447,2001-03-12
@@ -5846,6 +5846,7 @@ Genuine Parts,past,2001,equity,2345123000.0,text,bs:Total Shareholders' Equity,0
 Genuine Parts,past,2001,lt_debt,835580000.0,text,bs:Long-Term Debt,0000950144-02-002108,2002-03-07
 Genuine Parts,past,2001,net_income,297147000.0,text,is:Net Income,0000950144-02-002108,2002-03-07
 Genuine Parts,past,2001,ocf,333152000.0,text,cf:Net Cash Provided by Operating Activities,0000950144-02-002108,2002-03-07
+Genuine Parts,past,2001,ppe_gross,788979000.0,text,bs:net + allowances for depreciation stated in row labels,0000950144-02-002108,2002-03-07
 Genuine Parts,past,2001,pretax_income,496013000.0,text,is:Income before income taxes,0000950144-02-002108,2002-03-07
 Genuine Parts,past,2001,retained_earnings,2201663000.0,text,bs:Retained earnings,0000950144-02-002108,2002-03-07
 Genuine Parts,past,2001,revenue,8220668000.0,text,is:Net sales,0000950144-02-002108,2002-03-07
@@ -5859,6 +5860,7 @@ Genuine Parts,past,2002,equity,2130009000.0,text,bs:Total Shareholders’ Equity
 Genuine Parts,past,2002,lt_debt,674796000.0,text,bs:Long-Term Debt,0000950144-03-003508,2003-03-21
 Genuine Parts,past,2002,net_income,-27590000.0,text,is:Net (loss) income after cumulative effect of a change in acc,0000950144-03-003508,2003-03-21
 Genuine Parts,past,2002,ocf,272408000.0,text,cf:Net cash provided by operating activities,0000950144-03-003508,2003-03-21
+Genuine Parts,past,2002,ppe_gross,799131000.0,text,bs:net + allowances for depreciation stated in row labels,0000950144-03-003508,2003-03-21
 Genuine Parts,past,2002,pretax_income,605736000.0,text,is:Income before taxes and accounting change,0000950144-03-003508,2003-03-21
 Genuine Parts,past,2002,retained_earnings,1971779000.0,text,bs:Retained earnings,0000950144-03-003508,2003-03-21
 Genuine Parts,past,2002,revenue,8258927000.0,text,is:Net sales,0000950144-03-003508,2003-03-21
@@ -8727,7 +8729,7 @@ TriQuint,past,1998,retained_earnings,-25977000.0,text,bs:Accumulated deficit,000
 TriQuint,past,1998,revenue,111605000.0,ex27,TOTAL-REVENUES,0001047469-99-012951,1999-03-31
 TriQuint,past,1998,total_assets,141306000.0,ex27,TOTAL-ASSETS,0001047469-99-012951,1999-03-31
 TriQuint,past,1998,total_liabilities,33691000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0001047469-99-012951,1999-03-31
-TriQuint,past,1999,accum_depr,44891000.0,ex27,DEPRECIATION,0000912057-00-006975,2000-02-15
+TriQuint,past,1999,accum_depr,44891000.0,text,note:row above accumulated depreciation,0000912057-00-006975,2000-02-15
 TriQuint,past,1999,capex,15289000.0,text,cf:Capital expenditures,0000912057-00-006975,2000-02-15
 TriQuint,past,1999,current_assets,250939000.0,ex27,CURRENT-ASSETS,0000912057-00-006975,2000-02-15
 TriQuint,past,1999,current_liabilities,33242000.0,ex27,CURRENT-LIABILITIES,0000912057-00-006975,2000-02-15
@@ -8739,7 +8741,7 @@ TriQuint,past,1999,net_income,24956000.0,ex27,NET-INCOME,0000912057-00-006975,20
 TriQuint,past,1999,ocf,34589000.0,text,cf:Net cash provided by operating activities,0000912057-00-006975,2000-02-15
 TriQuint,past,1999,operating_income,23094000.0,text,is:Income (loss) from operations,0000912057-00-006975,2000-02-15
 TriQuint,past,1999,operating_lease_liab,20839883.896113243,text-lease,PV of footnote schedule at 5.0%; validated against table total,0000912057-00-006975,2000-02-15
-TriQuint,past,1999,ppe_gross,38657000.0,ex27,PP&E,0000912057-00-006975,2000-02-15
+TriQuint,past,1999,ppe_gross,83548000.0,text,note:row above accumulated depreciation (net ties to balance sheet),0000912057-00-006975,2000-02-15
 TriQuint,past,1999,pretax_income,29372000.0,ex27,INCOME-PRETAX,0000912057-00-006975,2000-02-15
 TriQuint,past,1999,retained_earnings,-1021000.0,text,bs:Accumulated deficit,0000912057-00-006975,2000-02-15
 TriQuint,past,1999,revenue,163663000.0,ex27,TOTAL-REVENUES,0000912057-00-006975,2000-02-15
@@ -9404,7 +9406,7 @@ XO / Nextlink,past,1998,retained_earnings,-589618000.0,text,bs:Accumulated defic
 XO / Nextlink,past,1998,revenue,139667000.0,ex27,TOTAL-REVENUES,0001047469-99-012070,1999-03-29
 XO / Nextlink,past,1998,total_assets,2483106000.0,ex27,TOTAL-ASSETS,0001047469-99-012070,1999-03-29
 XO / Nextlink,past,1998,total_liabilities,2729569000.0,ex27,TOTAL-LIABILITY-AND-EQUITY - equity,0001047469-99-012070,1999-03-29
-XO / Nextlink,past,1999,accum_depr,174134000.0,ex27,DEPRECIATION,0000950133-00-001269,2000-03-30
+XO / Nextlink,past,1999,accum_depr,174134000.0,text,note:net + accumulated depreciation (land and construction below subtotal),0000950133-00-001269,2000-03-30
 XO / Nextlink,past,1999,capex,611511000.0,text,cf:Purchase of property and equipment,0000950133-00-001269,2000-03-30
 XO / Nextlink,past,1999,current_assets,2027767000.0,ex27,CURRENT-ASSETS,0000950133-00-001269,2000-03-30
 XO / Nextlink,past,1999,current_liabilities,249217000.0,ex27,CURRENT-LIABILITIES,0000950133-00-001269,2000-03-30
@@ -9416,7 +9418,7 @@ XO / Nextlink,past,1999,net_income,-558692000.0,ex27,NET-INCOME,0000950133-00-00
 XO / Nextlink,past,1999,ocf,-358916000.0,text,cf:Net cash used in operating activities,0000950133-00-001269,2000-03-30
 XO / Nextlink,past,1999,operating_income,-366530000.0,text,is:Loss from operations,0000950133-00-001269,2000-03-30
 XO / Nextlink,past,1999,operating_lease_liab,200283450.4576955,text-lease,PV of footnote schedule at 7.6%; validated against table total,0000950133-00-001269,2000-03-30
-XO / Nextlink,past,1999,ppe_gross,1180021000.0,ex27,PP&E,0000950133-00-001269,2000-03-30
+XO / Nextlink,past,1999,ppe_gross,1354155000.0,text,note:net + accumulated depreciation (land and construction below subtotal) (net ties to balance sheet),0000950133-00-001269,2000-03-30
 XO / Nextlink,past,1999,pretax_income,-558692000.0,ex27,INCOME-PRETAX,0000950133-00-001269,2000-03-30
 XO / Nextlink,past,1999,retained_earnings,-1217499000.0,text,bs:Accumulated deficit,0000950133-00-001269,2000-03-30
 XO / Nextlink,past,1999,revenue,274324000.0,ex27,TOTAL-REVENUES,0000950133-00-001269,2000-03-30

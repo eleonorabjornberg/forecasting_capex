@@ -6891,6 +6891,7 @@ Genuine Parts,past,1992,equity,1316372000.0,text,bs:TOTAL SHAREHOLDERS' EQUITY,0
 Genuine Parts,past,1992,lt_debt,13043000.0,text,"bs:LONG-TERM DEBT, less current maturities",0000950144-94-000672,1994-03-24
 Genuine Parts,past,1992,net_income,236970000.0,text,is:NET INCOME,0000950144-94-000672,1994-03-24
 Genuine Parts,past,1992,ocf,186204000.0,text,cf:NET CASH PROVIDED BY OPERATING ACTIVITIES,0000950144-94-000672,1994-03-24
+Genuine Parts,past,1992,ppe_gross,383941000.0,text,bs:net + allowances for depreciation stated in row labels,0000950144-94-000672,1994-03-24
 Genuine Parts,past,1992,pretax_income,382410000.0,text,is:Income before income taxes and cumulative effect of changes ,0000950144-94-000672,1994-03-24
 Genuine Parts,past,1992,retained_earnings,1192209000.0,text,bs:Retained earnings,0000950144-94-000672,1994-03-24
 Genuine Parts,past,1992,revenue,4016751000.0,text,is:Net sales,0000950144-94-000672,1994-03-24
@@ -6904,12 +6905,12 @@ Genuine Parts,past,1993,equity,1445263000.0,text,bs:TOTAL SHAREHOLDERS' EQUITY,0
 Genuine Parts,past,1993,lt_debt,12265000.0,text,"bs:LONG-TERM DEBT, less current maturities",0000950144-94-000672,1994-03-24
 Genuine Parts,past,1993,net_income,257813000.0,text,is:NET INCOME,0000950144-94-000672,1994-03-24
 Genuine Parts,past,1993,ocf,200571000.0,text,cf:NET CASH PROVIDED BY OPERATING ACTIVITIES,0000950144-94-000672,1994-03-24
+Genuine Parts,past,1993,ppe_gross,416299000.0,text,bs:net + allowances for depreciation stated in row labels,0000950144-94-000672,1994-03-24
 Genuine Parts,past,1993,pretax_income,425829000.0,text,is:Income before income taxes and cumulative effect of changes ,0000950144-94-000672,1994-03-24
 Genuine Parts,past,1993,retained_earnings,1318415000.0,text,bs:Retained earnings,0000950144-94-000672,1994-03-24
 Genuine Parts,past,1993,revenue,4384294000.0,text,is:Net sales,0000950144-94-000672,1994-03-24
 Genuine Parts,past,1993,total_assets,1870756000.0,text,bs:unlabeled total (= liabilities + equity),0000950144-94-000672,1994-03-24
 Genuine Parts,past,1993,total_liabilities,425493000.0,derived,total_assets - equity,,
-Genuine Parts,past,1994,accum_depr,192081000.0,ex27,DEPRECIATION,0000950144-95-000710,1995-03-22
 Genuine Parts,past,1994,capex,66002000.0,text,"cf:Purchase of property, plant and equipment",0000950144-95-000710,1995-03-22
 Genuine Parts,past,1994,current_assets,1595781000.0,ex27,CURRENT-ASSETS,0000950144-95-000710,1995-03-22
 Genuine Parts,past,1994,current_liabilities,422408000.0,ex27,CURRENT-LIABILITIES,0000950144-95-000710,1995-03-22
@@ -6919,7 +6920,7 @@ Genuine Parts,past,1994,interest_expense,0.0,ex27,INTEREST-EXPENSE,0000950144-95
 Genuine Parts,past,1994,lt_debt,11431000.0,ex27,BONDS,0000950144-95-000710,1995-03-22
 Genuine Parts,past,1994,net_income,288548000.0,ex27,NET-INCOME,0000950144-95-000710,1995-03-22
 Genuine Parts,past,1994,ocf,198954000.0,text,cf:NET CASH PROVIDED BY OPERATING ACTIVITIES,0000950144-95-000710,1995-03-22
-Genuine Parts,past,1994,ppe_gross,258032000.0,ex27,PP&E,0000950144-95-000710,1995-03-22
+Genuine Parts,past,1994,ppe_gross,450113000.0,text,bs:net + allowances for depreciation stated in row labels,0000950144-95-000710,1995-03-22
 Genuine Parts,past,1994,pretax_income,474868000.0,ex27,INCOME-PRETAX,0000950144-95-000710,1995-03-22
 Genuine Parts,past,1994,retained_earnings,1403538000.0,text,bs:Retained earnings,0000950144-95-000710,1995-03-22
 Genuine Parts,past,1994,revenue,4858415000.0,ex27,TOTAL-REVENUES,0000950144-95-000710,1995-03-22

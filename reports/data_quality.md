@@ -49,7 +49,7 @@ Cell = core fields present out of 14 (revenue, capex, dna, ocf, ppe_gross, total
 | control_past | Coca-Cola | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
 | control_past | Colgate-Palmolive | 13 | 13 | 13 | 13 | 13 | 14 | 14 | 14 |
 | control_past | General Mills | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 |
-| control_past | Genuine Parts | 13 | 13 | 13 | 13 | 13 | 11 | 11 | 11 |
+| control_past | Genuine Parts | 13 | 13 | 13 | 13 | 13 | 12 | 12 | 12 |
 | control_past | Hershey | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 12 |
 | control_past | Johnson & Johnson | 13 | 13 | 13 | 13 | 13 | 13 | 13 | 13 |
 | control_past | Kimberly-Clark | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
@@ -57,7 +57,7 @@ Cell = core fields present out of 14 (revenue, capex, dna, ocf, ppe_gross, total
 | control_past | Procter & Gamble | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
 | control_past | Sherwin-Williams | 13 | 13 | 14 | 14 | 14 | 14 | 14 | 13 |
 | control_past | W.W. Grainger | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
-| merchant_power | AES | 12 | 14 | 14 | 13 | 14 | 13 | 13 | 13 |
+| merchant_power | AES | 13 | 14 | 14 | 13 | 14 | 14 | 14 | 14 |
 | merchant_power | Allegheny Energy | 13 | 13 | 13 | 13 | 13 |  |  |  |
 | merchant_power | Aquila | 13 | 14 | 14 | 14 | 13 | 12 | 12 | 11 |
 | merchant_power | Calpine | 14 | 14 | 14 | 14 | 14 | 14 | 14 | 14 |
@@ -149,7 +149,7 @@ Cell = core fields present out of 14 (revenue, capex, dna, ocf, ppe_gross, total
 | capex | 0.006 | 0.016 |
 | dna | 0.006 | 0.016 |
 | ocf | 0.006 | 0.026 |
-| ppe_gross | 0.039 | 0.087 |
+| ppe_gross | 0.039 | 0.069 |
 | total_assets | 0.011 | 0.045 |
 | lt_debt | 0.045 | 0.063 |
 | current_assets | 0.039 | 0.045 |
@@ -166,7 +166,7 @@ Retained earnings coverage, past era (read from balance sheet text): control_pas
 
 | field | derived | ex27 | ex27-multi | text | text-lease |
 |---|---|---|---|---|---|
-| accum_depr | 0 | 167 | 21 | 0 | 0 |
+| accum_depr | 0 | 157 | 21 | 5 | 0 |
 | capex | 0 | 0 | 0 | 372 | 0 |
 | current_assets | 0 | 166 | 5 | 190 | 0 |
 | current_liabilities | 0 | 166 | 5 | 190 | 0 |
@@ -178,7 +178,7 @@ Retained earnings coverage, past era (read from balance sheet text): control_pas
 | ocf | 0 | 0 | 0 | 368 | 0 |
 | operating_income | 0 | 0 | 0 | 312 | 0 |
 | operating_lease_liab | 0 | 0 | 0 | 0 | 160 |
-| ppe_gross | 0 | 166 | 12 | 170 | 0 |
+| ppe_gross | 0 | 156 | 12 | 187 | 0 |
 | pretax_income | 0 | 166 | 2 | 194 | 0 |
 | retained_earnings | 0 | 0 | 0 | 353 | 0 |
 | revenue | 0 | 167 | 2 | 197 | 0 |
