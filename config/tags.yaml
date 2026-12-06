@@ -52,6 +52,10 @@ xbrl:
            LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities, SeniorLongTermNotes,
            LongTermNotesPayable, UnsecuredLongTermDebt, SecuredLongTermDebt,
            ConvertibleDebtNoncurrent, ConvertibleLongTermNotesPayable, ConvertibleNotesPayable, SeniorNotes]
+  # debt in bankruptcy; kept apart from lt_debt (decision 2026-12-06)
+  distressed_debt:
+    duration: false
+    tags: [LiabilitiesSubjectToCompromise]
   # leases count as debt in the AI era (decision 2026-12-05); noncurrent, like lt_debt
   operating_lease_liab:
     duration: false

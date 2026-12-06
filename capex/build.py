@@ -24,14 +24,14 @@ from capex.xbrl import extract
 log = logging.getLogger("capex")
 
 RAW_FIELDS = ["revenue", "capex", "dna", "ocf", "ppe_gross", "accum_depr", "total_assets",
-              "current_assets", "current_liabilities", "lt_debt", "operating_lease_liab", "finance_lease_liab",
+              "current_assets", "current_liabilities", "lt_debt", "distressed_debt", "operating_lease_liab", "finance_lease_liab",
               "debt_ex_oplease", "debt_incl_oplease", "total_liabilities", "equity",
               "retained_earnings", "operating_income", "pretax_income", "interest_expense", "net_income"]
 FEATURES = ["capex_to_revenue", "capex_to_dna", "capex_growth_minus_revenue_growth", "asset_turnover",
             "implied_asset_life", "funding_gap", "debt_growth", "debt_growth_incl_oplease", "roic", "roic_incl_oplease",
             "wc_to_ta", "re_to_ta", "ebit_to_ta", "equity_to_liabilities"]
 # balance sheet (point-in-time) fields; everything else in RAW_FIELDS is a flow
-STOCK_FIELDS = {"total_assets", "current_assets", "current_liabilities", "lt_debt", "equity",
+STOCK_FIELDS = {"total_assets", "current_assets", "current_liabilities", "lt_debt", "distressed_debt", "equity",
                 "total_liabilities", "retained_earnings", "ppe_gross", "accum_depr"}
 ID = ["firm", "cik", "group", "layer", "era", "fiscal_year", "years_since_boom_start"]
 
@@ -199,6 +199,8 @@ def ai_values(client: SECClient, firm: dict, years: tuple[int, int], spec: dict,
         for y, vals in extract(facts, spec).items():
             if not lo <= y <= hi:
                 continue
+            if "distressed_debt" not in vals and "total_assets" in vals:
+                vals["distressed_debt"] = Value(0.0, "xbrl", "no LiabilitiesSubjectToCompromise tag: taken as 0")
             if no_debt_ever and "lt_debt" not in vals:
                 vals["lt_debt"] = Value(0.0, "xbrl", "no debt tag in any 10-K: taken as 0")
             # debt = long-term debt + lease liabilities; skip finance leases when the

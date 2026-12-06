@@ -264,6 +264,11 @@ LABELS = {
                     r"long[- ]term borrowings"],  # Qwest
         "_nc_notes": [r"notes payable\W*$"],  # Zilog: its senior notes, below total current liabilities
         "_other_ltd": [r"other long[- ]term debt\W*$"],  # Mirant: next to its noncurrent notes payable
+        # distressed debt (decision 2026-12-06: its own column, lt_debt stays noncurrent)
+        "_lsc": [r"liabilities subject to compromise"],  # ICG FY2000-01, Global Crossing FY2002
+        "_default_debt": [r"[\w\s,-]*(debt|borrowings|notes)[\w\s,-]*(in default|classified as current)\W*$"],  # McLeodUSA FY2001
+        "_cur_debt": [r"current (portion|maturities) of (long[- ]term )?debt\W*$", r"notes payable\W*$",
+                      r"short[- ]term debt\W*$"],  # PSINet FY2000, Zilog FY2001: all debt shown as current
         "_convert": [r"convertible (subordinated |senior )*(debt|notes|debentures)"],
         # AES: "Non-recourse debt" and "Recourse debt"; NRG: "Consolidated project-level, long-term,
         # non-recourse debt" and "Corporate level long-term, recourse debt"
@@ -278,7 +283,7 @@ LABELS = {
     "is": {
         "revenue": [r"total (operating )?revenues?", r"total net revenues?", r"(net )?revenues?", r"(net )?sales",
                     r"(net )?operating revenues?"],  # Coca-Cola: "Net operating revenues"
-        "operating_income": [r"operating income", r"income \(loss\) from operations", r"(loss|income) from operations",
+        "operating_income": [r"operating income", r"(income|earnings) \(loss\) from operations", r"(loss|income|earnings) from operations",  # Qwest: "Earnings (loss)"
                              r"operating \(loss\) income", r"operating loss", r"(total )?operating (profit|earnings)"],
         "interest_expense": [r"interest expense", r"interest charges", r"interest and debt expense",  # El Paso
                              r"interest,? net\W*$"],  # General Mills: net interest listed with costs
@@ -508,11 +513,16 @@ def parse_section(block: list[str], kind: str, fy: int, ncols: int) -> tuple[dic
     rev_parts: list[list[float]] | None = None  # rows under a revenue heading with no numbers
     rev_total, rev_seen = None, []
     capex_parts: list[list[list[float]]] = [[]]  # runs of "Capital expenditures - <kind>" rows
+    seg_capex: list[tuple[str, list[float]]] = []  # "Merchant capital expenditures" (Aquila)
     seq: list[tuple[str, list[float], bool, str, int]] = []  # rows read: label, figures, under the equity heading
     ops_start: int | None = None  # where a "Cash Flows from Operations:" heading opens the operating rows
+    in_noncash = False  # below a supplemental / non-cash heading, rows are not cash flows
     for ln in joined:
         if kind == "cf" and ops_start is None and re.match(r"^\W*cash flows? from operati\w*\W*$", ln, re.I):
             ops_start = len(seq)
+        if kind == "cf" and in_investing and re.search(r"supplemental|non-?cash (investing|financing)", ln, re.I) \
+                and not NUM_TAIL.search(ln):
+            in_noncash = True  # "Supplemental disclosure of significant non-cash investing ..." (Qwest)
         if kind == "cf" and re.search(r"investing|investment activities", ln, re.I):
             if not in_investing and ops_start is not None and "ocf" not in found:
                 _ocf_subtotal(seq[ops_start:], found)
@@ -559,12 +569,16 @@ def parse_section(block: list[str], kind: str, fy: int, ncols: int) -> tuple[dic
         if kind == "bs" and re.fullmatch(r"total", label, re.I):
             label = ""  # a bare "Total" (AES) is the unlabeled total of assets, or of liabilities and equity
         seq.append((label, nums, in_equity, order, hdr_n))
-        if kind == "cf" and in_investing:
+        if kind == "cf" and in_investing and not in_noncash:
             # Broadwing: "Capital expenditures - telephone plant" then "- other"; both are capex
             if re.match(r"^\W*capital expenditures?\s*[-–—:]\s*\w", label, re.I):
                 capex_parts[-1].append(nums)
             elif capex_parts[-1]:
                 capex_parts.append([])
+            # Aquila FY2001-02: "Merchant capital expenditures" next to "Additions to utility plant";
+            # a segment's own capital expenditures row is capex as well
+            if re.match(r"^\W*(?!total\b|net\b)[a-z][\w-]* capital expenditures?\W*$", label, re.I):
+                seg_capex.append((label, nums))
         if rev_parts is not None:
             # El Paso: "Operating revenues" over its parts, then their unlabeled total
             # Qwest: parts, their subtotal, more parts, then the total; the last total wins
@@ -583,6 +597,7 @@ def parse_section(block: list[str], kind: str, fy: int, ncols: int) -> tuple[dic
             continue
         # "(Loss)/ Income" (NRG) reads as "(loss) income"
         low = re.sub(r"\)\s*/\s*", ") ", label.lower())
+        low = re.sub(r"(\w)\s*/\s*\(", r"\1 (", low)  # "Income/(loss)" (LSI Logic) reads as "income (loss)"
         if kind == "bs":  # "Notes payable (Notes 7 and 9)" (Mirant): the note reference is not the label
             low = re.sub(r"\s*\((see )?notes? [\w\s,&]*\)\W*$", "", low)
         for field, pats in labels.items():
@@ -590,6 +605,8 @@ def parse_section(block: list[str], kind: str, fy: int, ncols: int) -> tuple[dic
                 if field in found and found[field][0] <= rank:
                     break  # a better-ranked label (e.g. "Total revenues") already matched
                 if re.search(r"^\W*" + p if not p.startswith("^") else p, low):
+                    if field == "capex" and in_noncash:
+                        continue  # "Accrued capital expenditures", "... financed with equipment credit facility"
                     if field == "capex" and not in_investing and "capital expenditure" not in low:
                         continue
                     if field == "capex" and re.search(r"\bin (business )?acquisitions\b|businesses acquired", low):
@@ -600,9 +617,11 @@ def parse_section(block: list[str], kind: str, fy: int, ncols: int) -> tuple[dic
                         continue  # "Net earnings before prior years' effect..." (P&G), "Net loss from continuing operations" (Level 3)
                     if field == "revenue" and re.search(r"cost|expense|deferred|unearned|marketing|administrative|of (business|subsidiar|assets|investment|stock|shares|marketable|propert)|proceeds|gain|loss", low):
                         continue
+                    if field == "_cur_debt" and past_current:
+                        continue
                     if field in ("_nc_notes", "_nonrecourse", "_recourse") and not past_current:
                         continue  # notes payable or recourse debt among current liabilities are short-term (NRG 2001)
-                    if field == "lt_debt" and re.search(r"current (portion|maturities)\s*$|due within|classified as current", low) and not re.search(r"less|net of|exclud", low):
+                    if field == "lt_debt" and re.search(r"current (portion|maturities)\s*$|due within|classified as current|in default", low) and not re.search(r"less|net of|exclud", low):
                         continue
                     found[field] = (rank, nums, label, order, hdr_n)
                     break
@@ -613,6 +632,13 @@ def parse_section(block: list[str], kind: str, fy: int, ncols: int) -> tuple[dic
             if len(a) >= n and any(a == b for b, _, _ in unlabeled[i + 1:]):
                 found["total_assets"] = (0, a, "unlabeled total (= liabilities + equity)", o, n)
                 break
+    if kind == "cf" and "capex" in found and seg_capex and found["capex"][2] not in [l for l, _ in seg_capex]:
+        base = found["capex"]
+        segs = [n for _, n in seg_capex if len(n) == len(base[1])]
+        if segs:
+            found["capex"] = (base[0], [sum(c) for c in zip(base[1], *segs)],
+                              f"{base[2]} + " + " + ".join(l for l, n in seg_capex if len(n) == len(base[1])),
+                              base[3], base[4])
     runs = [r_ for r_ in capex_parts if len(r_) >= 2 and len({len(x) for x in r_}) == 1]
     if kind == "cf" and len(runs) == 1:
         found["capex"] = (-1, [sum(c) for c in zip(*runs[0])],
@@ -1050,6 +1076,24 @@ def parse_filing(txt: str) -> dict:
             oth = fields.get("_other_ltd")
             fields["lt_debt"] = Value(nc.value + (oth.value if oth else 0), nc.source,
                                       f"{nc.detail} (noncurrent)" + (f" + {oth.detail}" if oth else ""))
+    # distressed debt: liabilities subject to compromise plus debt shown as in default or
+    # classified as current; failing labels, a year with no long-term debt whose current debt
+    # is at least half the prior year's long-term debt (PSINet FY2000, Zilog FY2001).
+    # 0 when the balance sheet shows none.
+    for y, fields in per_kind["bs"].items():
+        parts = [fields[k] for k in ("_lsc", "_default_debt") if k in fields]
+        prev = per_kind["bs"].get(y - 1, {}).get("lt_debt")
+        cur, ltd = fields.get("_cur_debt"), fields.get("lt_debt")
+        if parts:
+            fields["distressed_debt"] = Value(sum(p.value for p in parts), "text", " + ".join(p.detail for p in parts))
+        elif cur and prev and prev.value > 0 and (ltd is None or ltd.value == 0) and cur.value >= 0.5 * prev.value \
+                and not ex27.get(y, {}).get("lt_debt", Value(0.0, "", "")).value:  # Intel FY1998: debt in EX-27 BONDS
+            fields["distressed_debt"] = Value(cur.value, "text", f"{cur.detail} (no long-term debt left; prior year {prev.value:g})")
+        elif "total_assets" in fields:
+            fields["distressed_debt"] = Value(0.0, "text", "none on the balance sheet")
+        dd = fields.get("distressed_debt")
+        if dd and dd.value > 0 and "lt_debt" not in fields:
+            fields["lt_debt"] = Value(0.0, "text", "no noncurrent debt row; all debt is distressed")
     # a loss with no income tax row anywhere in the statement, or a dash for the year's
     # tax: the result before extraordinary items and accounting changes is pretax income
     taxed = any("_tax" in f for f in per_kind["is"].values())

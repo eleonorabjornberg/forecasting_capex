@@ -232,3 +232,25 @@ What still differs, and why it stays:
 
 **Result.** Past-era firm-years missing gross PP&E fell from 51 to 26; 16 of the 26 have no balance sheet in any filing. 79 tests pass; an offline rebuild makes zero network requests; the boom starts did not change.
 
+
+## 2026-12-06: decisions from rounds 11-12, distressed debt, Aquila capex and non-cash capex rows (round 14)
+
+**Decisions, rounds 11-12 (my answers on the decision-card page, 2026-12-06).**
+
+| Item | Decision |
+|---|---|
+| Debt of firms in default or bankruptcy | Keep `lt_debt` noncurrent only; add a separate `distressed_debt` column |
+| FY2002 balance sheets after bankruptcy (McLeodUSA, XO) | Leave missing |
+| Merchant power boom start | Accept 1999, the decided rule on the fuller data |
+| Aquila capex | I asked Claude to decide ("You tell me"); its finding and choice are below |
+
+**Prompt.** "keep building".
+
+**What Claude changed.**
+- `distressed_debt`: liabilities subject to compromise plus debt labeled as in default or classified as current; failing those labels, a year with no long-term debt whose current debt is at least half the prior year's long-term debt. 0 where the balance sheet shows none; in the AI era, the LiabilitiesSubjectToCompromise tag, else 0. Nine past-era firm-years are nonzero: WorldCom FY2002 (37.2bn), Global Crossing FY2001-02, ICG FY2000-01, McLeodUSA FY2001, PSINet FY2000, XO FY2001, Zilog FY2001. A first version flagged Intel FY1998, whose debt sits in its EX-27 rather than the balance sheet text; the test now looks at the EX-27 too. Rows labeled "in default" no longer count as `lt_debt`, so Global Crossing FY2001 (6,589m) and XO FY2001 (5,110m) move from `lt_debt` to `distressed_debt`, and their `lt_debt` is 0.
+- Aquila capex, decided by Claude from the filings: the FY1999 line "Investments in non-regulated generating assets" (65.1m) is close to the Energy Merchant figure in Aquila's own capital expenditures table (61.3m), but the FY1996 10-K relabels the same line for 1995 as "Investments in independent power projects", which its project table shows are partnership stakes. The label covers equity stakes in some years and plant in others, so it is not added. The FY2001-02 10-Ks report "Merchant capital expenditures" in their own words, and a segment's capital expenditures row is now added to the main capex row: Aquila FY2001 526.0m (was 252.4m), FY2002 435.4m (was 266.9m). FY1999-2000 stay at utility plant only, as filed.
+- Capex rows under a supplemental or non-cash heading are no longer read. Qwest FY1995-97 capex had come from "Capital expenditures financed with equipment credit facility" (0, 0 and 22.6m); it is now "Expenditures for property and equipment" (46.3m, 57.1m, 345.8m). Cypress FY1991 drops from 79.5m to 64.8m, leaving out a 14.7m facility bought with debt. Two first attempts were too broad: "noncash items" in operating sections and a table of contents line ("Supplemental Unaudited Financial Schedules") switched capex off for El Paso, Sherwin-Williams, ICG and McLeodUSA; the rule now applies only after the investing heading, to "supplemental" and "non-cash investing/financing" headings.
+
+**Boom start.** Under the decided rule (median firm), the corrected Qwest capex moves the telecom start from 1996 to 1995 (p = 0.006; 1995 was already in the 90% set, 1994-1996). Following my merchant power answer (apply the rule), Claude kept the rule's result. Merchant power stays 1999.
+
+**Result.** 81 tests pass; an offline rebuild makes zero network requests.

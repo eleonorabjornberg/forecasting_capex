@@ -747,3 +747,44 @@ def test_ex27_ppe_tag_holding_net_ppe():
                     + ["</TEXT>", "</DOCUMENT>"] + ex)
     r = parse_filing(txt)
     assert r["ex27"][1999]["ppe_gross"].value == 1_354_155_000
+
+
+def test_noncash_capex_rows_and_segment_capex():
+    from capex.edgar_text import parse_section
+    qwest = ["CONSOLIDATED STATEMENTS OF CASH FLOWS", "(in thousands)          1997       1996",
+             "Net cash used in operating activities   (36,488)   32,524",
+             "Cash flows from investing activities:",
+             " Expenditures for property and equipment.......   (345,788)  (57,122)",
+             "   Net cash used in investing activities.......   (356,824)  (52,622)",
+             "Supplemental disclosure of significant non-cash investing and financing activities:",
+             " Accrued capital expenditures..................  $  76,267  $ 28,000",
+             " Capital expenditures financed with equipment credit facility  $ 22,604  $ --"]
+    v = parse_section(qwest, "cf", 1997, 2)[0]
+    assert v[1997]["capex"].value == 345_788 and v[1996]["capex"].value == 57_122
+    aquila = ["CONSOLIDATED STATEMENTS OF CASH FLOWS", "In millions        2001     2000",
+              "Cash provided from operating activities   300.0   200.0",
+              "Cash Flows From Investing Activities:",
+              "   Additions to utility plant                 (252.4)       (138.7)",
+              "   Merchant capital expenditures              (273.6)        (56.1)"]
+    assert parse_section(aquila, "cf", 2001, 2)[0][2001]["capex"].value == 526.0
+
+
+def test_distressed_debt_column():
+    from capex.edgar_text import parse_filing
+    def filing(rows, fy):
+        bs = ["CONSOLIDATED BALANCE SHEETS", f"(in millions)              {fy}       {fy - 1}"] + rows
+        return "\n".join([f"CONFORMED PERIOD OF REPORT: {fy}1231", "<DOCUMENT>", "<TYPE>10-K", "<TEXT>"] + bs
+                         + ["</TEXT>", "</DOCUMENT>"])
+    mcleod = filing(["Current maturities of long-term debt     17.3     27.3",
+                     "Long-term debt classified as current  3,918.9       --",
+                     "Total current liabilities            4,500.0    900.0",
+                     "Long-term debt, less current maturities   27.9  2,732.2",
+                     "Total assets                         6,000.0  9,000.0"], 2001)
+    t = parse_filing(mcleod)["text"][2001]
+    assert t["distressed_debt"].value == 3_918_900_000 and t["lt_debt"].value == 27_900_000
+    psinet = filing(["Current portion of debt              3,680.1    115.0",
+                     "Total current liabilities            4,000.0    500.0",
+                     "Long-term debt                            --  3,184.3",
+                     "Total assets                         3,000.0  5,000.0"], 2000)
+    t = parse_filing(psinet)["text"]
+    assert t[2000]["distressed_debt"].value == 3_680_100_000 and t[1999]["distressed_debt"].value == 0
