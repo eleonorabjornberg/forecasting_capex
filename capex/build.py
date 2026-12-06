@@ -14,7 +14,7 @@ from pathlib import Path
 import pandas as pd
 import yaml
 
-from capex import boom_dating, quality
+from capex import boom_dating, labels, quality
 from capex.edgar_index import ANNUAL_FORMS, FOREIGN_FORMS, filings
 from capex.edgar_text import Value, fiscal_year, lease_pv, parse_filing
 from capex.features import add_features
@@ -366,8 +366,11 @@ def build(offline: bool = False) -> None:
     df = df[df["fiscal_year"] >= df["era"].map(first)]
     for c in RAW_FIELDS + ["ebit"]:
         df[c] = df[c] / 1e6  # $ millions
-    df["bust_label"] = pd.NA
-    df["bust_label_source"] = pd.NA
+    # bust labels from verified bankruptcy petitions (capex/labels.py)
+    ev = labels.events(client, firms, labels.brd_cases(offline))
+    ev.to_csv(ROOT / "data" / "bust_events.csv", index=False)
+    df, horizon, htable = labels.label(df, pd.DataFrame(prov), ev)
+    labels.write_report(ev, htable, horizon, df, ROOT / "reports" / "bust_label.md")
     cols = ID + RAW_FIELDS + ["ebit", "ebit_source"] + FEATURES + ["bust_label", "bust_label_source"]
     df = df[cols].sort_values(["era", "group", "firm", "fiscal_year"]).reset_index(drop=True)
     (ROOT / "data").mkdir(exist_ok=True)
