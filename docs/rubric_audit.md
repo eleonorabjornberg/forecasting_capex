@@ -4,8 +4,8 @@ Status on 2026-12-07 against `docs/capstone_brief.md` (final-phase guide of 24 N
 
 | # | Item | In the repo now | Gap |
 |---|---|---|---|
-| 1 | Decision framing: stakeholder, decision, prediction moment, success criterion | `docs/framing.md`: credit analyst, watch list after each 10-K, the 10-K filing date, the evaluation contract, and where H1 and H2 landed | A README section; D2 (AI era as filed) is open |
-| 2 | Data: source, target, provenance, permissions, use limits, preparation path | SEC sources, provenance per value, quality report, one-command build; `bust_label` from verified petitions (PR #3); BRD attribution in the README; construction in progress from dimensional XBRL (PR #9) | Permissions and use limits in one place (system card) |
+| 1 | Decision framing: stakeholder, decision, prediction moment, success criterion | `docs/framing.md`: credit analyst, watch list after each 10-K, the 10-K filing date, the evaluation contract, and where H1 and H2 landed | A README section |
+| 2 | Data: source, target, provenance, permissions, use limits, preparation path | SEC sources, provenance per value, quality report, one-command build; `bust_label` from verified petitions (PR #3); BRD attribution in the README; construction in progress from dimensional XBRL (PR #9); both eras as filed (PR #10) | Permissions and use limits in one place (system card) |
 | 3 | Evaluation contract | Decided 2026-12-06 (`AI_USE.md` round 17), plan committed before any fit (`docs/experiment_plan.md`, PR #5) | None |
 | 4 | Baseline, realistic validation, controlled experiments, experiment table | Leave-one-boom-out over three booms, capex / D&A baseline, five models, `reports/experiments.md` (PR #5, rerun in PR #8) | None |
 | 5 | Selected system that accepts a new input | `python -m capex.score --ticker X` or `--cik N` (PR #6) | Tested from a clean clone (item 8) |
@@ -15,4 +15,4 @@ Status on 2026-12-07 against `docs/capstone_brief.md` (final-phase guide of 24 N
 | 9 | Final package PDF and submission text | None | PDF (needs the team name, L3); submission text with the repo URL and the tag the user creates |
 | 10 | Presentation (about 11 slides), demo script, defense questions | None | Deck, demo script with offline fallback, defense Q&A |
 
-Pull requests are stacked: merge #3, #5, #6, #7, #8, #9 in that order. `data-pipeline` is in PR #2 and this branch in PR #4.
+Pull requests are stacked: merge #3, #5, #6, #7, #8, #9, #10 in that order. `data-pipeline` is in PR #2 and this branch in PR #4.

@@ -25,7 +25,7 @@ Mature consumer and industrial firms are controls in both eras. Firm lists are i
 
 **Decision.** After each annual filing, which builders go on the watch list for closer credit review.
 
-**Prediction moment.** When the 10-K for fiscal year t is filed. Features use that 10-K and earlier ones. In the past era they are as filed, so later restatements are never used (decision of 2026-12-05). The AI era takes the latest XBRL filing for each year, which can carry restatements; whether to switch it to as filed is open (D2 in `DECISIONS.md`). Rebuilt as filed, 4 of 178 AI-era D&A values change and the H1 results move by at most 0.002.
+**Prediction moment.** When the 10-K for fiscal year t is filed. Features use that 10-K and earlier ones, as filed in both eras: where several 10-Ks report a year, the first one's value is kept, so later restatements are never used (decisions of 2026-12-05 and, for the AI era, 2026-12-07). Rebuilt from the latest filings instead, 4 of 178 AI-era D&A values change and the H1 results do not move.
 
 **Target.** `bust_label`: whether the firm files a bankruptcy petition within 3 years after the 10-K. The event and the horizon are derived from the filings (`capex/labels.py`, `reports/bust_label.md`).
 
@@ -49,7 +49,7 @@ Each property of infrastructure capital leaves a trace in the financials (column
 
 ## Where the hypotheses landed
 
-- **H1 is rejected.** A classifier tells each AI layer apart from its matched past boom at the same stages: era AUC 0.832 for energy, 0.764 for chips and 0.765 for data centers, each with a permutation p of 0.025 or less (`reports/h1_h2.md`).
+- **H1 is rejected.** A classifier tells each AI layer apart from its matched past boom at the same stages: era AUC 0.832 for energy, 0.764 for chips and 0.758 for data centers, each with a permutation p of 0.025 or less (`reports/h1_h2.md`).
 - **H2 holds only for energy.** There the largest difference is implied asset life: a median of 10 years for the AI firms against 27 for merchant power. For chips and data centers the AI firms earn a higher return on capital, and asset life is not what separates them.
 - **The negative control holds.** AI application firms separate from past builders almost perfectly (era AUC 0.975), and they score below the AI layer 1-3 firms on the baseline.
 
