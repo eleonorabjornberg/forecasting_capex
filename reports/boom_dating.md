@@ -15,22 +15,24 @@ decide it.
 
 Uncertainty: the set of start years whose best fit is close to the overall best (profile
 likelihood, chi-square 1 df at 90%), and a permutation p-value for "there is a boom at
-all". Robustness: the same fit on the median firm's ratio, which no single large firm
+all" from 20,000 shuffles. Each series draws its shuffles from a seed fixed by its own name,
+and fits equal up to rounding count as ties, so the p-values are the same on every machine
+and one group's data cannot move another group's result. Robustness: the same fit on the median firm's ratio, which no single large firm
 drives.
 
 ## Estimates
 
 | era   | group           | years_used   |   start | end     | start_set90   |   p_value |   p_floor |   normal_ratio |   boom_ratio |   start_median_firm | end_median_firm   | start_set90_median_firm   |   p_median_firm |   p_floor_median_firm | note   |
 |:------|:----------------|:-------------|--------:|:--------|:--------------|----------:|----------:|---------------:|-------------:|--------------------:|:------------------|:--------------------------|----------------:|----------------------:|:-------|
-| ai    | ai_applications | 2009-2025    |    2011 | 2018    | 2011-2011     |    0.0005 |    0.0005 |          0.394 |        0.74  |                2011 | 2022              | 2011-2012                 |          0.0555 |                0.0005 |        |
-| ai    | ai_chips        | 2009-2025    |    2016 | ongoing | 2016-2018     |    0.0085 |    0.0005 |          1.04  |        1.59  |                2017 | ongoing           | 2016-2017                 |          0.0005 |                0.0005 |        |
-| ai    | ai_datacenter   | 2009-2025    |    2013 | ongoing | 2013-2021     |    0.003  |    0.0005 |          0.8   |        1.58  |                2023 | ongoing           | 2021-2023                 |          0.015  |                0.021  |        |
-| ai    | ai_energy       | 2020-2025    |    2022 | ongoing | 2022-2023     |    0.062  |    0.0725 |          0.434 |        0.801 |                2022 | ongoing           | 2022-2023                 |          0.0685 |                0.0725 |        |
-| ai    | control_ai      | 2009-2025    |    2011 | 2016    | 2011-2012     |    0.142  |    0.0005 |          1.01  |        1.13  |                2022 | 2023              | 2022-2023                 |          0.525  |                0.102  |        |
-| past  | control_past    | 1991-2002    |    1993 | 1994    | 1993-1993     |    0.981  |    0.128  |          1.44  |        1.61  |                1993 | 1995              | 1993-1996                 |          0.925  |                0.0285 |        |
-| past  | merchant_power  | 1993-2002    |    1999 | ongoing | 1999-2000     |    0.024  |    0.0215 |          1.63  |        3.36  |                1999 | ongoing           | 1998-1999                 |          0.0495 |                0.0215 |        |
-| past  | semi_fab        | 1991-2002    |    1993 | 1997    | 1993-1993     |    0.011  |    0.01   |          1.13  |        2.2   |                1994 | 1997              | 1993-1994                 |          0.009  |                0.017  |        |
-| past  | telecom_fiber   | 1992-2002    |    1997 | 2000    | 1996-1997     |    0.014  |    0.018  |          1.24  |        3.17  |                1995 | 2000              | 1994-1996                 |          0.0055 |                0.0105 |        |
+| ai    | ai_applications | 2009-2025    |    2011 | 2018    | 2011-2011     |   0.0004  |   0.0005  |          0.394 |        0.74  |                2011 | 2022              | 2011-2012                 |         0.0532  |                0.0001 |        |
+| ai    | ai_chips        | 2009-2025    |    2016 | ongoing | 2016-2018     |   0.00905 |   0.00045 |          1.04  |        1.59  |                2017 | ongoing           | 2016-2017                 |         0.00055 |                0.0001 |        |
+| ai    | ai_datacenter   | 2009-2025    |    2013 | ongoing | 2013-2021     |   0.00155 |   0.0011  |          0.8   |        1.58  |                2023 | ongoing           | 2021-2023                 |         0.0211  |                0.0178 |        |
+| ai    | ai_energy       | 2020-2025    |    2022 | ongoing | 2022-2023     |   0.0636  |   0.0676  |          0.434 |        0.801 |                2022 | ongoing           | 2022-2023                 |         0.0662  |                0.0676 |        |
+| ai    | control_ai      | 2009-2025    |    2011 | 2016    | 2011-2012     |   0.133   |   0.00055 |          1.01  |        1.13  |                2022 | 2023              | 2022-2023                 |         0.521   |                0.0938 |        |
+| past  | control_past    | 1991-2002    |    1993 | 1994    | 1993-1993     |   0.981   |   0.123   |          1.44  |        1.61  |                1993 | 1995              | 1993-1996                 |         0.925   |                0.0329 |        |
+| past  | merchant_power  | 1993-2002    |    1999 | ongoing | 1999-2000     |   0.0192  |   0.0205  |          1.63  |        3.36  |                1999 | ongoing           | 1998-1999                 |         0.0471  |                0.0205 |        |
+| past  | semi_fab        | 1991-2002    |    1993 | 1997    | 1993-1993     |   0.013   |   0.00625 |          1.13  |        2.2   |                1994 | 1997              | 1993-1994                 |         0.0121  |                0.0135 |        |
+| past  | telecom_fiber   | 1992-2002    |    1997 | 2000    | 1996-1997     |   0.0144  |   0.0158  |          1.24  |        3.17  |                1995 | 2000              | 1994-1996                 |         0.0057  |                0.0051 |        |
 
 ## Start year used for years_since_boom_start
 
