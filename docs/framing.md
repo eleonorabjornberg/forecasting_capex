@@ -21,15 +21,17 @@ Mature consumer and industrial firms are controls in both eras. Firm lists are i
 
 ## Stakeholder and decision
 
-Pending decision F1 (`DECISIONS.md`). Recommended: a credit analyst at a fixed-income investor who lends to, or holds the bonds of, AI infrastructure builders. The Brookings argument that hyperscaler capex is outgrowing internal cash makes external lenders the ones exposed to a bust.
+**Stakeholder.** A credit analyst at a fixed-income investor who lends to, or holds the bonds of, AI infrastructure builders (my decision, 2026-12-06, card r16-stakeholder). The label is a bankruptcy petition, and the Brookings argument that hyperscaler capex is outgrowing internal cash makes external lenders the ones who carry that loss.
 
 **Decision.** After each annual filing, which builders go on the watch list for closer credit review.
 
-**Prediction moment.** When the 10-K for fiscal year t is filed. Features use that 10-K and earlier ones, as filed; later restatements are never used (decision of 2026-12-05).
+**Prediction moment.** When the 10-K for fiscal year t is filed. Features use that 10-K and earlier ones, as filed in both eras: where several 10-Ks report a year, the first one's value is kept, so later restatements are never used (decisions of 2026-12-05 and, for the AI era, 2026-12-07). Rebuilt from the latest filings instead, 4 of 178 AI-era D&A values change and the H1 results do not move.
 
 **Target.** `bust_label`: whether the firm files a bankruptcy petition within 3 years after the 10-K. The event and the horizon are derived from the filings (`capex/labels.py`, `reports/bust_label.md`).
 
 **Success criterion.** The evaluation contract, fixed on 2026-12-06 before any model was fit (`AI_USE.md`, round 17): pooled held-out AUC under leave-one-boom-out at least 0.70 and at least 0.05 above the capex / D&A baseline, with AI applications scoring below the AI layer 1-3 firms. If no model clears it, the system ships the baseline score with the H1/H2 comparison, and the failure is reported.
+
+**Outcome.** No model cleared it. The baseline reaches a pooled held-out AUC of 0.722 (90% interval 0.612 to 0.818); the best fitted model, gradient-boosted trees, reaches 0.671 and fails the negative control. The system ships the baseline (`reports/experiments.md`, `docs/failure_analysis.md`).
 
 ## Features
 
@@ -44,6 +46,12 @@ Each property of infrastructure capital leaves a trace in the financials (column
 | Overbuild risk | `roic` |
 
 `years_since_boom_start` places every firm-year on its boom's clock, with starts estimated from the data (`reports/boom_dating.md`).
+
+## Where the hypotheses landed
+
+- **H1 is rejected.** A classifier tells each AI layer apart from its matched past boom at the same stages: era AUC 0.832 for energy, 0.764 for chips and 0.758 for data centers, each with a permutation p of 0.025 or less (`reports/h1_h2.md`).
+- **H2 holds only for energy.** There the largest difference is implied asset life: a median of 10 years for the AI firms against 27 for merchant power. For chips and data centers the AI firms earn a higher return on capital, and asset life is not what separates them.
+- **The negative control holds.** AI application firms separate from past builders almost perfectly (era AUC 0.975), and they score below the AI layer 1-3 firms on the baseline.
 
 ## Out of scope
 

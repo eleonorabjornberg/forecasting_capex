@@ -1,15 +1,17 @@
 # Open decisions
 
-Updated 2026-12-06. The same items are on the decision docket (card ids in brackets); answer on either. Recommendations are Claude's, not decisions. Answered items are recorded in the decisions tables of `AI_USE.md` (round 17 holds the round-16 cards).
-
-## F1. Stakeholder [r16-stakeholder]
-
-The rubric needs a named user. Options: (a) a credit analyst at a fixed-income investor lending to AI infrastructure builders (rec: the label is a bankruptcy, and lenders carry that loss when capex outruns internal cash); (b) an equity analyst sizing exposure to the build-out; (c) a financial-stability analyst at a regulator watching the build-out's debt. `docs/framing.md` uses (a) until this is answered.
+Updated 2026-12-07 (after round 21). The same items are on the decision docket (card ids in brackets); answer on either. Recommendations are Claude's, not decisions.
 
 ## L3. Team name and roles [r17-team]
 
-Members recorded: Jean, Tedo, Giovanni, Eleonora. Still needed: the team name (for `TeamName_Capstone_Final_Package.pdf`) and each member's role, for the contribution statements.
+Members recorded: Jean, Tedo, Giovanni, Eleonora. Still needed: the team name (for `TeamName_Capstone_Final_Package.pdf`) and each member's role, for the contribution statements. Answered "later" on 2026-12-06.
 
-## D1. Construction in progress for the AI-era hyperscalers and chip firms [r17-cip-dims]
+## Answered
 
-`cip` is filled for 32 of 179 AI-era firm-years. Meta, Microsoft, Amazon, Equinix, Digital Realty, CoreWeave and the chip firms report construction in progress only as a dimensional XBRL fact, which the companyfacts API leaves out. Options: (a) leave `cip` as it is and keep it out of the model (rec: the model's features do not use it, and `ppe_gross` already includes it in both eras); (b) read the dimensional facts from each 10-K's XBRL instance, about 40 more downloads.
+| Item | Answer (2026-12-06 unless noted) | Recorded in |
+|---|---|---|
+| F1. Stakeholder [r16-stakeholder] | A credit analyst at a lender or bond investor | `AI_USE.md`, round 18; `docs/framing.md` |
+| D1. Construction in progress, dimensional facts [r17-cip-dims] | Read the dimensional facts from each 10-K | `AI_USE.md`, rounds 18 and 20 (pull request #9) |
+| D2. AI-era figures as first filed [r18-ai-asfiled] (answered 2026-12-07) | Switch the AI era to as filed: one rule for both eras | `AI_USE.md`, round 21 (pull request #10) |
+
+Earlier answers are in the decisions tables of `AI_USE.md`.
