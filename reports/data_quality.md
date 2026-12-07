@@ -1,10 +1,10 @@
 # Data quality report
 
-Built 2026-12-06 by `python -m capex.build`. Values in $ millions. Generated file: edit the code, not this report.
+Built 2026-12-07 by `python -m capex.build`. Values in $ millions. Generated file: edit the code, not this report.
 
 ## Summary
 
-557 firm-years from 89 firm-era series (90 in firms.yaml). Network requests this run: 0; cache hits: 787.
+557 firm-years from 89 firm-era series (90 in firms.yaml). Network requests this run: 0; cache hits: 1005.
 
 | era | group | firms | rows |
 |---|---|---|---|
@@ -199,6 +199,7 @@ Retained earnings coverage, past era (read from balance sheet text): control_pas
 | capex | PaymentsToAcquirePropertyPlantAndEquipment | 139 | 29 |
 | capex | PaymentsToDevelopRealEstateAssets | 5 | 1 |
 | cip | ConstructionInProgressGross | 32 | 7 |
+| cip | DevelopmentInProcess | 5 | 1 |
 | current_assets | AssetsCurrent | 172 | 35 |
 | current_liabilities | LiabilitiesCurrent | 172 | 35 |
 | debt_ex_oplease | lt_debt + finance lease liabilities | 177 | 36 |
@@ -208,8 +209,8 @@ Retained earnings coverage, past era (read from balance sheet text): control_pas
 | dna | Depreciation + AdjustmentForAmortization | 5 | 1 |
 | dna | Depreciation + AmortizationOfIntangibleAssets | 23 | 5 |
 | dna | DepreciationAmortizationAndAccretionNet | 14 | 3 |
-| dna | DepreciationAndAmortization | 16 | 4 |
-| dna | DepreciationDepletionAndAmortization | 108 | 23 |
+| dna | DepreciationAndAmortization | 17 | 4 |
+| dna | DepreciationDepletionAndAmortization | 107 | 23 |
 | equity | StockholdersEquity | 164 | 33 |
 | equity | StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest | 15 | 3 |
 | finance_lease_liab | FinanceLeaseLiabilityNoncurrent | 53 | 13 |
@@ -231,9 +232,8 @@ Retained earnings coverage, past era (read from balance sheet text): control_pas
 | operating_income | OperatingIncomeLoss | 161 | 33 |
 | operating_lease_liab | OperatingLeaseLiabilityNoncurrent | 160 | 33 |
 | ppe_gross | PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetBeforeAccumulatedDepreciationAndAmortization | 23 | 6 |
-| ppe_gross | PropertyPlantAndEquipmentGross | 143 | 31 |
-| ppe_gross | RealEstateInvestmentPropertyAtCost | 5 | 1 |
-| ppe_gross | ppe_net + accum_depr | 1 | 1 |
+| ppe_gross | PropertyPlantAndEquipmentGross | 142 | 31 |
+| ppe_gross | ppe_net + accum_depr | 7 | 2 |
 | pretax_income | IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic | 5 | 1 |
 | pretax_income | IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest | 146 | 31 |
 | pretax_income | IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments | 22 | 5 |
@@ -263,12 +263,12 @@ Coverage share of firm-years for each definition, and how often they differ by m
 
 | era | firm_years | pretax_plus_interest | operating_income | both | differ_over_10pct |
 |---|---|---|---|---|---|
-| ai | 179 | 0.888 | 0.899 | 142 | 60 |
+| ai | 179 | 0.888 | 0.899 | 142 | 58 |
 | past | 378 | 0.881 | 0.852 | 282 | 148 |
 
 ## Sanity checks
 
-- capex <= 0: 2 firm-years; capex missing: 7
+- capex <= 0: 0 firm-years; capex missing: 7
 - D&A <= 0: 0 firm-years; D&A missing: 7
 - assets vs liabilities + equity off by more than 5%: 25 firm-years (minority interest and mezzanine preferred explain small gaps)
 
@@ -278,7 +278,7 @@ Coverage share of firm-years for each definition, and how often they differ by m
 | feature | range | outside | examples |
 |---|---|---|---|
 | capex_to_revenue | [0, 3] | 12 | CoreWeave 2023: 12.9; CoreWeave 2024: 4.54; Level 3 1999: 6.67; Level 3 2000: 5.02 |
-| capex_to_dna | [0, 10] | 18 | C3.ai 2022: 11.6; CoreWeave 2023: 28.6; CoreWeave 2024: 10.1; Calpine 1999: 10.7 |
+| capex_to_dna | [0, 10] | 20 | C3.ai 2022: 11.6; CoreWeave 2023: 28.6; CoreWeave 2024: 10.1; Calpine 1999: 10.7 |
 | asset_turnover | [0.01, 5] | 3 | Global Crossing 1997: 0; Teligent 1997: 0.00545; Teligent 1998: 0.00126 |
 | implied_asset_life | [2, 60] | 8 | Salesforce 2021: 1.58; Salesforce 2022: 1.69; Salesforce 2023: 1.73; Salesforce 2024: 1.99 |
 | funding_gap | [-20, 5] | 24 | Adobe 2024: -43; Adobe 2025: -55; C3.ai 2021: 23.8; C3.ai 2024: 14.6 |
@@ -298,7 +298,7 @@ Coverage share of firm-years for each definition, and how often they differ by m
 | Cypress Semiconductor | 0000891618-96-000181 | 1995 | ex27_vs_text_revenue | 1.42 |
 
 
-### Parse, units and cross-field problems (52)
+### Parse, units and cross-field problems (53)
 
 | firm | fiscal_year | accession | issue |
 |---|---|---|---|
@@ -339,6 +339,7 @@ Coverage share of firm-years for each definition, and how often they differ by m
 | National Semiconductor | 1995 |  | interest_expense negative (-13m): dropped |
 | National Semiconductor | 1994 |  | interest_expense negative (-15m): dropped |
 | TriQuint | 1999 |  | interest_expense negative (-1.062m): dropped |
+| Oracle | 2009 |  | interest_expense negative (-754m): dropped |
 | Datadog | 2019 |  | total assets changed more than 5x from the year before (flagged, kept) |
 | Snowflake | 2020 |  | total assets changed more than 5x from the year before (flagged, kept) |
 | Broadwing | 1999 |  | total assets changed more than 5x from the year before (flagged, kept) |

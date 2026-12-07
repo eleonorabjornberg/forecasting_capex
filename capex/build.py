@@ -14,7 +14,7 @@ from pathlib import Path
 import pandas as pd
 import yaml
 
-from capex import boom_dating, labels, quality
+from capex import boom_dating, labels, quality, xbrl_dims
 from capex.edgar_index import ANNUAL_FORMS, FOREIGN_FORMS, filings
 from capex.edgar_text import Value, fiscal_year, lease_pv, parse_filing
 from capex.features import add_features
@@ -185,7 +185,8 @@ def past_values(client: SECClient, firm: dict, years: tuple[int, int], prov: lis
 # ---------------------------------------------------------------- AI era
 
 def ai_values(client: SECClient, firm: dict, years: tuple[int, int], spec: dict, prov: list,
-              dropped: list, checks: list) -> dict[int, dict[str, float]]:
+              dropped: list, checks: list, as_filed: bool = True,
+              cip_from: int | None = None) -> dict[int, dict[str, float]]:
     lo, hi = years
     out: dict[int, dict[str, float]] = {}
     for cik in firm["ciks"]:
@@ -196,7 +197,7 @@ def ai_values(client: SECClient, firm: dict, years: tuple[int, int], spec: dict,
         gaap = facts.get("facts", {}).get("us-gaap", {})
         # a firm that never tags any debt in any 10-K (Palantir, C3.ai) has no borrowings
         no_debt_ever = not any(t in gaap for t in spec["lt_debt"]["tags"])
-        for y, vals in extract(facts, spec).items():
+        for y, vals in extract(facts, spec, as_filed).items():
             if not lo <= y <= hi:
                 continue
             if "distressed_debt" not in vals and "total_assets" in vals:
@@ -226,6 +227,15 @@ def ai_values(client: SECClient, firm: dict, years: tuple[int, int], spec: dict,
     if not out:
         dropped.append({"firm": firm["firm"], "era": firm["era"], "cik": firm["ciks"],
                         "reason": f"no annual XBRL facts for FY{lo}-{hi}"})
+    if cip_from is not None:
+        # construction in progress tagged only as a PP&E dimension: read the 10-K instances
+        # (decision 2026-12-06, card r17-cip-dims), for panel years companyfacts leaves empty
+        need = {y for y, v in out.items() if y >= cip_from and v.get("cip") is None}
+        for y, v in xbrl_dims.cip(client, firm["ciks"], need, as_filed).items():
+            out[y]["cip"] = v.value
+            prov.append({"firm": firm["firm"], "era": firm["era"], "fiscal_year": y, "field": "cip",
+                         "value": v.value, "source": v.source, "detail": v.detail,
+                         "accession": v.detail.split("(")[-1].rstrip(")"), "filed": ""})
     text_fallback(client, firm, out, prov, checks)
     return out
 
@@ -294,26 +304,8 @@ def text_fallback(client: SECClient, firm: dict, out: dict, prov: list, checks: 
 
 # ---------------------------------------------------------------- main
 
-def build(offline: bool = False) -> None:
-    logging.basicConfig(level=logging.INFO, format="%(message)s")
-    firms, cfg = load_universe(ROOT / "firms.yaml")
-    tags = yaml.safe_load((ROOT / "config" / "tags.yaml").read_text())
-    client = SECClient(offline=offline)
-    rows, prov, dropped, checks = [], [], [], []
-    for f in firms:
-        era = cfg["eras"][f["era"]]
-        lo, hi = era["years"]
-        # extra history before the panel window: growth rates and the boom-start estimate need it
-        span = (era["history_from"], hi)
-        log.info("%-30s %s", f["firm"], f["era"])
-        if era["source"] == "edgar_text":
-            vals = past_values(client, f, span, prov, dropped, checks)
-        else:
-            vals = ai_values(client, f, span, tags["xbrl"], prov, dropped, checks)
-        for y, v in vals.items():
-            rows.append({"firm": f["firm"], "cik": f["ciks"][-1], "group": f["group"], "layer": f["layer"],
-                         "era": f["era"], "fiscal_year": y, **{k: v.get(k) for k in RAW_FIELDS}})
-    df = pd.DataFrame(rows)
+def clean(df: pd.DataFrame, cfg: dict, checks: list, prov: list) -> pd.DataFrame:
+    """Exclusions, cross-field checks and derived totals, shared by the build and capex.score."""
     # firm-years excluded by decision (firms.yaml, exclude)
     for ex in cfg.get("exclude", []):
         hit = (df.firm == ex["firm"]) & df.fiscal_year.isin(ex["years"])
@@ -348,6 +340,30 @@ def build(offline: bool = False) -> None:
         prov.append({"firm": r.firm, "era": r.era, "fiscal_year": r.fiscal_year, "field": "total_liabilities",
                      "value": r.total_liabilities, "source": "derived", "detail": "total_assets - equity",
                      "accession": "", "filed": ""})
+    return df
+
+
+def build(offline: bool = False) -> None:
+    logging.basicConfig(level=logging.INFO, format="%(message)s")
+    firms, cfg = load_universe(ROOT / "firms.yaml")
+    tags = yaml.safe_load((ROOT / "config" / "tags.yaml").read_text())
+    client = SECClient(offline=offline)
+    rows, prov, dropped, checks = [], [], [], []
+    for f in firms:
+        era = cfg["eras"][f["era"]]
+        lo, hi = era["years"]
+        # extra history before the panel window: growth rates and the boom-start estimate need it
+        span = (era["history_from"], hi)
+        log.info("%-30s %s", f["firm"], f["era"])
+        if era["source"] == "edgar_text":
+            vals = past_values(client, f, span, prov, dropped, checks)
+        else:
+            vals = ai_values(client, f, span, tags["xbrl"], prov, dropped, checks, cip_from=lo)
+        for y, v in vals.items():
+            rows.append({"firm": f["firm"], "cik": f["ciks"][-1], "group": f["group"], "layer": f["layer"],
+                         "era": f["era"], "fiscal_year": y, **{k: v.get(k) for k in RAW_FIELDS}})
+    df = pd.DataFrame(rows)
+    df = clean(df, cfg, checks, prov)
     (ROOT / "data").mkdir(exist_ok=True)
     hist = df[["firm", "cik", "group", "layer", "era", "fiscal_year"] + RAW_FIELDS].copy()
     for c in RAW_FIELDS:
