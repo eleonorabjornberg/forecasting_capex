@@ -1,6 +1,6 @@
 # Data quality report
 
-Built 2026-12-06 by `python -m capex.build`. Values in $ millions. Generated file: edit the code, not this report.
+Built 2026-12-07 by `python -m capex.build`. Values in $ millions. Generated file: edit the code, not this report.
 
 ## Summary
 
@@ -209,8 +209,8 @@ Retained earnings coverage, past era (read from balance sheet text): control_pas
 | dna | Depreciation + AdjustmentForAmortization | 5 | 1 |
 | dna | Depreciation + AmortizationOfIntangibleAssets | 23 | 5 |
 | dna | DepreciationAmortizationAndAccretionNet | 14 | 3 |
-| dna | DepreciationAndAmortization | 16 | 4 |
-| dna | DepreciationDepletionAndAmortization | 108 | 23 |
+| dna | DepreciationAndAmortization | 17 | 4 |
+| dna | DepreciationDepletionAndAmortization | 107 | 23 |
 | equity | StockholdersEquity | 164 | 33 |
 | equity | StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest | 15 | 3 |
 | finance_lease_liab | FinanceLeaseLiabilityNoncurrent | 53 | 13 |
@@ -232,9 +232,8 @@ Retained earnings coverage, past era (read from balance sheet text): control_pas
 | operating_income | OperatingIncomeLoss | 161 | 33 |
 | operating_lease_liab | OperatingLeaseLiabilityNoncurrent | 160 | 33 |
 | ppe_gross | PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetBeforeAccumulatedDepreciationAndAmortization | 23 | 6 |
-| ppe_gross | PropertyPlantAndEquipmentGross | 143 | 31 |
-| ppe_gross | RealEstateInvestmentPropertyAtCost | 5 | 1 |
-| ppe_gross | ppe_net + accum_depr | 1 | 1 |
+| ppe_gross | PropertyPlantAndEquipmentGross | 142 | 31 |
+| ppe_gross | ppe_net + accum_depr | 7 | 2 |
 | pretax_income | IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic | 5 | 1 |
 | pretax_income | IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest | 146 | 31 |
 | pretax_income | IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments | 22 | 5 |
@@ -264,7 +263,7 @@ Coverage share of firm-years for each definition, and how often they differ by m
 
 | era | firm_years | pretax_plus_interest | operating_income | both | differ_over_10pct |
 |---|---|---|---|---|---|
-| ai | 179 | 0.888 | 0.899 | 142 | 60 |
+| ai | 179 | 0.888 | 0.899 | 142 | 58 |
 | past | 378 | 0.881 | 0.852 | 282 | 148 |
 
 ## Sanity checks
@@ -299,7 +298,7 @@ Coverage share of firm-years for each definition, and how often they differ by m
 | Cypress Semiconductor | 0000891618-96-000181 | 1995 | ex27_vs_text_revenue | 1.42 |
 
 
-### Parse, units and cross-field problems (52)
+### Parse, units and cross-field problems (53)
 
 | firm | fiscal_year | accession | issue |
 |---|---|---|---|
@@ -340,6 +339,7 @@ Coverage share of firm-years for each definition, and how often they differ by m
 | National Semiconductor | 1995 |  | interest_expense negative (-13m): dropped |
 | National Semiconductor | 1994 |  | interest_expense negative (-15m): dropped |
 | TriQuint | 1999 |  | interest_expense negative (-1.062m): dropped |
+| Oracle | 2009 |  | interest_expense negative (-754m): dropped |
 | Datadog | 2019 |  | total assets changed more than 5x from the year before (flagged, kept) |
 | Snowflake | 2020 |  | total assets changed more than 5x from the year before (flagged, kept) |
 | Broadwing | 1999 |  | total assets changed more than 5x from the year before (flagged, kept) |

@@ -4,7 +4,8 @@ dimension of PP&E (Meta, Microsoft, Amazon, the chip firms).
 The companyfacts API carries facts without dimensions only, so it never shows
 PropertyPlantAndEquipmentGross [PropertyPlantAndEquipmentByTypeAxis = ConstructionInProgressMember].
 This module reads the instance document of each 10-K instead (decision 2026-12-06, card
-r17-cip-dims). As in companyfacts, the most recently filed 10-K wins for a year.
+r17-cip-dims). As for the other AI-era fields, a year's value is the first 10-K's that reports
+it (as filed, decision 2026-12-07, card r18-ai-asfiled); as_filed=False takes the latest instead.
 """
 from __future__ import annotations
 
@@ -87,7 +88,7 @@ def instance(client: SECClient, cik: int, f: dict) -> bytes | None:
     return client.get(f"{folder}/{xml[0]}") if xml else None
 
 
-def cip(client: SECClient, ciks: list[int], years: set[int]) -> dict[int, Value]:
+def cip(client: SECClient, ciks: list[int], years: set[int], as_filed: bool = True) -> dict[int, Value]:
     """Construction in progress for the given fiscal years from the 10-Ks that report them."""
     if not years:
         return {}
@@ -106,6 +107,6 @@ def cip(client: SECClient, ciks: list[int], years: set[int]) -> dict[int, Value]
         if not body:
             continue
         for fy, (val, tag, member) in parse_instance(body).items():
-            if fy in years:  # later filings overwrite earlier ones
+            if fy in years and not (as_filed and fy in out):  # as filed: the first 10-K keeps the year
                 out[fy] = (filed, Value(val, "xbrl-dim", f"{tag} [{member}] ({f['accessionNumber']})"))
     return {fy: v for fy, (_, v) in out.items()}

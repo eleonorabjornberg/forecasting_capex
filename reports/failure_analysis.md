@@ -69,41 +69,41 @@ AUC of each feature alone within each boom (above 0.5: higher values go with mor
 
 ## 3. Era break: XBRL as first filed against the latest filing
 
-The past era uses each 10-K as filed. The panel's AI era takes the latest filing for each year, which includes restatements and reclassifications. Here every AI firm is rebuilt from the same cached facts with the first filing's value instead.
+Both eras in the panel use each 10-K as filed: a year's value is the first 10-K's that reports it (decision 2026-12-07, card r18-ai-asfiled). Here every AI firm is rebuilt from the same cached facts with the latest filing's value instead, which includes restatements and reclassifications. `_latest` columns are that rebuild.
 
 | field                             |   firm_years |   differ_over_1pct |   median_abs_change_if_differs |   only_one_rule_has_value |
 |:----------------------------------|-------------:|-------------------:|-------------------------------:|--------------------------:|
-| revenue                           |          178 |                  4 |                          0.191 |                         0 |
+| revenue                           |          178 |                  4 |                          0.161 |                         0 |
 | capex                             |          178 |                  0 |                        nan     |                         0 |
-| dna                               |          178 |                  4 |                          0.086 |                         0 |
-| ppe_gross                         |          172 |                  3 |                          0.206 |                         0 |
+| dna                               |          178 |                  4 |                          0.093 |                         0 |
+| ppe_gross                         |          172 |                  2 |                          0.143 |                         0 |
 | total_assets                      |          177 |                  0 |                        nan     |                         0 |
-| capex_to_revenue                  |          178 |                  4 |                          0.161 |                         0 |
-| capex_to_dna                      |          178 |                  4 |                          0.093 |                         0 |
-| capex_growth_minus_revenue_growth |          177 |                  9 |                          0.071 |                         0 |
-| asset_turnover                    |          177 |                  4 |                          0.191 |                         0 |
-| implied_asset_life                |          172 |                  5 |                          0.131 |                         0 |
-| funding_gap                       |          178 |                  3 |                          0.020 |                         0 |
-| debt_growth                       |          161 |                  3 |                          0.037 |                         0 |
-| roic                              |          176 |                  4 |                          0.072 |                         0 |
+| capex_to_revenue                  |          178 |                  4 |                          0.191 |                         0 |
+| capex_to_dna                      |          178 |                  4 |                          0.086 |                         0 |
+| capex_growth_minus_revenue_growth |          177 |                  9 |                          0.076 |                         0 |
+| asset_turnover                    |          177 |                  4 |                          0.161 |                         0 |
+| implied_asset_life                |          172 |                  4 |                          0.085 |                         0 |
+| funding_gap                       |          178 |                  3 |                          0.021 |                         0 |
+| debt_growth                       |          161 |                  3 |                          0.039 |                         0 |
+| roic                              |          176 |                  4 |                          0.065 |                         0 |
 
 Firm-years whose capex / D&A moves by more than 1%:
 
-| firm          |   fiscal_year |   capex |   capex_first |     dna |   dna_first |   capex_to_dna |   capex_to_dna_first |
-|:--------------|--------------:|--------:|--------------:|--------:|------------:|---------------:|---------------------:|
-| NRG           |          2022 |  367.00 |        367.00 |  720.00 |      634.00 |           0.51 |                 0.58 |
-| NRG           |          2023 |  598.00 |        598.00 | 1295.00 |     1127.00 |           0.46 |                 0.53 |
-| W.W. Grainger |          2021 |  255.00 |        255.00 |  187.00 |      185.00 |           1.36 |                 1.38 |
-| W.W. Grainger |          2022 |  256.00 |        256.00 |  206.00 |      217.00 |           1.24 |                 1.18 |
+| firm          |   fiscal_year |   capex |   capex_latest |     dna |   dna_latest |   capex_to_dna |   capex_to_dna_latest |
+|:--------------|--------------:|--------:|---------------:|--------:|-------------:|---------------:|----------------------:|
+| NRG           |          2022 |  367.00 |         367.00 |  634.00 |       720.00 |           0.58 |                  0.51 |
+| NRG           |          2023 |  598.00 |         598.00 | 1127.00 |      1295.00 |           0.53 |                  0.46 |
+| W.W. Grainger |          2021 |  255.00 |         255.00 |  185.00 |       187.00 |           1.38 |                  1.36 |
+| W.W. Grainger |          2022 |  256.00 |         256.00 |  217.00 |       206.00 |           1.18 |                  1.24 |
 
-H1 era AUC (no permutation test) with the AI side as first filed:
+H1 era AUC (no permutation test) as filed and with the AI side from the latest filing:
 
-| layer                           |   era_auc_latest |   era_auc_as_filed |
-|:--------------------------------|-----------------:|-------------------:|
-| energy                          |            0.832 |              0.832 |
-| chips                           |            0.764 |              0.764 |
-| infrastructure                  |            0.765 |              0.763 |
-| applications (negative control) |            0.975 |              0.975 |
+| layer                           |   era_auc_as_filed |   era_auc_latest |
+|:--------------------------------|-------------------:|-----------------:|
+| energy                          |              0.832 |            0.832 |
+| chips                           |              0.764 |            0.764 |
+| infrastructure                  |              0.758 |            0.758 |
+| applications (negative control) |              0.975 |            0.975 |
 
 ## 4. What D&A measures
 
@@ -117,7 +117,7 @@ AI-era firms whose D&A source changes inside the window, or whose D&A more than 
 | Intuit            | Depreciation + AdjustmentForAmortization                                       |                   2.06 |
 | Snowflake         | DepreciationDepletionAndAmortization                                           |                   2.96 |
 | Texas Instruments | Depreciation + AmortizationOfIntangibleAssets / Depreciation                   |                   1.28 |
-| W.W. Grainger     | DepreciationAndAmortization / DepreciationDepletionAndAmortization             |                   1.34 |
+| W.W. Grainger     | DepreciationAndAmortization / DepreciationDepletionAndAmortization             |                   1.28 |
 
 ## 5. Boom start moved by one year
 

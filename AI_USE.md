@@ -411,3 +411,26 @@ No model is accepted before or after. Two firm-years moving the AUC by 0.04 to 0
 **Checked by Claude against the rendered 10-K text.** Amazon FY2021 $24,895m and Intel FY2023 $43,442m ("Construction in progress"); Snowflake FY2025 $4,973k + $17,274k = $22,247k; Digital Realty FY2025 $4,976,785k ("Construction in progress and space held for development"); Alphabet FY2025 $78,592m ("Add: assets not yet in service"). Meta FY2021 $14,687m and FY2022 $25,052m were checked on the first pass.
 
 **Verification.** 106 tests pass, including the parser on a synthetic instance: a member alone on a PP&E axis is read, a second dimension or another member is ignored, and parts without a total are summed.
+
+## Round 21: the AI era as filed, and gross PP&E with construction in progress (2026-12-07)
+
+**Prompt (summary).** "keep building, update DECISIONS and framing next", then "I answered the docket".
+
+**Decisions, round 21 (my answers on the decision-card page, 2026-12-07).**
+
+| Item | Decision |
+|---|---|
+| AI-era figures (r18-ai-asfiled) | Switch the AI era to as filed: one rule for both eras |
+| Team name and roles (r17-team) | Still later (answer of 2026-12-06) |
+
+Claude raised the AI-era rule while updating the framing: my round-1 rule ("Use figures as filed; only 10-Ks up to FY2002") was written for the past era, and the AI era had taken the latest filing for each year.
+
+**What Claude changed.** The AI era now keeps, for each year, the value of the first 10-K that reports it, for the companyfacts fields and for construction in progress read from the 10-K instances. The scorer follows the same rule. The failure analysis's era-break test now runs the other way: it rebuilds the AI era from the latest filings and compares.
+
+**What moved with the switch (offline rebuild, 0 network requests).** In `panel.csv`, 94 raw values in 30 firm-years of 14 AI-era firms, none newly empty or newly filled; 28 of them move by more than 1%. The largest are restatements being undone: J&J FY2021 revenue 78,740m (latest) to 93,775m (as filed) and FY2022 79,990m to 94,943m; Kimberly-Clark FY2023 revenue 17,146m to 20,431m and FY2024 16,805m to 20,058m; NRG FY2022 D&A 720m to 634m and FY2023 1,295m to 1,127m. In `history.csv`, 803 values in AI-era years from FY2009 on; one becomes empty (Oracle FY2009 interest expense, which only a later 10-K reports). The AI boom starts that the panel uses (median firm) do not move, so `years_since_boom_start` is unchanged; the aggregate start for data centers moves from 2018 to 2013 and is not used. Past-era values, labels and bust events are identical.
+
+**What failed: gross PP&E without construction in progress.** Checking the moves showed Alphabet's gross PP&E falling from 201,803m (FY2023 as filed) to 199,829m (FY2024) while construction in progress rose to 50,597m. From its FY2024 10-K, Alphabet tags `PropertyPlantAndEquipmentGross` for "Property and equipment, in service" only and reports "assets not yet in service" on a line of its own, so the panel's gross PP&E left construction in progress out for that year (and for FY2023 too under the latest-filing rule). Gross PP&E now becomes net PP&E plus accumulated depreciation when that sum equals the gross tag plus construction in progress (within 0.5%). The rule also caught Digital Realty FY2021-25, whose gross tag covers operating properties only; its sum also includes land held for future development ($91m in FY2025, 0.25% of the total). Alphabet FY2024 gross PP&E goes from 199,829m to 250,426m and its implied asset life from 13.1 to 16.4 years, in line with FY2023 (16.9) and FY2025 (16.3); Digital Realty's implied asset life rises by 2.3 to 3.1 years. No firm with construction in progress from the 10-K instances shows the same gap.
+
+**Results.** The experiments train and test on the past era only, so the experiment table is unchanged (B0 0.722, selected). The negative control still holds (AI applications' median capex / D&A 0.46, layers 1-3 1.68). H1/H2: data centers' era AUC 0.765 (p 0.005) before, 0.758 (p 0.015) now, with the asset-life difference rising from 0.20 to 0.31 standard deviations; energy, chips and applications unchanged. Read the other way, the era-break test shows the same small gap as before: 4 D&A values differ by more than 1%, no capex value, and the H1 era AUCs are equal under both rules.
+
+**Verification.** 107 tests pass, one new for the gross PP&E rule.

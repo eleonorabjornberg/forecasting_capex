@@ -1,8 +1,8 @@
 firm,dna_sources,largest_yearly_ratio
 C3.ai,DepreciationDepletionAndAmortization,2.0892
 CoreWeave,DepreciationDepletionAndAmortization,8.3786
-Equinix,DepreciationAmortizationAndAccretionNet / DepreciationDepletionAndAmortization,1.0900
+Equinix,DepreciationAmortizationAndAccretionNet / DepreciationDepletionAndAmortization,1.0899
 Intuit,Depreciation + AdjustmentForAmortization,2.0551
 Snowflake,DepreciationDepletionAndAmortization,2.9554
 Texas Instruments,Depreciation + AmortizationOfIntangibleAssets / Depreciation,1.2834
-W.W. Grainger,DepreciationAndAmortization / DepreciationDepletionAndAmortization,1.3447
+W.W. Grainger,DepreciationAndAmortization / DepreciationDepletionAndAmortization,1.2765

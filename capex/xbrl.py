@@ -3,7 +3,9 @@
 Only 10-K facts with fp == FY are used. A 10-K reports the current year and one or two
 comparative years, all stamped with the filing's own fy, so the fiscal year here comes
 from each fact's period end date, not from its fy field. Where several filings report
-the same period, the most recently filed value wins (it includes any restatement).
+the same period, the panel keeps the first 10-K's value, as filed (decision 2026-12-07,
+card r18-ai-asfiled), the same rule as the past era; as_filed=False takes the most recently
+filed value instead (with any restatement), for the era-break test in capex/failure.py.
 """
 from __future__ import annotations
 
@@ -83,6 +85,15 @@ def extract(facts: dict, spec: dict, as_filed: bool = False) -> dict[int, dict[s
         if "ppe_gross" not in slot and "ppe_net" in slot and "accum_depr" in slot:
             slot["ppe_gross"] = Value(slot["ppe_net"].value + slot["accum_depr"].value, "xbrl",
                                       "ppe_net + accum_depr")
+        # a gross tag that leaves construction in progress out (Alphabet from FY2024: "Property and
+        # equipment, in service", with "assets not yet in service" on its own line): when net plus
+        # accumulated depreciation equals that gross plus construction in progress, use net plus
+        # accumulated depreciation, so gross PP&E includes construction in progress as everywhere else
+        elif all(k in slot for k in ("ppe_gross", "ppe_net", "accum_depr", "cip")) and slot["cip"].value > 0:
+            full = slot["ppe_net"].value + slot["accum_depr"].value
+            if abs(full - slot["ppe_gross"].value - slot["cip"].value) <= 0.005 * full:
+                slot["ppe_gross"] = Value(full, "xbrl", "ppe_net + accum_depr (the gross tag excludes "
+                                                        "construction in progress)")
         if "total_liabilities" not in slot and "liabilities_and_equity" in slot and "equity" in slot:
             slot["total_liabilities"] = Value(slot["liabilities_and_equity"].value - slot["equity"].value,
                                               "xbrl", "LiabilitiesAndStockholdersEquity - equity")

@@ -63,38 +63,38 @@ def feature_signs(past: pd.DataFrame) -> pd.DataFrame:
 
 
 def era_break(panel: pd.DataFrame, client: SECClient) -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
-    """AI-era values as first filed against the latest filing (the panel's rule), firm by firm."""
+    """AI-era values as first filed (the panel's rule) against the latest filing, firm by firm."""
     firms, _ = build.load_universe(ROOT / "firms.yaml")
     ai = panel[panel.era == "ai"]
     rows = []
     for f in [f for f in firms if f["era"] == "ai"]:
-        df, _ = firm_features(client, f["ciks"][-1], f["firm"], LAYER.get(f["group"]), as_filed=True)
+        df, _ = firm_features(client, f["ciks"][-1], f["firm"], LAYER.get(f["group"]), as_filed=False)
         rows.append(df.assign(firm=f["firm"]))
-    first = pd.concat(rows)
-    m = ai.merge(first, on=["firm", "fiscal_year"], suffixes=("", "_first"))
+    latest = pd.concat(rows)
+    m = ai.merge(latest, on=["firm", "fiscal_year"], suffixes=("", "_latest"))
     out = []
     for c in ["revenue", "capex", "dna", "ppe_gross", "total_assets"] + BUILD:
-        a, b = m[c], m[f"{c}_first"]
+        a, b = m[c], m[f"{c}_latest"]
         ok = a.notna() & b.notna()
         rel = ((b - a).abs() / a.abs().where(a.abs() > 0))[ok]
         out.append({"field": c, "firm_years": int(ok.sum()), "differ_over_1pct": int((rel > 0.01).sum()),
                     "median_abs_change_if_differs": rel[rel > 0.01].median(),
                     "only_one_rule_has_value": int((a.notna() ^ b.notna()).sum())})
     fields = pd.DataFrame(out)
-    moved = m[(m.capex_to_dna - m.capex_to_dna_first).abs() > 0.01 * m.capex_to_dna.abs()][
-        ["firm", "fiscal_year", "capex", "capex_first", "dna", "dna_first", "capex_to_dna", "capex_to_dna_first"]]
-    # H1 era AUC (no permutations) with the AI side as first filed
+    moved = m[(m.capex_to_dna - m.capex_to_dna_latest).abs() > 0.01 * m.capex_to_dna.abs()][
+        ["firm", "fiscal_year", "capex", "capex_latest", "dna", "dna_latest", "capex_to_dna", "capex_to_dna_latest"]]
+    # H1 era AUC (no permutations) with the AI side from the latest filing
     alt = panel.copy()
     key = ["firm", "fiscal_year"]
-    sub = alt.merge(first[key + BUILD], on=key, how="left", suffixes=("", "_first"))
+    sub = alt.merge(latest[key + BUILD], on=key, how="left", suffixes=("", "_latest"))
     is_ai = (sub.era == "ai").to_numpy()
     for c in BUILD:
-        alt.loc[is_ai, c] = sub.loc[is_ai, f"{c}_first"].astype(float).to_numpy()
+        alt.loc[is_ai, c] = sub.loc[is_ai, f"{c}_latest"].astype(float).to_numpy()
     h1 = []
     for layer, ai_group, past_groups in similarity.PAIRS:
         h1.append({"layer": layer,
-                   "era_auc_latest": similarity.lofo_auc(similarity.matched(panel, ai_group, past_groups), BUILD),
-                   "era_auc_as_filed": similarity.lofo_auc(similarity.matched(alt, ai_group, past_groups), BUILD)})
+                   "era_auc_as_filed": similarity.lofo_auc(similarity.matched(panel, ai_group, past_groups), BUILD),
+                   "era_auc_latest": similarity.lofo_auc(similarity.matched(alt, ai_group, past_groups), BUILD)})
     return fields, moved, pd.DataFrame(h1)
 
 
@@ -165,13 +165,14 @@ def main() -> None:
         "Semiconductor fabs have one bust firm and are left out.", "",
         _md(signs), "",
         "## 3. Era break: XBRL as first filed against the latest filing", "",
-        "The past era uses each 10-K as filed. The panel's AI era takes the latest filing for each year, "
-        "which includes restatements and reclassifications. Here every AI firm is rebuilt from the same "
-        "cached facts with the first filing's value instead.", "",
+        "Both eras in the panel use each 10-K as filed: a year's value is the first 10-K's that reports it "
+        "(decision 2026-12-07, card r18-ai-asfiled). Here every AI firm is rebuilt from the same cached facts "
+        "with the latest filing's value instead, which includes restatements and reclassifications. "
+        "`_latest` columns are that rebuild.", "",
         _md(fields), "",
         "Firm-years whose capex / D&A moves by more than 1%:", "",
         _md(moved, ".2f") if len(moved) else "None.", "",
-        "H1 era AUC (no permutation test) with the AI side as first filed:", "", _md(h1), "",
+        "H1 era AUC (no permutation test) as filed and with the AI side from the latest filing:", "", _md(h1), "",
         "## 4. What D&A measures", "",
         "AI-era firms whose D&A source changes inside the window, or whose D&A more than doubles in a year:",
         "", _md(dna, ".2f") if len(dna) else "None.", "",

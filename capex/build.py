@@ -185,7 +185,7 @@ def past_values(client: SECClient, firm: dict, years: tuple[int, int], prov: lis
 # ---------------------------------------------------------------- AI era
 
 def ai_values(client: SECClient, firm: dict, years: tuple[int, int], spec: dict, prov: list,
-              dropped: list, checks: list, as_filed: bool = False,
+              dropped: list, checks: list, as_filed: bool = True,
               cip_from: int | None = None) -> dict[int, dict[str, float]]:
     lo, hi = years
     out: dict[int, dict[str, float]] = {}
@@ -231,7 +231,7 @@ def ai_values(client: SECClient, firm: dict, years: tuple[int, int], spec: dict,
         # construction in progress tagged only as a PP&E dimension: read the 10-K instances
         # (decision 2026-12-06, card r17-cip-dims), for panel years companyfacts leaves empty
         need = {y for y, v in out.items() if y >= cip_from and v.get("cip") is None}
-        for y, v in xbrl_dims.cip(client, firm["ciks"], need).items():
+        for y, v in xbrl_dims.cip(client, firm["ciks"], need, as_filed).items():
             out[y]["cip"] = v.value
             prov.append({"firm": firm["firm"], "era": firm["era"], "fiscal_year": y, "field": "cip",
                          "value": v.value, "source": v.source, "detail": v.detail,

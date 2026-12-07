@@ -24,3 +24,21 @@ def test_error_slice_flags_a_bust_that_never_reaches_the_top_half():
     busts, survivors, _ = error_slice(oof)
     assert busts.set_index("firm").missed.to_dict() == {"A": False, "B": True}
     assert survivors.firm.iloc[0] == "C"
+
+
+def test_gross_ppe_that_excludes_cip_is_rebuilt_from_net_plus_depreciation():
+    from capex.xbrl import extract
+
+    def fact(v):
+        return {"facts": None, "form": "10-K", "fp": "FY", "end": "2024-12-31", "val": v, "filed": "2025-02-01",
+                "accn": "a"}
+    tags = {"PropertyPlantAndEquipmentGross": 199829, "PropertyPlantAndEquipmentNet": 171036,
+            "AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment": 79390,
+            "ConstructionInProgressGross": 50597}
+    facts = {"facts": {"us-gaap": {k: {"units": {"USD": [fact(v)]}} for k, v in tags.items()}}}
+    spec = {"ppe_gross": {"duration": False, "tags": ["PropertyPlantAndEquipmentGross"]},
+            "ppe_net": {"duration": False, "tags": ["PropertyPlantAndEquipmentNet"]},
+            "accum_depr": {"duration": False,
+                           "tags": ["AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment"]},
+            "cip": {"duration": False, "tags": ["ConstructionInProgressGross"]}}
+    assert extract(facts, spec)[2024]["ppe_gross"].value == 171036 + 79390

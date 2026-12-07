@@ -55,7 +55,7 @@ def boom_start(panel: pd.DataFrame, layer: str | None) -> int | None:
 
 
 def firm_features(client: SECClient, cik: int, name: str, layer: str | None,
-                  as_filed: bool = False) -> tuple[pd.DataFrame, list]:
+                  as_filed: bool = True) -> tuple[pd.DataFrame, list]:
     """AI-era firm-years with the panel's raw fields and features, in $ millions."""
     firms, cfg = build.load_universe(ROOT / "firms.yaml")
     tags = yaml.safe_load((ROOT / "config" / "tags.yaml").read_text())
