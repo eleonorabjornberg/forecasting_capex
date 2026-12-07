@@ -1,15 +1,24 @@
 # Open decisions
 
-Updated 2026-12-06. The same items are on the decision docket (card ids in brackets); answer on either. Recommendations are Claude's, not decisions. Answered items are recorded in the decisions tables of `AI_USE.md` (round 17 holds the round-16 cards).
+Updated 2026-12-07. The same items are on the decision docket (card ids in brackets); answer on either. Recommendations are Claude's, not decisions.
 
-## F1. Stakeholder [r16-stakeholder]
+## D2. AI-era figures as first filed [r18-ai-asfiled]
 
-The rubric needs a named user. Options: (a) a credit analyst at a fixed-income investor lending to AI infrastructure builders (rec: the label is a bankruptcy, and lenders carry that loss when capex outruns internal cash); (b) an equity analyst sizing exposure to the build-out; (c) a financial-stability analyst at a regulator watching the build-out's debt. `docs/framing.md` uses (a) until this is answered.
+My round-1 rule is "Use figures as filed; only 10-Ks up to FY2002" (`AI_USE.md`, round 1). The past era follows it: a year comes from its own 10-K, and later 10-Ks only fill gaps. The AI era does not: for each year the build takes the most recently filed XBRL value, which includes restatements and reclassifications (`capex/xbrl.py`, and the same for construction in progress in `capex/xbrl_dims.py`).
+
+The failure analysis rebuilt every AI firm with the first filing's values (`reports/failure_analysis.md`, section 3). Capex never differs. D&A differs by more than 1% in 4 of 178 firm-years (NRG FY2022 and FY2023, W.W. Grainger FY2021 and FY2022), revenue and asset turnover in 4, gross PP&E in 3. The H1 era AUCs move by at most 0.002.
+
+Options: (a) switch the AI era to as filed, so one rule covers both eras (rec: the effect is small, the switch already exists as the `as_filed` option, and it removes a difference between the eras that a reviewer could otherwise question); (b) keep the latest filing for the AI era; (c) later.
 
 ## L3. Team name and roles [r17-team]
 
-Members recorded: Jean, Tedo, Giovanni, Eleonora. Still needed: the team name (for `TeamName_Capstone_Final_Package.pdf`) and each member's role, for the contribution statements.
+Members recorded: Jean, Tedo, Giovanni, Eleonora. Still needed: the team name (for `TeamName_Capstone_Final_Package.pdf`) and each member's role, for the contribution statements. Answered "later" on 2026-12-06.
 
-## D1. Construction in progress for the AI-era hyperscalers and chip firms [r17-cip-dims]
+## Answered
 
-`cip` is filled for 32 of 179 AI-era firm-years. Meta, Microsoft, Amazon, Equinix, Digital Realty, CoreWeave and the chip firms report construction in progress only as a dimensional XBRL fact, which the companyfacts API leaves out. Options: (a) leave `cip` as it is and keep it out of the model (rec: the model's features do not use it, and `ppe_gross` already includes it in both eras); (b) read the dimensional facts from each 10-K's XBRL instance, about 40 more downloads.
+| Item | Answer (2026-12-06) | Recorded in |
+|---|---|---|
+| F1. Stakeholder [r16-stakeholder] | A credit analyst at a lender or bond investor | `AI_USE.md`, round 18; `docs/framing.md` |
+| D1. Construction in progress, dimensional facts [r17-cip-dims] | Read the dimensional facts from each 10-K | `AI_USE.md`, rounds 18 and 20 (pull request #9) |
+
+Earlier answers are in the decisions tables of `AI_USE.md`.
