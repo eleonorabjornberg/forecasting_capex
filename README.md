@@ -6,7 +6,7 @@ The user is a credit analyst who lends to AI infrastructure builders and decides
 
 No fitted model cleared the bar. The system ships the baseline, capex / D&A, with a held-out AUC of 0.722 (90% interval 0.612 to 0.818). The AI builders are not the same as the past ones: a classifier separates each AI layer from its past boom with an AUC of 0.76 to 0.83.
 
-Framing: `docs/framing.md`. Limits and use boundaries: `docs/system_card.md`. Failure analysis: `docs/failure_analysis.md`.
+Framing: `docs/framing.md`. Limits and use boundaries: `docs/system_card.md`. Failure analysis: `docs/failure_analysis.md`. Contributions: `CONTRIBUTIONS.md`. License: MIT (`LICENSE`), with the data terms at its end.
 
 ## Rebuilding the data
 

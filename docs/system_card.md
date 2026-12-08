@@ -62,12 +62,15 @@ From `docs/failure_analysis.md`:
 - Florida-UCLA-LoPucki Bankruptcy Research Database (BRD): the cases table of 12 January 2023 (https://lopucki.law.ufl.edu), used to cross-check the petition dates found in the firms' 8-Ks. It is downloaded with a generic client name. Its terms ask that any document containing BRD data acknowledge the "Florida-UCLA-LoPucki Bankruptcy Research Database" as the source. The BRD dates and chapters in `data/bust_events.csv` and `reports/bust_label.md` come from it, and any document that reuses them must carry that acknowledgment.
 - Personal data: none. The data are company financial statements and public bankruptcy filings. No contact details are stored in the repository.
 - Provenance: every value in `data/panel.csv` has its source, tag or label, and filing accession in `data/provenance.csv`. Values that fail checks are listed in `reports/data_quality.md`.
-- License: the repository has no license file. The code and data are shared for the course and carry no permission for other use.
+- License: the code and documentation are under the MIT license (`LICENSE`). The BRD acknowledgment above applies to the data taken from it.
 
 ## Reproducing it
 
 `make data` rebuilds the panel from EDGAR (about 520 files on the first run). `python -m capex.build --offline` rebuilds from the cache with no network requests. `python -m capex.model`, `python -m capex.similarity` and `python -m capex.failure` rebuild the experiments, the H1/H2 comparison and the failure analysis from `data/panel.csv`. `make test` runs the tests.
 
 ## Updating it
+
+Maintainer: Eleonora Björnberg.
+
 
 Each new 10-K adds a firm-year: rerun the scorer for that firm. The past-era reference set does not change. If an AI builder files for bankruptcy, the AI era gains its first outcome, and the score can then be checked on AI-era data for the first time.

@@ -456,3 +456,11 @@ Claude raised the AI-era rule while updating the framing: my round-1 rule ("Use 
 **What was checked.** Every number in the card was read back from `data/experiments.csv`, `data/oof_predictions.csv`, `data/ai_scores.csv`, `reports/h1_h2.md` and `docs/failure_analysis.md`. The first draft said the semiconductor boom had "fewer than 3 bust firms" and that "the bankrupt fab builders" had low capex / D&A; `data/oof_predictions.csv` shows one, Zilog, with four positive firm-years at the 2nd to 16th percentile, and the card now says so. Two numbers left stale by round 22 were corrected: the README gave AI energy's p-value floor as 0.072 (now 0.068) and the failure analysis gave its p-value as 0.068 (now 0.066).
 
 **Open.** The card names no maintainer and the repository has no license file; both wait on the team decision (L3).
+
+## Round 24: contributions, license, branch cleanup (2026-12-08)
+
+**Prompt (summary).** My answers in chat: contributions "Eleonora Björnberg, everything"; "Let's make a license file"; delete the merged branches.
+
+**What Claude changed.** `CONTRIBUTIONS.md` records that I did all of the work. `LICENSE` is the MIT license, which Claude picked because I named none; it covers the code and documentation, and a note at its end keeps the SEC source and the BRD acknowledgment for the data. The system card now names me as maintainer and points to the license. The team name for the package filename is still open.
+
+**What failed.** Deleting the eleven merged branches was refused by this environment's GitHub proxy (HTTP 403 through the API, and a dropped connection through `git push --delete`). Before trying, Claude checked that none holds work missing from main: five are ancestors of main, and the other six end in a pull-request merge commit whose tree equals the merged branch, which is in main.
