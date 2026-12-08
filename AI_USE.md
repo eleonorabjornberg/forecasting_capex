@@ -483,6 +483,6 @@ Claude raised the AI-era rule while updating the framing: my round-1 rule ("Use 
 
 **What failed and was fixed.** The first render put the contents before the overview and clipped the 15-column experiment table, which made Chromium shrink every page to fit; the chapters are now wrapped so that table alone is set smaller. Figure 1 first printed M1's AUC as 0.648 where the report says 0.649 (0.6485 rounded half to even); the figure now rounds half up, as the reports do.
 
-**A stale sentence found on the way.** The "Limits" section of `reports/h1_h2.md` still said AI-era values "can carry later restatements", which stopped being true in round 21. The sentence in `capex/similarity.py` now says the AI era is also as filed. The report was edited to match; a rerun of `python -m capex.similarity` to confirm it is pending.
+**A stale sentence found on the way.** The "Limits" section of `reports/h1_h2.md` still said AI-era values "can carry later restatements", which stopped being true in round 21. The sentence in `capex/similarity.py` now says the AI era is also as filed, and a rerun of `python -m capex.similarity` reproduced the corrected report and `data/h1_h2.csv` byte for byte.
 
 **Open.** The tag name in the submission text is v1.0, Claude's suggestion; I create the tag. The PDF is rebuilt from the tagged commit so its cover names it.
