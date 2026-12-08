@@ -464,3 +464,13 @@ Claude raised the AI-era rule while updating the framing: my round-1 rule ("Use 
 **What Claude changed.** `CONTRIBUTIONS.md` records that I did all of the work. `LICENSE` is the MIT license, which Claude picked because I named none; it covers the code and documentation, and a note at its end keeps the SEC source and the BRD acknowledgment for the data. The system card now names me as maintainer and points to the license. I then confirmed that I submit solo, so the package file is `Bjornberg_Capstone_Final_Package.pdf`.
 
 **What failed.** Deleting the eleven merged branches was refused by this environment's GitHub proxy (HTTP 403 through the API, and a dropped connection through `git push --delete`). Before trying, Claude checked that none holds work missing from main: five are ancestors of main, and the other six end in a pull-request merge commit whose tree equals the merged branch, which is in main.
+
+## Round 25: fresh-clone reproducibility test (2026-12-08)
+
+**Prompt (summary).** Rubric item 8, after I confirmed the solo submission.
+
+**What Claude did.** A separate agent cloned main (9abfe23) into an empty folder and followed only the README: venv and requirements (11 s), `make data` (4 min 6 s; 764 network requests, 765 files cached), `python -m capex.build --offline` (0 requests), `capex.model` (31 s), `capex.similarity` (7 min 25 s), `capex.failure`, one offline scorer run (Meta) and `make test` (110 passed). Claude then checked its outputs again against the repository with `cmp`.
+
+**Result.** Every file in `data/` and `reports/` is identical byte for byte, except the build date line of `reports/data_quality.md`. The principal results match: B0 pooled AUC 0.722 (0.612 to 0.818), selected; M4 0.671, failing the negative control; H1 era AUCs 0.832, 0.764 and 0.758 for energy, chips and data centers, and 0.976 for applications.
+
+**What the README got wrong.** It said the first run downloads about 520 files; it downloads about 765 (the dimensional XBRL instances added in round 20 raised the count). It never said to activate the venv before the `python -m` commands. Both are fixed; neither blocked the run.

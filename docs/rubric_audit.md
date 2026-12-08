@@ -11,7 +11,7 @@ Status on 2026-12-08 against `docs/capstone_brief.md` (final-phase guide of 24 N
 | 5 | Selected system that accepts a new input | `python -m capex.score --ticker X` or `--cik N` (PR #6) | Tested from a clean clone (item 8) |
 | 6 | Failure analysis | `docs/failure_analysis.md` and `reports/failure_analysis.md` (PRs #7, #8): error slice, sign flips, EX-27/XBRL era break, D&A definitions, boom start moved a year, a model without asset life (M5); demo failure cases Zilog and Broadcom | None |
 | 7 | Handoff | README build, experiment and scoring steps; detailed `AI_USE.md`; `docs/system_card.md` (use boundaries, performance, known failures, data permissions) ; `CONTRIBUTIONS.md`; `LICENSE` | None |
-| 8 | Reproducibility test | Offline rebuild makes no requests | A fresh clone that follows only the README and reproduces the principal results (boom-dating p-values fixed in PR #12) |
+| 8 | Reproducibility test | Offline rebuild makes no requests ; fresh clone of main on 2026-12-08 reproduced every output byte for byte (only the build date in `reports/data_quality.md` differs) | None |
 | 9 | Final package PDF and submission text | None | PDF, `Bjornberg_Capstone_Final_Package.pdf`; submission text with the repo URL and the tag the user creates |
 | 10 | Presentation (about 11 slides), demo script, defense questions | None | Deck, demo script with offline fallback, defense Q&A |
 

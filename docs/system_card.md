@@ -66,7 +66,7 @@ From `docs/failure_analysis.md`:
 
 ## Reproducing it
 
-`make data` rebuilds the panel from EDGAR (about 520 files on the first run). `python -m capex.build --offline` rebuilds from the cache with no network requests. `python -m capex.model`, `python -m capex.similarity` and `python -m capex.failure` rebuild the experiments, the H1/H2 comparison and the failure analysis from `data/panel.csv`. `make test` runs the tests.
+`make data` rebuilds the panel from EDGAR (about 765 files on the first run). `python -m capex.build --offline` rebuilds from the cache with no network requests. `python -m capex.model`, `python -m capex.similarity` and `python -m capex.failure` rebuild the experiments, the H1/H2 comparison and the failure analysis from `data/panel.csv`. `make test` runs the tests. On 2026-12-08 a fresh clone of main, following only the README, reproduced every file in `data/` and `reports/` byte for byte; the one exception was the build date line in `reports/data_quality.md`.
 
 ## Updating it
 
