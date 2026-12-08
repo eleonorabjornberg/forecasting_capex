@@ -1,0 +1,16 @@
+group,firm,firm_years,first_year,best_pct,median_pct,missed
+semi_fab,Zilog,4,1997,0.1613,0.0927,True
+telecom_fiber,WorldCom,3,1999,0.3133,0.3012,True
+telecom_fiber,PSINet,3,1998,0.4940,0.3735,True
+telecom_fiber,McLeodUSA,3,1998,0.5060,0.4819,False
+telecom_fiber,Winstar,2,1998,0.6627,0.6205,False
+telecom_fiber,ICG Communications,3,1997,0.6988,0.5663,False
+telecom_fiber,XO / Nextlink,3,1999,0.7349,0.3976,False
+telecom_fiber,Exodus,5,1996,0.8193,0.7470,False
+merchant_power,Mirant,5,1998,0.8438,0.6250,False
+telecom_fiber,Metromedia Fiber,1,1999,0.8554,0.8554,False
+merchant_power,NRG,3,2000,0.9062,0.8906,False
+merchant_power,Calpine,1,2002,0.9219,0.9219,False
+telecom_fiber,Williams Communications,5,1997,0.9398,0.6265,False
+telecom_fiber,Teligent,5,1996,0.9518,0.6024,False
+telecom_fiber,Global Crossing,4,1997,1.0000,0.7289,False

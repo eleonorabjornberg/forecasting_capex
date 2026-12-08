@@ -1,0 +1,9 @@
+group,start,shift,firm_years,spearman,mean_abs_change,max_abs_change
+ai_applications,2022,-1,45,0.9020,0.0428,0.2516
+ai_applications,2022,1,45,0.9345,0.0269,0.1426
+ai_chips,2017,-1,20,0.9721,0.1055,0.4577
+ai_chips,2017,1,20,0.9213,0.1115,0.4142
+ai_datacenter,2023,-1,38,0.8716,0.0838,0.1783
+ai_datacenter,2023,1,38,0.9463,0.0849,0.1562
+ai_energy,2022,-1,15,0.4401,0.0730,0.2022
+ai_energy,2022,1,15,0.5549,0.0365,0.1335

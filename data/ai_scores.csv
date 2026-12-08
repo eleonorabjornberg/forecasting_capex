@@ -1,0 +1,1075 @@
+firm,cik,group,layer,fiscal_year,years_since_boom_start,model,c,score
+Adobe,796343,ai_applications,applications,2021,-1,B0,,0.441624
+Adobe,796343,ai_applications,applications,2022,0,B0,,0.516355
+Adobe,796343,ai_applications,applications,2023,1,B0,,0.412844
+Adobe,796343,ai_applications,applications,2024,2,B0,,0.213536
+Adobe,796343,ai_applications,applications,2025,3,B0,,0.218826
+C3.ai,1577526,ai_applications,applications,2021,-1,B0,,0.730443
+C3.ai,1577526,ai_applications,applications,2022,0,B0,,11.5831
+C3.ai,1577526,ai_applications,applications,2023,1,B0,,1.98569
+C3.ai,1577526,ai_applications,applications,2024,2,B0,,0.241057
+C3.ai,1577526,ai_applications,applications,2025,3,B0,,0.14077
+Datadog,1561550,ai_applications,applications,2021,-1,B0,,0.43404
+Datadog,1561550,ai_applications,applications,2022,0,B0,,1.01825
+Datadog,1561550,ai_applications,applications,2023,1,B0,,0.620398
+Datadog,1561550,ai_applications,applications,2024,2,B0,,0.632024
+Datadog,1561550,ai_applications,applications,2025,3,B0,,0.889196
+Intuit,896878,ai_applications,applications,2021,-1,B0,,0.146006
+Intuit,896878,ai_applications,applications,2022,0,B0,,0.210456
+Intuit,896878,ai_applications,applications,2023,1,B0,,0.260546
+Intuit,896878,ai_applications,applications,2024,2,B0,,0.242079
+Intuit,896878,ai_applications,applications,2025,3,B0,,0.103832
+Palantir,1321655,ai_applications,applications,2021,-1,B0,,0.84762
+Palantir,1321655,ai_applications,applications,2022,0,B0,,1.77724
+Palantir,1321655,ai_applications,applications,2023,1,B0,,0.453139
+Palantir,1321655,ai_applications,applications,2024,2,B0,,0.399975
+Palantir,1321655,ai_applications,applications,2025,3,B0,,1.29593
+Salesforce,1108524,ai_applications,applications,2021,-1,B0,,0.217404
+Salesforce,1108524,ai_applications,applications,2022,0,B0,,0.210777
+Salesforce,1108524,ai_applications,applications,2023,1,B0,,0.185906
+Salesforce,1108524,ai_applications,applications,2024,2,B0,,0.189244
+Salesforce,1108524,ai_applications,applications,2025,3,B0,,0.163591
+ServiceNow,1373715,ai_applications,applications,2021,-1,B0,,0.830508
+ServiceNow,1373715,ai_applications,applications,2022,0,B0,,1.27021
+ServiceNow,1373715,ai_applications,applications,2023,1,B0,,1.23488
+ServiceNow,1373715,ai_applications,applications,2024,2,B0,,1.51064
+ServiceNow,1373715,ai_applications,applications,2025,3,B0,,1.17615
+Snowflake,1640147,ai_applications,applications,2021,-1,B0,,0.754535
+Snowflake,1640147,ai_applications,applications,2022,0,B0,,0.395499
+Snowflake,1640147,ai_applications,applications,2023,1,B0,,0.29262
+Snowflake,1640147,ai_applications,applications,2024,2,B0,,0.253572
+Snowflake,1640147,ai_applications,applications,2025,3,B0,,0.461017
+Workday,1327811,ai_applications,applications,2021,-1,B0,,0.652095
+Workday,1327811,ai_applications,applications,2022,0,B0,,1.32364
+Workday,1327811,ai_applications,applications,2023,1,B0,,1.14286
+Workday,1327811,ai_applications,applications,2024,2,B0,,1.107
+Workday,1327811,ai_applications,applications,2025,3,B0,,0.683544
+Intel,50863,ai_chips,chips,2021,4,B0,,1.58862
+Intel,50863,ai_chips,chips,2022,5,B0,,1.90595
+Intel,50863,ai_chips,chips,2023,6,B0,,2.68173
+Intel,50863,ai_chips,chips,2024,7,B0,,2.10423
+Intel,50863,ai_chips,chips,2025,8,B0,,1.25115
+Micron,723125,ai_chips,chips,2021,4,B0,,1.6141
+Micron,723125,ai_chips,chips,2022,5,B0,,1.69576
+Micron,723125,ai_chips,chips,2023,6,B0,,0.989685
+Micron,723125,ai_chips,chips,2024,7,B0,,1.07789
+Micron,723125,ai_chips,chips,2025,8,B0,,1.89859
+NVIDIA,1045810,ai_chips,chips,2021,4,B0,,0.831346
+NVIDIA,1045810,ai_chips,chips,2022,5,B0,,1.18718
+NVIDIA,1045810,ai_chips,chips,2023,6,B0,,0.708886
+NVIDIA,1045810,ai_chips,chips,2024,7,B0,,1.73605
+NVIDIA,1045810,ai_chips,chips,2025,8,B0,,2.12522
+Texas Instruments,97476,ai_chips,chips,2021,4,B0,,2.7447
+Texas Instruments,97476,ai_chips,chips,2022,5,B0,,3.02378
+Texas Instruments,97476,ai_chips,chips,2023,6,B0,,4.31574
+Texas Instruments,97476,ai_chips,chips,2024,7,B0,,3.19629
+Texas Instruments,97476,ai_chips,chips,2025,8,B0,,2.37226
+Alphabet,1652044,ai_datacenter,infrastructure,2021,-2,B0,,2.39852
+Alphabet,1652044,ai_datacenter,infrastructure,2022,-1,B0,,2.33655
+Alphabet,1652044,ai_datacenter,infrastructure,2023,0,B0,,2.69973
+Alphabet,1652044,ai_datacenter,infrastructure,2024,1,B0,,3.43119
+Alphabet,1652044,ai_datacenter,infrastructure,2025,2,B0,,4.3266
+Amazon,1018724,ai_datacenter,infrastructure,2021,-2,B0,,1.78018
+Amazon,1018724,ai_datacenter,infrastructure,2022,-1,B0,,1.51821
+Amazon,1018724,ai_datacenter,infrastructure,2023,0,B0,,1.08355
+Amazon,1018724,ai_datacenter,infrastructure,2024,1,B0,,1.5721
+Amazon,1018724,ai_datacenter,infrastructure,2025,2,B0,,2.00467
+CoreWeave,1769628,ai_datacenter,infrastructure,2022,-1,B0,,1.3911
+CoreWeave,1769628,ai_datacenter,infrastructure,2023,0,B0,,28.5728
+CoreWeave,1769628,ai_datacenter,infrastructure,2024,1,B0,,10.0834
+CoreWeave,1769628,ai_datacenter,infrastructure,2025,2,B0,,4.2009
+Digital Realty,1297996,ai_datacenter,infrastructure,2021,-2,B0,,1.69563
+Digital Realty,1297996,ai_datacenter,infrastructure,2022,-1,B0,,1.67504
+Digital Realty,1297996,ai_datacenter,infrastructure,2023,0,B0,,2.08017
+Digital Realty,1297996,ai_datacenter,infrastructure,2024,1,B0,,1.59823
+Digital Realty,1297996,ai_datacenter,infrastructure,2025,2,B0,,1.67904
+Equinix,1101239,ai_datacenter,infrastructure,2021,-2,B0,,1.65701
+Equinix,1101239,ai_datacenter,infrastructure,2022,-1,B0,,1.30967
+Equinix,1101239,ai_datacenter,infrastructure,2023,0,B0,,1.50721
+Equinix,1101239,ai_datacenter,infrastructure,2024,1,B0,,1.52461
+Equinix,1101239,ai_datacenter,infrastructure,2025,2,B0,,2.08664
+Meta,1326801,ai_datacenter,infrastructure,2021,-2,B0,,2.33049
+Meta,1326801,ai_datacenter,infrastructure,2022,-1,B0,,3.61858
+Meta,1326801,ai_datacenter,infrastructure,2023,0,B0,,2.43926
+Meta,1326801,ai_datacenter,infrastructure,2024,1,B0,,2.40392
+Meta,1326801,ai_datacenter,infrastructure,2025,2,B0,,3.74361
+Microsoft,789019,ai_datacenter,infrastructure,2021,-2,B0,,1.89193
+Microsoft,789019,ai_datacenter,infrastructure,2022,-1,B0,,1.63603
+Microsoft,789019,ai_datacenter,infrastructure,2023,0,B0,,2.082
+Microsoft,789019,ai_datacenter,infrastructure,2024,1,B0,,2.22385
+Microsoft,789019,ai_datacenter,infrastructure,2025,2,B0,,2.30539
+Oracle,1341439,ai_datacenter,infrastructure,2021,-2,B0,,1.44491
+Oracle,1341439,ai_datacenter,infrastructure,2022,-1,B0,,1.42354
+Oracle,1341439,ai_datacenter,infrastructure,2023,0,B0,,1.11842
+Oracle,1341439,ai_datacenter,infrastructure,2024,1,B0,,3.43618
+Oracle,1341439,ai_datacenter,infrastructure,2025,2,B0,,5.98913
+Constellation Energy,1868275,ai_energy,energy,2021,-1,B0,,0.292731
+Constellation Energy,1868275,ai_energy,energy,2022,0,B0,,0.695921
+Constellation Energy,1868275,ai_energy,energy,2023,1,B0,,0.963405
+Constellation Energy,1868275,ai_energy,energy,2024,2,B0,,0.95
+Constellation Energy,1868275,ai_energy,energy,2025,3,B0,,1.13379
+NRG,1013871,ai_energy,energy,2021,-1,B0,,0.342675
+NRG,1013871,ai_energy,energy,2022,0,B0,,0.578864
+NRG,1013871,ai_energy,energy,2023,1,B0,,0.530612
+NRG,1013871,ai_energy,energy,2024,2,B0,,0.336422
+NRG,1013871,ai_energy,energy,2025,3,B0,,0.815789
+Vistra,1692819,ai_energy,energy,2021,-1,B0,,0.503902
+Vistra,1692819,ai_energy,energy,2022,0,B0,,0.635564
+Vistra,1692819,ai_energy,energy,2023,1,B0,,0.856851
+Vistra,1692819,ai_energy,energy,2024,2,B0,,0.789814
+Vistra,1692819,ai_energy,energy,2025,3,B0,,0.932881
+Clorox,21076,control_ai,control,2021,-1,B0,,1.56872
+Clorox,21076,control_ai,control,2022,0,B0,,1.12054
+Clorox,21076,control_ai,control,2023,1,B0,,0.966102
+Clorox,21076,control_ai,control,2024,2,B0,,0.902128
+Clorox,21076,control_ai,control,2025,3,B0,,1.00457
+Coca-Cola,21344,control_ai,control,2021,-1,B0,,0.94146
+Coca-Cola,21344,control_ai,control,2022,0,B0,,1.17778
+Coca-Cola,21344,control_ai,control,2023,1,B0,,1.64184
+Coca-Cola,21344,control_ai,control,2024,2,B0,,1.92
+Coca-Cola,21344,control_ai,control,2025,3,B0,,2.01143
+Colgate-Palmolive,21665,control_ai,control,2021,-1,B0,,1.01978
+Colgate-Palmolive,21665,control_ai,control,2022,0,B0,,1.27706
+Colgate-Palmolive,21665,control_ai,control,2023,1,B0,,1.24339
+Colgate-Palmolive,21665,control_ai,control,2024,2,B0,,0.927273
+Colgate-Palmolive,21665,control_ai,control,2025,3,B0,,0.895238
+General Mills,40704,control_ai,control,2021,-1,B0,,0.997194
+General Mills,40704,control_ai,control,2022,0,B0,,1.26143
+General Mills,40704,control_ai,control,2023,1,B0,,1.40058
+General Mills,40704,control_ai,control,2024,2,B0,,1.16011
+General Mills,40704,control_ai,control,2025,3,B0,,0.972442
+Genuine Parts,40987,control_ai,control,2021,-1,B0,,0.914648
+Genuine Parts,40987,control_ai,control,2022,0,B0,,0.976462
+Genuine Parts,40987,control_ai,control,2023,1,B0,,1.46258
+Genuine Parts,40987,control_ai,control,2024,2,B0,,1.39061
+Genuine Parts,40987,control_ai,control,2025,3,B0,,0.873267
+Hershey,47111,control_ai,control,2021,-1,B0,,1.5742
+Hershey,47111,control_ai,control,2022,0,B0,,1.37081
+Hershey,47111,control_ai,control,2023,1,B0,,1.83678
+Hershey,47111,control_ai,control,2024,2,B0,,1.33099
+Hershey,47111,control_ai,control,2025,3,B0,,0.902563
+Johnson & Johnson,200406,control_ai,control,2021,-1,B0,,0.494181
+Johnson & Johnson,200406,control_ai,control,2022,0,B0,,0.575179
+Johnson & Johnson,200406,control_ai,control,2023,1,B0,,0.606866
+Johnson & Johnson,200406,control_ai,control,2024,2,B0,,0.602807
+Johnson & Johnson,200406,control_ai,control,2025,3,B0,,0.644009
+Kimberly-Clark,55785,control_ai,control,2021,-1,B0,,1.31462
+Kimberly-Clark,55785,control_ai,control,2022,0,B0,,1.1618
+Kimberly-Clark,55785,control_ai,control,2023,1,B0,,1.01726
+Kimberly-Clark,55785,control_ai,control,2024,2,B0,,0.923175
+Kimberly-Clark,55785,control_ai,control,2025,3,B0,,1.41366
+PepsiCo,77476,control_ai,control,2021,-1,B0,,1.70664
+PepsiCo,77476,control_ai,control,2022,0,B0,,1.88455
+PepsiCo,77476,control_ai,control,2023,1,B0,,1.87178
+PepsiCo,77476,control_ai,control,2024,2,B0,,1.68291
+PepsiCo,77476,control_ai,control,2025,3,B0,,1.27934
+Procter & Gamble,80424,control_ai,control,2021,-1,B0,,1.01901
+Procter & Gamble,80424,control_ai,control,2022,0,B0,,1.12433
+Procter & Gamble,80424,control_ai,control,2023,1,B0,,1.12822
+Procter & Gamble,80424,control_ai,control,2024,2,B0,,1.1471
+Procter & Gamble,80424,control_ai,control,2025,3,B0,,1.32525
+Sherwin-Williams,89800,control_ai,control,2021,-1,B0,,0.649668
+Sherwin-Williams,89800,control_ai,control,2022,0,B0,,1.1091
+Sherwin-Williams,89800,control_ai,control,2023,1,B0,,1.42715
+Sherwin-Williams,89800,control_ai,control,2024,2,B0,,1.71474
+Sherwin-Williams,89800,control_ai,control,2025,3,B0,,1.17831
+W.W. Grainger,277135,control_ai,control,2021,-1,B0,,1.37838
+W.W. Grainger,277135,control_ai,control,2022,0,B0,,1.17972
+W.W. Grainger,277135,control_ai,control,2023,1,B0,,1.6065
+W.W. Grainger,277135,control_ai,control,2024,2,B0,,1.73955
+W.W. Grainger,277135,control_ai,control,2025,3,B0,,2.07273
+Adobe,796343,ai_applications,applications,2021,-1,M1,0.01,0.20069
+Adobe,796343,ai_applications,applications,2022,0,M1,0.01,0.190506
+Adobe,796343,ai_applications,applications,2023,1,M1,0.01,0.188982
+Adobe,796343,ai_applications,applications,2024,2,M1,0.01,0.176745
+Adobe,796343,ai_applications,applications,2025,3,M1,0.01,0.157517
+C3.ai,1577526,ai_applications,applications,2021,-1,M1,0.01,0.659916
+C3.ai,1577526,ai_applications,applications,2022,0,M1,0.01,0.760688
+C3.ai,1577526,ai_applications,applications,2023,1,M1,0.01,0.678589
+C3.ai,1577526,ai_applications,applications,2024,2,M1,0.01,0.655356
+C3.ai,1577526,ai_applications,applications,2025,3,M1,0.01,0.728487
+Datadog,1561550,ai_applications,applications,2021,-1,M1,0.01,0.256016
+Datadog,1561550,ai_applications,applications,2022,0,M1,0.01,0.250582
+Datadog,1561550,ai_applications,applications,2023,1,M1,0.01,0.239478
+Datadog,1561550,ai_applications,applications,2024,2,M1,0.01,0.24372
+Datadog,1561550,ai_applications,applications,2025,3,M1,0.01,0.241524
+Intuit,896878,ai_applications,applications,2021,-1,M1,0.01,0.203662
+Intuit,896878,ai_applications,applications,2022,0,M1,0.01,0.245235
+Intuit,896878,ai_applications,applications,2023,1,M1,0.01,0.228797
+Intuit,896878,ai_applications,applications,2024,2,M1,0.01,0.226292
+Intuit,896878,ai_applications,applications,2025,3,M1,0.01,0.220354
+Palantir,1321655,ai_applications,applications,2021,-1,M1,0.01,0.281207
+Palantir,1321655,ai_applications,applications,2022,0,M1,0.01,0.287841
+Palantir,1321655,ai_applications,applications,2023,1,M1,0.01,0.248339
+Palantir,1321655,ai_applications,applications,2024,2,M1,0.01,0.253062
+Palantir,1321655,ai_applications,applications,2025,3,M1,0.01,0.235849
+Salesforce,1108524,ai_applications,applications,2021,-1,M1,0.01,0.279715
+Salesforce,1108524,ai_applications,applications,2022,0,M1,0.01,0.269058
+Salesforce,1108524,ai_applications,applications,2023,1,M1,0.01,0.255663
+Salesforce,1108524,ai_applications,applications,2024,2,M1,0.01,0.248557
+Salesforce,1108524,ai_applications,applications,2025,3,M1,0.01,0.244461
+ServiceNow,1373715,ai_applications,applications,2021,-1,M1,0.01,0.244624
+ServiceNow,1373715,ai_applications,applications,2022,0,M1,0.01,0.266795
+ServiceNow,1373715,ai_applications,applications,2023,1,M1,0.01,0.268797
+ServiceNow,1373715,ai_applications,applications,2024,2,M1,0.01,0.257721
+ServiceNow,1373715,ai_applications,applications,2025,3,M1,0.01,0.237855
+Snowflake,1640147,ai_applications,applications,2021,-1,M1,0.01,0.31848
+Snowflake,1640147,ai_applications,applications,2022,0,M1,0.01,0.31153
+Snowflake,1640147,ai_applications,applications,2023,1,M1,0.01,0.304106
+Snowflake,1640147,ai_applications,applications,2024,2,M1,0.01,0.308928
+Snowflake,1640147,ai_applications,applications,2025,3,M1,0.01,0.29915
+Workday,1327811,ai_applications,applications,2021,-1,M1,0.01,0.264526
+Workday,1327811,ai_applications,applications,2022,0,M1,0.01,0.309203
+Workday,1327811,ai_applications,applications,2023,1,M1,0.01,0.246217
+Workday,1327811,ai_applications,applications,2024,2,M1,0.01,0.242902
+Workday,1327811,ai_applications,applications,2025,3,M1,0.01,0.225866
+Intel,50863,ai_chips,chips,2021,4,M1,0.01,0.380186
+Intel,50863,ai_chips,chips,2022,5,M1,0.01,0.472549
+Intel,50863,ai_chips,chips,2023,6,M1,0.01,0.50105
+Intel,50863,ai_chips,chips,2024,7,M1,0.01,0.515931
+Intel,50863,ai_chips,chips,2025,8,M1,0.01,0.467436
+Micron,723125,ai_chips,chips,2021,4,M1,0.01,0.412842
+Micron,723125,ai_chips,chips,2022,5,M1,0.01,0.407556
+Micron,723125,ai_chips,chips,2023,6,M1,0.01,0.535901
+Micron,723125,ai_chips,chips,2024,7,M1,0.01,0.4451
+Micron,723125,ai_chips,chips,2025,8,M1,0.01,0.422205
+NVIDIA,1045810,ai_chips,chips,2021,4,M1,0.01,0.20728
+NVIDIA,1045810,ai_chips,chips,2022,5,M1,0.01,0.305107
+NVIDIA,1045810,ai_chips,chips,2023,6,M1,0.01,0.133691
+NVIDIA,1045810,ai_chips,chips,2024,7,M1,0.01,0.124671
+NVIDIA,1045810,ai_chips,chips,2025,8,M1,0.01,0.134408
+Texas Instruments,97476,ai_chips,chips,2021,4,M1,0.01,0.247594
+Texas Instruments,97476,ai_chips,chips,2022,5,M1,0.01,0.257743
+Texas Instruments,97476,ai_chips,chips,2023,6,M1,0.01,0.40135
+Texas Instruments,97476,ai_chips,chips,2024,7,M1,0.01,0.418018
+Texas Instruments,97476,ai_chips,chips,2025,8,M1,0.01,0.383605
+Alphabet,1652044,ai_datacenter,infrastructure,2021,-2,M1,0.01,0.243552
+Alphabet,1652044,ai_datacenter,infrastructure,2022,-1,M1,0.01,0.27704
+Alphabet,1652044,ai_datacenter,infrastructure,2023,0,M1,0.01,0.263123
+Alphabet,1652044,ai_datacenter,infrastructure,2024,1,M1,0.01,0.287817
+Alphabet,1652044,ai_datacenter,infrastructure,2025,2,M1,0.01,0.346184
+Amazon,1018724,ai_datacenter,infrastructure,2021,-2,M1,0.01,0.324063
+Amazon,1018724,ai_datacenter,infrastructure,2022,-1,M1,0.01,0.358826
+Amazon,1018724,ai_datacenter,infrastructure,2023,0,M1,0.01,0.294269
+Amazon,1018724,ai_datacenter,infrastructure,2024,1,M1,0.01,0.308927
+Amazon,1018724,ai_datacenter,infrastructure,2025,2,M1,0.01,0.348077
+CoreWeave,1769628,ai_datacenter,infrastructure,2022,-1,M1,0.01,0.362491
+CoreWeave,1769628,ai_datacenter,infrastructure,2023,0,M1,0.01,0.913999
+CoreWeave,1769628,ai_datacenter,infrastructure,2024,1,M1,0.01,0.847501
+CoreWeave,1769628,ai_datacenter,infrastructure,2025,2,M1,0.01,0.665089
+Digital Realty,1297996,ai_datacenter,infrastructure,2021,-2,M1,0.01,0.51129
+Digital Realty,1297996,ai_datacenter,infrastructure,2022,-1,M1,0.01,0.511504
+Digital Realty,1297996,ai_datacenter,infrastructure,2023,0,M1,0.01,0.529077
+Digital Realty,1297996,ai_datacenter,infrastructure,2024,1,M1,0.01,0.501337
+Digital Realty,1297996,ai_datacenter,infrastructure,2025,2,M1,0.01,0.497916
+Equinix,1101239,ai_datacenter,infrastructure,2021,-2,M1,0.01,0.476328
+Equinix,1101239,ai_datacenter,infrastructure,2022,-1,M1,0.01,0.446708
+Equinix,1101239,ai_datacenter,infrastructure,2023,0,M1,0.01,0.452339
+Equinix,1101239,ai_datacenter,infrastructure,2024,1,M1,0.01,0.459791
+Equinix,1101239,ai_datacenter,infrastructure,2025,2,M1,0.01,0.476795
+Meta,1326801,ai_datacenter,infrastructure,2021,-2,M1,0.01,0.267221
+Meta,1326801,ai_datacenter,infrastructure,2022,-1,M1,0.01,0.439282
+Meta,1326801,ai_datacenter,infrastructure,2023,0,M1,0.01,0.317979
+Meta,1326801,ai_datacenter,infrastructure,2024,1,M1,0.01,0.315308
+Meta,1326801,ai_datacenter,infrastructure,2025,2,M1,0.01,0.375841
+Microsoft,789019,ai_datacenter,infrastructure,2021,-2,M1,0.01,0.26433
+Microsoft,789019,ai_datacenter,infrastructure,2022,-1,M1,0.01,0.25557
+Microsoft,789019,ai_datacenter,infrastructure,2023,0,M1,0.01,0.284907
+Microsoft,789019,ai_datacenter,infrastructure,2024,1,M1,0.01,0.314227
+Microsoft,789019,ai_datacenter,infrastructure,2025,2,M1,0.01,0.345479
+Oracle,1341439,ai_datacenter,infrastructure,2021,-2,M1,0.01,0.472046
+Oracle,1341439,ai_datacenter,infrastructure,2022,-1,M1,0.01,0.420565
+Oracle,1341439,ai_datacenter,infrastructure,2023,0,M1,0.01,0.365193
+Oracle,1341439,ai_datacenter,infrastructure,2024,1,M1,0.01,0.481502
+Oracle,1341439,ai_datacenter,infrastructure,2025,2,M1,0.01,0.564712
+Constellation Energy,1868275,ai_energy,energy,2021,-1,M1,0.01,0.515243
+Constellation Energy,1868275,ai_energy,energy,2022,0,M1,0.01,0.503864
+Constellation Energy,1868275,ai_energy,energy,2023,1,M1,0.01,0.514706
+Constellation Energy,1868275,ai_energy,energy,2024,2,M1,0.01,0.453833
+Constellation Energy,1868275,ai_energy,energy,2025,3,M1,0.01,0.36907
+NRG,1013871,ai_energy,energy,2021,-1,M1,0.01,0.252979
+NRG,1013871,ai_energy,energy,2022,0,M1,0.01,0.314689
+NRG,1013871,ai_energy,energy,2023,1,M1,0.01,0.388454
+NRG,1013871,ai_energy,energy,2024,2,M1,0.01,0.184385
+NRG,1013871,ai_energy,energy,2025,3,M1,0.01,0.313521
+Vistra,1692819,ai_energy,energy,2021,-1,M1,0.01,0.49232
+Vistra,1692819,ai_energy,energy,2022,0,M1,0.01,0.46936
+Vistra,1692819,ai_energy,energy,2023,1,M1,0.01,0.313796
+Vistra,1692819,ai_energy,energy,2024,2,M1,0.01,0.341605
+Vistra,1692819,ai_energy,energy,2025,3,M1,0.01,0.394052
+Clorox,21076,control_ai,control,2021,-1,M1,0.01,0.18302
+Clorox,21076,control_ai,control,2022,0,M1,0.01,0.211799
+Clorox,21076,control_ai,control,2023,1,M1,0.01,0.166603
+Clorox,21076,control_ai,control,2024,2,M1,0.01,0.205622
+Clorox,21076,control_ai,control,2025,3,M1,0.01,0.146539
+Coca-Cola,21344,control_ai,control,2021,-1,M1,0.01,0.222193
+Coca-Cola,21344,control_ai,control,2022,0,M1,0.01,0.218772
+Coca-Cola,21344,control_ai,control,2023,1,M1,0.01,0.217552
+Coca-Cola,21344,control_ai,control,2024,2,M1,0.01,0.293102
+Coca-Cola,21344,control_ai,control,2025,3,M1,0.01,0.285528
+Colgate-Palmolive,21665,control_ai,control,2021,-1,M1,0.01,0.134084
+Colgate-Palmolive,21665,control_ai,control,2022,0,M1,0.01,0.191262
+Colgate-Palmolive,21665,control_ai,control,2023,1,M1,0.01,0.137745
+Colgate-Palmolive,21665,control_ai,control,2024,2,M1,0.01,0.114052
+Colgate-Palmolive,21665,control_ai,control,2025,3,M1,0.01,0.120907
+General Mills,40704,control_ai,control,2021,-1,M1,0.01,0.272947
+General Mills,40704,control_ai,control,2022,0,M1,0.01,0.337453
+General Mills,40704,control_ai,control,2023,1,M1,0.01,0.330689
+General Mills,40704,control_ai,control,2024,2,M1,0.01,0.232662
+General Mills,40704,control_ai,control,2025,3,M1,0.01,0.267238
+Genuine Parts,40987,control_ai,control,2021,-1,M1,0.01,0.166416
+Genuine Parts,40987,control_ai,control,2022,0,M1,0.01,0.172476
+Genuine Parts,40987,control_ai,control,2023,1,M1,0.01,0.221495
+Genuine Parts,40987,control_ai,control,2024,2,M1,0.01,0.2551
+Genuine Parts,40987,control_ai,control,2025,3,M1,0.01,0.28647
+Hershey,47111,control_ai,control,2021,-1,M1,0.01,0.21051
+Hershey,47111,control_ai,control,2022,0,M1,0.01,0.190948
+Hershey,47111,control_ai,control,2023,1,M1,0.01,0.240695
+Hershey,47111,control_ai,control,2024,2,M1,0.01,0.203978
+Hershey,47111,control_ai,control,2025,3,M1,0.01,0.203682
+Johnson & Johnson,200406,control_ai,control,2021,-1,M1,0.01,0.21663
+Johnson & Johnson,200406,control_ai,control,2022,0,M1,0.01,0.228607
+Johnson & Johnson,200406,control_ai,control,2023,1,M1,0.01,0.244745
+Johnson & Johnson,200406,control_ai,control,2024,2,M1,0.01,0.231431
+Johnson & Johnson,200406,control_ai,control,2025,3,M1,0.01,0.231163
+Kimberly-Clark,55785,control_ai,control,2021,-1,M1,0.01,0.217603
+Kimberly-Clark,55785,control_ai,control,2022,0,M1,0.01,0.196508
+Kimberly-Clark,55785,control_ai,control,2023,1,M1,0.01,0.15852
+Kimberly-Clark,55785,control_ai,control,2024,2,M1,0.01,0.14576
+Kimberly-Clark,55785,control_ai,control,2025,3,M1,0.01,0.24617
+PepsiCo,77476,control_ai,control,2021,-1,M1,0.01,0.270243
+PepsiCo,77476,control_ai,control,2022,0,M1,0.01,0.27709
+PepsiCo,77476,control_ai,control,2023,1,M1,0.01,0.268247
+PepsiCo,77476,control_ai,control,2024,2,M1,0.01,0.266115
+PepsiCo,77476,control_ai,control,2025,3,M1,0.01,0.263089
+Procter & Gamble,80424,control_ai,control,2021,-1,M1,0.01,0.19197
+Procter & Gamble,80424,control_ai,control,2022,0,M1,0.01,0.197016
+Procter & Gamble,80424,control_ai,control,2023,1,M1,0.01,0.190468
+Procter & Gamble,80424,control_ai,control,2024,2,M1,0.01,0.188439
+Procter & Gamble,80424,control_ai,control,2025,3,M1,0.01,0.211736
+Sherwin-Williams,89800,control_ai,control,2021,-1,M1,0.01,0.171695
+Sherwin-Williams,89800,control_ai,control,2022,0,M1,0.01,0.245947
+Sherwin-Williams,89800,control_ai,control,2023,1,M1,0.01,0.208557
+Sherwin-Williams,89800,control_ai,control,2024,2,M1,0.01,0.239157
+Sherwin-Williams,89800,control_ai,control,2025,3,M1,0.01,0.206794
+W.W. Grainger,277135,control_ai,control,2021,-1,M1,0.01,0.11992
+W.W. Grainger,277135,control_ai,control,2022,0,M1,0.01,0.0875826
+W.W. Grainger,277135,control_ai,control,2023,1,M1,0.01,0.0988348
+W.W. Grainger,277135,control_ai,control,2024,2,M1,0.01,0.11506
+W.W. Grainger,277135,control_ai,control,2025,3,M1,0.01,0.135218
+Adobe,796343,ai_applications,applications,2021,-1,M2,0.01,0.155616
+Adobe,796343,ai_applications,applications,2022,0,M2,0.01,0.145116
+Adobe,796343,ai_applications,applications,2023,1,M2,0.01,0.135404
+Adobe,796343,ai_applications,applications,2024,2,M2,0.01,0.138409
+Adobe,796343,ai_applications,applications,2025,3,M2,0.01,0.127493
+C3.ai,1577526,ai_applications,applications,2021,-1,M2,0.01,0.468258
+C3.ai,1577526,ai_applications,applications,2022,0,M2,0.01,0.647836
+C3.ai,1577526,ai_applications,applications,2023,1,M2,0.01,0.570181
+C3.ai,1577526,ai_applications,applications,2024,2,M2,0.01,0.60179
+C3.ai,1577526,ai_applications,applications,2025,3,M2,0.01,0.747735
+Datadog,1561550,ai_applications,applications,2021,-1,M2,0.01,0.234021
+Datadog,1561550,ai_applications,applications,2022,0,M2,0.01,0.233634
+Datadog,1561550,ai_applications,applications,2023,1,M2,0.01,0.211365
+Datadog,1561550,ai_applications,applications,2024,2,M2,0.01,0.21769
+Datadog,1561550,ai_applications,applications,2025,3,M2,0.01,0.201615
+Intuit,896878,ai_applications,applications,2021,-1,M2,0.01,0.145753
+Intuit,896878,ai_applications,applications,2022,0,M2,0.01,0.221239
+Intuit,896878,ai_applications,applications,2023,1,M2,0.01,0.195153
+Intuit,896878,ai_applications,applications,2024,2,M2,0.01,0.199816
+Intuit,896878,ai_applications,applications,2025,3,M2,0.01,0.194536
+Palantir,1321655,ai_applications,applications,2021,-1,M2,0.01,0.365782
+Palantir,1321655,ai_applications,applications,2022,0,M2,0.01,0.365114
+Palantir,1321655,ai_applications,applications,2023,1,M2,0.01,0.256315
+Palantir,1321655,ai_applications,applications,2024,2,M2,0.01,0.215272
+Palantir,1321655,ai_applications,applications,2025,3,M2,0.01,0.147292
+Salesforce,1108524,ai_applications,applications,2021,-1,M2,0.01,0.294729
+Salesforce,1108524,ai_applications,applications,2022,0,M2,0.01,0.288251
+Salesforce,1108524,ai_applications,applications,2023,1,M2,0.01,0.265766
+Salesforce,1108524,ai_applications,applications,2024,2,M2,0.01,0.255754
+Salesforce,1108524,ai_applications,applications,2025,3,M2,0.01,0.269281
+ServiceNow,1373715,ai_applications,applications,2021,-1,M2,0.01,0.292655
+ServiceNow,1373715,ai_applications,applications,2022,0,M2,0.01,0.304582
+ServiceNow,1373715,ai_applications,applications,2023,1,M2,0.01,0.29528
+ServiceNow,1373715,ai_applications,applications,2024,2,M2,0.01,0.273832
+ServiceNow,1373715,ai_applications,applications,2025,3,M2,0.01,0.256374
+Snowflake,1640147,ai_applications,applications,2021,-1,M2,0.01,0.274586
+Snowflake,1640147,ai_applications,applications,2022,0,M2,0.01,0.308142
+Snowflake,1640147,ai_applications,applications,2023,1,M2,0.01,0.350593
+Snowflake,1640147,ai_applications,applications,2024,2,M2,0.01,0.426973
+Snowflake,1640147,ai_applications,applications,2025,3,M2,0.01,0.458092
+Workday,1327811,ai_applications,applications,2021,-1,M2,0.01,0.345689
+Workday,1327811,ai_applications,applications,2022,0,M2,0.01,0.339701
+Workday,1327811,ai_applications,applications,2023,1,M2,0.01,0.253041
+Workday,1327811,ai_applications,applications,2024,2,M2,0.01,0.248407
+Workday,1327811,ai_applications,applications,2025,3,M2,0.01,0.253537
+Intel,50863,ai_chips,chips,2021,4,M2,0.01,0.307432
+Intel,50863,ai_chips,chips,2022,5,M2,0.01,0.403916
+Intel,50863,ai_chips,chips,2023,6,M2,0.01,0.43552
+Intel,50863,ai_chips,chips,2024,7,M2,0.01,0.475144
+Intel,50863,ai_chips,chips,2025,8,M2,0.01,0.40908
+Micron,723125,ai_chips,chips,2021,4,M2,0.01,0.259085
+Micron,723125,ai_chips,chips,2022,5,M2,0.01,0.24817
+Micron,723125,ai_chips,chips,2023,6,M2,0.01,0.385962
+Micron,723125,ai_chips,chips,2024,7,M2,0.01,0.3241
+Micron,723125,ai_chips,chips,2025,8,M2,0.01,0.301875
+NVIDIA,1045810,ai_chips,chips,2021,4,M2,0.01,0.142336
+NVIDIA,1045810,ai_chips,chips,2022,5,M2,0.01,0.246101
+NVIDIA,1045810,ai_chips,chips,2023,6,M2,0.01,0.0892205
+NVIDIA,1045810,ai_chips,chips,2024,7,M2,0.01,0.0720846
+NVIDIA,1045810,ai_chips,chips,2025,8,M2,0.01,0.0726619
+Texas Instruments,97476,ai_chips,chips,2021,4,M2,0.01,0.139518
+Texas Instruments,97476,ai_chips,chips,2022,5,M2,0.01,0.146893
+Texas Instruments,97476,ai_chips,chips,2023,6,M2,0.01,0.24413
+Texas Instruments,97476,ai_chips,chips,2024,7,M2,0.01,0.269308
+Texas Instruments,97476,ai_chips,chips,2025,8,M2,0.01,0.24548
+Alphabet,1652044,ai_datacenter,infrastructure,2021,-2,M2,0.01,0.154876
+Alphabet,1652044,ai_datacenter,infrastructure,2022,-1,M2,0.01,0.185454
+Alphabet,1652044,ai_datacenter,infrastructure,2023,0,M2,0.01,0.178553
+Alphabet,1652044,ai_datacenter,infrastructure,2024,1,M2,0.01,0.192508
+Alphabet,1652044,ai_datacenter,infrastructure,2025,2,M2,0.01,0.239292
+Amazon,1018724,ai_datacenter,infrastructure,2021,-2,M2,0.01,0.32474
+Amazon,1018724,ai_datacenter,infrastructure,2022,-1,M2,0.01,0.371929
+Amazon,1018724,ai_datacenter,infrastructure,2023,0,M2,0.01,0.299204
+Amazon,1018724,ai_datacenter,infrastructure,2024,1,M2,0.01,0.298341
+Amazon,1018724,ai_datacenter,infrastructure,2025,2,M2,0.01,0.32464
+CoreWeave,1769628,ai_datacenter,infrastructure,2022,-1,M2,0.01,0.379608
+CoreWeave,1769628,ai_datacenter,infrastructure,2023,0,M2,0.01,0.907473
+CoreWeave,1769628,ai_datacenter,infrastructure,2024,1,M2,0.01,0.874542
+CoreWeave,1769628,ai_datacenter,infrastructure,2025,2,M2,0.01,0.710944
+Digital Realty,1297996,ai_datacenter,infrastructure,2021,-2,M2,0.01,0.471594
+Digital Realty,1297996,ai_datacenter,infrastructure,2022,-1,M2,0.01,0.479136
+Digital Realty,1297996,ai_datacenter,infrastructure,2023,0,M2,0.01,0.495868
+Digital Realty,1297996,ai_datacenter,infrastructure,2024,1,M2,0.01,0.469032
+Digital Realty,1297996,ai_datacenter,infrastructure,2025,2,M2,0.01,0.464499
+Equinix,1101239,ai_datacenter,infrastructure,2021,-2,M2,0.01,0.470906
+Equinix,1101239,ai_datacenter,infrastructure,2022,-1,M2,0.01,0.442736
+Equinix,1101239,ai_datacenter,infrastructure,2023,0,M2,0.01,0.449822
+Equinix,1101239,ai_datacenter,infrastructure,2024,1,M2,0.01,0.447167
+Equinix,1101239,ai_datacenter,infrastructure,2025,2,M2,0.01,0.466746
+Meta,1326801,ai_datacenter,infrastructure,2021,-2,M2,0.01,0.170181
+Meta,1326801,ai_datacenter,infrastructure,2022,-1,M2,0.01,0.351847
+Meta,1326801,ai_datacenter,infrastructure,2023,0,M2,0.01,0.238638
+Meta,1326801,ai_datacenter,infrastructure,2024,1,M2,0.01,0.232815
+Meta,1326801,ai_datacenter,infrastructure,2025,2,M2,0.01,0.304228
+Microsoft,789019,ai_datacenter,infrastructure,2021,-2,M2,0.01,0.240687
+Microsoft,789019,ai_datacenter,infrastructure,2022,-1,M2,0.01,0.234767
+Microsoft,789019,ai_datacenter,infrastructure,2023,0,M2,0.01,0.249642
+Microsoft,789019,ai_datacenter,infrastructure,2024,1,M2,0.01,0.283676
+Microsoft,789019,ai_datacenter,infrastructure,2025,2,M2,0.01,0.298355
+Oracle,1341439,ai_datacenter,infrastructure,2021,-2,M2,0.01,0.490558
+Oracle,1341439,ai_datacenter,infrastructure,2022,-1,M2,0.01,0.507196
+Oracle,1341439,ai_datacenter,infrastructure,2023,0,M2,0.01,0.443072
+Oracle,1341439,ai_datacenter,infrastructure,2024,1,M2,0.01,0.535183
+Oracle,1341439,ai_datacenter,infrastructure,2025,2,M2,0.01,0.588923
+Constellation Energy,1868275,ai_energy,energy,2021,-1,M2,0.01,0.541496
+Constellation Energy,1868275,ai_energy,energy,2022,0,M2,0.01,0.508581
+Constellation Energy,1868275,ai_energy,energy,2023,1,M2,0.01,0.513079
+Constellation Energy,1868275,ai_energy,energy,2024,2,M2,0.01,0.447809
+Constellation Energy,1868275,ai_energy,energy,2025,3,M2,0.01,0.377996
+NRG,1013871,ai_energy,energy,2021,-1,M2,0.01,0.253674
+NRG,1013871,ai_energy,energy,2022,0,M2,0.01,0.312709
+NRG,1013871,ai_energy,energy,2023,1,M2,0.01,0.392963
+NRG,1013871,ai_energy,energy,2024,2,M2,0.01,0.212759
+NRG,1013871,ai_energy,energy,2025,3,M2,0.01,0.305241
+Vistra,1692819,ai_energy,energy,2021,-1,M2,0.01,0.507825
+Vistra,1692819,ai_energy,energy,2022,0,M2,0.01,0.508243
+Vistra,1692819,ai_energy,energy,2023,1,M2,0.01,0.360825
+Vistra,1692819,ai_energy,energy,2024,2,M2,0.01,0.383708
+Vistra,1692819,ai_energy,energy,2025,3,M2,0.01,0.442481
+Clorox,21076,control_ai,control,2021,-1,M2,0.01,0.218823
+Clorox,21076,control_ai,control,2022,0,M2,0.01,0.240833
+Clorox,21076,control_ai,control,2023,1,M2,0.01,0.20962
+Clorox,21076,control_ai,control,2024,2,M2,0.01,0.245148
+Clorox,21076,control_ai,control,2025,3,M2,0.01,0.186501
+Coca-Cola,21344,control_ai,control,2021,-1,M2,0.01,0.203497
+Coca-Cola,21344,control_ai,control,2022,0,M2,0.01,0.197001
+Coca-Cola,21344,control_ai,control,2023,1,M2,0.01,0.196374
+Coca-Cola,21344,control_ai,control,2024,2,M2,0.01,0.254717
+Coca-Cola,21344,control_ai,control,2025,3,M2,0.01,0.233901
+Colgate-Palmolive,21665,control_ai,control,2021,-1,M2,0.01,0.116587
+Colgate-Palmolive,21665,control_ai,control,2022,0,M2,0.01,0.153367
+Colgate-Palmolive,21665,control_ai,control,2023,1,M2,0.01,0.117281
+Colgate-Palmolive,21665,control_ai,control,2024,2,M2,0.01,0.103604
+Colgate-Palmolive,21665,control_ai,control,2025,3,M2,0.01,0.11386
+General Mills,40704,control_ai,control,2021,-1,M2,0.01,0.270124
+General Mills,40704,control_ai,control,2022,0,M2,0.01,0.315917
+General Mills,40704,control_ai,control,2023,1,M2,0.01,0.309311
+General Mills,40704,control_ai,control,2024,2,M2,0.01,0.223019
+General Mills,40704,control_ai,control,2025,3,M2,0.01,0.255234
+Genuine Parts,40987,control_ai,control,2021,-1,M2,0.01,0.182405
+Genuine Parts,40987,control_ai,control,2022,0,M2,0.01,0.189516
+Genuine Parts,40987,control_ai,control,2023,1,M2,0.01,0.227072
+Genuine Parts,40987,control_ai,control,2024,2,M2,0.01,0.262003
+Genuine Parts,40987,control_ai,control,2025,3,M2,0.01,0.300189
+Hershey,47111,control_ai,control,2021,-1,M2,0.01,0.227328
+Hershey,47111,control_ai,control,2022,0,M2,0.01,0.207326
+Hershey,47111,control_ai,control,2023,1,M2,0.01,0.236432
+Hershey,47111,control_ai,control,2024,2,M2,0.01,0.201706
+Hershey,47111,control_ai,control,2025,3,M2,0.01,0.205347
+Johnson & Johnson,200406,control_ai,control,2021,-1,M2,0.01,0.192799
+Johnson & Johnson,200406,control_ai,control,2022,0,M2,0.01,0.211046
+Johnson & Johnson,200406,control_ai,control,2023,1,M2,0.01,0.201727
+Johnson & Johnson,200406,control_ai,control,2024,2,M2,0.01,0.198109
+Johnson & Johnson,200406,control_ai,control,2025,3,M2,0.01,0.196808
+Kimberly-Clark,55785,control_ai,control,2021,-1,M2,0.01,0.228036
+Kimberly-Clark,55785,control_ai,control,2022,0,M2,0.01,0.210812
+Kimberly-Clark,55785,control_ai,control,2023,1,M2,0.01,0.17322
+Kimberly-Clark,55785,control_ai,control,2024,2,M2,0.01,0.156544
+Kimberly-Clark,55785,control_ai,control,2025,3,M2,0.01,0.249744
+PepsiCo,77476,control_ai,control,2021,-1,M2,0.01,0.24846
+PepsiCo,77476,control_ai,control,2022,0,M2,0.01,0.250597
+PepsiCo,77476,control_ai,control,2023,1,M2,0.01,0.24666
+PepsiCo,77476,control_ai,control,2024,2,M2,0.01,0.24315
+PepsiCo,77476,control_ai,control,2025,3,M2,0.01,0.244217
+Procter & Gamble,80424,control_ai,control,2021,-1,M2,0.01,0.170724
+Procter & Gamble,80424,control_ai,control,2022,0,M2,0.01,0.170375
+Procter & Gamble,80424,control_ai,control,2023,1,M2,0.01,0.165418
+Procter & Gamble,80424,control_ai,control,2024,2,M2,0.01,0.157477
+Procter & Gamble,80424,control_ai,control,2025,3,M2,0.01,0.173869
+Sherwin-Williams,89800,control_ai,control,2021,-1,M2,0.01,0.217471
+Sherwin-Williams,89800,control_ai,control,2022,0,M2,0.01,0.275973
+Sherwin-Williams,89800,control_ai,control,2023,1,M2,0.01,0.240352
+Sherwin-Williams,89800,control_ai,control,2024,2,M2,0.01,0.260821
+Sherwin-Williams,89800,control_ai,control,2025,3,M2,0.01,0.252833
+W.W. Grainger,277135,control_ai,control,2021,-1,M2,0.01,0.0767169
+W.W. Grainger,277135,control_ai,control,2022,0,M2,0.01,0.0569531
+W.W. Grainger,277135,control_ai,control,2023,1,M2,0.01,0.0608318
+W.W. Grainger,277135,control_ai,control,2024,2,M2,0.01,0.0715147
+W.W. Grainger,277135,control_ai,control,2025,3,M2,0.01,0.0808681
+Adobe,796343,ai_applications,applications,2021,-1,M3,0.01,0.147283
+Adobe,796343,ai_applications,applications,2022,0,M3,0.01,0.139091
+Adobe,796343,ai_applications,applications,2023,1,M3,0.01,0.131263
+Adobe,796343,ai_applications,applications,2024,2,M3,0.01,0.135991
+Adobe,796343,ai_applications,applications,2025,3,M3,0.01,0.127071
+C3.ai,1577526,ai_applications,applications,2021,-1,M3,0.01,0.450934
+C3.ai,1577526,ai_applications,applications,2022,0,M3,0.01,0.63634
+C3.ai,1577526,ai_applications,applications,2023,1,M3,0.01,0.559511
+C3.ai,1577526,ai_applications,applications,2024,2,M3,0.01,0.59479
+C3.ai,1577526,ai_applications,applications,2025,3,M3,0.01,0.743542
+Datadog,1561550,ai_applications,applications,2021,-1,M3,0.01,0.221015
+Datadog,1561550,ai_applications,applications,2022,0,M3,0.01,0.223203
+Datadog,1561550,ai_applications,applications,2023,1,M3,0.01,0.203985
+Datadog,1561550,ai_applications,applications,2024,2,M3,0.01,0.212729
+Datadog,1561550,ai_applications,applications,2025,3,M3,0.01,0.199167
+Intuit,896878,ai_applications,applications,2021,-1,M3,0.01,0.137675
+Intuit,896878,ai_applications,applications,2022,0,M3,0.01,0.211918
+Intuit,896878,ai_applications,applications,2023,1,M3,0.01,0.188817
+Intuit,896878,ai_applications,applications,2024,2,M3,0.01,0.195625
+Intuit,896878,ai_applications,applications,2025,3,M3,0.01,0.192683
+Palantir,1321655,ai_applications,applications,2021,-1,M3,0.01,0.346869
+Palantir,1321655,ai_applications,applications,2022,0,M3,0.01,0.351853
+Palantir,1321655,ai_applications,applications,2023,1,M3,0.01,0.248429
+Palantir,1321655,ai_applications,applications,2024,2,M3,0.01,0.210736
+Palantir,1321655,ai_applications,applications,2025,3,M3,0.01,0.146132
+Salesforce,1108524,ai_applications,applications,2021,-1,M3,0.01,0.280006
+Salesforce,1108524,ai_applications,applications,2022,0,M3,0.01,0.276519
+Salesforce,1108524,ai_applications,applications,2023,1,M3,0.01,0.257482
+Salesforce,1108524,ai_applications,applications,2024,2,M3,0.01,0.250449
+Salesforce,1108524,ai_applications,applications,2025,3,M3,0.01,0.26685
+ServiceNow,1373715,ai_applications,applications,2021,-1,M3,0.01,0.278365
+ServiceNow,1373715,ai_applications,applications,2022,0,M3,0.01,0.293127
+ServiceNow,1373715,ai_applications,applications,2023,1,M3,0.01,0.286989
+ServiceNow,1373715,ai_applications,applications,2024,2,M3,0.01,0.268889
+ServiceNow,1373715,ai_applications,applications,2025,3,M3,0.01,0.254233
+Snowflake,1640147,ai_applications,applications,2021,-1,M3,0.01,0.260955
+Snowflake,1640147,ai_applications,applications,2022,0,M3,0.01,0.296464
+Snowflake,1640147,ai_applications,applications,2023,1,M3,0.01,0.341525
+Snowflake,1640147,ai_applications,applications,2024,2,M3,0.01,0.420566
+Snowflake,1640147,ai_applications,applications,2025,3,M3,0.01,0.452828
+Workday,1327811,ai_applications,applications,2021,-1,M3,0.01,0.330614
+Workday,1327811,ai_applications,applications,2022,0,M3,0.01,0.327419
+Workday,1327811,ai_applications,applications,2023,1,M3,0.01,0.245628
+Workday,1327811,ai_applications,applications,2024,2,M3,0.01,0.243593
+Workday,1327811,ai_applications,applications,2025,3,M3,0.01,0.251698
+Intel,50863,ai_chips,chips,2021,4,M3,0.01,0.309425
+Intel,50863,ai_chips,chips,2022,5,M3,0.01,0.409464
+Intel,50863,ai_chips,chips,2023,6,M3,0.01,0.445488
+Intel,50863,ai_chips,chips,2024,7,M3,0.01,0.488189
+Intel,50863,ai_chips,chips,2025,8,M3,0.01,0.425209
+Micron,723125,ai_chips,chips,2021,4,M3,0.01,0.26031
+Micron,723125,ai_chips,chips,2022,5,M3,0.01,0.252202
+Micron,723125,ai_chips,chips,2023,6,M3,0.01,0.39343
+Micron,723125,ai_chips,chips,2024,7,M3,0.01,0.334827
+Micron,723125,ai_chips,chips,2025,8,M3,0.01,0.31585
+NVIDIA,1045810,ai_chips,chips,2021,4,M3,0.01,0.142419
+NVIDIA,1045810,ai_chips,chips,2022,5,M3,0.01,0.249036
+NVIDIA,1045810,ai_chips,chips,2023,6,M3,0.01,0.0920281
+NVIDIA,1045810,ai_chips,chips,2024,7,M3,0.01,0.075432
+NVIDIA,1045810,ai_chips,chips,2025,8,M3,0.01,0.077033
+Texas Instruments,97476,ai_chips,chips,2021,4,M3,0.01,0.140795
+Texas Instruments,97476,ai_chips,chips,2022,5,M3,0.01,0.150214
+Texas Instruments,97476,ai_chips,chips,2023,6,M3,0.01,0.251547
+Texas Instruments,97476,ai_chips,chips,2024,7,M3,0.01,0.279605
+Texas Instruments,97476,ai_chips,chips,2025,8,M3,0.01,0.25781
+Alphabet,1652044,ai_datacenter,infrastructure,2021,-2,M3,0.01,0.145386
+Alphabet,1652044,ai_datacenter,infrastructure,2022,-1,M3,0.01,0.176395
+Alphabet,1652044,ai_datacenter,infrastructure,2023,0,M3,0.01,0.172165
+Alphabet,1652044,ai_datacenter,infrastructure,2024,1,M3,0.01,0.188141
+Alphabet,1652044,ai_datacenter,infrastructure,2025,2,M3,0.01,0.236825
+Amazon,1018724,ai_datacenter,infrastructure,2021,-2,M3,0.01,0.308464
+Amazon,1018724,ai_datacenter,infrastructure,2022,-1,M3,0.01,0.357177
+Amazon,1018724,ai_datacenter,infrastructure,2023,0,M3,0.01,0.28914
+Amazon,1018724,ai_datacenter,infrastructure,2024,1,M3,0.01,0.291461
+Amazon,1018724,ai_datacenter,infrastructure,2025,2,M3,0.01,0.32057
+CoreWeave,1769628,ai_datacenter,infrastructure,2022,-1,M3,0.01,0.373241
+CoreWeave,1769628,ai_datacenter,infrastructure,2023,0,M3,0.01,0.906529
+CoreWeave,1769628,ai_datacenter,infrastructure,2024,1,M3,0.01,0.871849
+CoreWeave,1769628,ai_datacenter,infrastructure,2025,2,M3,0.01,0.707074
+Digital Realty,1297996,ai_datacenter,infrastructure,2021,-2,M3,0.01,0.454651
+Digital Realty,1297996,ai_datacenter,infrastructure,2022,-1,M3,0.01,0.465914
+Digital Realty,1297996,ai_datacenter,infrastructure,2023,0,M3,0.01,0.486042
+Digital Realty,1297996,ai_datacenter,infrastructure,2024,1,M3,0.01,0.462576
+Digital Realty,1297996,ai_datacenter,infrastructure,2025,2,M3,0.01,0.461822
+Equinix,1101239,ai_datacenter,infrastructure,2021,-2,M3,0.01,0.452133
+Equinix,1101239,ai_datacenter,infrastructure,2022,-1,M3,0.01,0.427701
+Equinix,1101239,ai_datacenter,infrastructure,2023,0,M3,0.01,0.438486
+Equinix,1101239,ai_datacenter,infrastructure,2024,1,M3,0.01,0.439135
+Equinix,1101239,ai_datacenter,infrastructure,2025,2,M3,0.01,0.462702
+Meta,1326801,ai_datacenter,infrastructure,2021,-2,M3,0.01,0.159652
+Meta,1326801,ai_datacenter,infrastructure,2022,-1,M3,0.01,0.338313
+Meta,1326801,ai_datacenter,infrastructure,2023,0,M3,0.01,0.23012
+Meta,1326801,ai_datacenter,infrastructure,2024,1,M3,0.01,0.227016
+Meta,1326801,ai_datacenter,infrastructure,2025,2,M3,0.01,0.300767
+Microsoft,789019,ai_datacenter,infrastructure,2021,-2,M3,0.01,0.227084
+Microsoft,789019,ai_datacenter,infrastructure,2022,-1,M3,0.01,0.223908
+Microsoft,789019,ai_datacenter,infrastructure,2023,0,M3,0.01,0.241195
+Microsoft,789019,ai_datacenter,infrastructure,2024,1,M3,0.01,0.277346
+Microsoft,789019,ai_datacenter,infrastructure,2025,2,M3,0.01,0.294713
+Oracle,1341439,ai_datacenter,infrastructure,2021,-2,M3,0.01,0.470513
+Oracle,1341439,ai_datacenter,infrastructure,2022,-1,M3,0.01,0.49303
+Oracle,1341439,ai_datacenter,infrastructure,2023,0,M3,0.01,0.430333
+Oracle,1341439,ai_datacenter,infrastructure,2024,1,M3,0.01,0.526749
+Oracle,1341439,ai_datacenter,infrastructure,2025,2,M3,0.01,0.58458
+Constellation Energy,1868275,ai_energy,energy,2021,-1,M3,0.01,0.528159
+Constellation Energy,1868275,ai_energy,energy,2022,0,M3,0.01,0.497262
+Constellation Energy,1868275,ai_energy,energy,2023,1,M3,0.01,0.506053
+Constellation Energy,1868275,ai_energy,energy,2024,2,M3,0.01,0.444153
+Constellation Energy,1868275,ai_energy,energy,2025,3,M3,0.01,0.37749
+NRG,1013871,ai_energy,energy,2021,-1,M3,0.01,0.243437
+NRG,1013871,ai_energy,energy,2022,0,M3,0.01,0.303852
+NRG,1013871,ai_energy,energy,2023,1,M3,0.01,0.386459
+NRG,1013871,ai_energy,energy,2024,2,M3,0.01,0.210281
+NRG,1013871,ai_energy,energy,2025,3,M3,0.01,0.30513
+Vistra,1692819,ai_energy,energy,2021,-1,M3,0.01,0.491393
+Vistra,1692819,ai_energy,energy,2022,0,M3,0.01,0.495433
+Vistra,1692819,ai_energy,energy,2023,1,M3,0.01,0.35265
+Vistra,1692819,ai_energy,energy,2024,2,M3,0.01,0.379249
+Vistra,1692819,ai_energy,energy,2025,3,M3,0.01,0.441162
+Clorox,21076,control_ai,control,2021,-1,M3,0.01,0.209694
+Clorox,21076,control_ai,control,2022,0,M3,0.01,0.233341
+Clorox,21076,control_ai,control,2023,1,M3,0.01,0.204676
+Clorox,21076,control_ai,control,2024,2,M3,0.01,0.242542
+Clorox,21076,control_ai,control,2025,3,M3,0.01,0.187104
+Coca-Cola,21344,control_ai,control,2021,-1,M3,0.01,0.193899
+Coca-Cola,21344,control_ai,control,2022,0,M3,0.01,0.189963
+Coca-Cola,21344,control_ai,control,2023,1,M3,0.01,0.191703
+Coca-Cola,21344,control_ai,control,2024,2,M3,0.01,0.252285
+Coca-Cola,21344,control_ai,control,2025,3,M3,0.01,0.233964
+Colgate-Palmolive,21665,control_ai,control,2021,-1,M3,0.01,0.111163
+Colgate-Palmolive,21665,control_ai,control,2022,0,M3,0.01,0.148362
+Colgate-Palmolive,21665,control_ai,control,2023,1,M3,0.01,0.114808
+Colgate-Palmolive,21665,control_ai,control,2024,2,M3,0.01,0.102781
+Colgate-Palmolive,21665,control_ai,control,2025,3,M3,0.01,0.114312
+General Mills,40704,control_ai,control,2021,-1,M3,0.01,0.258724
+General Mills,40704,control_ai,control,2022,0,M3,0.01,0.306744
+General Mills,40704,control_ai,control,2023,1,M3,0.01,0.303301
+General Mills,40704,control_ai,control,2024,2,M3,0.01,0.220595
+General Mills,40704,control_ai,control,2025,3,M3,0.01,0.255027
+Genuine Parts,40987,control_ai,control,2021,-1,M3,0.01,0.173308
+Genuine Parts,40987,control_ai,control,2022,0,M3,0.01,0.182265
+Genuine Parts,40987,control_ai,control,2023,1,M3,0.01,0.221431
+Genuine Parts,40987,control_ai,control,2024,2,M3,0.01,0.258376
+Genuine Parts,40987,control_ai,control,2025,3,M3,0.01,0.298743
+Hershey,47111,control_ai,control,2021,-1,M3,0.01,0.217703
+Hershey,47111,control_ai,control,2022,0,M3,0.01,0.200468
+Hershey,47111,control_ai,control,2023,1,M3,0.01,0.231547
+Hershey,47111,control_ai,control,2024,2,M3,0.01,0.199461
+Hershey,47111,control_ai,control,2025,3,M3,0.01,0.204707
+Johnson & Johnson,200406,control_ai,control,2021,-1,M3,0.01,0.182852
+Johnson & Johnson,200406,control_ai,control,2022,0,M3,0.01,0.202837
+Johnson & Johnson,200406,control_ai,control,2023,1,M3,0.01,0.195896
+Johnson & Johnson,200406,control_ai,control,2024,2,M3,0.01,0.194536
+Johnson & Johnson,200406,control_ai,control,2025,3,M3,0.01,0.195831
+Kimberly-Clark,55785,control_ai,control,2021,-1,M3,0.01,0.219419
+Kimberly-Clark,55785,control_ai,control,2022,0,M3,0.01,0.205055
+Kimberly-Clark,55785,control_ai,control,2023,1,M3,0.01,0.170109
+Kimberly-Clark,55785,control_ai,control,2024,2,M3,0.01,0.155712
+Kimberly-Clark,55785,control_ai,control,2025,3,M3,0.01,0.250701
+PepsiCo,77476,control_ai,control,2021,-1,M3,0.01,0.238453
+PepsiCo,77476,control_ai,control,2022,0,M3,0.01,0.243301
+PepsiCo,77476,control_ai,control,2023,1,M3,0.01,0.24197
+PepsiCo,77476,control_ai,control,2024,2,M3,0.01,0.241068
+PepsiCo,77476,control_ai,control,2025,3,M3,0.01,0.244478
+Procter & Gamble,80424,control_ai,control,2021,-1,M3,0.01,0.162885
+Procter & Gamble,80424,control_ai,control,2022,0,M3,0.01,0.164538
+Procter & Gamble,80424,control_ai,control,2023,1,M3,0.01,0.161724
+Procter & Gamble,80424,control_ai,control,2024,2,M3,0.01,0.155678
+Procter & Gamble,80424,control_ai,control,2025,3,M3,0.01,0.174208
+Sherwin-Williams,89800,control_ai,control,2021,-1,M3,0.01,0.206977
+Sherwin-Williams,89800,control_ai,control,2022,0,M3,0.01,0.266806
+Sherwin-Williams,89800,control_ai,control,2023,1,M3,0.01,0.23466
+Sherwin-Williams,89800,control_ai,control,2024,2,M3,0.01,0.257859
+Sherwin-Williams,89800,control_ai,control,2025,3,M3,0.01,0.252141
+W.W. Grainger,277135,control_ai,control,2021,-1,M3,0.01,0.0730608
+W.W. Grainger,277135,control_ai,control,2022,0,M3,0.01,0.0548587
+W.W. Grainger,277135,control_ai,control,2023,1,M3,0.01,0.0593431
+W.W. Grainger,277135,control_ai,control,2024,2,M3,0.01,0.0707081
+W.W. Grainger,277135,control_ai,control,2025,3,M3,0.01,0.0810272
+Adobe,796343,ai_applications,applications,2021,-1,M4,,0.0147221
+Adobe,796343,ai_applications,applications,2022,0,M4,,0.0112379
+Adobe,796343,ai_applications,applications,2023,1,M4,,0.0119159
+Adobe,796343,ai_applications,applications,2024,2,M4,,0.0163199
+Adobe,796343,ai_applications,applications,2025,3,M4,,0.0125739
+C3.ai,1577526,ai_applications,applications,2021,-1,M4,,0.0535689
+C3.ai,1577526,ai_applications,applications,2022,0,M4,,0.0417982
+C3.ai,1577526,ai_applications,applications,2023,1,M4,,0.134888
+C3.ai,1577526,ai_applications,applications,2024,2,M4,,0.108825
+C3.ai,1577526,ai_applications,applications,2025,3,M4,,0.159997
+Datadog,1561550,ai_applications,applications,2021,-1,M4,,0.130411
+Datadog,1561550,ai_applications,applications,2022,0,M4,,0.130411
+Datadog,1561550,ai_applications,applications,2023,1,M4,,0.178089
+Datadog,1561550,ai_applications,applications,2024,2,M4,,0.198582
+Datadog,1561550,ai_applications,applications,2025,3,M4,,0.086944
+Intuit,896878,ai_applications,applications,2021,-1,M4,,0.0168672
+Intuit,896878,ai_applications,applications,2022,0,M4,,0.042291
+Intuit,896878,ai_applications,applications,2023,1,M4,,0.0305567
+Intuit,896878,ai_applications,applications,2024,2,M4,,0.0113132
+Intuit,896878,ai_applications,applications,2025,3,M4,,0.0169236
+Palantir,1321655,ai_applications,applications,2021,-1,M4,,0.0483815
+Palantir,1321655,ai_applications,applications,2022,0,M4,,0.0489126
+Palantir,1321655,ai_applications,applications,2023,1,M4,,0.0635268
+Palantir,1321655,ai_applications,applications,2024,2,M4,,0.058606
+Palantir,1321655,ai_applications,applications,2025,3,M4,,0.0147611
+Salesforce,1108524,ai_applications,applications,2021,-1,M4,,0.0297984
+Salesforce,1108524,ai_applications,applications,2022,0,M4,,0.0355216
+Salesforce,1108524,ai_applications,applications,2023,1,M4,,0.0469257
+Salesforce,1108524,ai_applications,applications,2024,2,M4,,0.0683077
+Salesforce,1108524,ai_applications,applications,2025,3,M4,,0.12179
+ServiceNow,1373715,ai_applications,applications,2021,-1,M4,,0.141291
+ServiceNow,1373715,ai_applications,applications,2022,0,M4,,0.142689
+ServiceNow,1373715,ai_applications,applications,2023,1,M4,,0.0514121
+ServiceNow,1373715,ai_applications,applications,2024,2,M4,,0.0415005
+ServiceNow,1373715,ai_applications,applications,2025,3,M4,,0.0429951
+Snowflake,1640147,ai_applications,applications,2021,-1,M4,,0.0655715
+Snowflake,1640147,ai_applications,applications,2022,0,M4,,0.0582302
+Snowflake,1640147,ai_applications,applications,2023,1,M4,,0.0752131
+Snowflake,1640147,ai_applications,applications,2024,2,M4,,0.304003
+Snowflake,1640147,ai_applications,applications,2025,3,M4,,0.258996
+Workday,1327811,ai_applications,applications,2021,-1,M4,,0.142235
+Workday,1327811,ai_applications,applications,2022,0,M4,,0.060118
+Workday,1327811,ai_applications,applications,2023,1,M4,,0.0878111
+Workday,1327811,ai_applications,applications,2024,2,M4,,0.117652
+Workday,1327811,ai_applications,applications,2025,3,M4,,0.106489
+Intel,50863,ai_chips,chips,2021,4,M4,,0.00382766
+Intel,50863,ai_chips,chips,2022,5,M4,,0.0495381
+Intel,50863,ai_chips,chips,2023,6,M4,,0.112122
+Intel,50863,ai_chips,chips,2024,7,M4,,0.029041
+Intel,50863,ai_chips,chips,2025,8,M4,,0.00976215
+Micron,723125,ai_chips,chips,2021,4,M4,,0.0220082
+Micron,723125,ai_chips,chips,2022,5,M4,,0.0070808
+Micron,723125,ai_chips,chips,2023,6,M4,,0.0688495
+Micron,723125,ai_chips,chips,2024,7,M4,,0.00965548
+Micron,723125,ai_chips,chips,2025,8,M4,,0.00395334
+NVIDIA,1045810,ai_chips,chips,2021,4,M4,,0.00923587
+NVIDIA,1045810,ai_chips,chips,2022,5,M4,,0.0217697
+NVIDIA,1045810,ai_chips,chips,2023,6,M4,,0.0147188
+NVIDIA,1045810,ai_chips,chips,2024,7,M4,,0.00341861
+NVIDIA,1045810,ai_chips,chips,2025,8,M4,,0.0081823
+Texas Instruments,97476,ai_chips,chips,2021,4,M4,,0.00679581
+Texas Instruments,97476,ai_chips,chips,2022,5,M4,,0.00723862
+Texas Instruments,97476,ai_chips,chips,2023,6,M4,,0.00481798
+Texas Instruments,97476,ai_chips,chips,2024,7,M4,,0.00677921
+Texas Instruments,97476,ai_chips,chips,2025,8,M4,,0.00610509
+Alphabet,1652044,ai_datacenter,infrastructure,2021,-2,M4,,0.00516692
+Alphabet,1652044,ai_datacenter,infrastructure,2022,-1,M4,,0.0062946
+Alphabet,1652044,ai_datacenter,infrastructure,2023,0,M4,,0.00658091
+Alphabet,1652044,ai_datacenter,infrastructure,2024,1,M4,,0.00551995
+Alphabet,1652044,ai_datacenter,infrastructure,2025,2,M4,,0.0054683
+Amazon,1018724,ai_datacenter,infrastructure,2021,-2,M4,,0.0129911
+Amazon,1018724,ai_datacenter,infrastructure,2022,-1,M4,,0.038673
+Amazon,1018724,ai_datacenter,infrastructure,2023,0,M4,,0.0104389
+Amazon,1018724,ai_datacenter,infrastructure,2024,1,M4,,0.00731573
+Amazon,1018724,ai_datacenter,infrastructure,2025,2,M4,,0.0124809
+CoreWeave,1769628,ai_datacenter,infrastructure,2022,-1,M4,,0.0607002
+CoreWeave,1769628,ai_datacenter,infrastructure,2023,0,M4,,0.384597
+CoreWeave,1769628,ai_datacenter,infrastructure,2024,1,M4,,0.415824
+CoreWeave,1769628,ai_datacenter,infrastructure,2025,2,M4,,0.464982
+Digital Realty,1297996,ai_datacenter,infrastructure,2021,-2,M4,,0.0878424
+Digital Realty,1297996,ai_datacenter,infrastructure,2022,-1,M4,,0.0926453
+Digital Realty,1297996,ai_datacenter,infrastructure,2023,0,M4,,0.194361
+Digital Realty,1297996,ai_datacenter,infrastructure,2024,1,M4,,0.133156
+Digital Realty,1297996,ai_datacenter,infrastructure,2025,2,M4,,0.194331
+Equinix,1101239,ai_datacenter,infrastructure,2021,-2,M4,,0.0465915
+Equinix,1101239,ai_datacenter,infrastructure,2022,-1,M4,,0.0470083
+Equinix,1101239,ai_datacenter,infrastructure,2023,0,M4,,0.0120309
+Equinix,1101239,ai_datacenter,infrastructure,2024,1,M4,,0.0207708
+Equinix,1101239,ai_datacenter,infrastructure,2025,2,M4,,0.0778117
+Meta,1326801,ai_datacenter,infrastructure,2021,-2,M4,,0.0194729
+Meta,1326801,ai_datacenter,infrastructure,2022,-1,M4,,0.00456161
+Meta,1326801,ai_datacenter,infrastructure,2023,0,M4,,0.00559196
+Meta,1326801,ai_datacenter,infrastructure,2024,1,M4,,0.00738282
+Meta,1326801,ai_datacenter,infrastructure,2025,2,M4,,0.00588588
+Microsoft,789019,ai_datacenter,infrastructure,2021,-2,M4,,0.00845702
+Microsoft,789019,ai_datacenter,infrastructure,2022,-1,M4,,0.00431741
+Microsoft,789019,ai_datacenter,infrastructure,2023,0,M4,,0.00511761
+Microsoft,789019,ai_datacenter,infrastructure,2024,1,M4,,0.00846331
+Microsoft,789019,ai_datacenter,infrastructure,2025,2,M4,,0.0085138
+Oracle,1341439,ai_datacenter,infrastructure,2021,-2,M4,,0.146212
+Oracle,1341439,ai_datacenter,infrastructure,2022,-1,M4,,0.155167
+Oracle,1341439,ai_datacenter,infrastructure,2023,0,M4,,0.152016
+Oracle,1341439,ai_datacenter,infrastructure,2024,1,M4,,0.267859
+Oracle,1341439,ai_datacenter,infrastructure,2025,2,M4,,0.425498
+Constellation Energy,1868275,ai_energy,energy,2021,-1,M4,,0.15829
+Constellation Energy,1868275,ai_energy,energy,2022,0,M4,,0.0534073
+Constellation Energy,1868275,ai_energy,energy,2023,1,M4,,0.0227668
+Constellation Energy,1868275,ai_energy,energy,2024,2,M4,,0.0171827
+Constellation Energy,1868275,ai_energy,energy,2025,3,M4,,0.00489015
+NRG,1013871,ai_energy,energy,2021,-1,M4,,0.0211241
+NRG,1013871,ai_energy,energy,2022,0,M4,,0.0222099
+NRG,1013871,ai_energy,energy,2023,1,M4,,0.1049
+NRG,1013871,ai_energy,energy,2024,2,M4,,0.0206077
+NRG,1013871,ai_energy,energy,2025,3,M4,,0.0688127
+Vistra,1692819,ai_energy,energy,2021,-1,M4,,0.148402
+Vistra,1692819,ai_energy,energy,2022,0,M4,,0.129934
+Vistra,1692819,ai_energy,energy,2023,1,M4,,0.0267595
+Vistra,1692819,ai_energy,energy,2024,2,M4,,0.019434
+Vistra,1692819,ai_energy,energy,2025,3,M4,,0.120184
+Clorox,21076,control_ai,control,2021,-1,M4,,0.00303671
+Clorox,21076,control_ai,control,2022,0,M4,,0.0036989
+Clorox,21076,control_ai,control,2023,1,M4,,0.0564411
+Clorox,21076,control_ai,control,2024,2,M4,,0.0225249
+Clorox,21076,control_ai,control,2025,3,M4,,0.0122873
+Coca-Cola,21344,control_ai,control,2021,-1,M4,,0.00362297
+Coca-Cola,21344,control_ai,control,2022,0,M4,,0.00344973
+Coca-Cola,21344,control_ai,control,2023,1,M4,,0.00318985
+Coca-Cola,21344,control_ai,control,2024,2,M4,,0.00552354
+Coca-Cola,21344,control_ai,control,2025,3,M4,,0.0057302
+Colgate-Palmolive,21665,control_ai,control,2021,-1,M4,,0.00348941
+Colgate-Palmolive,21665,control_ai,control,2022,0,M4,,0.00348941
+Colgate-Palmolive,21665,control_ai,control,2023,1,M4,,0.00338142
+Colgate-Palmolive,21665,control_ai,control,2024,2,M4,,0.00344083
+Colgate-Palmolive,21665,control_ai,control,2025,3,M4,,0.00408953
+General Mills,40704,control_ai,control,2021,-1,M4,,0.00642784
+General Mills,40704,control_ai,control,2022,0,M4,,0.00642784
+General Mills,40704,control_ai,control,2023,1,M4,,0.00630094
+General Mills,40704,control_ai,control,2024,2,M4,,0.00740376
+General Mills,40704,control_ai,control,2025,3,M4,,0.0217953
+Genuine Parts,40987,control_ai,control,2021,-1,M4,,0.00631465
+Genuine Parts,40987,control_ai,control,2022,0,M4,,0.00860498
+Genuine Parts,40987,control_ai,control,2023,1,M4,,0.00407608
+Genuine Parts,40987,control_ai,control,2024,2,M4,,0.00640915
+Genuine Parts,40987,control_ai,control,2025,3,M4,,0.0547963
+Hershey,47111,control_ai,control,2021,-1,M4,,0.00348941
+Hershey,47111,control_ai,control,2022,0,M4,,0.00395199
+Hershey,47111,control_ai,control,2023,1,M4,,0.00512143
+Hershey,47111,control_ai,control,2024,2,M4,,0.00344083
+Hershey,47111,control_ai,control,2025,3,M4,,0.00382766
+Johnson & Johnson,200406,control_ai,control,2021,-1,M4,,0.0119071
+Johnson & Johnson,200406,control_ai,control,2022,0,M4,,0.0112379
+Johnson & Johnson,200406,control_ai,control,2023,1,M4,,0.016212
+Johnson & Johnson,200406,control_ai,control,2024,2,M4,,0.0121234
+Johnson & Johnson,200406,control_ai,control,2025,3,M4,,0.0125739
+Kimberly-Clark,55785,control_ai,control,2021,-1,M4,,0.00423729
+Kimberly-Clark,55785,control_ai,control,2022,0,M4,,0.00550134
+Kimberly-Clark,55785,control_ai,control,2023,1,M4,,0.00415345
+Kimberly-Clark,55785,control_ai,control,2024,2,M4,,0.00548717
+Kimberly-Clark,55785,control_ai,control,2025,3,M4,,0.00569248
+PepsiCo,77476,control_ai,control,2021,-1,M4,,0.00344973
+PepsiCo,77476,control_ai,control,2022,0,M4,,0.00522471
+PepsiCo,77476,control_ai,control,2023,1,M4,,0.00542837
+PepsiCo,77476,control_ai,control,2024,2,M4,,0.00422636
+PepsiCo,77476,control_ai,control,2025,3,M4,,0.00382766
+Procter & Gamble,80424,control_ai,control,2021,-1,M4,,0.00550134
+Procter & Gamble,80424,control_ai,control,2022,0,M4,,0.00519029
+Procter & Gamble,80424,control_ai,control,2023,1,M4,,0.00539263
+Procter & Gamble,80424,control_ai,control,2024,2,M4,,0.00548717
+Procter & Gamble,80424,control_ai,control,2025,3,M4,,0.00569248
+Sherwin-Williams,89800,control_ai,control,2021,-1,M4,,0.0115186
+Sherwin-Williams,89800,control_ai,control,2022,0,M4,,0.00407534
+Sherwin-Williams,89800,control_ai,control,2023,1,M4,,0.0038016
+Sherwin-Williams,89800,control_ai,control,2024,2,M4,,0.00503588
+Sherwin-Williams,89800,control_ai,control,2025,3,M4,,0.0201506
+W.W. Grainger,277135,control_ai,control,2021,-1,M4,,0.00225646
+W.W. Grainger,277135,control_ai,control,2022,0,M4,,0.00223077
+W.W. Grainger,277135,control_ai,control,2023,1,M4,,0.00204819
+W.W. Grainger,277135,control_ai,control,2024,2,M4,,0.00227636
+W.W. Grainger,277135,control_ai,control,2025,3,M4,,0.003572
+Adobe,796343,ai_applications,applications,2021,-1,M5,0.01,0.13468
+Adobe,796343,ai_applications,applications,2022,0,M5,0.01,0.127304
+Adobe,796343,ai_applications,applications,2023,1,M5,0.01,0.120998
+Adobe,796343,ai_applications,applications,2024,2,M5,0.01,0.12544
+Adobe,796343,ai_applications,applications,2025,3,M5,0.01,0.117345
+C3.ai,1577526,ai_applications,applications,2021,-1,M5,0.01,0.440537
+C3.ai,1577526,ai_applications,applications,2022,0,M5,0.01,0.638916
+C3.ai,1577526,ai_applications,applications,2023,1,M5,0.01,0.559346
+C3.ai,1577526,ai_applications,applications,2024,2,M5,0.01,0.59706
+C3.ai,1577526,ai_applications,applications,2025,3,M5,0.01,0.746601
+Datadog,1561550,ai_applications,applications,2021,-1,M5,0.01,0.210068
+Datadog,1561550,ai_applications,applications,2022,0,M5,0.01,0.212829
+Datadog,1561550,ai_applications,applications,2023,1,M5,0.01,0.19632
+Datadog,1561550,ai_applications,applications,2024,2,M5,0.01,0.206079
+Datadog,1561550,ai_applications,applications,2025,3,M5,0.01,0.195915
+Intuit,896878,ai_applications,applications,2021,-1,M5,0.01,0.12822
+Intuit,896878,ai_applications,applications,2022,0,M5,0.01,0.195085
+Intuit,896878,ai_applications,applications,2023,1,M5,0.01,0.174139
+Intuit,896878,ai_applications,applications,2024,2,M5,0.01,0.181053
+Intuit,896878,ai_applications,applications,2025,3,M5,0.01,0.178897
+Palantir,1321655,ai_applications,applications,2021,-1,M5,0.01,0.338541
+Palantir,1321655,ai_applications,applications,2022,0,M5,0.01,0.345327
+Palantir,1321655,ai_applications,applications,2023,1,M5,0.01,0.240463
+Palantir,1321655,ai_applications,applications,2024,2,M5,0.01,0.204887
+Palantir,1321655,ai_applications,applications,2025,3,M5,0.01,0.14403
+Salesforce,1108524,ai_applications,applications,2021,-1,M5,0.01,0.259229
+Salesforce,1108524,ai_applications,applications,2022,0,M5,0.01,0.256674
+Salesforce,1108524,ai_applications,applications,2023,1,M5,0.01,0.239191
+Salesforce,1108524,ai_applications,applications,2024,2,M5,0.01,0.233005
+Salesforce,1108524,ai_applications,applications,2025,3,M5,0.01,0.248472
+ServiceNow,1373715,ai_applications,applications,2021,-1,M5,0.01,0.258114
+ServiceNow,1373715,ai_applications,applications,2022,0,M5,0.01,0.27505
+ServiceNow,1373715,ai_applications,applications,2023,1,M5,0.01,0.269621
+ServiceNow,1373715,ai_applications,applications,2024,2,M5,0.01,0.254487
+ServiceNow,1373715,ai_applications,applications,2025,3,M5,0.01,0.240556
+Snowflake,1640147,ai_applications,applications,2021,-1,M5,0.01,0.251723
+Snowflake,1640147,ai_applications,applications,2022,0,M5,0.01,0.281949
+Snowflake,1640147,ai_applications,applications,2023,1,M5,0.01,0.325295
+Snowflake,1640147,ai_applications,applications,2024,2,M5,0.01,0.403992
+Snowflake,1640147,ai_applications,applications,2025,3,M5,0.01,0.433744
+Workday,1327811,ai_applications,applications,2021,-1,M5,0.01,0.313957
+Workday,1327811,ai_applications,applications,2022,0,M5,0.01,0.316704
+Workday,1327811,ai_applications,applications,2023,1,M5,0.01,0.242927
+Workday,1327811,ai_applications,applications,2024,2,M5,0.01,0.238766
+Workday,1327811,ai_applications,applications,2025,3,M5,0.01,0.246452
+Intel,50863,ai_chips,chips,2021,4,M5,0.01,0.307633
+Intel,50863,ai_chips,chips,2022,5,M5,0.01,0.409531
+Intel,50863,ai_chips,chips,2023,6,M5,0.01,0.459769
+Intel,50863,ai_chips,chips,2024,7,M5,0.01,0.50062
+Intel,50863,ai_chips,chips,2025,8,M5,0.01,0.43851
+Micron,723125,ai_chips,chips,2021,4,M5,0.01,0.257585
+Micron,723125,ai_chips,chips,2022,5,M5,0.01,0.250267
+Micron,723125,ai_chips,chips,2023,6,M5,0.01,0.393315
+Micron,723125,ai_chips,chips,2024,7,M5,0.01,0.336513
+Micron,723125,ai_chips,chips,2025,8,M5,0.01,0.318607
+NVIDIA,1045810,ai_chips,chips,2021,4,M5,0.01,0.134681
+NVIDIA,1045810,ai_chips,chips,2022,5,M5,0.01,0.237689
+NVIDIA,1045810,ai_chips,chips,2023,6,M5,0.01,0.0877788
+NVIDIA,1045810,ai_chips,chips,2024,7,M5,0.01,0.0725136
+NVIDIA,1045810,ai_chips,chips,2025,8,M5,0.01,0.0742018
+Texas Instruments,97476,ai_chips,chips,2021,4,M5,0.01,0.135769
+Texas Instruments,97476,ai_chips,chips,2022,5,M5,0.01,0.147402
+Texas Instruments,97476,ai_chips,chips,2023,6,M5,0.01,0.248475
+Texas Instruments,97476,ai_chips,chips,2024,7,M5,0.01,0.275744
+Texas Instruments,97476,ai_chips,chips,2025,8,M5,0.01,0.2538
+Alphabet,1652044,ai_datacenter,infrastructure,2021,-2,M5,0.01,0.143511
+Alphabet,1652044,ai_datacenter,infrastructure,2022,-1,M5,0.01,0.172882
+Alphabet,1652044,ai_datacenter,infrastructure,2023,0,M5,0.01,0.173573
+Alphabet,1652044,ai_datacenter,infrastructure,2024,1,M5,0.01,0.188885
+Alphabet,1652044,ai_datacenter,infrastructure,2025,2,M5,0.01,0.23785
+Amazon,1018724,ai_datacenter,infrastructure,2021,-2,M5,0.01,0.292333
+Amazon,1018724,ai_datacenter,infrastructure,2022,-1,M5,0.01,0.340746
+Amazon,1018724,ai_datacenter,infrastructure,2023,0,M5,0.01,0.274902
+Amazon,1018724,ai_datacenter,infrastructure,2024,1,M5,0.01,0.278643
+Amazon,1018724,ai_datacenter,infrastructure,2025,2,M5,0.01,0.308581
+CoreWeave,1769628,ai_datacenter,infrastructure,2022,-1,M5,0.01,0.372569
+CoreWeave,1769628,ai_datacenter,infrastructure,2023,0,M5,0.01,0.903169
+CoreWeave,1769628,ai_datacenter,infrastructure,2024,1,M5,0.01,0.870021
+CoreWeave,1769628,ai_datacenter,infrastructure,2025,2,M5,0.01,0.702839
+Digital Realty,1297996,ai_datacenter,infrastructure,2021,-2,M5,0.01,0.458978
+Digital Realty,1297996,ai_datacenter,infrastructure,2022,-1,M5,0.01,0.474206
+Digital Realty,1297996,ai_datacenter,infrastructure,2023,0,M5,0.01,0.49366
+Digital Realty,1297996,ai_datacenter,infrastructure,2024,1,M5,0.01,0.470661
+Digital Realty,1297996,ai_datacenter,infrastructure,2025,2,M5,0.01,0.47203
+Equinix,1101239,ai_datacenter,infrastructure,2021,-2,M5,0.01,0.446945
+Equinix,1101239,ai_datacenter,infrastructure,2022,-1,M5,0.01,0.424931
+Equinix,1101239,ai_datacenter,infrastructure,2023,0,M5,0.01,0.437858
+Equinix,1101239,ai_datacenter,infrastructure,2024,1,M5,0.01,0.438846
+Equinix,1101239,ai_datacenter,infrastructure,2025,2,M5,0.01,0.467779
+Meta,1326801,ai_datacenter,infrastructure,2021,-2,M5,0.01,0.152791
+Meta,1326801,ai_datacenter,infrastructure,2022,-1,M5,0.01,0.330153
+Meta,1326801,ai_datacenter,infrastructure,2023,0,M5,0.01,0.22456
+Meta,1326801,ai_datacenter,infrastructure,2024,1,M5,0.01,0.220596
+Meta,1326801,ai_datacenter,infrastructure,2025,2,M5,0.01,0.295899
+Microsoft,789019,ai_datacenter,infrastructure,2021,-2,M5,0.01,0.218093
+Microsoft,789019,ai_datacenter,infrastructure,2022,-1,M5,0.01,0.213908
+Microsoft,789019,ai_datacenter,infrastructure,2023,0,M5,0.01,0.235422
+Microsoft,789019,ai_datacenter,infrastructure,2024,1,M5,0.01,0.268426
+Microsoft,789019,ai_datacenter,infrastructure,2025,2,M5,0.01,0.286591
+Oracle,1341439,ai_datacenter,infrastructure,2021,-2,M5,0.01,0.451885
+Oracle,1341439,ai_datacenter,infrastructure,2022,-1,M5,0.01,0.471273
+Oracle,1341439,ai_datacenter,infrastructure,2023,0,M5,0.01,0.40965
+Oracle,1341439,ai_datacenter,infrastructure,2024,1,M5,0.01,0.51297
+Oracle,1341439,ai_datacenter,infrastructure,2025,2,M5,0.01,0.578196
+Constellation Energy,1868275,ai_energy,energy,2021,-1,M5,0.01,0.514248
+Constellation Energy,1868275,ai_energy,energy,2022,0,M5,0.01,0.496947
+Constellation Energy,1868275,ai_energy,energy,2023,1,M5,0.01,0.507277
+Constellation Energy,1868275,ai_energy,energy,2024,2,M5,0.01,0.443788
+Constellation Energy,1868275,ai_energy,energy,2025,3,M5,0.01,0.380391
+NRG,1013871,ai_energy,energy,2021,-1,M5,0.01,0.238668
+NRG,1013871,ai_energy,energy,2022,0,M5,0.01,0.298997
+NRG,1013871,ai_energy,energy,2023,1,M5,0.01,0.381705
+NRG,1013871,ai_energy,energy,2024,2,M5,0.01,0.206879
+NRG,1013871,ai_energy,energy,2025,3,M5,0.01,0.302772
+Vistra,1692819,ai_energy,energy,2021,-1,M5,0.01,0.477178
+Vistra,1692819,ai_energy,energy,2022,0,M5,0.01,0.481818
+Vistra,1692819,ai_energy,energy,2023,1,M5,0.01,0.341341
+Vistra,1692819,ai_energy,energy,2024,2,M5,0.01,0.369553
+Vistra,1692819,ai_energy,energy,2025,3,M5,0.01,0.431835
+Clorox,21076,control_ai,control,2021,-1,M5,0.01,0.210231
+Clorox,21076,control_ai,control,2022,0,M5,0.01,0.235091
+Clorox,21076,control_ai,control,2023,1,M5,0.01,0.207034
+Clorox,21076,control_ai,control,2024,2,M5,0.01,0.24682
+Clorox,21076,control_ai,control,2025,3,M5,0.01,0.191936
+Coca-Cola,21344,control_ai,control,2021,-1,M5,0.01,0.188367
+Coca-Cola,21344,control_ai,control,2022,0,M5,0.01,0.187729
+Coca-Cola,21344,control_ai,control,2023,1,M5,0.01,0.191328
+Coca-Cola,21344,control_ai,control,2024,2,M5,0.01,0.255777
+Coca-Cola,21344,control_ai,control,2025,3,M5,0.01,0.237477
+Colgate-Palmolive,21665,control_ai,control,2021,-1,M5,0.01,0.109982
+Colgate-Palmolive,21665,control_ai,control,2022,0,M5,0.01,0.14941
+Colgate-Palmolive,21665,control_ai,control,2023,1,M5,0.01,0.116156
+Colgate-Palmolive,21665,control_ai,control,2024,2,M5,0.01,0.103063
+Colgate-Palmolive,21665,control_ai,control,2025,3,M5,0.01,0.115423
+General Mills,40704,control_ai,control,2021,-1,M5,0.01,0.258442
+General Mills,40704,control_ai,control,2022,0,M5,0.01,0.309878
+General Mills,40704,control_ai,control,2023,1,M5,0.01,0.308366
+General Mills,40704,control_ai,control,2024,2,M5,0.01,0.22546
+General Mills,40704,control_ai,control,2025,3,M5,0.01,0.260688
+Genuine Parts,40987,control_ai,control,2021,-1,M5,0.01,0.165268
+Genuine Parts,40987,control_ai,control,2022,0,M5,0.01,0.173399
+Genuine Parts,40987,control_ai,control,2023,1,M5,0.01,0.213486
+Genuine Parts,40987,control_ai,control,2024,2,M5,0.01,0.250305
+Genuine Parts,40987,control_ai,control,2025,3,M5,0.01,0.289363
+Hershey,47111,control_ai,control,2021,-1,M5,0.01,0.217553
+Hershey,47111,control_ai,control,2022,0,M5,0.01,0.198217
+Hershey,47111,control_ai,control,2023,1,M5,0.01,0.230325
+Hershey,47111,control_ai,control,2024,2,M5,0.01,0.198426
+Hershey,47111,control_ai,control,2025,3,M5,0.01,0.204154
+Johnson & Johnson,200406,control_ai,control,2021,-1,M5,0.01,0.170876
+Johnson & Johnson,200406,control_ai,control,2022,0,M5,0.01,0.190733
+Johnson & Johnson,200406,control_ai,control,2023,1,M5,0.01,0.18407
+Johnson & Johnson,200406,control_ai,control,2024,2,M5,0.01,0.183592
+Johnson & Johnson,200406,control_ai,control,2025,3,M5,0.01,0.185701
+Kimberly-Clark,55785,control_ai,control,2021,-1,M5,0.01,0.229181
+Kimberly-Clark,55785,control_ai,control,2022,0,M5,0.01,0.215392
+Kimberly-Clark,55785,control_ai,control,2023,1,M5,0.01,0.180737
+Kimberly-Clark,55785,control_ai,control,2024,2,M5,0.01,0.1645
+Kimberly-Clark,55785,control_ai,control,2025,3,M5,0.01,0.258082
+PepsiCo,77476,control_ai,control,2021,-1,M5,0.01,0.238353
+PepsiCo,77476,control_ai,control,2022,0,M5,0.01,0.244986
+PepsiCo,77476,control_ai,control,2023,1,M5,0.01,0.245069
+PepsiCo,77476,control_ai,control,2024,2,M5,0.01,0.243754
+PepsiCo,77476,control_ai,control,2025,3,M5,0.01,0.248157
+Procter & Gamble,80424,control_ai,control,2021,-1,M5,0.01,0.162055
+Procter & Gamble,80424,control_ai,control,2022,0,M5,0.01,0.163643
+Procter & Gamble,80424,control_ai,control,2023,1,M5,0.01,0.162663
+Procter & Gamble,80424,control_ai,control,2024,2,M5,0.01,0.156573
+Procter & Gamble,80424,control_ai,control,2025,3,M5,0.01,0.177675
+Sherwin-Williams,89800,control_ai,control,2021,-1,M5,0.01,0.195855
+Sherwin-Williams,89800,control_ai,control,2022,0,M5,0.01,0.255633
+Sherwin-Williams,89800,control_ai,control,2023,1,M5,0.01,0.225171
+Sherwin-Williams,89800,control_ai,control,2024,2,M5,0.01,0.250243
+Sherwin-Williams,89800,control_ai,control,2025,3,M5,0.01,0.246093
+W.W. Grainger,277135,control_ai,control,2021,-1,M5,0.01,0.0746374
+W.W. Grainger,277135,control_ai,control,2022,0,M5,0.01,0.0553226
+W.W. Grainger,277135,control_ai,control,2023,1,M5,0.01,0.0589572
+W.W. Grainger,277135,control_ai,control,2024,2,M5,0.01,0.0703074
+W.W. Grainger,277135,control_ai,control,2025,3,M5,0.01,0.0812746

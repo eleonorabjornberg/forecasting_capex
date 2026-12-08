@@ -317,3 +317,120 @@ What still differs, and why it stays:
 **CIP column, checked.** Five firm-years per era against the source: Micron FY1995 259.2m, LSI Logic FY1999 135.9m, J&J FY2002 1,609m, Sherwin-Williams FY1997 68.6m and Calpine FY1998 43.2m match the filing rows; Vistra FY2021 486m, Oracle FY2021 512m and FY2022 3,846m, Kimberly-Clark FY2022 676m and General Mills FY2022 746.7m match their XBRL facts and the fiscal-year rule.
 
 **Reproducibility.** A fresh SEC download in a clean environment reproduces `panel.csv`, `history.csv` and both provenance files exactly. It does not reproduce the boom-dating permutation p-values: all groups draw from one random generator, and the comparisons with tied fits depend on floating-point sums, so the p-values move in the third decimal between machines and library versions. No start moves. Merchant power's median-firm p is 0.048 to 0.050 over three seeds with 20,000 permutations, against the 0.05 cutoff, so its own start (1999) rests on a p-value within one standard error of the line. The fix is in its own pull request.
+
+## Round 18: experiments, H1 and H2 (2026-12-06)
+
+**Prompt (summary).** "When does the actual machine learning come into my machine learning capstone?", then "keep building, start the ML".
+
+**Decisions, round 18 (my answers on the decision-card page, 2026-12-06).**
+
+| Item | Decision |
+|---|---|
+| Stakeholder (r16-stakeholder) | A credit analyst at a fixed-income investor lending to AI infrastructure builders |
+| Team name and roles (r17-team) | Later |
+| Construction in progress, dimensional facts (r17-cip-dims) | Fetch them from each 10-K's XBRL instance |
+
+**What Claude built.** `docs/experiment_plan.md`, committed and pushed before any model was fitted: the folds, the metric, the feature sets, the models, the regularization grid and how a model is selected. `capex/model.py` runs it: leave-one-boom-out over telecom/fiber, merchant power and semiconductor fabs, with the controls in every training fold and never held out. Clipping, imputation and scaling are fitted on the training fold only, and the regularization strength is chosen by an inner leave-one-boom-out inside the training booms, so the held-out boom never tunes anything. `capex/similarity.py` runs the H1 and H2 tests. Outputs: `data/experiments.csv`, `data/oof_predictions.csv`, `data/ai_scores.csv`, `data/h1_h2.csv`, `reports/experiments.md` and `reports/h1_h2.md`.
+
+**Experiment table.** 271 held-out builder firm-years, 50 positive. Pooled held-out AUC with a 90% firm-bootstrap interval:
+
+| Model | Features | Pooled AUC | Minus baseline | Telecom AUC | Merchant AUC |
+|---|---|---|---|---|---|
+| B0 | capex / D&A, no fitting | 0.682 (0.556-0.800) | | 0.563 | 0.739 |
+| M1 | logistic, build | 0.700 (0.608-0.789) | +0.018 (-0.089 to +0.137) | 0.565 | 0.703 |
+| M2 | logistic, build + credit | 0.473 | -0.210 | 0.471 | 0.715 |
+| M3 | logistic, build + credit + stage | 0.474 | -0.209 | 0.470 | 0.713 |
+| M4 | boosted trees, build + credit + stage | 0.654 | -0.028 | 0.598 | 0.653 |
+| M5 | M3 without asset life | 0.495 | -0.187 | 0.488 | 0.661 |
+
+No model clears the threshold (0.70 and 0.05 above the baseline), so the selected system is the baseline, as decided in round 17. M1 reaches 0.70 but beats the baseline by only 0.018, with an interval that crosses zero. M4 also fails the negative control.
+
+**What the failures show.**
+- Within a boom the ranking is weak: in telecom, the boom with 37 positives, every model sits between 0.47 and 0.60. Much of the pooled AUC comes from the level difference between booms (45% of labeled telecom firm-years are positive against 3% in semiconductors, and their median capex / D&A is 3.14 against 1.22).
+- The credit features turn the sign between booms. Trained without telecom, M2 picks C = 10 and gives the telecom busts a median score of 0.19 against 0.40 for the survivors: leverage that went with failure in merchant power did not in telecom.
+- The one semiconductor failure, Zilog, ranks between the 2nd and 16th percentile of its boom under the baseline. It failed with low capex / D&A, so the baseline misses it. This is the demo failure case.
+- The negative control holds for the baseline: the median AI application firm has capex / D&A of 0.46, against 1.68 for layers 1 to 3.
+
+**H1 and H2.** An era classifier (logistic, build features, leave-one-firm-out, 200 relabelings by firm) tries to tell each AI layer from its matched past boom at the stages both occupy:
+
+| AI layer | Past boom | Stages | Era AUC | p | Largest difference |
+|---|---|---|---|---|---|
+| Energy | Merchant power | -1 to 3 | 0.832 | 0.010 | implied asset life (AI shorter) |
+| Chips | Semiconductor fabs | 4 to 8 | 0.764 | 0.025 | ROIC (AI higher) |
+| Data centers | Telecom/fiber | 0 to 2 | 0.750 | 0.010 | ROIC (AI higher) |
+| Applications (control) | All three | -1 to 3 | 0.970 | 0.005 | implied asset life |
+
+H1 (the AI layers look like their past booms) is rejected for all three layers at these sample sizes. H2 (asset life is the main difference) holds only for energy, where the AI firms' median implied asset life is 10 years against 27; for chips and data centers the AI firms earn higher returns on capital, and dropping ROIC moves the era AUC most. The applications control separates almost perfectly, as it should. The era and the data source change together (filed 10-Ks against XBRL), so part of each difference can be the source; `reports/h1_h2.md` lists this with the other limits.
+
+**Verification.** 97 tests pass, including that no fold trains on its held-out boom, that preparation is fitted on the training rows only, and that the C choice never sees the held-out boom.
+
+## Round 19: scorer, failure analysis and a capex fix (2026-12-06)
+
+**Prompt (summary).** "keep building, start the ML": the rubric items after the experiments, the repeatable workflow (5) and the failure analysis (6).
+
+**What Claude built.**
+- `capex/score.py`: `python -m capex.score --ticker X` or `--cik N`, with `--layer` for the boom stage. It runs the firm's XBRL facts through the panel's own extraction, cleaning and feature code. The cleaning steps moved out of `build()` into `build.clean()` so the build and the scorer share one copy. Offline, the scorer reproduces all 1,790 feature values of the 36 AI-era panel firms; a live run on Broadcom, outside the panel, takes 2 requests.
+- `capex/failure.py` and `docs/failure_analysis.md`: the error slice by bust firm and stage, features whose sign flips between booms, the era break, D&A definitions, and the boom start moved by a year. `xbrl.annual_series` gained an `as_filed` option for the era-break test; the panel still uses the latest filing.
+
+**What failed: a capex parsing error.** The error slice listed Global Crossing as a missed bust with capex of exactly 0 in FY1997 and FY1998. Its FY1998 10-K reports "Cash paid for construction in progress and capacity available for sale" of $414.0m and $428.7m; with no label for that line, the parser took the "--" in the FY1999 10-K's comparative column. The label is now in the parser. Offline rebuild: 0 network requests; only Global Crossing's two capex values and the features built on them changed (3 panel rows, 2 history rows, 2 provenance rows); `bust_events.csv` is identical; telecom's boom start stays 1995 (median firm), its boom ratio moves from 3.07 to 3.17, and the permutation p-values move within their known noise. The data quality report now counts 20 capex / D&A values outside [0, 10] instead of 18.
+
+**Results before and after the fix.** The experiments were rerun with the plan unchanged.
+
+| | Before | After |
+|---|---|---|
+| B0 pooled AUC (90% CI) | 0.682 (0.556-0.800) | 0.722 (0.612-0.818) |
+| B0 within telecom | 0.563 | 0.617 |
+| M1 pooled AUC | 0.700 | 0.649 |
+| M1 minus baseline | +0.018 | -0.074 |
+| M4 pooled AUC | 0.654 | 0.671 |
+| Data centers era AUC (p) | 0.750 (0.010) | 0.765 (0.005) |
+| Applications era AUC | 0.970 | 0.975 |
+| Selected system | B0 | B0 |
+
+No model is accepted before or after. Two firm-years moving the AUC by 0.04 to 0.05 shows how little 50 positives can settle. In data centers, the funding gap (-1.26) now edges out ROIC (1.24) as the largest standardized difference. The applications control's difference in capex / D&A shrinks from -0.91 to -0.34 because Global Crossing's FY1997 ratio (10,993, a firm with almost no D&A before its cable opened) widens the past spread: standardized differences are not robust to one extreme value. The era AUCs, which clip at the 1st and 99th percentiles, barely move.
+
+**Failure analysis, main findings.** Three of 15 bust firms are missed (Zilog, WorldCom, PSINet). Two of the three firms with the highest-ranked survivor years, Calpine and Metromedia Fiber, did file, but outside the 3-year horizon. Debt growth, working capital and the capex-revenue growth gap point in opposite directions in telecom and merchant power, which explains why the credit models fall below 0.5. Taking the first filing instead of the latest changes 4 of 178 AI-era D&A values and the H1 era AUCs by at most 0.002. Moving the boom start a year keeps the scorer's ranking for chips, data centers and applications (Spearman 0.87 to 0.97) but not for energy (0.44 to 0.56).
+
+**Checked by Claude against the sources.** Global Crossing's cash flow statement in the FY1998 10-K (accession 0000950130-99-001869) shows the two capex values and D&A of $541k and $39k. Metromedia Fiber's FY1998 label of 0 is right: the 10-K was filed on 17 March 1999 and the petition on 20 May 2002. Two numbers in Claude's first draft of `docs/failure_analysis.md` were wrong and were corrected before commit: Global Crossing's rank (2nd percentile, not 6th) and the time from Zilog's FY1999 10-K to its petition (1.9 years, not 2.7).
+
+**Verification.** 104 tests pass.
+
+## Round 20: construction in progress from dimensional XBRL facts (2026-12-06)
+
+**Prompt (summary).** "keep building, do the CIP fetch next", carrying out my docket answer on r17-cip-dims (fetch the dimensional facts).
+
+**What Claude built.** `capex/xbrl_dims.py` reads each AI-era 10-K's XBRL instance and takes the PP&E fact whose only dimension is a construction-in-progress member of a PP&E axis. The build calls it only for FY2021-25 firm-years that companyfacts leaves without `cip`, and the latest 10-K wins, the same rule as the rest of the AI era. The scorer gets it through the same code. `DevelopmentInProcess` joined the plain `cip` tags in `config/tags.yaml`.
+
+**What failed on the way.**
+- The first pass filled 92 firm-years. Alphabet's FY2025 10-K moved to `AssetUnderConstructionMember` ("assets not yet in service") and was missed; the member pattern now covers it.
+- Digital Realty has no PP&E member at all: its "Construction in progress and space held for development" line is the plain `DevelopmentInProcess` tag. It is now in the tag list. That also fills Digital Realty's history years (FY2009-20) in `history.csv`.
+- Snowflake splits construction in progress into "capitalized software development costs" and "other", with no total. The first version took one of the two (FY2025: $5.0m of $22.2m). It now sums the parts when no total member exists.
+
+**What moved.** The first, online build made 180 requests; every rebuild after that, 0. Only `cip` changed: 98 empty panel cells and 108 empty history cells were filled (the extra 10 are Digital Realty history years), and no value that existed before moved. `bust_events.csv`, the boom files and every other column are identical. AI-era coverage went from 32 to 130 of 179 firm-years. Still empty: Microsoft and Texas Instruments (no construction-in-progress tag in any form), Coca-Cola, Colgate-Palmolive, Datadog, NRG, Salesforce, W.W. Grainger and Workday (none found), CoreWeave FY2022-23 and Genuine Parts FY2021-22. `cip` is not a model feature, so the experiments and H1/H2 do not change.
+
+**Checked by Claude against the rendered 10-K text.** Amazon FY2021 $24,895m and Intel FY2023 $43,442m ("Construction in progress"); Snowflake FY2025 $4,973k + $17,274k = $22,247k; Digital Realty FY2025 $4,976,785k ("Construction in progress and space held for development"); Alphabet FY2025 $78,592m ("Add: assets not yet in service"). Meta FY2021 $14,687m and FY2022 $25,052m were checked on the first pass.
+
+**Verification.** 106 tests pass, including the parser on a synthetic instance: a member alone on a PP&E axis is read, a second dimension or another member is ignored, and parts without a total are summed.
+
+## Round 21: the AI era as filed, and gross PP&E with construction in progress (2026-12-07)
+
+**Prompt (summary).** "keep building, update DECISIONS and framing next", then "I answered the docket".
+
+**Decisions, round 21 (my answers on the decision-card page, 2026-12-07).**
+
+| Item | Decision |
+|---|---|
+| AI-era figures (r18-ai-asfiled) | Switch the AI era to as filed: one rule for both eras |
+| Team name and roles (r17-team) | Still later (answer of 2026-12-06) |
+
+Claude raised the AI-era rule while updating the framing: my round-1 rule ("Use figures as filed; only 10-Ks up to FY2002") was written for the past era, and the AI era had taken the latest filing for each year.
+
+**What Claude changed.** The AI era now keeps, for each year, the value of the first 10-K that reports it, for the companyfacts fields and for construction in progress read from the 10-K instances. The scorer follows the same rule. The failure analysis's era-break test now runs the other way: it rebuilds the AI era from the latest filings and compares.
+
+**What moved with the switch (offline rebuild, 0 network requests).** In `panel.csv`, 94 raw values in 30 firm-years of 14 AI-era firms, none newly empty or newly filled; 28 of them move by more than 1%. The largest are restatements being undone: J&J FY2021 revenue 78,740m (latest) to 93,775m (as filed) and FY2022 79,990m to 94,943m; Kimberly-Clark FY2023 revenue 17,146m to 20,431m and FY2024 16,805m to 20,058m; NRG FY2022 D&A 720m to 634m and FY2023 1,295m to 1,127m. In `history.csv`, 803 values in AI-era years from FY2009 on; one becomes empty (Oracle FY2009 interest expense, which only a later 10-K reports). The AI boom starts that the panel uses (median firm) do not move, so `years_since_boom_start` is unchanged; the aggregate start for data centers moves from 2018 to 2013 and is not used. Past-era values, labels and bust events are identical.
+
+**What failed: gross PP&E without construction in progress.** Checking the moves showed Alphabet's gross PP&E falling from 201,803m (FY2023 as filed) to 199,829m (FY2024) while construction in progress rose to 50,597m. From its FY2024 10-K, Alphabet tags `PropertyPlantAndEquipmentGross` for "Property and equipment, in service" only and reports "assets not yet in service" on a line of its own, so the panel's gross PP&E left construction in progress out for that year (and for FY2023 too under the latest-filing rule). Gross PP&E now becomes net PP&E plus accumulated depreciation when that sum equals the gross tag plus construction in progress (within 0.5%). The rule also caught Digital Realty FY2021-25, whose gross tag covers operating properties only; its sum also includes land held for future development ($91m in FY2025, 0.25% of the total). Alphabet FY2024 gross PP&E goes from 199,829m to 250,426m and its implied asset life from 13.1 to 16.4 years, in line with FY2023 (16.9) and FY2025 (16.3); Digital Realty's implied asset life rises by 2.3 to 3.1 years. No firm with construction in progress from the 10-K instances shows the same gap.
+
+**Results.** The experiments train and test on the past era only, so the experiment table is unchanged (B0 0.722, selected). The negative control still holds (AI applications' median capex / D&A 0.46, layers 1-3 1.68). H1/H2: data centers' era AUC 0.765 (p 0.005) before, 0.758 (p 0.015) now, with the asset-life difference rising from 0.20 to 0.31 standard deviations; energy, chips and applications unchanged. Read the other way, the era-break test shows the same small gap as before: 4 D&A values differ by more than 1%, no capex value, and the H1 era AUCs are equal under both rules.
+
+**Verification.** 107 tests pass, one new for the gross PP&E rule.
