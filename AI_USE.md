@@ -461,6 +461,6 @@ Claude raised the AI-era rule while updating the framing: my round-1 rule ("Use 
 
 **Prompt (summary).** My answers in chat: contributions "Eleonora Björnberg, everything"; "Let's make a license file"; delete the merged branches.
 
-**What Claude changed.** `CONTRIBUTIONS.md` records that I did all of the work. `LICENSE` is the MIT license, which Claude picked because I named none; it covers the code and documentation, and a note at its end keeps the SEC source and the BRD acknowledgment for the data. The system card now names me as maintainer and points to the license. The team name for the package filename is still open.
+**What Claude changed.** `CONTRIBUTIONS.md` records that I did all of the work. `LICENSE` is the MIT license, which Claude picked because I named none; it covers the code and documentation, and a note at its end keeps the SEC source and the BRD acknowledgment for the data. The system card now names me as maintainer and points to the license. I then confirmed that I submit solo, so the package file is `Bjornberg_Capstone_Final_Package.pdf`.
 
 **What failed.** Deleting the eleven merged branches was refused by this environment's GitHub proxy (HTTP 403 through the API, and a dropped connection through `git push --delete`). Before trying, Claude checked that none holds work missing from main: five are ancestors of main, and the other six end in a pull-request merge commit whose tree equals the merged branch, which is in main.
