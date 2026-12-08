@@ -474,3 +474,15 @@ Claude raised the AI-era rule while updating the framing: my round-1 rule ("Use 
 **Result.** Every file in `data/` and `reports/` is identical byte for byte, except the build date line of `reports/data_quality.md`. The principal results match: B0 pooled AUC 0.722 (0.612 to 0.818), selected; M4 0.671, failing the negative control; H1 era AUCs 0.832, 0.764 and 0.758 for energy, chips and data centers, and 0.976 for applications.
 
 **What the README got wrong.** It said the first run downloads about 520 files; it downloads about 765 (the dimensional XBRL instances added in round 20 raised the count). It never said to activate the venv before the `python -m` commands. Both are fixed; neither blocked the run.
+
+## Round 26: the package PDF (2026-12-08)
+
+**Prompt (summary).** "Start on the package pdf".
+
+**What Claude built.** `package/build.py` assembles `Bjornberg_Capstone_Final_Package.pdf` (45 pages) from the repository's own files: a two-page overview (`package/overview.md`) with a summary, two figures and a table mapping each requirement of the final-phase guide to a chapter; then the framing, README, experiment plan, experiment table, H1/H2 report, failure analysis, system card, contribution statement and this log as chapters; and the bust label, boom dating and failure analysis tables as appendices. It renders with pandoc and Chromium and also writes the Blackboard submission text (`package/submission_text.md`). The cover prints the commit and tag the PDF was built from, and warns if the working tree has uncommitted changes.
+
+**What failed and was fixed.** The first render put the contents before the overview and clipped the 15-column experiment table, which made Chromium shrink every page to fit; the chapters are now wrapped so that table alone is set smaller. Figure 1 first printed M1's AUC as 0.648 where the report says 0.649 (0.6485 rounded half to even); the figure now rounds half up, as the reports do.
+
+**A stale sentence found on the way.** The "Limits" section of `reports/h1_h2.md` still said AI-era values "can carry later restatements", which stopped being true in round 21. The sentence in `capex/similarity.py` now says the AI era is also as filed. The report was edited to match; a rerun of `python -m capex.similarity` to confirm it is pending.
+
+**Open.** The tag name in the submission text is v1.0, Claude's suggestion; I create the tag. The PDF is rebuilt from the tagged commit so its cover names it.
