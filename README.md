@@ -16,7 +16,10 @@ Setup, once (Python 3.12):
 
 ```bash
 python3.12 -m venv .venv && .venv/bin/pip install -r requirements.txt
+source .venv/bin/activate
 ```
+
+The `python -m` commands below assume the venv is active; `make` uses it either way.
 
 The SEC requires a contact in the User-Agent of every request. Set yours, either in the shell or in a `.env` file in the repo root (gitignored):
 
@@ -30,7 +33,7 @@ Build:
 make data
 ```
 
-The first run downloads about 520 files from EDGAR at 8 requests per second and caches them in `data/raw/` (gitignored). Later runs read the cache and make no requests; `python -m capex.build --offline` enforces that. Tests: `make test`.
+The first run downloads about 765 files from EDGAR at 8 requests per second (about 4 minutes) and caches them in `data/raw/` (gitignored). Later runs read the cache and make no requests; `python -m capex.build --offline` enforces that. Tests: `make test`.
 
 The build also dates each group's boom from `data/history.csv` (`python -m capex.boom_dating` re-runs that step alone). It fits a normal / boom / normal step to each group's aggregate capex / D&A and writes `data/boom_starts.csv`, `data/boom_series.csv` and `reports/boom_dating.md` (start and end years, a 90% set for the start, a permutation p-value, and the same fit on the median firm). `years_since_boom_start` uses the median-firm estimate, which a few large firms cannot move. A group keeps its own start when its boom is significant and still running when the panel window opens. Significant means p < 0.05 (set in `firms.yaml`), or, for a series too short to get under 0.05 at all, a p no higher than a clean step of the same shape would get (AI energy has six years, and its floor is 0.068). Other groups, including the controls, take the median start of their era.
 
@@ -75,3 +78,11 @@ python -m capex.score --cik 1326801 --layer infrastructure --offline
 The scorer downloads the firm's XBRL facts (two requests, cached in `data/raw/`, so it needs `SEC_USER_AGENT` the first time) and runs them through the same extraction, cleaning and feature code as the AI-era panel. For each fiscal year from 2021 it prints the build features, the score (capex / D&A), its percentile among the labeled past builders at the same boom stage, the share of those past firm-years at or above it that filed for bankruptcy within 3 years, and the three past builder firm-years closest on the build features. `--layer` (energy, chips, infrastructure, applications) sets the boom stage from the AI boom start the build estimated for that layer; without it, the firm is compared with every past builder. `--out file.csv` saves the table. `--offline` works for any firm whose facts are already in `data/raw/`.
 
 The score ranks; it is not a probability. Its held-out AUC is 0.72 pooled over the three past booms and 0.62 within telecom (`reports/experiments.md`). D&A includes the amortization of acquired intangibles, so a firm that grew by acquisition (Broadcom) shows a low ratio for a reason unrelated to its building.
+
+## The package PDF
+
+```bash
+python package/build.py
+```
+
+Builds `build/package/Bjornberg_Capstone_Final_Package.pdf` from the documents and reports in the repository, with an overview (`package/overview.md`) and two figures drawn from `data/experiments.csv` and `data/h1_h2.csv`. It needs pandoc, Node with Playwright and Chromium, and matplotlib, none of which the system itself uses. The cover names the commit and tag it was built from.

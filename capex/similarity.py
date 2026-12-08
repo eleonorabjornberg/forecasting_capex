@@ -112,7 +112,7 @@ def write_report(t: pd.DataFrame) -> None:
              "## Medians", "", meds.to_markdown(index=False, floatfmt=".2f"), "",
              "## Limits", "",
              "- The era and the data source change together: past firm-years come from 10-Ks as filed (EX-27 "
-             "where it exists), AI firm-years from XBRL, which can carry later restatements. Part of any era "
+             "where it exists), AI firm-years from XBRL tags, also as filed. Part of any era "
              "difference can be the source.",
              "- The AI side is small (3 to 9 firms per layer), and the p-value cannot go below "
              f"1/{N_PERM + 1} = {1 / (N_PERM + 1):.3f}.",
