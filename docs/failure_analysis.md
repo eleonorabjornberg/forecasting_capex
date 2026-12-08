@@ -46,7 +46,7 @@ D&A in a tag can include the amortization of acquired intangibles. Broadcom (not
 
 ## Boom start moved by a year
 
-The scorer compares a firm with past builders at the same stage, so its percentile depends on the estimated AI boom start. Moving each start one year either way keeps the ranking of firm-years close for chips, data centers and applications (Spearman 0.87 to 0.97). For energy it does not (0.44 and 0.56). Energy's start is the least certain of all: six years of data, and a p-value of 0.068, accepted only because a six-year series cannot get below 0.05.
+The scorer compares a firm with past builders at the same stage, so its percentile depends on the estimated AI boom start. Moving each start one year either way keeps the ranking of firm-years close for chips, data centers and applications (Spearman 0.87 to 0.97). For energy it does not (0.44 and 0.56). Energy's start is the least certain of all: six years of data, and a median-firm p-value of 0.066, accepted only because it is under the 0.068 floor a six-year series can reach.
 
 ## The honest demo failure
 

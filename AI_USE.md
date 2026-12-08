@@ -446,3 +446,21 @@ Claude raised the AI-era rule while updating the framing: my round-1 rule ("Use 
 **What moved (offline rebuild, 0 network requests).** Only the p-value columns of `data/boom_starts.csv` and `reports/boom_dating.md`. Every start, end, 90% set and ratio is identical, so `panel.csv`, `history.csv`, the labels and all results are unchanged. Median-firm p-values, before and after: merchant power 0.0495 to 0.0471; AI applications 0.0555 to 0.0532 (still not significant, so it keeps its era's reference start); AI data centers 0.0150 to 0.0211; AI energy 0.0685 to 0.0662 (below its floor of 0.0676, so it keeps its own start); telecom 0.0055 to 0.0057; semiconductors 0.0090 to 0.0121.
 
 **Checked.** The estimate is identical on a rerun and with the history rows in another order, and changing one group's data leaves every other group's p-values unchanged. Merchant power stays close to the line: over 10 other seeds its median-firm p runs from 0.0446 to 0.0499 (mean 0.0477), below 0.05 every time, but its own start (1999) rests on a p-value about 2 standard errors (0.0015 each) under the cutoff. 110 tests pass, three of them new.
+
+## Round 23: system card and README framing (2026-12-08)
+
+**Prompt (summary).** "keep building, do the system card next", rubric item 7.
+
+**What Claude wrote.** `docs/system_card.md`: what the score is, the intended user and decision, the uses it does not support, how it was chosen, its performance with intervals, what H1 and H2 say about comparing AI builders with past ones, the known failures from the failure analysis, and the data permissions and use limits (SEC fair-access terms and the 8-requests-per-second client, the BRD acknowledgment, no personal data, provenance, no license file). A summary of the framing now opens the README.
+
+**What was checked.** Every number in the card was read back from `data/experiments.csv`, `data/oof_predictions.csv`, `data/ai_scores.csv`, `reports/h1_h2.md` and `docs/failure_analysis.md`. The first draft said the semiconductor boom had "fewer than 3 bust firms" and that "the bankrupt fab builders" had low capex / D&A; `data/oof_predictions.csv` shows one, Zilog, with four positive firm-years at the 2nd to 16th percentile, and the card now says so. Two numbers left stale by round 22 were corrected: the README gave AI energy's p-value floor as 0.072 (now 0.068) and the failure analysis gave its p-value as 0.068 (now 0.066).
+
+**Open.** The card names no maintainer and the repository has no license file; both wait on the team decision (L3).
+
+## Round 24: contributions, license, branch cleanup (2026-12-08)
+
+**Prompt (summary).** My answers in chat: contributions "Eleonora Björnberg, everything"; "Let's make a license file"; delete the merged branches.
+
+**What Claude changed.** `CONTRIBUTIONS.md` records that I did all of the work. `LICENSE` is the MIT license, which Claude picked because I named none; it covers the code and documentation, and a note at its end keeps the SEC source and the BRD acknowledgment for the data. The system card now names me as maintainer and points to the license. I then confirmed that I submit solo, so the package file is `Bjornberg_Capstone_Final_Package.pdf`.
+
+**What failed.** Deleting the eleven merged branches was refused by this environment's GitHub proxy (HTTP 403 through the API, and a dropped connection through `git push --delete`). Before trying, Claude checked that none holds work missing from main: five are ancestors of main, and the other six end in a pull-request merge commit whose tree equals the merged branch, which is in main.

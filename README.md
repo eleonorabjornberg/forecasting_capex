@@ -1,5 +1,13 @@
 # forecasting_capex
 
+Do the firms building AI infrastructure look like the builders of the telecom, merchant power and chip booms of 1995-2002, which ended in overcapacity and bankruptcies? This repository answers that from SEC filings and turns the answer into a score a credit analyst can use.
+
+The user is a credit analyst who lends to AI infrastructure builders and decides, after each 10-K, which builders go on the watch list for closer review. The target, `bust_label`, is a bankruptcy petition within 3 years of the 10-K, found in the firms' 8-Ks and checked against the Florida-UCLA-LoPucki Bankruptcy Research Database. Models are validated leave-one-boom-out (train on two past booms, test on the third) against a bar set before any model was fit: a pooled AUC of at least 0.70 and at least 0.05 above the capex / D&A baseline, with AI application firms scoring below the builders.
+
+No fitted model cleared the bar. The system ships the baseline, capex / D&A, with a held-out AUC of 0.722 (90% interval 0.612 to 0.818). The AI builders are not the same as the past ones: a classifier separates each AI layer from its past boom with an AUC of 0.76 to 0.83.
+
+Framing: `docs/framing.md`. Limits and use boundaries: `docs/system_card.md`. Failure analysis: `docs/failure_analysis.md`. Contributions: `CONTRIBUTIONS.md`. License: MIT (`LICENSE`), with the data terms at its end.
+
 ## Rebuilding the data
 
 The pipeline turns public SEC filings into `data/panel.csv` (one row per firm per fiscal year, $ millions), `data/history.csv` (the raw fields back to 1991 and 2009, used to date the booms), `data/provenance.csv` (source, tag or label, and accession for every value) and `reports/data_quality.md`.
@@ -24,7 +32,7 @@ make data
 
 The first run downloads about 520 files from EDGAR at 8 requests per second and caches them in `data/raw/` (gitignored). Later runs read the cache and make no requests; `python -m capex.build --offline` enforces that. Tests: `make test`.
 
-The build also dates each group's boom from `data/history.csv` (`python -m capex.boom_dating` re-runs that step alone). It fits a normal / boom / normal step to each group's aggregate capex / D&A and writes `data/boom_starts.csv`, `data/boom_series.csv` and `reports/boom_dating.md` (start and end years, a 90% set for the start, a permutation p-value, and the same fit on the median firm). `years_since_boom_start` uses the median-firm estimate, which a few large firms cannot move. A group keeps its own start when its boom is significant and still running when the panel window opens. Significant means p < 0.05 (set in `firms.yaml`), or, for a series too short to get under 0.05 at all, a p no higher than a clean step of the same shape would get (AI energy has six years, and its floor is 0.072). Other groups, including the controls, take the median start of their era.
+The build also dates each group's boom from `data/history.csv` (`python -m capex.boom_dating` re-runs that step alone). It fits a normal / boom / normal step to each group's aggregate capex / D&A and writes `data/boom_starts.csv`, `data/boom_series.csv` and `reports/boom_dating.md` (start and end years, a 90% set for the start, a permutation p-value, and the same fit on the median firm). `years_since_boom_start` uses the median-firm estimate, which a few large firms cannot move. A group keeps its own start when its boom is significant and still running when the panel window opens. Significant means p < 0.05 (set in `firms.yaml`), or, for a series too short to get under 0.05 at all, a p no higher than a clean step of the same shape would get (AI energy has six years, and its floor is 0.068). Other groups, including the controls, take the median start of their era.
 
 ### Sources
 
