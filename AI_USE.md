@@ -434,3 +434,15 @@ Claude raised the AI-era rule while updating the framing: my round-1 rule ("Use 
 **Results.** The experiments train and test on the past era only, so the experiment table is unchanged (B0 0.722, selected). The negative control still holds (AI applications' median capex / D&A 0.46, layers 1-3 1.68). H1/H2: data centers' era AUC 0.765 (p 0.005) before, 0.758 (p 0.015) now, with the asset-life difference rising from 0.20 to 0.31 standard deviations; energy, chips and applications unchanged. Read the other way, the era-break test shows the same small gap as before: 4 D&A values differ by more than 1%, no capex value, and the H1 era AUCs are equal under both rules.
 
 **Verification.** 107 tests pass, one new for the gross PP&E rule.
+
+## Round 22: reproducible boom-dating p-values (2026-12-07)
+
+**Prompt (summary).** "keep building, do the boom-dating fix next", the fix promised in round 17.
+
+**The problem.** The permutation p-values in `data/boom_starts.csv` moved in the third decimal between rebuilds and machines, while the boom starts did not. Three causes: every series drew its shuffles from one random generator in turn, so a data change in one group shifted the draws of every group after it (the Global Crossing fix in round 19 moved telecom's p this way); shuffles that fit exactly as well as the data were compared with `>=` on floating-point sums, which can fall either way on another machine; and 2,000 shuffles give a standard error of about 0.005 at the 0.05 line, where merchant power's median-firm p sits.
+
+**What Claude changed.** Each series now draws from its own seed, fixed by its era, group and series name. A shuffle whose fit is within 1e-9 of the data's counts as a tie, and a tie counts as a hit. The test runs 20,000 shuffles. The fit is now computed for all shuffles at once from cumulative sums; it matches the original loop to 1.7e-15 on 3,000 random series, and the whole estimate takes 1.5 seconds instead of 29.
+
+**What moved (offline rebuild, 0 network requests).** Only the p-value columns of `data/boom_starts.csv` and `reports/boom_dating.md`. Every start, end, 90% set and ratio is identical, so `panel.csv`, `history.csv`, the labels and all results are unchanged. Median-firm p-values, before and after: merchant power 0.0495 to 0.0471; AI applications 0.0555 to 0.0532 (still not significant, so it keeps its era's reference start); AI data centers 0.0150 to 0.0211; AI energy 0.0685 to 0.0662 (below its floor of 0.0676, so it keeps its own start); telecom 0.0055 to 0.0057; semiconductors 0.0090 to 0.0121.
+
+**Checked.** The estimate is identical on a rerun and with the history rows in another order, and changing one group's data leaves every other group's p-values unchanged. Merchant power stays close to the line: over 10 other seeds its median-firm p runs from 0.0446 to 0.0499 (mean 0.0477), below 0.05 every time, but its own start (1999) rests on a p-value about 2 standard errors (0.0015 each) under the cutoff. 110 tests pass, three of them new.

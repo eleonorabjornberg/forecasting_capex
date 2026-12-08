@@ -15,10 +15,14 @@ decide it.
 
 Uncertainty: the set of start years whose best fit is close to the overall best (profile
 likelihood, chi-square 1 df at 90%), and a permutation p-value for "there is a boom at
-all". Robustness: the same fit on the median firm's ratio, which no single large firm
+all" from 20,000 shuffles. Each series draws its shuffles from a seed fixed by its own name,
+and fits equal up to rounding count as ties, so the p-values are the same on every machine
+and one group's data cannot move another group's result. Robustness: the same fit on the median firm's ratio, which no single large firm
 drives.
 """
 from __future__ import annotations
+
+import zlib
 
 import numpy as np
 import pandas as pd
@@ -28,7 +32,8 @@ from capex.sec_client import ROOT
 MIN_SEG = 2
 MIN_FIRMS = 3
 CHI2_90 = 2.706
-N_PERM = 2000
+N_PERM = 20000
+TIE = 1e-9  # gains closer than this are equal
 
 
 def fit_boom(y: np.ndarray) -> tuple[int, int, float, list[int]]:
@@ -57,24 +62,61 @@ def fit_boom(y: np.ndarray) -> tuple[int, int, float, list[int]]:
     return s_best, best[s_best][1], best[s_best][0], sorted(conf)
 
 
+def _pairs(n: int) -> tuple[np.ndarray, np.ndarray]:
+    """Every (start, end) that fit_boom considers, as index arrays."""
+    ss, ee = [], []
+    for s in range(MIN_SEG, n - MIN_SEG + 1):
+        for e in range(s + MIN_SEG, n + 1):
+            if not 0 < n - e < MIN_SEG:
+                ss.append(s)
+                ee.append(e)
+    return np.array(ss), np.array(ee)
+
+
+def gains(Y: np.ndarray) -> np.ndarray:
+    """Share of variance the best boom explains, for each row of Y (one series per row); the
+    same fit as fit_boom, computed from cumulative sums so that many series run at once."""
+    Y = np.atleast_2d(Y)
+    m, n = Y.shape
+    s, e = _pairs(n)
+    c1 = np.concatenate([np.zeros((m, 1)), np.cumsum(Y, axis=1)], axis=1)
+    c2 = np.concatenate([np.zeros((m, 1)), np.cumsum(Y ** 2, axis=1)], axis=1)
+    n_in = (e - s).astype(float)
+    n_out = n - n_in
+    sum_in = c1[:, e] - c1[:, s]
+    sum_out = c1[:, [n]] - sum_in
+    mean_in, mean_out = sum_in / n_in, sum_out / n_out
+    sse = c2[:, [n]] - sum_in * mean_in - sum_out * mean_out
+    sse = np.where(mean_in > mean_out, sse, np.inf)  # a boom is a higher level
+    sst = np.maximum(c2[:, n] - c1[:, n] ** 2 / n, 1e-12)
+    best = sse.min(axis=1)
+    return np.where(np.isfinite(best), 1 - best / sst, 0.0)
+
+
 def perm_pvalue(y: np.ndarray, rng: np.random.Generator) -> float:
-    """Share of shuffled series whose best boom fits at least as well (relative to no boom)."""
-    def gain(v):
-        s, _, sse, _ = fit_boom(v)
-        return 0.0 if s < 0 else 1 - sse / max(((v - v.mean()) ** 2).sum(), 1e-12)
-    g0 = gain(y)
-    hits = sum(gain(rng.permutation(y)) >= g0 for _ in range(N_PERM))
+    """Share of shuffled series whose best boom fits at least as well (relative to no boom).
+
+    A shuffle that fits as well as the data, up to rounding (TIE), counts as a hit, so the
+    p-value does not depend on how a machine sums floating-point numbers."""
+    g0 = gains(y)[0]
+    shuffled = rng.permuted(np.tile(y, (N_PERM, 1)), axis=1)
+    hits = int((gains(shuffled) >= g0 - TIE).sum())
     return (hits + 1) / (N_PERM + 1)
 
 
-def p_floor(n: int, start: int, end: int, seed: int = 0) -> float:
+def seed_for(*key) -> int:
+    """A seed fixed by the series' name, so one series' draws do not depend on any other's."""
+    return zlib.crc32("/".join(map(str, key)).encode())
+
+
+def p_floor(n: int, start: int, end: int) -> float:
     """Smallest permutation p-value a boom at y[start:end] in n years can reach: that of a
     clean step of the same shape. A boom over the last four of six years cannot get below
     about 0.07."""
     y = np.zeros(n)
     y[start:end] = 1.0
     y += np.arange(n) * 1e-6  # break ties
-    return perm_pvalue(y, np.random.default_rng(seed))
+    return perm_pvalue(y, np.random.default_rng(seed_for("floor", n, start, end)))
 
 
 def group_series(h: pd.DataFrame) -> pd.DataFrame:
@@ -85,7 +127,7 @@ def group_series(h: pd.DataFrame) -> pd.DataFrame:
     return agg[agg.firms >= MIN_FIRMS]
 
 
-def date_group(s: pd.Series, rng) -> dict:
+def date_group(s: pd.Series, key: tuple) -> dict:
     s = s.dropna()
     years = list(s.index)
     if len(s) < 2 * MIN_SEG:
@@ -98,20 +140,21 @@ def date_group(s: pd.Series, rng) -> dict:
     return {"start": years[st], "end": years[en - 1] if en < len(y) else None,
             "set90": f"{years[conf[0]]}-{years[conf[-1]]}",
             "normal": float(np.exp(y[out_idx].mean())), "boom": float(np.exp(y[st:en].mean())),
-            "p_value": perm_pvalue(y, rng), "p_floor": p_floor(len(y), st, en),
+            "p_value": perm_pvalue(y, np.random.default_rng(seed_for(*key))), "p_floor": p_floor(len(y), st, en),
             "years_used": f"{years[0]}-{years[-1]}"}
 
 
-def estimate(hist: pd.DataFrame, seed: int = 0) -> tuple[pd.DataFrame, pd.DataFrame]:
-    """Boom estimates per era and group, and the yearly group series behind them."""
-    rng = np.random.default_rng(seed)
+def estimate(hist: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Boom estimates per era and group, and the yearly group series behind them. Each series
+    draws its permutations from its own seed (seed_for), so the result for one group does
+    not change when another group's data does."""
     rows, series = [], []
     for (era, group), h in hist.groupby(["era", "group"]):
         g = group_series(h)
         if g.empty:
             continue
         series.append(g.assign(era=era, group=group).reset_index())
-        a, m = date_group(g.agg_ratio, rng), date_group(g.median_ratio, rng)
+        a, m = date_group(g.agg_ratio, (era, group, "aggregate")), date_group(g.median_ratio, (era, group, "median_firm"))
         rows.append({"era": era, "group": group, "years_used": a.get("years_used"),
                      "start": a.get("start"), "end": a.get("end") or ("ongoing" if a.get("start") else None),
                      "start_set90": a.get("set90"), "p_value": a.get("p_value"),
