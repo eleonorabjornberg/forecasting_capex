@@ -1,5 +1,7 @@
 # forecasting_capex
 
+**Project team:** Eleonora Björnberg, Giovanni Pellegrino, Tedo Gulashvili, and Jean De Leusse.
+
 Do the firms building AI infrastructure look like the builders of the telecom, merchant power and chip booms of 1995-2002, which ended in overcapacity and bankruptcies? This repository answers that from SEC filings and turns the answer into a score a credit analyst can use.
 
 The user is a credit analyst who lends to AI infrastructure builders and decides, after each 10-K, which builders go on the watch list for closer review. The target, `bust_label`, is a bankruptcy petition within 3 years of the 10-K, found in the firms' 8-Ks and checked against the Florida-UCLA-LoPucki Bankruptcy Research Database. Models are validated leave-one-boom-out (train on two past booms, test on the third) against a bar set before any model was fit: a pooled AUC of at least 0.70 and at least 0.05 above the capex / D&A baseline, with AI application firms scoring below the builders.

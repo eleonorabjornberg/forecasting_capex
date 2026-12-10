@@ -1,6 +1,6 @@
 # Contributions
 
-Team: Eleonora Björnberg and Giovanni Pellegrino.
+Team: Eleonora Björnberg, Giovanni Pellegrino, Tedo Gulashvili, and Jean De Leusse.
 
 ## Eleonora Björnberg: system build
 
