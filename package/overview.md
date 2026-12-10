@@ -48,4 +48,4 @@ python -m capex.model && python -m capex.similarity
 python -m capex.score --ticker AVGO --layer chips
 ```
 
-A fresh clone of main, following only the README, reproduced every file in `data/` and `reports/` byte for byte on 2026-12-08; the one exception was the build date in `reports/data_quality.md`.
+A fresh clone of main, following only the README, reproduced every file in `data/` and `reports/` byte for byte on 2026-12-08; the one exception was the build date in `reports/data_quality.md`. Giovanni Pellegrino repeated the test on 2026-12-10 on Python 3.14 and found two portability bugs, now fixed (Appendix D). After the fixes, a fresh clone passed the 110 tests and reproduced the experiments and the H1/H2 results byte for byte.

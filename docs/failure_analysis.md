@@ -1,6 +1,6 @@
 # Failure analysis
 
-What goes wrong with the selected score (capex / D&A, the baseline B0), and how far the results depend on choices the data cannot settle. The tables are in `reports/failure_analysis.md`, built by `python -m capex.failure` with no network requests.
+What goes wrong with the selected score (capex / D&A, the baseline B0), and how far the results depend on choices the data cannot settle. The tables are in `reports/failure_analysis.md`, built by `python -m capex.failure` with no network requests once `make data` has filled the cache in `data/raw/`.
 
 ## A data error the error slice found
 

@@ -64,9 +64,10 @@ The build also dates each group's boom from `data/history.csv` (`python -m capex
 ```bash
 python -m capex.model        # leave-one-boom-out experiments, reports/experiments.md
 python -m capex.similarity   # H1, H2 and the negative control, reports/h1_h2.md (about 7 minutes)
+python -m capex.failure      # failure analysis tables, reports/failure_analysis.md
 ```
 
-Both read only `data/panel.csv` and make no network requests. The plan they follow, written before the first fit, is `docs/experiment_plan.md`. No model beat the baseline by the margin the plan set, so the selected system is the baseline: capex / D&A, higher is riskier.
+The first two read only `data/panel.csv`. The failure analysis also reads the XBRL facts cached by `make data`. None of them makes a network request. The plan they follow, written before the first fit, is `docs/experiment_plan.md`. No model beat the baseline by the margin the plan set, so the selected system is the baseline: capex / D&A, higher is riskier.
 
 ## Scoring a firm
 

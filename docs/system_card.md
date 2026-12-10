@@ -67,7 +67,7 @@ From `docs/failure_analysis.md`:
 
 ## Reproducing it
 
-`make data` rebuilds the panel from EDGAR (about 765 files on the first run). `python -m capex.build --offline` rebuilds from the cache with no network requests. `python -m capex.model`, `python -m capex.similarity` and `python -m capex.failure` rebuild the experiments, the H1/H2 comparison and the failure analysis from `data/panel.csv`. `make test` runs the tests. On 2026-12-08 a fresh clone of main, following only the README, reproduced every file in `data/` and `reports/` byte for byte; the one exception was the build date line in `reports/data_quality.md`.
+`make data` rebuilds the panel from EDGAR (about 765 files on the first run). `python -m capex.build --offline` rebuilds from the cache with no network requests. `python -m capex.model` and `python -m capex.similarity` rebuild the experiments and the H1/H2 comparison from `data/panel.csv` alone. `python -m capex.failure` rebuilds the failure analysis and also reads the cached XBRL facts, so it runs after `make data`. `make test` runs the tests. Three fresh-clone checks, each following only the README: on 2026-12-08 (main, Python 3.12), every file in `data/` and `reports/` came out byte for byte the same, apart from the build date line in `reports/data_quality.md`; on 2026-12-10 Giovanni Pellegrino's check on Python 3.14 found two portability bugs, now fixed (`reports/evaluation_review.md`); and later on 2026-12-10, after those fixes, a clone on Python 3.12 passed the 110 tests and reproduced `reports/experiments.md`, `reports/h1_h2.md` and their data files byte for byte.
 
 ## Updating it
 

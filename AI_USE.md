@@ -494,3 +494,15 @@ This round is Giovanni Pellegrino's; the rounds above are Eleonora Björnberg's.
 **What Claude did.** It reran the pipeline from a clean clone, following only the README on Python 3.14, and found two portability bugs, now fixed: the paragraph `capex/boom_dating.py` takes from a docstring (Python 3.13+ strips its indentation) and an unstable sort on tied rows in `capex/failure.py`. It drafted `reports/evaluation_review.md` from those runs and from a comparison of `bust_label` with Giovanni's own bust panel (also built with Claude), and updated the package files for the team submission.
 
 **What was checked.** After the fixes, a rebuild reproduces every output byte for byte apart from the build date and one value at the sixth significant digit, and the 110 tests pass.
+
+## Round 28: pre-submission review (2026-12-10)
+
+**Prompt (summary).** "What needs to change before submission? Grade it", then "Fix everything but the contribution statement".
+
+**What Claude did.** It read the brief, the rubric audit and the package chapters, ran the 110 tests, reran `capex.model` against the committed outputs and built the PDF. It then made these changes: the "Era break" section of `docs/failure_analysis.md` still said the AI era used the latest filing (stale since round 21) and now says both eras are as filed; the busts the evaluation review found outside the panel (Enron, Genuity, Globix, Metromedia Fiber FY2000) are now listed in the system card's known failures and in a new section of Chapter 6; the README lists `capex.failure` and says what `capex.boom_dating` run alone leaves out of its report.
+
+**What was checked.** A fresh clone of the branch on Python 3.12 passed the 110 tests, and `capex.model` and `capex.similarity` reproduced their reports and data files byte for byte. `capex.failure` stopped in that clone: its era-break section reads the XBRL facts cached by `make data`, which the clone did not have. The system card had said it runs from `data/panel.csv` alone; that sentence and the README are corrected.
+
+**What Claude got wrong and fixed.** Its first draft of the new Chapter 6 section said Enron would be another bust the score misses, inferred from Enron's capex / revenue of 0.02. The score is capex / D&A, which nobody has computed for Enron, so that sentence was replaced with what is known. Its draft of the era-break fix said the H1 AUCs move by at most 0.002, copied from the old text; the current report shows no change at the third decimal, and the text now says that.
+
+**Not done.** The missing busts were not added and the experiments were not rerun, so that every number in the package stays the one the reproducibility checks confirmed. The contribution statements are left to each member. The `v1.0` tag is made last, after those statements are in.
