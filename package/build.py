@@ -1,4 +1,4 @@
-"""Build Bjornberg_Capstone_Final_Package.pdf from the repository's documents.
+"""Build Bjornberg_Pellegrino_Capstone_Final_Package.pdf from the repository's documents.
 
     python package/build.py
 
@@ -20,7 +20,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parent.parent
 HERE = ROOT / "package"
 OUT = ROOT / "build" / "package"
-PDF = OUT / "Bjornberg_Capstone_Final_Package.pdf"
+PDF = OUT / "Bjornberg_Pellegrino_Capstone_Final_Package.pdf"
 
 # Chapter title, source file. Each file keeps its own text; its first heading is replaced.
 CHAPTERS = [
@@ -36,6 +36,7 @@ CHAPTERS = [
     ("Appendix A. Bust label", "reports/bust_label.md"),
     ("Appendix B. Boom dating", "reports/boom_dating.md"),
     ("Appendix C. Failure analysis tables", "reports/failure_analysis.md"),
+    ("Appendix D. Evaluation review", "reports/evaluation_review.md"),
 ]
 
 def r3(v: float) -> str:

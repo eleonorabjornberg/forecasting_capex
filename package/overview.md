@@ -1,6 +1,6 @@
 # Final System and Evidence Package
 
-**Eleonora Björnberg** · AI and Machine Learning capstone · December 2026
+**Eleonora Björnberg and Giovanni Pellegrino** · AI and Machine Learning capstone · December 2026
 
 | | |
 |---|---|
@@ -31,9 +31,9 @@ The comparison does not hold: a classifier separates each AI layer from its matc
 | Permissions and use limits | Chapter 7, "Data, permissions and use limits" |
 | Evaluation contract: metric, threshold, what changes the approach | Chapter 3, "Metric and acceptance" |
 | Baseline, experiments, selected system, results | Chapters 3, 4 and 5 |
-| Error analysis and robustness | Chapter 6; Appendix C |
+| Error analysis and robustness | Chapter 6; Appendices C and D |
 | Limitations and responsible-use boundaries | Chapters 6 and 7 |
-| Working implementation, environment and data access, reproducible outputs | Chapter 2; Chapter 7, "Reproducing it" |
+| Working implementation, environment and data access, reproducible outputs | Chapter 2; Chapter 7, "Reproducing it"; Appendix D (independent reproducibility test) |
 | AI use | Chapter 9 |
 | Contribution statement | Chapter 8 |
 

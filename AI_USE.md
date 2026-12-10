@@ -501,3 +501,11 @@ This round is Giovanni Pellegrino's, written in the third person; the rounds abo
 
 **Open.** The team name, which sets the package file name. Fixing the Metromedia Fiber units and adding Enron, Genuity and Globix would need a rebuild and a rerun of the experiments; they are recommendations in the review, not changes.
 
+## Round 28: the team package (2026-12-10)
+
+Giovanni Pellegrino's round, like round 27.
+
+**Prompt (summary).** "Make sure it's all done."
+
+**What Claude changed.** The package now reflects the team submission: the file is `Bjornberg_Pellegrino_Capstone_Final_Package.pdf` (team name Bjornberg_Pellegrino, after the surname convention of the solo file), the cover names both members, the page footer reads "Björnberg and Pellegrino", and `reports/evaluation_review.md` is Appendix D, cited in the overview's requirement table for robustness and reproducibility. `package/render.js` accepts `CHROMIUM_CHANNEL=chrome` to print with an installed Google Chrome; without it, it behaves as before. Decision L3 is closed.
+
