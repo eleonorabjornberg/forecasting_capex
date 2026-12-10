@@ -1,4 +1,4 @@
-"""Build Bjornberg_Pellegrino_Capstone_Final_Package.pdf from the repository's documents.
+"""Build Forecasting_Capex_Capstone_Final_Package.pdf from the repository's documents.
 
     python package/build.py
 
@@ -20,7 +20,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parent.parent
 HERE = ROOT / "package"
 OUT = ROOT / "build" / "package"
-PDF = OUT / "Bjornberg_Pellegrino_Capstone_Final_Package.pdf"
+PDF = OUT / "Forecasting_Capex_Capstone_Final_Package.pdf"
 
 # Chapter title, source file. Each file keeps its own text; its first heading is replaced.
 CHAPTERS = [
@@ -139,7 +139,8 @@ def main() -> None:
                     "--from", "gfm", "--no-highlight"],
                    cwd=OUT, check=True)
     subprocess.run(["node", str(HERE / "render.js"), str(OUT / "package.html"), str(PDF)], check=True)
-    sub = (HERE / "submission_text.md").read_text().replace("{{commit}}", commit[:12])
+    sub = ((HERE / "submission_text.md").read_text().replace("{{commit}}", commit[:12])
+           .replace("{{tagname}}", tag or "(no tag)"))
     (OUT / "submission_text.txt").write_text(sub)
     print(PDF)
 

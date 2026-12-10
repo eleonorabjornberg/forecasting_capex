@@ -88,4 +88,4 @@ The score ranks; it is not a probability. Its held-out AUC is 0.72 pooled over t
 python package/build.py
 ```
 
-Builds `build/package/Bjornberg_Pellegrino_Capstone_Final_Package.pdf` from the documents and reports in the repository, with an overview (`package/overview.md`) and two figures drawn from `data/experiments.csv` and `data/h1_h2.csv`. It needs pandoc, Node with Playwright and Chromium, and matplotlib, none of which the system itself uses. The cover names the commit and tag it was built from.
+Builds `build/package/Forecasting_Capex_Capstone_Final_Package.pdf` from the documents and reports in the repository, with an overview (`package/overview.md`) and two figures drawn from `data/experiments.csv` and `data/h1_h2.csv`. It needs pandoc, Node with Playwright and Chromium, and matplotlib, none of which the system itself uses. The cover names the commit and tag it was built from.

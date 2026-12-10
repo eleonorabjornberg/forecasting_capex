@@ -1,6 +1,6 @@
 # Final System and Evidence Package
 
-**Eleonora Björnberg and Giovanni Pellegrino** · AI and Machine Learning capstone · December 2026
+**Eleonora Björnberg, Giovanni Pellegrino, Tedo Gulashvili and Jean De Leusse** · AI and Machine Learning capstone · December 2026
 
 | | |
 |---|---|
