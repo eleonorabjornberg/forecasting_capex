@@ -486,3 +486,18 @@ Claude raised the AI-era rule while updating the framing: my round-1 rule ("Use 
 **A stale sentence found on the way.** The "Limits" section of `reports/h1_h2.md` still said AI-era values "can carry later restatements", which stopped being true in round 21. The sentence in `capex/similarity.py` now says the AI era is also as filed, and a rerun of `python -m capex.similarity` reproduced the corrected report and `data/h1_h2.csv` byte for byte.
 
 **Open.** The tag name in the submission text is v1.0, Claude's suggestion; I create the tag. The PDF is rebuilt from the tagged commit so its cover names it.
+
+## Round 27: evaluation review by Giovanni Pellegrino (2026-12-10)
+
+This round is Giovanni Pellegrino's, written in the third person; the rounds above are Eleonora Björnberg's.
+
+**Prompt (summary).** Giovanni asked Claude (Claude Code) to take over the repository Eleonora shared, choose a role and add it. Claude found that `CONTRIBUTIONS.md` and decision L3 recorded a solo submission and asked whether Eleonora had agreed to a team submission. Giovanni confirmed that she had and chose the evaluation role from the brief's list (data, modelling, product, evaluation, communication).
+
+**What Claude did.** It cloned `aace076` into an empty folder and followed only the README on Python 3.14, then compared every output with `git diff`. It traced the four differing files, fixed the two that came from code (`capex/boom_dating.py`: a docstring paragraph joined in a way that Python 3.13+ no longer matches; `capex/failure.py`: an unstable sort on tied percentiles), and confirmed that a rebuild then matches byte for byte apart from the build date and one sixth-digit value. It compared `bust_label` with Giovanni's own three-year bust panel, built earlier with Claude from original SEC filings, and wrote `reports/evaluation_review.md`. It also updated `CONTRIBUTIONS.md` and decision L3.
+
+**What failed.** The first `make data` stopped on a dropped network connection ("No route to host") after five firms; rerunning resumed from the cache. Running `python -m capex.failure` in a clone without the download cache fails offline, so the fixes were verified in the reproduction clone, which has it.
+
+**What was checked.** The principal results were read back from the regenerated `data/experiments.csv` and `reports/h1_h2.md`. The label comparison matches the two panels on CIK and fiscal year (fiscal year as in the README). The Metromedia Fiber FY2000 values were taken from that 10-K's statements, which are stated in thousands.
+
+**Open.** The team name, which sets the package file name. Fixing the Metromedia Fiber units and adding Enron, Genuity and Globix would need a rebuild and a rerun of the experiments; they are recommendations in the review, not changes.
+

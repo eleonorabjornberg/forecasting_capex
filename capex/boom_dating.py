@@ -216,8 +216,9 @@ def write(res: pd.DataFrame, ser: pd.DataFrame, starts: pd.DataFrame | None = No
     lines = ["# Boom dates estimated from the data\n", __doc__.split("\n\n", 1)[1].strip() + "\n",
              "## Estimates\n", res.to_markdown(index=False, floatfmt=".3g") + "\n"]
     if starts is not None:
-        lines += ["## Start year used for years_since_boom_start\n", choose_starts.__doc__.split("\n\n", 1)[1]
-                  .replace("\n    ", " ").strip() + "\n", starts.to_markdown(index=False) + "\n"]
+        # Join on any whitespace: Python 3.13+ strips docstring indentation at compile time.
+        paragraph = " ".join(choose_starts.__doc__.split("\n\n", 1)[1].split())
+        lines += ["## Start year used for years_since_boom_start\n", paragraph + "\n", starts.to_markdown(index=False) + "\n"]
     lines.append("## Group aggregate capex / D&A by year\n")
     piv = ser.pivot_table(index="fiscal_year", columns=["era", "group"], values="agg_ratio")
     piv.columns = [g for _, g in piv.columns]

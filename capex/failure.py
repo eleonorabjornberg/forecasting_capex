@@ -35,7 +35,7 @@ def error_slice(oof: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame, pd.DataF
                   best_pct=("pct_in_boom", "max"), median_pct=("pct_in_boom", "median"))
              .reset_index().sort_values("best_pct"))
     busts["missed"] = busts.best_pct < 0.5
-    survivors = (b[b.bust_label == 0].sort_values("pct_in_boom", ascending=False)
+    survivors = (b[b.bust_label == 0].sort_values("pct_in_boom", ascending=False, kind="stable")
                  .groupby("group").head(3)[["group", "firm", "fiscal_year", "years_since_boom_start", "score",
                                             "pct_in_boom"]])
     b["stage_bin"] = pd.cut(b.years_since_boom_start, [-99, 0, 3, 99], labels=["0 or before", "1 to 3", "4 on"])
