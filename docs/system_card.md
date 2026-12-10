@@ -54,6 +54,7 @@ From `docs/failure_analysis.md`:
 - Early in a boom: the pooled AUC is 0.67 at stage 0 or before, 0.71 at stages 1 to 3 and 0.77 from stage 4 on. Most AI firm-years are at stages -2 to 4.
 - Energy's boom start: the percentile depends on the estimated AI boom start. Moving the energy start one year changes the ranking of energy firm-years (Spearman 0.44 and 0.56). The other layers hold (0.87 to 0.97).
 - Small samples: correcting two Global Crossing capex values moved the pooled AUC from 0.682 to 0.722. One firm can move an AUC by several points, so every figure above should be read with its interval.
+- Busts missing from the label: the independent check in `reports/evaluation_review.md` found three bankrupt builders that are not in the roster (Enron in merchant power; Genuity and Globix in telecom) and one positive firm-year left out by a units error (Metromedia Fiber FY2000). Adding them would bring at least four more positive firm-years. The experiments have not been rerun with them, so which way the AUC would move is not known.
 - Era break: the past era is read from EX-27 and statement text, the AI era from XBRL tags, and before 2002 goodwill was amortized inside D&A. These can shift capex / D&A between eras, and the data here cannot separate them.
 
 ## Data, permissions and use limits

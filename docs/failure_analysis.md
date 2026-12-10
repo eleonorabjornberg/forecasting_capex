@@ -18,6 +18,19 @@ The fix moved the experiment results more than two firm-years should:
 
 With 50 positive firm-years, 15 bust firms and three booms, a single firm moves the AUC by several points. Every AUC in this project should be read with its interval (B0: 0.612 to 0.818).
 
+## Busts the label leaves out
+
+The evaluation review (`reports/evaluation_review.md`, section 3) checked the label against an independent bankruptcy panel. Where the two overlap, every label and petition date agrees. It also found busts that the panel does not hold:
+
+| Firm | Group | Petition | Why it is missing |
+|---|---|---|---|
+| Enron | merchant power | 2001-12-02 | not in the roster |
+| Genuity | telecom fiber | 2002-11-27 | not in the roster |
+| Globix | telecom fiber | 2002-03-01 | not in the roster |
+| Metromedia Fiber FY2000 | telecom fiber | 2002-05-20 | statement units not read, so the firm-year never reaches the panel |
+
+Together they would add at least four positive firm-years to the 50. The experiments were not rerun with them before submission, so their effect on the AUC is unknown, and it need not favor the baseline. Metromedia Fiber FY2000, read by hand from its 10-K, has capex / D&A of 9.8 (capex 1,749.8m, D&A 178.5m), three times the telecom median of 3.14, so it would most likely rank high. Enron and Genuity are far apart on capex / revenue (0.02 and 1.15 in FY2000); their capex / D&A has not been computed. The next steps are to fix the Metromedia units, add the three firms through `firms.yaml` and rerun `make data` and the experiments.
+
 ## Which busts the score misses
 
 Three of the 15 bust firms never reach the top half of their own boom:
@@ -36,7 +49,7 @@ Within each boom, several features point in opposite directions. Debt growth has
 
 ## Era break
 
-The past era uses each 10-K as filed. The AI era took the latest filing for each year, which includes restatements. Rebuilding every AI firm with the first filing's values instead: capex never differs, D&A differs by more than 1% in 4 of 178 firm-years (NRG FY2022 and FY2023, W.W. Grainger FY2021 and FY2022), and the H1 era AUCs move by at most 0.002. Restatements do not drive the H1 result.
+Both eras use each 10-K as filed: where several 10-Ks report a year, the first one's value is kept (decision of 2026-12-07). Rebuilding every AI firm from the latest filing instead, which includes restatements: capex never differs, D&A differs by more than 1% in 4 of 178 firm-years (NRG FY2022 and FY2023, W.W. Grainger FY2021 and FY2022), and the H1 era AUCs do not change at the third decimal (`reports/failure_analysis.md`, section 3). Restatements do not drive the H1 result.
 
 What this test cannot reach: the past era reads statement text and EX-27, the AI era reads XBRL tags, and before 2002 goodwill was amortized and so sat inside D&A. Both can shift capex / D&A between eras, and the data here has no way to separate them.
 
