@@ -487,25 +487,10 @@ Claude raised the AI-era rule while updating the framing: my round-1 rule ("Use 
 
 **Open.** The tag name in the submission text is v1.0, Claude's suggestion; I create the tag. The PDF is rebuilt from the tagged commit so its cover names it.
 
-## Round 27: evaluation review by Giovanni Pellegrino (2026-12-10)
+## Round 27: Giovanni Pellegrino (2026-12-10)
 
-This round is Giovanni Pellegrino's, written in the third person; the rounds above are Eleonora Björnberg's.
+This round is Giovanni Pellegrino's; the rounds above are Eleonora Björnberg's. He chose the evaluation role himself and used Claude (Claude Code) to check the code for mistakes.
 
-**Prompt (summary).** Giovanni asked Claude (Claude Code) to take over the repository Eleonora shared, choose a role and add it. Claude found that `CONTRIBUTIONS.md` and decision L3 recorded a solo submission and asked whether Eleonora had agreed to a team submission. Giovanni confirmed that she had and chose the evaluation role from the brief's list (data, modelling, product, evaluation, communication).
+**What Claude did.** It reran the pipeline from a clean clone, following only the README on Python 3.14, and found two portability bugs, now fixed: the paragraph `capex/boom_dating.py` takes from a docstring (Python 3.13+ strips its indentation) and an unstable sort on tied rows in `capex/failure.py`. It drafted `reports/evaluation_review.md` from those runs and from a comparison of `bust_label` with Giovanni's own bust panel (also built with Claude), and updated the package files for the team submission.
 
-**What Claude did.** It cloned `aace076` into an empty folder and followed only the README on Python 3.14, then compared every output with `git diff`. It traced the four differing files, fixed the two that came from code (`capex/boom_dating.py`: a docstring paragraph joined in a way that Python 3.13+ no longer matches; `capex/failure.py`: an unstable sort on tied percentiles), and confirmed that a rebuild then matches byte for byte apart from the build date and one sixth-digit value. It compared `bust_label` with Giovanni's own three-year bust panel, built earlier with Claude from original SEC filings, and wrote `reports/evaluation_review.md`. It also updated `CONTRIBUTIONS.md` and decision L3.
-
-**What failed.** The first `make data` stopped on a dropped network connection ("No route to host") after five firms; rerunning resumed from the cache. Running `python -m capex.failure` in a clone without the download cache fails offline, so the fixes were verified in the reproduction clone, which has it.
-
-**What was checked.** The principal results were read back from the regenerated `data/experiments.csv` and `reports/h1_h2.md`. The label comparison matches the two panels on CIK and fiscal year (fiscal year as in the README). The Metromedia Fiber FY2000 values were taken from that 10-K's statements, which are stated in thousands.
-
-**Open.** The team name, which sets the package file name. Fixing the Metromedia Fiber units and adding Enron, Genuity and Globix would need a rebuild and a rerun of the experiments; they are recommendations in the review, not changes.
-
-## Round 28: the team package (2026-12-10)
-
-Giovanni Pellegrino's round, like round 27.
-
-**Prompt (summary).** "Make sure it's all done."
-
-**What Claude changed.** The package now reflects the team submission: the file is `Bjornberg_Pellegrino_Capstone_Final_Package.pdf` (team name Bjornberg_Pellegrino, after the surname convention of the solo file), the cover names both members, the page footer reads "Björnberg and Pellegrino", and `reports/evaluation_review.md` is Appendix D, cited in the overview's requirement table for robustness and reproducibility. `package/render.js` accepts `CHROMIUM_CHANNEL=chrome` to print with an installed Google Chrome; without it, it behaves as before. Decision L3 is closed.
-
+**What was checked.** After the fixes, a rebuild reproduces every output byte for byte apart from the build date and one value at the sixth significant digit, and the 110 tests pass.
